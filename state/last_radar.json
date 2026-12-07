@@ -1,25 +1,45 @@
 {
-  "at": "2026-12-07T18:09:16+00:00",
+  "at": "2026-12-07T20:51:35+00:00",
   "ranked": [
     {
-      "topic": "Saint Nicholas Day: the real man behind Santa Claus",
-      "score": 2.04,
+      "topic": "NASA Roman Space Telescope first images",
+      "score": 1.6,
       "stage": "early",
-      "growth": 4.3,
+      "growth": 1.0,
       "sources": [
-        "wikipedia"
+        "google_trends"
       ],
-      "why": "It's an evergreen, seasonal story with broad appeal that works over generic stock footage. The signal has no context, so the facts would come from general knowledge and need checking."
+      "why": "Space reveals have broad appeal, the visuals can be covered with stock space footage, and the date (Dec 7, AGU26) is confirmed in the signals."
     },
     {
       "topic": "Ramayana (2026 film)",
-      "score": 1.74,
+      "score": 1.45,
       "stage": "early",
       "growth": 2.7,
       "sources": [
         "wikipedia"
       ],
-      "why": "It has high search volume and broad curiosity, and it's safe. The signals give no detail, so the budget and cast claims need verifying before use."
+      "why": "Wikipedia traffic is high and there is a large global audience, but the signals give no context, so the facts would need checking before scripting."
+    },
+    {
+      "topic": "Luis Miguel 2027 world tour",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "He has a big Latin-market fanbase and concert footage is easy to illustrate, but the topic is niche and the signals are thin."
+    },
+    {
+      "topic": "Dow dumping record toxin into the Mississippi River",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "It's a curiosity-driven environmental story, but it's based on a single investigative report and needs careful, non-alarmist wording."
     }
   ]
 }
