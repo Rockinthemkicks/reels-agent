@@ -110,7 +110,7 @@ def youtube_signals(cfg) -> list[Signal]:
         pub = datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))
         age = max((now - pub).total_seconds() / 3600, 1)
         views = float(v["statistics"].get("viewCount", 0))
-        if age > 72:
+        if age > 168:  # trending list is mostly 1-7 day old videos
             continue
         # views/hour relative to 20k/h ≈ "normal trending" pace
         out.append(Signal("youtube", v["snippet"]["title"], f"https://youtu.be/{v['id']}",
