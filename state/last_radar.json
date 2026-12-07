@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-07T18:09:16+00:00",
+  "ranked": [
+    {
+      "topic": "Saint Nicholas Day: the real man behind Santa Claus",
+      "score": 2.04,
+      "stage": "early",
+      "growth": 4.3,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "It's an evergreen, seasonal story with broad appeal that works over generic stock footage. The signal has no context, so the facts would come from general knowledge and need checking."
+    },
+    {
+      "topic": "Ramayana (2026 film)",
+      "score": 1.74,
+      "stage": "early",
+      "growth": 2.7,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "It has high search volume and broad curiosity, and it's safe. The signals give no detail, so the budget and cast claims need verifying before use."
+    }
+  ]
+}

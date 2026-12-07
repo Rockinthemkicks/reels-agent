@@ -1,0 +1,80 @@
+{
+  "8a7ee34f": {
+    "created": "2026-12-07T18:10:36+00:00",
+    "day": "2026-12-07",
+    "status": "pending",
+    "trend": {
+      "topic": "Saint Nicholas Day: the real man behind Santa Claus",
+      "angle": "Santa was a real 4th-century bishop. How a generous man from Myra became Santa Claus, and why December 6 is still celebrated in parts of Europe.",
+      "score": 2.04,
+      "stage": "early",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Saint Nicholas: the real man behind Santa",
+      "scenes": [
+        {
+          "text": "Santa was a real man, and not from the North Pole.",
+          "broll": "snowy forest night"
+        },
+        {
+          "text": "His name was Nicholas. A bishop of Greek descent from Patara, in Anatolia, under the Roman Empire.",
+          "broll": "ancient ruins coast"
+        },
+        {
+          "text": "He's known as Nicholas of Myra, and Nicholas of Bari. Because of the many miracles attributed to him, also the Wonderworker.",
+          "broll": "old church interior"
+        },
+        {
+          "text": "He's patron saint of sailors, merchants, archers, children, students, and even repentant thieves.",
+          "broll": "sailboat harbor sunrise"
+        },
+        {
+          "text": "But his legend is secret gift-giving.",
+          "broll": "wrapped gift doorstep"
+        },
+        {
+          "text": "That story grew into folklore. Through Sinterklaas, it became Santa Claus.",
+          "broll": "christmas market lights"
+        },
+        {
+          "text": "So a generous bishop is behind the red suit.",
+          "broll": "red santa hat"
+        },
+        {
+          "text": "He's also patron of brewers and pawnbrokers. Which one surprises you most?",
+          "broll": "beer brewing barrels"
+        }
+      ],
+      "caption": "Santa Claus has roots in a real bishop whose legendary secret gift-giving became folklore through Sinterklaas. Which of his patronages surprised you most?",
+      "hashtags": [
+        "santaclaus",
+        "saintnicholas",
+        "sinterklaas",
+        "christmashistory",
+        "didyouknow",
+        "history",
+        "christmasfacts",
+        "funfacts"
+      ],
+      "youtube_title": "Santa Was a Real Man: The True Story of Saint Nicholas",
+      "fact_check": [
+        "Santa Claus folklore derives from Saint Nicholas (source: Wikipedia summary says his secret gift-giving gave rise to Santa folklore via Sinterklaas).",
+        "Nicholas was an early Christian bishop of Greek descent from Patara in Anatolia, during the Roman Empire.",
+        "He is known as Nicholas of Myra and Nicholas of Bari.",
+        "He is called Nicholas the Wonderworker because of the many miracles attributed to his intercession.",
+        "He is patron saint of sailors, merchants, archers, repentant thieves, children, brewers, pawnbrokers, toymakers, unmarried people and students in various cities and countries around Europe. The script names sailors, merchants, archers, children, students, repentant thieves, brewers and pawnbrokers.",
+        "His legendary habit of secret gift-giving gave rise to Santa Claus folklore through Sinterklaas.",
+        "Deliberately omitted because they are not in the supplied source: the '4th-century' dating, the December 6 feast date, and which parts of Europe celebrate it. Verify them before adding.",
+        "The script makes no claim about how fast this is trending, since no data was supplied."
+      ],
+      "narration": "Santa was a real man, and not from the North Pole. His name was Nicholas. A bishop of Greek descent from Patara, in Anatolia, under the Roman Empire. He's known as Nicholas of Myra, and Nicholas of Bari. Because of the many miracles attributed to him, also the Wonderworker. He's patron saint of sailors, merchants, archers, children, students, and even repentant thieves. But his legend is secret gift-giving. That story grew into folklore. Through Sinterklaas, it became Santa Claus. So a generous bishop is behind the red suit. He's also patron of brewers and pawnbrokers. Which one surprises you most?"
+    },
+    "telegram": {
+      "message_id": 5,
+      "file_id": "BAACAgEAAxkDAAMFaxb2m6fI63UW-WzMVAJ2uoofZwYAAiEHAAIRobhEmsAIYOmWLeo9BA"
+    }
+  }
+}
