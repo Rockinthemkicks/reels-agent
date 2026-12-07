@@ -1,0 +1,73 @@
+# ── Reels Agent settings ────────────────────────────────────────────
+# Secrets (API keys, tokens) are NOT stored here. They go in
+# GitHub → Settings → Secrets and variables → Actions. See README.
+
+region: US
+language: en
+
+# How many reels it may draft per day, and the minimum trend score
+# a topic needs before it's worth making a reel about.
+max_reels_per_day: 2
+min_trend_score: 2.0
+
+# Topics the agent will never make reels about.
+blocked_keywords:
+  - death
+  - dies
+  - died
+  - killed
+  - shooting
+  - murder
+  - crash
+  - election
+  - attack
+  - war
+  - suicide
+  - porn
+
+trend_sources:
+  wikipedia: true        # free, great early signal (sudden spikes in page views)
+  google_trends: true    # free RSS of what's starting to trend
+  youtube: true          # needs YOUTUBE_API_KEY
+  reddit: true           # works best with REDDIT_CLIENT_ID / SECRET
+
+scoring:
+  saturation_youtube_views: 3000000    # a trend this big is already "popular"
+  saturation_google_traffic: 500000
+  saturated_penalty: 0.4               # multiply score by this when already huge
+  cross_source_bonus: 0.5              # bonus per extra source confirming a trend
+
+llm:
+  model: claude-sonnet-5-5
+  max_tokens: 4000
+
+reel:
+  target_seconds: 40       # keep under ~45 so the file stays small for Telegram
+  width: 1080
+  height: 1920
+  fps: 30
+
+voice:
+  # ElevenLabs. Leave voice_id blank to use the ELEVENLABS_VOICE_ID secret.
+  voice_id: ""
+  model_id: eleven_multilingual_v2
+  speed: 1.05
+
+captions:
+  words_per_chunk: 3
+  font: DejaVu Sans
+  font_size: 84
+  highlight_color: "&H0000E5FF"   # ASS colour (BBGGRR) — yellow
+
+publish:
+  # Which platforms to post to after you tap "Post" in Telegram.
+  youtube: true
+  facebook: true
+  instagram: true
+  tiktok: true
+  youtube_privacy: public
+  label_ai_content: true
+  # TikTok: "inbox" sends it to your TikTok drafts (works without app review).
+  # "direct" posts it, but stays private-only until TikTok approves your app.
+  tiktok_mode: inbox
+  graph_api_version: v21.0
