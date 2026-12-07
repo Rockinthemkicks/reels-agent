@@ -62,8 +62,8 @@ captions:
 publish:
   # Which platforms to post to after you tap "Post" in Telegram.
   youtube: true
-  facebook: false   # turn on once connected
-  instagram: false  # turn on once connected
+  facebook: true
+  instagram: true
   tiktok: false     # turn on once connected
   youtube_privacy: public
   label_ai_content: true
