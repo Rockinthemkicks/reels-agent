@@ -9,7 +9,7 @@ avoid topics like that.
 ```
 every 6h ─► Trend radar ─► score "how early" ─► Claude writes script ─► ElevenLabs voice
                                                                               │
-Telegram ◄── draft + fact-check list ◄── ffmpeg render ◄── Pexels B-roll ◄────┘
+Telegram ◄── draft + fact-check list ◄── ffmpeg render ◄── Pixabay B-roll ◄────┘
    │ ✅
    └─► hourly: post to YouTube · Facebook · Instagram · TikTok ─► views feed back into next scripts
 ```
@@ -46,7 +46,7 @@ Make a new GitHub repo (e.g. `reels-agent`) and upload these files. Then
 |---|---|
 | `ANTHROPIC_API_KEY` | console.anthropic.com |
 | `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_ID` | elevenlabs.io → Profile → API key; voice ID from the Voices page |
-| `PEXELS_API_KEY` | pexels.com/api (free) |
+| `PIXABAY_API_KEY` | pixabay.com/api/docs (free; sign in, your key is shown in the "Parameters" section). Pexels also works if you already have a key. |
 | `TELEGRAM_BOT_TOKEN` | @BotFather → `/newbot`. **Use a new bot, not your trading bot.** |
 | `TELEGRAM_CHAT_ID` | Message your new bot, then open `https://api.telegram.org/bot<TOKEN>/getUpdates` and copy `chat.id` |
 | `YOUTUBE_API_KEY` | Google Cloud console → APIs → YouTube Data API v3 → Credentials → API key (for trend data + stats) |
@@ -97,7 +97,7 @@ caption size/colour, which platforms to post to, and AI-content labelling (on by
 YouTube and TikTok expect realistic AI content to be labelled).
 
 ## Costs (rough, per reel)
-Claude ≈ $0.05 · ElevenLabs ≈ 600 characters of credits · Pexels free · GitHub Actions fits in the
+Claude ≈ $0.05 · ElevenLabs ≈ 600 characters of credits · Pixabay free · GitHub Actions fits in the
 free 2,000 min/month for a private repo (≈ 1,200 min used).
 
 ## Files
@@ -107,7 +107,7 @@ process_approvals.py   reads your taps, posts to platforms
 reels/trends.py        trend sources + "how early" scoring
 reels/writer.py        Claude script writer (grounded in source text)
 reels/voice.py         ElevenLabs with word timings
-reels/visuals.py       Pexels vertical stock footage
+reels/visuals.py       Pixabay/Pexels stock footage
 reels/render.py        ffmpeg assembly + animated captions
 reels/review.py        Telegram approve/skip
 reels/publish.py       YouTube / Facebook / Instagram / TikTok uploaders
