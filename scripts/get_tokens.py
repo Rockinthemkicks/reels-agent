@@ -53,7 +53,7 @@ def tiktok():
     redirect = input("Redirect URI registered in your TikTok app (https://…): ").strip()
     url = "https://www.tiktok.com/v2/auth/authorize/?" + urllib.parse.urlencode({
         "client_key": key, "response_type": "code", "redirect_uri": redirect,
-        "scope": "user.info.basic,video.upload,video.publish", "state": secrets.token_hex(8)})
+        "scope": "user.info.basic,video.upload", "state": secrets.token_hex(8)})
     print("Open this, approve, then copy the 'code=' value from the address bar you land on:\n", url)
     webbrowser.open(url)
     code = urllib.parse.unquote(input("code: ").strip())
