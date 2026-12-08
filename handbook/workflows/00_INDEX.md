@@ -6,3 +6,4 @@
 | 02 | [Publish approved reels](workflows/02_Publish_approved_reels.md) | Hourly. | active |
 | 03 | [Weekly manager review](workflows/03_Weekly_manager_review.md) | Sundays. | active |
 | 06 | [Check connections](06_Check_connections.md) | Mondays + by hand | active |
+| 07 | [Weekly social insights](07_Weekly_social_insights.md) | Sundays | active |
