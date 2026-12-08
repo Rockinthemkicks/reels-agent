@@ -1,45 +1,35 @@
 {
-  "at": "2026-12-07T20:51:35+00:00",
+  "at": "2026-12-08T11:55:08+00:00",
   "ranked": [
     {
-      "topic": "NASA Roman Space Telescope first images",
-      "score": 1.6,
+      "topic": "Spider-Man: Beyond the Spider-Verse",
+      "score": 2.09,
       "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Space reveals have broad appeal, the visuals can be covered with stock space footage, and the date (Dec 7, AGU26) is confirmed in the signals."
-    },
-    {
-      "topic": "Ramayana (2026 film)",
-      "score": 1.45,
-      "stage": "early",
-      "growth": 2.7,
+      "growth": 8.0,
       "sources": [
         "wikipedia"
       ],
-      "why": "Wikipedia traffic is high and there is a large global audience, but the signals give no context, so the facts would need checking before scripting."
+      "why": "Popular franchise with a growth spike (8.0x). The signal has no context on what triggered it, so a trigger and facts must be confirmed before writing."
     },
     {
-      "topic": "Luis Miguel 2027 world tour",
-      "score": 1.0,
+      "topic": "Ramayana (2026 film)",
+      "score": 1.41,
+      "stage": "early",
+      "growth": 2.5,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "Very high page volume (146k) and wide appeal, but the signal gives no facts. It needs verified production details and a respectful treatment of the religious subject matter."
+    },
+    {
+      "topic": "New Cyberpunk 2077 game confirmed for 2027",
+      "score": 1.4,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "He has a big Latin-market fanbase and concert footage is easy to illustrate, but the topic is niche and the signals are thin."
-    },
-    {
-      "topic": "Dow dumping record toxin into the Mississippi River",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It's a curiosity-driven environmental story, but it's based on a single investigative report and needs careful, non-alarmist wording."
+      "why": "Broad gaming appeal and easy to show with generic futuristic/neon city stock footage. The headlines confirm the announcement, but release details and the sequel context must be verified before scripting."
     }
   ]
 }

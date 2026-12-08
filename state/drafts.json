@@ -76,5 +76,84 @@
       "message_id": 5,
       "file_id": "BAACAgEAAxkDAAMFaxb2m6fI63UW-WzMVAJ2uoofZwYAAiEHAAIRobhEmsAIYOmWLeo9BA"
     }
+  },
+  "d2019f30": {
+    "created": "2026-12-08T11:56:21+00:00",
+    "day": "2026-12-08",
+    "status": "pending",
+    "trend": {
+      "topic": "Spider-Man: Beyond the Spider-Verse",
+      "angle": "Why the Spider-Verse sequel is trending: what to expect from the next animated Spider-Man chapter",
+      "score": 2.09,
+      "stage": "early",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Beyond the Spider-Verse: What to Expect",
+      "scenes": [
+        {
+          "text": "Everyone's suddenly talking about Beyond the Spider-Verse — here's why.",
+          "broll": "city skyline night"
+        },
+        {
+          "text": "It's the upcoming animated sequel to Across the Spider-Verse, from 2023.",
+          "broll": "movie theater audience"
+        },
+        {
+          "text": "And it's the final installment of the Spider-Verse trilogy.",
+          "broll": "comic book pages"
+        },
+        {
+          "text": "Shameik Moore stars as the voice of Miles Morales.",
+          "broll": "microphone recording studio"
+        },
+        {
+          "text": "The ensemble cast is huge: Oscar Isaac, Hailee Steinfeld, Jake Johnson, Nicolas Cage, Daniel Kaluuya, and Mahershala Ali.",
+          "broll": "crowd cheering concert"
+        },
+        {
+          "text": "Bob Persichetti and Justin K. Thompson are directing. Phil Lord and Christopher Miller wrote it with David Callaham.",
+          "broll": "film director monitor"
+        },
+        {
+          "text": "So Miles's story is heading toward its finale. How do you think it ends?",
+          "broll": "city rooftop sunset"
+        },
+        {
+          "text": "Which voice are you most excited to hear? Tell me below.",
+          "broll": "person smartphone typing"
+        }
+      ],
+      "caption": "The final chapter of the Spider-Verse trilogy is on its way, and the cast list is stacked. Which voice are you most excited to hear?",
+      "hashtags": [
+        "SpiderVerse",
+        "BeyondTheSpiderVerse",
+        "MilesMorales",
+        "SpiderMan",
+        "Animation",
+        "MovieNews",
+        "Marvel",
+        "SonyAnimation"
+      ],
+      "youtube_title": "Beyond the Spider-Verse: What to Expect From the Finale",
+      "fact_check": [
+        "Spider-Man: Beyond the Spider-Verse is an upcoming American animated superhero film (Wikipedia).",
+        "It is the direct sequel to Spider-Man: Across the Spider-Verse (2023) (Wikipedia).",
+        "It is the final installment in the Spider-Verse trilogy (Wikipedia).",
+        "Shameik Moore stars as the voice of Miles Morales / Spider-Man (Wikipedia).",
+        "The ensemble cast includes Oscar Isaac, Hailee Steinfeld, Jake Johnson, Nicolas Cage, Daniel Kaluuya and Mahershala Ali (Wikipedia).",
+        "It is directed by Bob Persichetti and Justin K. Thompson (Wikipedia).",
+        "The screenplay was written by Phil Lord and Christopher Miller with David Callaham (Wikipedia).",
+        "The film is produced by Columbia Pictures and Sony Pictures Animation (not stated in the script; background only).",
+        "The 'trending' framing in the hook is not backed by a specific source in the material. The reviewer should confirm it or soften the wording."
+      ],
+      "narration": "Everyone's suddenly talking about Beyond the Spider-Verse — here's why. It's the upcoming animated sequel to Across the Spider-Verse, from 2023. And it's the final installment of the Spider-Verse trilogy. Shameik Moore stars as the voice of Miles Morales. The ensemble cast is huge: Oscar Isaac, Hailee Steinfeld, Jake Johnson, Nicolas Cage, Daniel Kaluuya, and Mahershala Ali. Bob Persichetti and Justin K. Thompson are directing. Phil Lord and Christopher Miller wrote it with David Callaham. So Miles's story is heading toward its finale. How do you think it ends? Which voice are you most excited to hear? Tell me below."
+    },
+    "telegram": {
+      "message_id": 8,
+      "file_id": "BAACAgEAAxkDAAMIaxfwZdYJtdV9ovXUZjDdGJhuu4UAArwKAAKrMMFEAQt12tRjgZ09BA"
+    }
   }
 }

@@ -38,6 +38,10 @@
       {
         "t": "2026-12-07T20:51:22+00:00",
         "volume": 175025
+      },
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 141419
       }
     ]
   },
@@ -52,6 +56,10 @@
       {
         "t": "2026-12-07T20:51:22+00:00",
         "volume": 166816
+      },
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 160269
       }
     ]
   },
@@ -66,6 +74,10 @@
       {
         "t": "2026-12-07T20:51:22+00:00",
         "volume": 155816
+      },
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 146048
       }
     ]
   },
@@ -358,6 +370,176 @@
       {
         "t": "2026-12-07T20:51:22+00:00",
         "volume": 500.0
+      }
+    ]
+  },
+  "wikipedia:tommy devito american football": {
+    "title": "Tommy DeVito (American football)",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 134079
+      }
+    ]
+  },
+  "wikipedia:kevin godley": {
+    "title": "Kevin Godley",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 118389
+      }
+    ]
+  },
+  "wikipedia:gadi eisenkot": {
+    "title": "Gadi Eisenkot",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 86775
+      }
+    ]
+  },
+  "wikipedia:benjamin netanyahu": {
+    "title": "Benjamin Netanyahu",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 40921
+      }
+    ]
+  },
+  "wikipedia:spider man beyond the spider verse": {
+    "title": "Spider-Man: Beyond the Spider-Verse",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 40252
+      }
+    ]
+  },
+  "wikipedia:thando mngomeni": {
+    "title": "Thando Mngomeni",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 27190
+      }
+    ]
+  },
+  "wikipedia:vincent bollor": {
+    "title": "Vincent Bolloré",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 25622
+      }
+    ]
+  },
+  "google_trends:cyberpunk": {
+    "title": "cyberpunk",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:deportation": {
+    "title": "deportation",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:new": {
+    "title": "new",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:new york yankees": {
+    "title": "new york yankees",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:indiana fever": {
+    "title": "indiana fever",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:wnba": {
+    "title": "wnba",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:orcl stock": {
+    "title": "orcl stock",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:andre drummond": {
+    "title": "andre drummond",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:pick 4": {
+    "title": "pick 4",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:kratom": {
+    "title": "kratom",
+    "first_seen": "2026-12-08T11:54:58+00:00",
+    "obs": [
+      {
+        "t": "2026-12-08T11:54:58+00:00",
+        "volume": 100.0
       }
     ]
   }
