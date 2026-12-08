@@ -2,4 +2,4 @@
 
 Conflicting instructions and questions for the owner. Answered ones move to team_log/decisions.md.
 
-{bl(x['questions'])}
+- Which content categories should be off-limits beyond the current safety list?
