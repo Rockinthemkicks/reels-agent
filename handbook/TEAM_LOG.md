@@ -5,12 +5,26 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Lessons (active)
 
 - **#1** (2026-12-08, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token ➖ tiktok: keys missing. Check this before repeating the step.
+- **#2** (2026-12-08, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://de. Check this before repeating the step.
 
 ## Recent problems
 
+- 2026-12-08 16:25 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://de
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-08 16:25 · Workflow 06
+• Key findings:
+   – youtube: ✅ The Attention Index (@theattentionindex)
+   – facebook: ✅ Page "The Attention Index"
+   – tiktok: ➖ keys missing
+• Blocked:
+   – instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS and https://developers.facebook.com/docs/apps/review/feature#page-public-metadata-access for details.
+   – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS and https://developers.facebook.com/docs/apps/review/feature#page-public-metadata-access for details. | [report] finding: tiktok: ➖ keys missing | ✅ youtube: The Attention Index (@theattentionindex) | ✅ facebook: Page "The Attention Index" | ❌ instagram: Instagram rejected the keys: (#10) This endpoint requires
+• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/48186491254
+```
 
 ```
 [Publisher] NEEDS ATTENTION — 2026-12-08 11:39 · Workflow 06
