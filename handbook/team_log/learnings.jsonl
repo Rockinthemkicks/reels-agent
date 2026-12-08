@@ -1,0 +1,1 @@
+{"id": 1, "date": "2026-12-08 11:39", "agent": "Publisher", "applies_to": "Publisher", "kind": "mistake", "lesson": "Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token ➖ tiktok: keys missing. Check this before repeating the step.", "source": "automatic, from a failed run", "status": "active"}

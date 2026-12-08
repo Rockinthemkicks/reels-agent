@@ -4,13 +4,25 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ## Lessons (active)
 
-- None yet.
+- **#1** (2026-12-08, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token ➖ tiktok: keys missing. Check this before repeating the step.
 
 ## Recent problems
 
-- None.
+- 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-08 11:39 · Workflow 06
+• Key findings:
+   – youtube: ✅ The Attention Index (@theattentionindex)
+   – tiktok: ➖ keys missing
+• Blocked:
+   – facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token
+   – instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token
+   – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token | [report] finding: tiktok: ➖ keys missing | ✅ youtube: The Attention Index (@theattentionindex) | ❌ facebook: Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token | ❌ instagram: Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token | ➖ tiktok: keys missing
+• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/48132710257
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-08 04:56 · Workflow 01
