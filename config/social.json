@@ -1,0 +1,20 @@
+{
+  "graph_api_version": "v21.0",
+  "expect": {
+    "youtube": [
+      "theattentionindex",
+      "the attention index"
+    ],
+    "facebook": [
+      "the attention index",
+      "theattentionindex"
+    ],
+    "instagram": [
+      "theattentionindexmedia"
+    ],
+    "tiktok": [
+      "theattentionindexmedia",
+      "the attention index"
+    ]
+  }
+}
