@@ -72,17 +72,24 @@ def main():
         {k: t[k] for k in ("topic", "score", "stage", "growth", "sources", "why")} for t in ranked]})
 
     review.send_text(radar_message(ranked, errors))
+    top = ", ".join(f"{t['topic']} ({t['stage']})" for t in ranked[:3])
+    print(f"[report] finding: top trends: {top or 'none above the bar'}")
+    for err in errors[:3]:
+        print(f"[report] blocked: trend source problem: {str(err)[:200]}")
 
     made_today = sum(1 for d in drafts.values() if d["day"] == state.today())
     room = cfg["max_reels_per_day"] - made_today
     for trend in [t for t in ranked if t["score"] >= cfg["min_trend_score"]][:max(room, 0)]:
         try:
             make_one(trend, cfg, drafts)
+            print(f"[report] did: drafted a reel about \"{trend['topic']}\" ({trend['stage']}), sent for approval")
         except Exception as e:
             print(f"[reel] failed: {e}")
+            print(f"[report] blocked: couldn't make \"{trend['topic']}\": {str(e)[:200]}")
             review.send_text(f"⚠️ Couldn't make a reel about “{trend['topic']}”: {str(e)[:500]}")
         state.save("drafts", drafts)  # save after each so nothing is lost
     state.save("drafts", drafts)
+    print("[report] next: waiting for your ✅ / ❌ in Telegram")
 
 
 if __name__ == "__main__":

@@ -36,11 +36,11 @@ jobs:
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python make_reels.py
+        run: python -m handbook.kit run --agent "Trend Scout + Writer" --workflow 01 -- python make_reels.py
       - name: Save state
         if: always()
         run: |
           git config user.name "reels-agent"
           git config user.email "reels-agent@users.noreply.github.com"
-          git add state/
+          git add state/ handbook/
           git diff --cached --quiet || (git commit -m "state: trend radar $(date -u +%F-%H%M)" && git pull --rebase && git push)

@@ -7,6 +7,11 @@ import requests
 
 from .config import secret
 
+try:  # the team handbook + newest lessons go in front of every prompt
+    from handbook import kit as _handbook
+except Exception:  # pragma: no cover
+    _handbook = None
+
 
 def ask_json(prompt: str, cfg: dict, system: str = "") -> dict | list:
     key = secret("ANTHROPIC_API_KEY", required=True)
@@ -15,6 +20,8 @@ def ask_json(prompt: str, cfg: dict, system: str = "") -> dict | list:
         "max_tokens": cfg["llm"]["max_tokens"],
         "messages": [{"role": "user", "content": prompt}],
     }
+    if _handbook:
+        system = _handbook.with_context(system)
     if system:
         body["system"] = system
     for attempt in range(3):
