@@ -1,0 +1,21 @@
+# Workflow 02: Publish approved reels
+
+**Goal:** Approved reels live on every connected platform.
+
+**Who:** Publisher (`process_approvals.py`).
+
+**Schedule:** Hourly.
+
+## Steps
+1. Read ✅/❌ taps.
+2. Post approved; record links.
+3. Report only failures (posts are already confirmed in Telegram).
+
+## Inputs and outputs
+In: Telegram taps. Out: posts, `state/`.
+
+## How we know it worked
+No approved reel waits more than 2 hours; platform errors are logged as mistakes.
+
+## Improvement notes
+- 2026-12-07: Workflow doc created with the Agent Handbook.

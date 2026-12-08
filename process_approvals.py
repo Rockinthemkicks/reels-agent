@@ -19,6 +19,7 @@ def main():
         if dec["action"] == "reject":
             d["status"] = "rejected"
             review.ack(dec["callback_id"], "Skipped — I'll avoid topics like this")
+            print(f"[report] did: owner skipped \"{d['trend']['topic']}\"")
             continue
 
         review.ack(dec["callback_id"], "Posting…")
@@ -27,6 +28,7 @@ def main():
             video = review.download(d["telegram"]["file_id"], WORK_DIR / f"{dec['draft_id']}.mp4")
         except Exception as e:
             review.send_text(f"⚠️ Couldn't fetch the video ({e}). Tap ✅ again to retry.")
+            print(f"[report] blocked: couldn't fetch the approved video: {str(e)[:200]}")
             continue
         results = publish.publish_all(video, d["script"], cfg)
         d["published"], d["status"] = results, "published"
@@ -34,6 +36,11 @@ def main():
         lines = [f"{'✅' if r['ok'] else '❌'} {p}: {r.get('result') or r.get('error')}"
                  for p, r in results.items()]
         review.send_text(f"Posted “{d['script']['youtube_title']}”\n" + "\n".join(lines))
+        print(f"[report] did: posted \"{d['script']['youtube_title']}\" to "
+              + ", ".join(p for p, r in results.items() if r["ok"]))
+        for p, r in results.items():
+            if not r["ok"]:
+                print(f"[report] blocked: {p} post failed: {str(r.get('error'))[:200]}")
         state.save("drafts", drafts)
 
     state.save("drafts", drafts)
