@@ -7,14 +7,28 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#1** (2026-12-08, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token ➖ tiktok: keys missing. Check this before repeating the step.
 - **#2** (2026-12-08, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://de. Check this before repeating the step.
 - **#3** (2026-12-09, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. ➖ tiktok: keys missing. Check this before repeating the step.
+- **#4** (2026-12-09, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) ➖ tiktok: keys missing. Check this before repeating the step.
 
 ## Recent problems
 
+- 2026-12-09 10:38 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; instagram: ❌ Instagram rejected the keys: Error validating access token: The session has been inv
 - 2026-12-08 16:25 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://de
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-09 10:38 · Workflow 06
+• Key findings:
+   – youtube: ✅ The Attention Index (@theattentionindex)
+   – facebook: ✅ Page "The Attention Index"
+   – tiktok: ➖ keys missing
+• Blocked:
+   – instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type)
+   – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ youtube: The Attention Index (@theattentionindex) | ✅ facebook: Page "The Attention Index" | ❌ instagram: Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | ➖ tiktok: keys missing
+• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/48364059527
+```
 
 ```
 [Publisher] NEEDS ATTENTION — 2026-12-09 10:31 · Workflow 06
