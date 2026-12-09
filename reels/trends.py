@@ -119,6 +119,10 @@ def youtube_signals(cfg) -> list[Signal]:
     return out
 
 
+class SourceDown(Exception):
+    """A source that is known not to work right now (reported once as a finding, not as a blocker)."""
+
+
 def reddit_signals(cfg) -> list[Signal]:
     headers = dict(UA)
     base = "https://www.reddit.com"
@@ -129,6 +133,10 @@ def reddit_signals(cfg) -> list[Signal]:
         headers["Authorization"] = f"bearer {tok['access_token']}"
         base = "https://oauth.reddit.com"
     r = requests.get(f"{base}/r/all/rising", params={"limit": 75}, headers=headers, timeout=30)
+    if r.status_code in (401, 403, 429):
+        # Reddit blocks GitHub's servers unless the app signs in (approved 2026-12-09: report once, don't block).
+        raise SourceDown("Reddit is blocking us" + ("" if cid else
+                         " (add REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET to make it work)"))
     r.raise_for_status()
     now = datetime.now(timezone.utc).timestamp()
     out = []
@@ -153,7 +161,7 @@ SOURCES = {
 
 
 def collect(cfg) -> tuple[list[Signal], list[str]]:
-    signals, errors = [], []
+    signals, errors, down = [], [], []
     for name, fn in SOURCES.items():
         if not cfg["trend_sources"].get(name):
             continue
@@ -161,6 +169,10 @@ def collect(cfg) -> tuple[list[Signal], list[str]]:
             got = fn(cfg)
             print(f"[trends] {name}: {len(got)} signals")
             signals += got
+        except SourceDown as e:  # known-down source: one quiet line, not a blocker
+            down.append(name)
+            print(f"[trends] {name} down: {e}")
+            print(f"[report] finding: source down: {name}: {e}")
         except Exception as e:  # one broken source shouldn't stop the run
             errors.append(f"{name}: {e}")
             print(f"[trends] {name} failed: {e}")

@@ -20,3 +20,4 @@ At least one 'early' or 'rising' draft per day; owner approves more than she ski
 
 ## Improvement notes
 - 2026-12-07: Workflow doc created with the Agent Handbook.
+- 2026-12-09: Every report names the drafted topic and stage, or says why nothing was drafted. Reddit counts as 'source down' (one finding line, not a blocker) until REDDIT_CLIENT_ID/SECRET are added. (Owner-approved.)

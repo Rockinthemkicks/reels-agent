@@ -79,7 +79,12 @@ def main():
 
     made_today = sum(1 for d in drafts.values() if d["day"] == state.today())
     room = cfg["max_reels_per_day"] - made_today
-    for trend in [t for t in ranked if t["score"] >= cfg["min_trend_score"]][:max(room, 0)]:
+    picks = [t for t in ranked if t["score"] >= cfg["min_trend_score"]][:max(room, 0)]
+    if not picks:  # every report must say what was drafted, or why nothing was (approved 2026-12-09)
+        why = (f"today's limit of {cfg['max_reels_per_day']} is already reached" if room <= 0
+               else f"no trend scored {cfg['min_trend_score']} or more")
+        print(f"[report] did: no reel drafted this run: {why}")
+    for trend in picks:
         try:
             make_one(trend, cfg, drafts)
             print(f"[report] did: drafted a reel about \"{trend['topic']}\" ({trend['stage']}), sent for approval")
