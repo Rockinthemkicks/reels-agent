@@ -19,6 +19,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-09 12:54 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ The Attention Index (@theattentionindex)
+   – facebook: ✅ Page "The Attention Index"
+   – instagram: ✅ @theattentionindexmedia
+   – tiktok: ➖ keys missing
+• Blocked: nothing
+```
+
+```
 [Publisher] NEEDS ATTENTION — 2026-12-09 10:38 · Workflow 06
 • Key findings:
    – youtube: ✅ The Attention Index (@theattentionindex)
