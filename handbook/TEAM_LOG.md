@@ -4,10 +4,11 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ## Lessons (active)
 
-- **#1** (2026-12-08, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token ➖ tiktok: keys missing. Check this before repeating the step.
-- **#2** (2026-12-08, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://de. Check this before repeating the step.
-- **#3** (2026-12-09, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. ➖ tiktok: keys missing. Check this before repeating the step.
-- **#4** (2026-12-09, Publisher → Publisher): Workflow 06 failed with: ❌ instagram: Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) ➖ tiktok: keys missing. Check this before repeating the step.
+- **#5** (2026-12-09, Manager → Publisher): Meta check errors have different fixes. 'Cannot parse access token' means the saved key is malformed or truncated, so re-paste it. 'Session invalidated' means a password change or Facebook security reset, so regenerate the token. '(#10) needs pages_read_engagement' means the app or token lacks that permission, so re-authorize with it. Name the likely cause in the report instead of repeating the raw error.
+- **#6** (2026-12-09, Manager → Publisher): Only request Instagram fields the endpoint supports (account_type caused a #100 error). After any Meta password change or reconnect, run Workflow 06 by hand to confirm all platforms before the next posting window.
+- **#7** (2026-12-09, Manager → Publisher): A platform with no keys yet (➖) is 'not connected', not a failure. Report it as a finding and don't fail the whole run for it. Only ❌ wrong account or rejected key should block.
+- **#8** (2026-12-09, Manager → Trend Scout + Writer): Reddit's rising endpoint returned 403 on all runs this week. Don't keep calling it unchanged. Note it once as a known-down source and rely on Wikipedia, Google Trends and YouTube until it is fixed.
+- **#9** (2026-12-09, Manager → Trend Scout + Writer): Every report must name the topic drafted (or say none was drafted and why). 'Run finished' alone is not enough for the owner to act on.
 
 ## Recent problems
 
@@ -17,6 +18,32 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Manager] Finished — 2026-12-09 15:11 · Workflow weekly review
+• Did:
+   – Weekly review of the team log
+   – New lesson: Meta check errors have different fixes. 'Cannot parse access token' means the saved key is malformed or truncated, so re-paste it. 'Session invalidated' means a password change or Facebook security reset, so regenerate the token. '(#10) needs pages_read_engagement' means the app or token lacks that permission, so re-authorize with it. Name the likely cause in the report instead of repeating the raw error.
+   – New lesson: Only request Instagram fields the endpoint supports (account_type caused a #100 error). After any Meta password change or reconnect, run Workflow 06 by hand to confirm all platforms before the next posting window.
+   – New lesson: A platform with no keys yet (➖) is 'not connected', not a failure. Report it as a finding and don't fail the whole run for it. Only ❌ wrong account or rejected key should block.
+   – New lesson: Reddit's rising endpoint returned 403 on all runs this week. Don't keep calling it unchanged. Note it once as a known-down source and rely on Wikipedia, Google Trends and YouTube until it is fixed.
+   – New lesson: Every report must name the topic drafted (or say none was drafted and why). 'Run finished' alone is not enough for the owner to act on.
+   – Retired lesson #1 (Raw mistake; covered by the clearer Meta token-error lesson. Keys now pass.)
+   – Retired lesson #2 (Raw mistake; covered by the Meta token-error lesson (permission cause). Resolved Dec 9.)
+   – Retired lesson #3 (Raw mistake; covered by the Meta token-error lesson (invalidated session). Resolved Dec 9.)
+   – Retired lesson #4 (Raw mistake; covered by the lesson on requesting only supported Instagram fields. Resolved Dec 9.)
+• Key findings:
+   – The Trend Scout kept the pipeline running: it drafted reels on Spider-Man: Beyond the Spider-Verse and Primitive accumulation, plus a Dec 8 17:09 run that reported only 'Run finished', and sent them for approval. Most of the week went to getting social connections right. Workflow 06 failed four times (Dec 8-9) on Meta key problems: unparseable token, a missing permission, an invalidated session and a bad API field. By Dec 9 15:06 YouTube, Facebook, Instagram and TikTok all checked ✅ as the brand accounts. The Reddit trend source returned 403 on every Scout run and has not been fixed. The reports don't show approvals, skips, posts or views, so I can't say whether the owner approved anything or how reels performed.
+   – Publisher: Connection checks were clear and each failure was specific, and all four platforms were green by Dec 9. Two issues: the run exits 1 when TikTok is only 'keys missing' (not connected yet, not broken), and the first Instagram check broke on a bad field (account_type), which looks like a code problem rather than a key problem.
+   – Trend Scout + Writer: Topics are consistently tagged 'early', which is what we want. The Dec 8 17:09 report said only 'Run finished' with no drafted topic, so the owner can't tell what was sent. Reddit has returned 403 on every run and is reported only as a blocker. Also check candidates against the politics and tragedy rules before drafting (e.g. Ganges water treaty, the United 777 diversion, and Primitive accumulation, which was drafted).
+   – Waiting for your OK (in decisions.md): Workflow 06 / check.py: treat '➖ keys missing' as informational so the run exits 0 unless a key is wrong or rejected. / Workflow 01 / make_reels.py: fix or replace the Reddit source (an authenticated API call or a different source), and print a single 'source down' line instead of a recurring blocker. / Workflow 01: require the drafted topic and its stage in the 'Did' line of every report. / 00_INDEX.md: workflows 06 and 07 link without the 'workflows/' prefix used by 01-03, so the links are inconsistent. Align them. / Workflow 07: add a note that the Instagram/Facebook insights read needs the pages_read_engagement permission (the #10 error), so Sunday's run doesn't hit it.
+• Next:
+   – Watch the first Sunday social-insights run (Workflow 07) and confirm it can read Instagram and Facebook stats with the new keys.
+   – Owner: tap ✅/❌ on pending drafts so the next review has approval and skip data.
+   – Trend Scout: decide how to handle the Reddit 403, and screen candidate topics against the safety rules before drafting.
+   – Publisher: re-run Workflow 06 on Monday to confirm all four platforms stay green.
+• Blocked: nothing
+```
 
 ```
 [Publisher] Finished — 2026-12-09 15:06 · Workflow 06
