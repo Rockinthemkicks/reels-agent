@@ -15,6 +15,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-09 05:55 · Workflow 01
+• Did: drafted a reel about "Primitive accumulation" (early), sent for approval
+• Key findings: top trends: Primitive accumulation (early), United 777 diverts three times to Alaska (early), Ganges water treaty between India and Bangladesh (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: reddit: 403 Client Error: Blocked for url: https://www.reddit.com/rising/?limit=75
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-08 17:09 · Workflow 01
 • Did: Run finished
 • Key findings: top trends: Ramayana (2026 film) (early), MLB lockout: what happens when baseball stops (early), HBO 6-part Nicole Kidman / Hugh Grant thriller (early)

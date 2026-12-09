@@ -676,5 +676,135 @@
         "volume": 2000.0
       }
     ]
+  },
+  "wikipedia:primitive accumulation": {
+    "title": "Primitive accumulation",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 329428
+      }
+    ]
+  },
+  "wikipedia:frank miller": {
+    "title": "Frank Miller",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 233380
+      }
+    ]
+  },
+  "wikipedia:alexandria ocasio cortez": {
+    "title": "Alexandria Ocasio-Cortez",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 182299
+      }
+    ]
+  },
+  "google_trends:boeing 777": {
+    "title": "boeing 777",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:rivian": {
+    "title": "rivian",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:christmasville rock hill santa dispute": {
+    "title": "christmasville rock hill santa dispute",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:taye diggs": {
+    "title": "taye diggs",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:rahm emanuel": {
+    "title": "rahm emanuel",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:bangladesh": {
+    "title": "bangladesh",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:mindhunter": {
+    "title": "mindhunter",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:javits frimpong": {
+    "title": "javits frimpong",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:interest rates": {
+    "title": "interest rates",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 100.0
+      }
+    ]
+  },
+  "google_trends:jennifer mnookin": {
+    "title": "jennifer mnookin",
+    "first_seen": "2026-12-09T12:54:53+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T12:54:53+00:00",
+        "volume": 100.0
+      }
+    ]
   }
 }

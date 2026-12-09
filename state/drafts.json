@@ -155,5 +155,83 @@
       "message_id": 8,
       "file_id": "BAACAgEAAxkDAAMIaxfwZdYJtdV9ovXUZjDdGJhuu4UAArwKAAKrMMFEAQt12tRjgZ09BA"
     }
+  },
+  "b77081cf": {
+    "created": "2026-12-09T12:55:58+00:00",
+    "day": "2026-12-09",
+    "status": "pending",
+    "trend": {
+      "topic": "Primitive accumulation",
+      "angle": "A 19th-century economic idea is suddenly getting huge attention online. What does 'primitive accumulation' mean, and why do people keep coming back to it?",
+      "score": 2.98,
+      "stage": "early",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Primitive Accumulation Explained",
+      "scenes": [
+        {
+          "text": "Everyone's suddenly talking about primitive accumulation. Here's why.",
+          "broll": "old books library"
+        },
+        {
+          "text": "It sounds like a hoarding hobby. It's not.",
+          "broll": "dusty antique shelf"
+        },
+        {
+          "text": "It's a Marxist idea, from chapter 26 of volume one of Das Kapital.",
+          "broll": "vintage book pages"
+        },
+        {
+          "text": "Marx used it to explain how feudalism and subsistence farming turned into capitalism.",
+          "broll": "medieval countryside farm"
+        },
+        {
+          "text": "His answer: producers were separated from their means of making a living.",
+          "broll": "farmer empty field"
+        },
+        {
+          "text": "And he said it wasn't peaceful. He called it violent, brutal, and coercive.",
+          "broll": "dark stormy sky"
+        },
+        {
+          "text": "He pointed to the English countryside first, then colonialism and national competition worldwide.",
+          "broll": "old world map"
+        },
+        {
+          "text": "So is it just history, or a lens for today? Drop your take below.",
+          "broll": "city skyline night"
+        }
+      ],
+      "caption": "A 19th-century economic idea is getting fresh attention. Primitive accumulation is Marx's account of how pre-capitalist societies became capitalist. Is it history or a lens for today?",
+      "hashtags": [
+        "primitiveaccumulation",
+        "marx",
+        "daskapital",
+        "economics",
+        "history",
+        "capitalism",
+        "learnontiktok",
+        "explained"
+      ],
+      "youtube_title": "What Is Primitive Accumulation? Marx's Idea Explained",
+      "fact_check": [
+        "Primitive accumulation is a concept in Marxist theory (Wikipedia summary).",
+        "It describes how precapitalist modes of production, such as feudalism and subsistence agriculture, were transformed into the capitalist mode of production (Wikipedia).",
+        "The concept was first articulated in its modern form by Karl Marx in chapter 26 of volume one of Das Kapital (Wikipedia).",
+        "Marx described it as the historical process of divorcing the producer from the means of production (Wikipedia).",
+        "For Marx this was not a peaceful transition but a violent, brutal, and coercive expropriation of the peasantry and artisans from their means of livelihood (Wikipedia).",
+        "The process set the preconditions for capitalism, particularly in the English countryside and later globally through colonialism and national competition (Wikipedia).",
+        "The hook's claim that people are 'suddenly talking about' the topic comes from the trend-radar brief, not from the source text. It has no numbers attached, and the reviewer should confirm it before posting.",
+        "Topic-safety note: this is a Marxist economic-history concept. The script attributes every claim to Marx and takes no political side. The owner should confirm it doesn't fall under the 'politics' rejection rule."
+      ],
+      "narration": "Everyone's suddenly talking about primitive accumulation. Here's why. It sounds like a hoarding hobby. It's not. It's a Marxist idea, from chapter 26 of volume one of Das Kapital. Marx used it to explain how feudalism and subsistence farming turned into capitalism. His answer: producers were separated from their means of making a living. And he said it wasn't peaceful. He called it violent, brutal, and coercive. He pointed to the English countryside first, then colonialism and national competition worldwide. So is it just history, or a lens for today? Drop your take below."
+    },
+    "telegram": {
+      "message_id": 15,
+      "file_id": "BAACAgEAAxkDAAMPaxlP3jb35-hi7Za26r9bFVfiCOUAArYIAAKrMMlElWdHTnyQPsc9BA"
+    }
   }
 }

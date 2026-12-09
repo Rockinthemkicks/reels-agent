@@ -1,35 +1,55 @@
 {
-  "at": "2026-12-09T00:09:20+00:00",
+  "at": "2026-12-09T12:55:06+00:00",
   "ranked": [
     {
-      "topic": "Ramayana (2026 film)",
-      "score": 1.41,
+      "topic": "Primitive accumulation",
+      "score": 2.98,
       "stage": "early",
-      "growth": 2.5,
+      "growth": 1647.1,
       "sources": [
         "wikipedia"
       ],
-      "why": "Wikipedia views are high (146k) and the epic has huge global appeal. The signals contain no facts about the film, so every detail must be sourced and the script must be respectful of the religious subject matter."
+      "why": "The signal shows a big spike (329k views, 1647x growth) but gives no reason for it, so the trigger needs checking before scripting. The concept itself is easy to explain neutrally."
     },
     {
-      "topic": "MLB lockout: what happens when baseball stops",
+      "topic": "United 777 diverts three times to Alaska",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "It's a broad-appeal sports and business explainer that works with generic stadium and baseball stock footage. The signals only give a few facts (bargaining resuming, lockout pay up to $225k, a possible 2-year stoppage), so the writer must verify the rest. The Bernie Sanders query is incidental, and the script should stay on labor mechanics, not politics."
+      "why": "Aviation curiosity works well with generic plane footage, but the signals give few details, so the script must stick to the reported diversions and explain the process in general terms."
     },
     {
-      "topic": "HBO 6-part Nicole Kidman / Hugh Grant thriller",
+      "topic": "Ganges water treaty between India and Bangladesh",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "It is a clear 'what's going on' explainer that river and map stock footage can carry. Keep it neutral and factual, and add background on the treaty from verified sources."
+    },
+    {
+      "topic": "Mindhunter and its 'spiritual season 3'",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Pop-culture curiosity with broad appeal. Focus on the show and avoid real crime victims."
+    },
+    {
+      "topic": "Rivian Autonomy & AI Day",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "A TV recommendation with broad appeal and a famous cast. The signals give no title or plot details, so the writer must confirm the series and avoid spoilers."
+      "why": "EV and AI-driving topics get broad interest and can use generic car footage. It must be framed as news only, with no investment advice."
     }
   ]
 }
