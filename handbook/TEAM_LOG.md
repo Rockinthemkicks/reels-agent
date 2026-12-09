@@ -15,6 +15,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-08 17:09 · Workflow 01
+• Did: Run finished
+• Key findings: top trends: Ramayana (2026 film) (early), MLB lockout: what happens when baseball stops (early), HBO 6-part Nicole Kidman / Hugh Grant thriller (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: reddit: 403 Client Error: Blocked for url: https://www.reddit.com/rising/?limit=75
+```
+
+```
 [Publisher] NEEDS ATTENTION — 2026-12-08 16:25 · Workflow 06
 • Key findings:
    – youtube: ✅ The Attention Index (@theattentionindex)

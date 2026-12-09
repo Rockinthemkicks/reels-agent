@@ -1,16 +1,6 @@
 {
-  "at": "2026-12-08T11:55:08+00:00",
+  "at": "2026-12-09T00:09:20+00:00",
   "ranked": [
-    {
-      "topic": "Spider-Man: Beyond the Spider-Verse",
-      "score": 2.09,
-      "stage": "early",
-      "growth": 8.0,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "Popular franchise with a growth spike (8.0x). The signal has no context on what triggered it, so a trigger and facts must be confirmed before writing."
-    },
     {
       "topic": "Ramayana (2026 film)",
       "score": 1.41,
@@ -19,17 +9,27 @@
       "sources": [
         "wikipedia"
       ],
-      "why": "Very high page volume (146k) and wide appeal, but the signal gives no facts. It needs verified production details and a respectful treatment of the religious subject matter."
+      "why": "Wikipedia views are high (146k) and the epic has huge global appeal. The signals contain no facts about the film, so every detail must be sourced and the script must be respectful of the religious subject matter."
     },
     {
-      "topic": "New Cyberpunk 2077 game confirmed for 2027",
-      "score": 1.4,
+      "topic": "MLB lockout: what happens when baseball stops",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Broad gaming appeal and easy to show with generic futuristic/neon city stock footage. The headlines confirm the announcement, but release details and the sequel context must be verified before scripting."
+      "why": "It's a broad-appeal sports and business explainer that works with generic stadium and baseball stock footage. The signals only give a few facts (bargaining resuming, lockout pay up to $225k, a possible 2-year stoppage), so the writer must verify the rest. The Bernie Sanders query is incidental, and the script should stay on labor mechanics, not politics."
+    },
+    {
+      "topic": "HBO 6-part Nicole Kidman / Hugh Grant thriller",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A TV recommendation with broad appeal and a famous cast. The signals give no title or plot details, so the writer must confirm the series and avoid spoilers."
     }
   ]
 }

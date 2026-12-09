@@ -42,6 +42,10 @@
       {
         "t": "2026-12-08T11:54:58+00:00",
         "volume": 141419
+      },
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 141419
       }
     ]
   },
@@ -60,6 +64,10 @@
       {
         "t": "2026-12-08T11:54:58+00:00",
         "volume": 160269
+      },
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 160269
       }
     ]
   },
@@ -77,6 +85,10 @@
       },
       {
         "t": "2026-12-08T11:54:58+00:00",
+        "volume": 146048
+      },
+      {
+        "t": "2026-12-09T00:09:10+00:00",
         "volume": 146048
       }
     ]
@@ -380,6 +392,10 @@
       {
         "t": "2026-12-08T11:54:58+00:00",
         "volume": 134079
+      },
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 134079
       }
     ]
   },
@@ -390,6 +406,10 @@
       {
         "t": "2026-12-08T11:54:58+00:00",
         "volume": 118389
+      },
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 118389
       }
     ]
   },
@@ -399,6 +419,10 @@
     "obs": [
       {
         "t": "2026-12-08T11:54:58+00:00",
+        "volume": 86775
+      },
+      {
+        "t": "2026-12-09T00:09:10+00:00",
         "volume": 86775
       }
     ]
@@ -540,6 +564,116 @@
       {
         "t": "2026-12-08T11:54:58+00:00",
         "volume": 100.0
+      }
+    ]
+  },
+  "wikipedia:xyz": {
+    "title": ".xyz",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 78162
+      }
+    ]
+  },
+  "google_trends:oprah winfrey": {
+    "title": "oprah winfrey",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:wagner vs st john s": {
+    "title": "wagner vs st john's",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "google_trends:uconn men s basketball": {
+    "title": "uconn men's basketball",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:kj henry steelers waived": {
+    "title": "kj henry steelers waived",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:blackhawks vs penguins": {
+    "title": "blackhawks vs penguins",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "google_trends:nicole kidman hugh grant series": {
+    "title": "nicole kidman, hugh grant series",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:bernie sanders": {
+    "title": "bernie sanders",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:uk basketball schedule": {
+    "title": "uk basketball schedule",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:reese witherspoon": {
+    "title": "reese witherspoon",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:houston vs alabama": {
+    "title": "houston vs alabama",
+    "first_seen": "2026-12-09T00:09:10+00:00",
+    "obs": [
+      {
+        "t": "2026-12-09T00:09:10+00:00",
+        "volume": 2000.0
       }
     ]
   }
