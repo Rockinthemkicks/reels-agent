@@ -20,6 +20,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-09 21:18 · Workflow 01
+• Did: drafted a reel about "Primitive accumulation (Wikipedia spike)" (early), sent for approval
+• Key findings:
+   – source down: reddit: Reddit is blocking us (add REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET to make it work)
+   – top trends: Primitive accumulation (Wikipedia spike) (early), Iraq bans GTA VI (early), Barbara Corcoran's business rule (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Manager] Finished — 2026-12-09 15:11 · Workflow weekly review
 • Did:
    – Weekly review of the team log

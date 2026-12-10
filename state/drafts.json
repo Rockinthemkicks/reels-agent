@@ -233,5 +233,77 @@
       "message_id": 15,
       "file_id": "BAACAgEAAxkDAAMPaxlP3jb35-hi7Za26r9bFVfiCOUAArYIAAKrMMlElWdHTnyQPsc9BA"
     }
+  },
+  "2073a1eb": {
+    "created": "2026-12-10T04:18:07+00:00",
+    "day": "2026-12-10",
+    "status": "pending",
+    "trend": {
+      "topic": "Primitive accumulation (Wikipedia spike)",
+      "angle": "What 'primitive accumulation' means and why a 19th-century economic idea is suddenly being looked up everywhere.",
+      "score": 2.98,
+      "stage": "early",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Primitive accumulation: Wikipedia spike explainer",
+      "scenes": [
+        {
+          "text": "Why is everyone suddenly looking up 'primitive accumulation'?",
+          "broll": "person typing laptop"
+        },
+        {
+          "text": "Its Wikipedia page is reportedly spiking right now. We don't know exactly why yet.",
+          "broll": "computer screen glow"
+        },
+        {
+          "text": "But the idea is old. It comes from nineteenth-century economics, and it's tied to Karl Marx.",
+          "broll": "old library books"
+        },
+        {
+          "text": "The question is simple. How did capital pile up in the first place, before capitalism could even get going?",
+          "broll": "vintage factory machinery"
+        },
+        {
+          "text": "Because to invest and grow, someone has to already own the money, the land, the tools.",
+          "broll": "farmland aerial"
+        },
+        {
+          "text": "So where did that very first pile come from? That's what the debate is about.",
+          "broll": "coins stacked"
+        },
+        {
+          "text": "Is it just a history lesson, or a lens for today? Tell me what you think.",
+          "broll": "city skyline night"
+        }
+      ],
+      "caption": "A 19th-century economics term is reportedly getting a surge of Wikipedia views, and it asks how the very first pile of capital appeared. Why do you think people are looking it up right now?",
+      "hashtags": [
+        "primitiveaccumulation",
+        "economics",
+        "history",
+        "marx",
+        "capitalism",
+        "explained",
+        "learnontiktok",
+        "trending"
+      ],
+      "youtube_title": "Why 'Primitive Accumulation' Is Suddenly Trending",
+      "fact_check": [
+        "The Wikipedia page 'Primitive accumulation' is reportedly seeing a spike in views. The only source given was the page title, so the size and timing of the spike should be checked against Wikipedia's page-view data.",
+        "The cause of the spike is unknown. The script says so and does not guess.",
+        "The concept comes from nineteenth-century economics and is associated with Karl Marx. This is general knowledge, not stated in the supplied source, so check it against the Wikipedia article.",
+        "The concept concerns how capital first accumulated before capitalism could operate. Check this paraphrase against the Wikipedia article.",
+        "Investing and growing requires prior ownership of money, land and tools. This is a plain-language paraphrase of the concept and should be checked against the article.",
+        "The origin of the first accumulation is described as debated. Verify against the article that the topic is contested."
+      ],
+      "narration": "Why is everyone suddenly looking up 'primitive accumulation'? Its Wikipedia page is reportedly spiking right now. We don't know exactly why yet. But the idea is old. It comes from nineteenth-century economics, and it's tied to Karl Marx. The question is simple. How did capital pile up in the first place, before capitalism could even get going? Because to invest and grow, someone has to already own the money, the land, the tools. So where did that very first pile come from? That's what the debate is about. Is it just a history lesson, or a lens for today? Tell me what you think."
+    },
+    "telegram": {
+      "message_id": 25,
+      "file_id": "BAACAgEAAxkDAAMZaxon_0vxxSF08e2HahRby8Emlb8AAqkHAAKQ5tFE60vCQWdn_1Q9BA"
+    }
   }
 }

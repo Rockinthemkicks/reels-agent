@@ -574,6 +574,10 @@
       {
         "t": "2026-12-09T00:09:10+00:00",
         "volume": 78162
+      },
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 70221
       }
     ]
   },
@@ -664,6 +668,10 @@
       {
         "t": "2026-12-09T00:09:10+00:00",
         "volume": 200.0
+      },
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 200.0
       }
     ]
   },
@@ -684,6 +692,10 @@
       {
         "t": "2026-12-09T12:54:53+00:00",
         "volume": 329428
+      },
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 329428
       }
     ]
   },
@@ -694,6 +706,10 @@
       {
         "t": "2026-12-09T12:54:53+00:00",
         "volume": 233380
+      },
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 233380
       }
     ]
   },
@@ -703,6 +719,10 @@
     "obs": [
       {
         "t": "2026-12-09T12:54:53+00:00",
+        "volume": 182299
+      },
+      {
+        "t": "2026-12-10T04:17:07+00:00",
         "volume": 182299
       }
     ]
@@ -804,6 +824,136 @@
       {
         "t": "2026-12-09T12:54:53+00:00",
         "volume": 100.0
+      }
+    ]
+  },
+  "wikipedia:presley gerber": {
+    "title": "Presley Gerber",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 83732
+      }
+    ]
+  },
+  "wikipedia:ulrich siegmund": {
+    "title": "Ulrich Siegmund",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 74056
+      }
+    ]
+  },
+  "wikipedia:jun maeda": {
+    "title": "Jun Maeda",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 67962
+      }
+    ]
+  },
+  "wikipedia:ruby franke": {
+    "title": "Ruby Franke",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 67611
+      }
+    ]
+  },
+  "google_trends:gta vi game": {
+    "title": "gta vi game",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:boston college basketball": {
+    "title": "boston college basketball",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:barbara corcoran": {
+    "title": "barbara corcoran",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:progressive": {
+    "title": "progressive",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "google_trends:normandale community college": {
+    "title": "normandale community college",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:variant": {
+    "title": "variant",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "google_trends:katherine clark": {
+    "title": "katherine clark",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:james carville": {
+    "title": "james carville",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:tasa de inter s": {
+    "title": "tasa de interés",
+    "first_seen": "2026-12-10T04:17:07+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T04:17:07+00:00",
+        "volume": 200.0
       }
     ]
   }
