@@ -12,6 +12,7 @@ import math
 import re
 import statistics
 import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from dataclasses import dataclass, field, asdict
 from datetime import datetime, timedelta, timezone
 
@@ -119,6 +120,66 @@ def youtube_signals(cfg) -> list[Signal]:
     return out
 
 
+def bluesky_signals(cfg) -> list[Signal]:
+    """Bluesky's public trending topics (free, no key). Hot topics count as accelerating."""
+    base = "https://public.api.bsky.app/xrpc/app.bsky.unspecced."
+    r = requests.get(base + "getTrends", params={"limit": 25}, headers=UA, timeout=30)
+    if r.ok and r.json().get("trends"):
+        now = datetime.now(timezone.utc)
+        out = []
+        for t in r.json()["trends"]:
+            age = None
+            if t.get("startedAt"):
+                try:
+                    started = datetime.fromisoformat(t["startedAt"].replace("Z", "+00:00"))
+                    age = max((now - started).total_seconds() / 3600, 0.25)
+                except ValueError:
+                    pass
+            posts = float(t.get("postCount") or 0)
+            hot = t.get("status") == "hot"
+            # posts/hour relative to ~500/h, floored so new hot topics still count as rising
+            pace = posts / age / 500 if age else 1.0
+            growth = max(pace, 2.0 if hot else 1.0)
+            out.append(Signal("bluesky", t.get("displayName") or t.get("topic", ""),
+                              "https://bsky.app" + t.get("link", ""), posts, growth, age,
+                              context=f"Bluesky trend ({t.get('category') or 'general'}"
+                                      f"{', hot' if hot else ''})"))
+        return out
+    # older endpoint: topic names only
+    r = requests.get(base + "getTrendingTopics", params={"limit": 25}, headers=UA, timeout=30)
+    r.raise_for_status()
+    return [Signal("bluesky", t.get("displayName") or t["topic"], "https://bsky.app" + t.get("link", ""),
+                   0, 1.5, context=t.get("description") or "Bluesky trending topic")
+            for t in r.json().get("topics", [])]
+
+
+def google_news_signals(cfg) -> list[Signal]:
+    """Google News top stories (free RSS). Fresh stories confirm a trend from a second source."""
+    region = cfg["region"]
+    r = requests.get("https://news.google.com/rss", headers=UA, timeout=30,
+                     params={"hl": f"en-{region}", "gl": region, "ceid": f"{region}:en"})
+    r.raise_for_status()
+    now = datetime.now(timezone.utc)
+    out = []
+    for item in ET.fromstring(r.content).iter("item"):
+        title = item.findtext("title", "")
+        src = item.findtext("source", "")
+        if src and title.endswith(" - " + src):
+            title = title[: -len(src) - 3]
+        age = None
+        try:
+            age = max((now - parsedate_to_datetime(item.findtext("pubDate", ""))).total_seconds() / 3600, 0.25)
+        except (TypeError, ValueError):
+            pass
+        if age is not None and age > 48:
+            continue
+        # newer stories get a small boost; volume unknown
+        growth = 1.5 if age is not None and age < 6 else 1.0
+        out.append(Signal("google_news", title, item.findtext("link", ""), 0, growth, age,
+                          context=f"Google News top story ({src or 'news'})"))
+    return out
+
+
 class SourceDown(Exception):
     """A source that is known not to work right now (reported once as a finding, not as a blocker)."""
 
@@ -156,7 +217,9 @@ SOURCES = {
     "wikipedia": wikipedia_signals,
     "google_trends": google_trends_signals,
     "youtube": youtube_signals,
-    "reddit": reddit_signals,
+    "bluesky": bluesky_signals,
+    "google_news": google_news_signals,
+    "reddit": reddit_signals,   # off by default: Reddit now requires approved API access
 }
 
 

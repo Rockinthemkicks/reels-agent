@@ -16,13 +16,14 @@ Telegram ◄── draft + fact-check list ◄── ffmpeg render ◄── Pix
 
 ## How it spots trends early
 
-It pulls from four free sources and remembers every topic between runs (`state/trend_history.json`):
+It pulls from five free sources and remembers every topic between runs (`state/trend_history.json`):
 
 | Source | Early signal it looks for |
 |---|---|
 | Wikipedia page views | Article views suddenly 2.5×+ above its own 7-day normal |
 | Google Trends (RSS) | New searches appearing before traffic gets big |
-| Reddit r/all/rising | Posts gaining upvotes/comments fast per hour |
+| Bluesky trending topics | Topics Bluesky marks as trending or hot, with posts per hour |
+| Google News top stories | Fresh stories (under 48h) that confirm a trend from a second source |
 | YouTube trending | Videos < 72h old with unusually high views per hour |
 
 Claude groups signals about the same story, rejects unsafe topics (tragedies, politics, crime,
@@ -50,7 +51,7 @@ Make a new GitHub repo (e.g. `reels-agent`) and upload these files. Then
 | `TELEGRAM_BOT_TOKEN` | @BotFather → `/newbot`. **Use a new bot, not your trading bot.** |
 | `TELEGRAM_CHAT_ID` | Message your new bot, then open `https://api.telegram.org/bot<TOKEN>/getUpdates` and copy `chat.id` |
 | `YOUTUBE_API_KEY` | Google Cloud console → APIs → YouTube Data API v3 → Credentials → API key (for trend data + stats) |
-| `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` | reddit.com/prefs/apps → create "script" app (optional but makes Reddit reliable from GitHub) |
+| `REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET` | Not needed. Reddit is off by default because new API access needs Reddit's approval (Responsible Builder Policy). If Reddit ever approves an app, add these and set `reddit: true`. |
 
 At this point you can already run it: **Actions → Trend radar + make reels → Run workflow**.
 You'll get the radar and draft reels in Telegram. Posting needs step 3.
