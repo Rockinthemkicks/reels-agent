@@ -1,35 +1,25 @@
 {
-  "at": "2026-12-10T04:17:17+00:00",
+  "at": "2026-12-10T18:24:36+00:00",
   "ranked": [
     {
-      "topic": "Primitive accumulation (Wikipedia spike)",
-      "score": 2.98,
-      "stage": "early",
-      "growth": 1647.1,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "The spike is very large (about 1,600x growth), but the signals don't say why, so the trigger must be found before drafting, and the topic leans political."
-    },
-    {
-      "topic": "Iraq bans GTA VI",
-      "score": 1.6,
+      "topic": "Super El Niño forecast for 2027",
+      "score": 1.4,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Gaming is widely popular, the story is surprising and easy to show with generic gaming and stock footage, and the headlines give a clear factual core. The context is truncated, so the penalty details need verifying before they go in the script."
+      "why": "It has broad appeal and a clear hook, and generic stock footage of oceans, storms and weather maps would work. The signals give only the headline forecast, so the script must stick to those facts and the sources need checking."
     },
     {
-      "topic": "Barbara Corcoran's business rule",
+      "topic": "Concert ticket prices and Ticketmaster sales",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Business success stories have broad appeal and work with stock footage, but the signals give only headlines, not the rule itself, and the volume is low."
+      "why": "Ticket prices are a widely relatable frustration and fit stock concert footage, but the signals hold few hard facts, so the script would need extra sourcing."
     }
   ]
 }

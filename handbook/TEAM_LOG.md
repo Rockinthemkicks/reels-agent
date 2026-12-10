@@ -20,6 +20,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-10 11:24 · Workflow 01
+• Did: no reel drafted this run: no trend scored 2.0 or more
+• Key findings:
+   – source down: reddit: Reddit is blocking us (add REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET to make it work)
+   – top trends: Super El Niño forecast for 2027 (early), Concert ticket prices and Ticketmaster sales (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-09 21:18 · Workflow 01
 • Did: drafted a reel about "Primitive accumulation (Wikipedia spike)" (early), sent for approval
 • Key findings:
