@@ -305,5 +305,83 @@
       "message_id": 25,
       "file_id": "BAACAgEAAxkDAAMZaxon_0vxxSF08e2HahRby8Emlb8AAqkHAAKQ5tFE60vCQWdn_1Q9BA"
     }
+  },
+  "137d2bbb": {
+    "created": "2026-12-10T19:01:58+00:00",
+    "day": "2026-12-10",
+    "status": "pending",
+    "trend": {
+      "topic": "GTA VI at the Game Awards",
+      "angle": "Why GTA 6 is expected to break records, and why people are calling it the 'Titanic' of gaming.",
+      "score": 2.1,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "google_news"
+      ]
+    },
+    "script": {
+      "title": "GTA VI at the Game Awards: the Titanic of gaming",
+      "scenes": [
+        {
+          "text": "Why is everyone calling GTA 6 the Titanic of gaming?",
+          "broll": "dark movie theater screen"
+        },
+        {
+          "text": "Variety just ran a Game Awards 2026 preview on every record this game could break.",
+          "broll": "awards stage spotlight"
+        },
+        {
+          "text": "Could. Not has. Nothing is confirmed, so treat the big predictions as predictions.",
+          "broll": "person scrolling phone"
+        },
+        {
+          "text": "The nickname points to something huge. A cultural event, not just a game.",
+          "broll": "crowd cheering arena"
+        },
+        {
+          "text": "Meanwhile, Bluesky is buzzing about Game Awards reveals and rumors.",
+          "broll": "social media notifications"
+        },
+        {
+          "text": "And GTA VI's Jason and Lucia are trending too.",
+          "broll": "neon city night"
+        },
+        {
+          "text": "Will the Game Awards give us more? Nobody knows yet.",
+          "broll": "gamer controller closeup"
+        },
+        {
+          "text": "So tell me: record-breaker, or just hype?",
+          "broll": "audience waiting suspense"
+        }
+      ],
+      "caption": "GTA 6 is already being called the 'Titanic' of gaming ahead of the Game Awards, and the record predictions are rolling in. Do you think it can live up to the hype?",
+      "hashtags": [
+        "GTA6",
+        "GTAVI",
+        "GameAwards",
+        "gaming",
+        "gamingnews",
+        "videogames",
+        "JasonAndLucia",
+        "trending"
+      ],
+      "youtube_title": "Why GTA 6 Is Called the 'Titanic' of Gaming",
+      "fact_check": [
+        "Variety published a 'Game Awards 2026 Preview' piece about records GTA 6 could break (Google News top story).",
+        "Variety's headline describes GTA 6 as on its way to becoming the 'Titanic' of gaming.",
+        "The headline says the records are ones GTA 6 'could' break. The script frames these as predictions, not confirmed outcomes.",
+        "'Game Awards reveals and rumors' is a trending topic on Bluesky (entertainment).",
+        "'GTA VI's Jason and Lucia' is a trending topic on Bluesky (entertainment).",
+        "The line 'a cultural event, not just a game' is the script's own commentary, not a sourced claim.",
+        "'Nobody knows yet' whether the Game Awards will bring more GTA VI news is a statement of uncertainty. No announcement is claimed."
+      ],
+      "narration": "Why is everyone calling GTA 6 the Titanic of gaming? Variety just ran a Game Awards 2026 preview on every record this game could break. Could. Not has. Nothing is confirmed, so treat the big predictions as predictions. The nickname points to something huge. A cultural event, not just a game. Meanwhile, Bluesky is buzzing about Game Awards reveals and rumors. And GTA VI's Jason and Lucia are trending too. Will the Game Awards give us more? Nobody knows yet. So tell me: record-breaker, or just hype?"
+    },
+    "telegram": {
+      "message_id": 30,
+      "file_id": "BAACAgEAAxkDAAMeaxr3Jmuwj8oa2x4g_dakEt9cVEEAAl8ZAAKQ5tlER7YEvQ74JAc9BA"
+    }
   }
 }

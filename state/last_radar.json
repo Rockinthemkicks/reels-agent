@@ -1,25 +1,107 @@
 {
-  "at": "2026-12-10T18:24:36+00:00",
+  "at": "2026-12-10T19:01:08+00:00",
   "ranked": [
     {
-      "topic": "Super El Niño forecast for 2027",
-      "score": 1.4,
+      "topic": "GTA VI at the Game Awards",
+      "score": 2.1,
+      "stage": "rising",
+      "growth": 1.0,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Several sources agree on a broad-appeal topic that works with generic gaming and tech stock footage."
+    },
+    {
+      "topic": "Nvidia cuts Jensen Huang's pay to $1 / AI sell-off",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "High Bluesky volume and broad curiosity. It must be framed as explainer only, with no investing advice, and the pay claim needs fact-checking."
+    },
+    {
+      "topic": "NASA ends Mars Odyssey mission",
+      "score": 1.63,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Space stories have strong curiosity and plenty of free footage, though the facts will need to be verified from NASA sources."
+    },
+    {
+      "topic": "UK bans an entire country's citizens from visiting",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A 'first time ever' hook with broad appeal, though the signal has only the headline, so the country and reasons need confirming and the framing must stay neutral."
+    },
+    {
+      "topic": "BepiColombo arrives at Mercury",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "google_news"
       ],
-      "why": "It has broad appeal and a clear hook, and generic stock footage of oceans, storms and weather maps would work. The signals give only the headline forecast, so the script must stick to those facts and the sources need checking."
+      "why": "A visual space story with a clear hook, though the signal has only one headline, so more facts are needed."
     },
     {
-      "topic": "Concert ticket prices and Ticketmaster sales",
+      "topic": "TIME Person of the Year: Dario Amodei",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Broad AI interest and a 'who is this person' hook, but the facts must be verified against TIME's own announcement."
+    },
+    {
+      "topic": "Google smart glasses vs Meta",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Consumer tech with broad appeal, but there is little detail in the signal beyond a review headline."
+    },
+    {
+      "topic": "Fury vs Joshua finally happening",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Big sports names and a strong hook, but only one signal and generic footage is limited."
+    },
+    {
+      "topic": "Radcliffe Wave superbubble",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "google_news"
       ],
-      "why": "Ticket prices are a widely relatable frustration and fit stock concert footage, but the signals hold few hard facts, so the script would need extra sourcing."
+      "why": "Strong wow factor and easy to show with space footage, but the science is complex and the signal is a single Nature headline."
+    },
+    {
+      "topic": "Human Rights Day",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Timely and educational with a solid historical backbone, though the Bluesky signal is tagged politics, so the framing must stay non-partisan."
     }
   ]
 }

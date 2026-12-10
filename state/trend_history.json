@@ -700,6 +700,10 @@
       {
         "t": "2026-12-10T18:24:28+00:00",
         "volume": 105195
+      },
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 105195
       }
     ]
   },
@@ -718,6 +722,10 @@
       {
         "t": "2026-12-10T18:24:28+00:00",
         "volume": 144351
+      },
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 144351
       }
     ]
   },
@@ -735,6 +743,10 @@
       },
       {
         "t": "2026-12-10T18:24:28+00:00",
+        "volume": 161742
+      },
+      {
+        "t": "2026-12-10T19:00:50+00:00",
         "volume": 161742
       }
     ]
@@ -976,6 +988,10 @@
       {
         "t": "2026-12-10T18:24:28+00:00",
         "volume": 262426
+      },
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 262426
       }
     ]
   },
@@ -986,6 +1002,10 @@
       {
         "t": "2026-12-10T18:24:28+00:00",
         "volume": 500.0
+      },
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 1000.0
       }
     ]
   },
@@ -995,6 +1015,10 @@
     "obs": [
       {
         "t": "2026-12-10T18:24:28+00:00",
+        "volume": 500.0
+      },
+      {
+        "t": "2026-12-10T19:00:50+00:00",
         "volume": 500.0
       }
     ]
@@ -1076,6 +1100,716 @@
       {
         "t": "2026-12-10T18:24:28+00:00",
         "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:compromised amazon accounts theft ring": {
+    "title": "compromised amazon accounts theft ring",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:trabzonspor": {
+    "title": "trabzonspor",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:pse power outage": {
+    "title": "pse power outage",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:ghazl el mahalla vs al ahly": {
+    "title": "ghazl el mahalla vs al ahly",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:europa league": {
+    "title": "europa league",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 5000.0
+      }
+    ]
+  },
+  "google_trends:mark zuckerberg": {
+    "title": "mark zuckerberg",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 1000.0
+      }
+    ]
+  },
+  "google_trends:joe mazzulla": {
+    "title": "joe mazzulla",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:sarah chihaya": {
+    "title": "sarah chihaya",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "bluesky:trump s genetics remarks at quantico": {
+    "title": "Trump's genetics remarks at Quantico",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 243.0
+      }
+    ]
+  },
+  "bluesky:kelsey grammer s second job advice": {
+    "title": "Kelsey Grammer's second job advice",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 233.0
+      }
+    ]
+  },
+  "bluesky:game awards reveals and rumors": {
+    "title": "Game Awards reveals and rumors",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 959.0
+      }
+    ]
+  },
+  "bluesky:kash patel names trump fbi agent": {
+    "title": "Kash Patel names Trump FBI agent",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 1595.0
+      }
+    ]
+  },
+  "bluesky:nvidia cuts jensen huang s pay to 1": {
+    "title": "Nvidia cuts Jensen Huang's pay to $1",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 6155.0
+      }
+    ]
+  },
+  "bluesky:home christmas tree decorating": {
+    "title": "Home Christmas tree decorating",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 2727.0
+      }
+    ]
+  },
+  "bluesky:time names dario amodei person of the year": {
+    "title": "TIME names Dario Amodei Person of the Year",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 1105.0
+      }
+    ]
+  },
+  "bluesky:avengers doomsday spoiler plea": {
+    "title": "Avengers: Doomsday spoiler plea",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 1653.0
+      }
+    ]
+  },
+  "bluesky:nsa weighs limits on ai cryptography": {
+    "title": "NSA weighs limits on AI cryptography",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 598.0
+      }
+    ]
+  },
+  "bluesky:chatgpt and tumbler ridge shooting": {
+    "title": "ChatGPT and Tumbler Ridge shooting",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 545.0
+      }
+    ]
+  },
+  "bluesky:mike johnson may leave congress": {
+    "title": "Mike Johnson may leave Congress",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 665.0
+      }
+    ]
+  },
+  "bluesky:netanyahu urges knesset rally": {
+    "title": "Netanyahu urges Knesset rally",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 2808.0
+      }
+    ]
+  },
+  "bluesky:us israel war with iran": {
+    "title": "US-Israel war with Iran",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 933.0
+      }
+    ]
+  },
+  "bluesky:documents missing from epstein files": {
+    "title": "Documents missing from Epstein files",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 1658.0
+      }
+    ]
+  },
+  "bluesky:human rights day": {
+    "title": "Human Rights Day",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 895.0
+      }
+    ]
+  },
+  "bluesky:canada s new climate plan": {
+    "title": "Canada's new climate plan",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 843.0
+      }
+    ]
+  },
+  "bluesky:education department strips aba accreditation": {
+    "title": "Education Department strips ABA accreditation",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 1760.0
+      }
+    ]
+  },
+  "bluesky:rick scott criticizes canadian healthcare": {
+    "title": "Rick Scott criticizes Canadian healthcare",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 2118.0
+      }
+    ]
+  },
+  "bluesky:russia s record troop losses in ukraine": {
+    "title": "Russia's record troop losses in Ukraine",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 2721.0
+      }
+    ]
+  },
+  "bluesky:ice detention and enforcement": {
+    "title": "ICE detention and enforcement",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 474.0
+      }
+    ]
+  },
+  "bluesky:bbc licence fee funding debate": {
+    "title": "BBC licence fee funding debate",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 788.0
+      }
+    ]
+  },
+  "bluesky:trump criticizes fed rate decision": {
+    "title": "Trump criticizes Fed rate decision",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 1821.0
+      }
+    ]
+  },
+  "bluesky:gta vi s jason and lucia": {
+    "title": "GTA VI's Jason and Lucia",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 6990.0
+      }
+    ]
+  },
+  "bluesky:eamonn holmes dies at 67": {
+    "title": "Eamonn Holmes dies at 67",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 279.0
+      }
+    ]
+  },
+  "bluesky:burnham s eu reset bill vote": {
+    "title": "Burnham's EU reset bill vote",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 387.0
+      }
+    ]
+  },
+  "google_news:israel s parliament to vote on new government that would oust netanyahu live updates": {
+    "title": "Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:trump named honorary special agent at fbi graduation": {
+    "title": "Trump named honorary special agent at FBI graduation",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:live updates luigi mangione in court to determine murder charges at state level": {
+    "title": "Live updates: Luigi Mangione in court to determine murder charges at state level",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:shutdown risk ebbs as senate turns to house passed funding bill": {
+    "title": "Shutdown risk ebbs as Senate turns to House-passed funding bill",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:trump administration strips aba s authority to accredit law schools": {
+    "title": "Trump administration strips ABA's authority to accredit law schools",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:thousands of cops searched flock under bogus case numbers": {
+    "title": "Thousands of cops searched Flock under bogus case numbers",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:2 arrested in ny subway violence that led to death set to appear in family court": {
+    "title": "2 arrested in NY subway violence that led to death set to appear in family court",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:trump says us will extend its trade truce with china": {
+    "title": "Trump Says US Will Extend Its Trade Truce With China",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:boyfriend convicted in shooting death of university of wisconsin whitewater gymnast": {
+    "title": "Boyfriend convicted in shooting death of University of Wisconsin-Whitewater gymnast",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:i give her a lot of credit president donald trump said": {
+    "title": "“I give her a lot of credit,” President Donald Trump said.",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:putin boasts of nuclear might and ukraine advances at annual news conference": {
+    "title": "Putin boasts of nuclear might and Ukraine advances at annual news conference",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:nobel peace prize laureate pillay says living through apartheid taught her change is possible": {
+    "title": "Nobel Peace Prize laureate Pillay says living through apartheid taught her change is possible",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:for the first time the uk has banned citizens of an entire country from visiting": {
+    "title": "For the first time, the UK has banned citizens of an entire country from visiting",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:tanker owners grow increasingly wary of transfers outside hormuz": {
+    "title": "Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:u s inflation eased in november as energy costs drop new cpi data shows": {
+    "title": "U.S. inflation eased in November as energy costs drop, new CPI data shows",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:dow tumbles 1 400 points as ai sell off picks up again with nvidia nearing new 2026 low live updates": {
+    "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:divided fed finalizes looser capital rules for banks": {
+    "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:kevin warsh s fed defied white house demands and hiked rates to 4 25 hours later november cpi showed rising groceries and 3 7 inflation wiping out 22 bracket gains on 4 70 treasuries": {
+    "title": "Kevin Warsh’s Fed Defied White House Demands and Hiked Rates to 4.25%. Hours Later, November CPI Showed Rising Groceries and 3.7% Inflation Wiping Out 22%-Bracket Gains on 4.70% Treasuries",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:google intelligent eyewear review meta s first formidable rival": {
+    "title": "Google Intelligent Eyewear Review: Meta's First Formidable Rival",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:supply chain report claims there will be four iphone pro models next year": {
+    "title": "Supply chain report claims there will be four iPhone Pro models next year",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:game awards 2026 preview every record gta 6 could break on its way to becoming the titanic of gaming": {
+    "title": "Game Awards 2026 Preview: Every Record ‘GTA 6’ Could Break on Its Way to Becoming the ‘Titanic’ of Gaming",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:new google home speaker and nest wifi pro firmware updates rolling out": {
+    "title": "New Google Home Speaker and Nest Wifi Pro firmware updates rolling out",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:nicky hilton s lobster salad take reflects antiquated etiquette advice expert says": {
+    "title": "Nicky Hilton’s lobster salad take reflects ‘antiquated’ etiquette advice, expert says",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:melissa mccarthy and clive owen on becoming jonben t ramsey s parents": {
+    "title": "Melissa McCarthy and Clive Owen on Becoming JonBenét Ramsey’s Parents",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:scream queens inde navarrette and jessica lange go deep on obsession and what happens after your breakout role i was dismissed as a no talent dumb blonde": {
+    "title": "Scream Queens Inde Navarrette and Jessica Lange Go Deep on ‘Obsession’ and What Happens After Your Breakout Role: ‘I Was Dismissed as a No-Talent Dumb Blonde’",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:rosal a performs at the times boom un concierto sorpresa": {
+    "title": "Rosalía Performs at the Times: ‘¡Boom! Un Concierto Sorpresa’",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:ex ufc fighters trainer indicted accused of rigging fights": {
+    "title": "Ex-UFC fighters, trainer indicted, accused of rigging fights",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:tyson fury and anthony joshua are finally going to fight one million years too late": {
+    "title": "Tyson Fury And Anthony Joshua Are Finally Going To Fight, One Million Years Too Late",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:patriots vikings forecast chilly night at gillette for prime time matchup": {
+    "title": "Patriots-Vikings forecast: Chilly night at Gillette for prime time matchup",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:troy aikman on his post espn future it could be in tv it could be in a front office": {
+    "title": "Troy Aikman on his post-ESPN future: 'It could be in TV. It could be in a front office'",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:nasa ends mars odyssey mission after 25 years orbiting red planet": {
+    "title": "NASA ends Mars Odyssey mission after 25 years orbiting red planet",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:superbubble breakout shapes the milky way and the radcliffe wave": {
+    "title": "Superbubble breakout shapes the Milky Way and the Radcliffe Wave",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:most spectacular meteor shower of the year to peak this weekend see 120 shooting stars per hour": {
+    "title": "Most Spectacular Meteor Shower of the Year to Peak This Weekend–See 120 Shooting Stars per Hour",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:bepicolombo orbiters successfully separate and share first image after bumpy arrival around mercury": {
+    "title": "BepiColombo orbiters successfully separate and share first image after bumpy arrival around Mercury",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:leading pediatric group recommends early dose of measles vaccines for infants": {
+    "title": "Leading pediatric group recommends early dose of measles vaccines for infants",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:can parkinson s be stopped when it first starts": {
+    "title": "Can Parkinson’s Be Stopped When It First Starts?",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:feeling sick but testing negative for covid and the flu here s what it may be": {
+    "title": "Feeling sick but testing negative for COVID and the flu? Here’s what it may be",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:painful razor blade sore throats mark virus variant sweeping across america": {
+    "title": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
+    "first_seen": "2026-12-10T19:00:50+00:00",
+    "obs": [
+      {
+        "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
       }
     ]
   }

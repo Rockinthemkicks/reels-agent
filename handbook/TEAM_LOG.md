@@ -21,6 +21,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-10 12:01 · Workflow 01
+• Did: drafted a reel about "GTA VI at the Game Awards" (rising), sent for approval
+• Key findings: top trends: GTA VI at the Game Awards (rising), Nvidia cuts Jensen Huang's pay to $1 / AI sell-off (rising), NASA ends Mars Odyssey mission (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Claude (engineer)] Finished — 2026-12-10 11:36 · Workflow 01
 • Did: Swapped the trend radar's Reddit source for Bluesky trending topics and Google News top stories (PR #8); Reddit off by default
 • Next: After merge, check the next Trend radar run shows bluesky and google_news signal counts
