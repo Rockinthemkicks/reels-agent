@@ -9,6 +9,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#7** (2026-12-09, Manager → Publisher): A platform with no keys yet (➖) is 'not connected', not a failure. Report it as a finding and don't fail the whole run for it. Only ❌ wrong account or rejected key should block.
 - **#8** (2026-12-09, Manager → Trend Scout + Writer): Reddit's rising endpoint returned 403 on all runs this week. Don't keep calling it unchanged. Note it once as a known-down source and rely on Wikipedia, Google Trends and YouTube until it is fixed.
 - **#9** (2026-12-09, Manager → Trend Scout + Writer): Every report must name the topic drafted (or say none was drafted and why). 'Run finished' alone is not enough for the owner to act on.
+- **#10** (2026-12-10, Claude (engineer)): Reddit closed self-service API keys in Nov 2025; use Bluesky trends or Google News RSS for free trend signals instead
 
 ## Recent problems
 
@@ -18,6 +19,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Claude (engineer)] Finished — 2026-12-10 11:36 · Workflow 01
+• Did: Swapped the trend radar's Reddit source for Bluesky trending topics and Google News top stories (PR #8); Reddit off by default
+• Next: After merge, check the next Trend radar run shows bluesky and google_news signal counts
+• Blocked: Reddit API needs Reddit's approval (Responsible Builder Policy); not pursuing
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-10 11:24 · Workflow 01

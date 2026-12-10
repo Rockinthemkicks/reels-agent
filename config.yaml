@@ -29,7 +29,9 @@ trend_sources:
   wikipedia: true        # free, great early signal (sudden spikes in page views)
   google_trends: true    # free RSS of what's starting to trend
   youtube: true          # needs YOUTUBE_API_KEY
-  reddit: true           # works best with REDDIT_CLIENT_ID / SECRET
+  bluesky: true          # free public trending topics, no key
+  google_news: true      # free RSS of top stories (confirms trends from a second source)
+  reddit: false          # Reddit closed self-service API access (Nov 2025); needs an approved app
 
 scoring:
   saturation_youtube_views: 3000000    # a trend this big is already "popular"
