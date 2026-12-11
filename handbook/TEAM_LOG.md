@@ -21,6 +21,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-11 12:01 · Workflow 01
+• Did: Run finished
+• Key findings: top trends: Voyager 1 phones home (early), 401(k) provider cyber incident lockout (rising), Game Awards big announcements (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked:
+   – couldn't make "Voyager 1 phones home": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
+   – couldn't make "401(k) provider cyber incident lockout": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-11 09:40 · Workflow 01
 • Did: Run finished
 • Key findings: top trends: Spaceballs: The New One / Mel Brooks (early), Time Person of the Year (early), Passport data leak of high-profile figures (rising)

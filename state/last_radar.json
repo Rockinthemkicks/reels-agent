@@ -1,28 +1,18 @@
 {
-  "at": "2026-12-11T16:39:55+00:00",
+  "at": "2026-12-11T19:01:13+00:00",
   "ranked": [
     {
-      "topic": "Spaceballs: The New One / Mel Brooks",
-      "score": 2.97,
+      "topic": "Voyager 1 phones home",
+      "score": 2.09,
       "stage": "early",
-      "growth": 29.8,
+      "growth": 1.5,
       "sources": [
-        "wikipedia"
+        "google_news"
       ],
-      "why": "Nostalgic pop-culture hook with broad appeal, but the signals are Wikipedia page views only, so the facts need checking."
+      "why": "Strong curiosity hook, broad appeal, and space stock footage fits easily. Facts should be checked against the Space article."
     },
     {
-      "topic": "Time Person of the Year",
-      "score": 2.89,
-      "stage": "early",
-      "growth": 26.4,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "Evergreen explainer with a trending hook, but it must avoid partisan framing and the signal has no current context."
-    },
-    {
-      "topic": "Passport data leak of high-profile figures",
+      "topic": "401(k) provider cyber incident lockout",
       "score": 2.09,
       "stage": "rising",
       "growth": 1.5,
@@ -30,108 +20,141 @@
         "google_news",
         "google_trends"
       ],
-      "why": "Wide curiosity and a clear digital-security takeaway, but it must stay on the breach and avoid speculation about the individuals involved."
+      "why": "High-stakes, relatable story, as long as it is explained factually with no financial advice."
     },
     {
-      "topic": "Voyager 1 sending data again",
-      "score": 1.86,
+      "topic": "Game Awards big announcements",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Big gaming audience and easy recap format. Stock footage is less direct, so it needs generic gaming visuals."
+    },
+    {
+      "topic": "Women's World Cup 2027 draw and Netflix rights",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Broad sports interest, and football stock footage is available. The Netflix rights claim needs verifying."
+    },
+    {
+      "topic": "Hemp THC restrictions take effect",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Timely consumer story. It must be told as neutral policy explanation, with no health claims or political framing."
+    },
+    {
+      "topic": "Geminid meteor shower",
+      "score": 1.63,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Broad awe-factor space story that works with generic space stock footage, though the signals hold few details, so the facts need checking."
+      "why": "Timely and relatable, and night-sky stock footage is easy to find."
     },
     {
-      "topic": "GTA VI's Jason and Lucia",
-      "score": 1.81,
+      "topic": "Warm December and winter storms",
+      "score": 1.53,
       "stage": "rising",
       "growth": 1.0,
       "sources": [
         "bluesky",
-        "google_news"
+        "google_trends"
       ],
-      "why": "High-interest gaming topic with a big audience, though stock footage is limited and details are thin."
+      "why": "Relatable weather curiosity with plenty of stock footage, though the signals are thin on facts."
     },
     {
-      "topic": "Joint mission reaches Mercury",
-      "score": 1.6,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It has a built-in suspense arc and plenty of space visuals, but it needs fact-checking of mission details beyond the one headline."
-    },
-    {
-      "topic": "Roman Space Telescope opens its eyes",
+      "topic": "Mission reaches Mercury",
       "score": 1.4,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "Strong science-curiosity story with easy stock visuals, but the signal is a single headline."
+      "why": "It has a clear story arc and suspense, and generic space footage works. The writer needs to verify the mission details first."
     },
     {
-      "topic": "RAM in your first computer",
+      "topic": "Google AI smart glasses",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
-        "bluesky"
+        "google_news"
       ],
-      "why": "Relatable nostalgia and an easy 'then vs now' comparison with generic tech footage, but it needs sourced RAM figures."
+      "why": "Broad tech interest, and generic tech footage works. The signals offer few specifics."
     },
     {
-      "topic": "Geminid meteor shower peaks",
+      "topic": "RAM in your first computer",
+      "score": 1.24,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Nostalgic, with lots of well-known facts and generic tech stock footage available."
+    },
+    {
+      "topic": "Roman Space Telescope 10-billion-pixel image",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "Timely, broad-appeal and visual, with practical viewing tips, though the signal is regional and short on facts."
+      "why": "Visual, and the big number makes a good hook. Facts are only moderately detailed in the signal."
     },
     {
-      "topic": "Minimalist phones and e-ink Android devices",
+      "topic": "The Office cast reunion",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Strong nostalgia and a broad audience. The facts are light, and cast footage can't be used because of copyright."
+    },
+    {
+      "topic": "Harry and Meghan passport data breach",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Interesting tech trend with product visuals, but the signals are only review headlines."
+      "why": "A big-number breach with a celebrity hook, but the signal has few details to build on."
     },
     {
-      "topic": "The Office cast reunion",
-      "score": 1.0,
+      "topic": "Janet Jackson on Timberlake and Super Bowl",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Broad nostalgic appeal, but there are few facts in the signal and no licensed footage of the cast."
+      "why": "Strong pop-culture hook. Keep to on-record quotes only, and there is limited stock footage."
     },
     {
-      "topic": "Pistons OneCourt haptic technology",
+      "topic": "World's most popular cuisines survey",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "bluesky"
       ],
-      "why": "Feel-good, surprising accessibility tech, but the signal is limited and the 'ticket master' search term is only loosely related."
-    },
-    {
-      "topic": "White Christmas forecast and El Niño",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Seasonal, broadly relatable and visual, but the forecasts are regional and uncertain."
+      "why": "Broad, light and shareable, with easy food stock footage. The ranking data must be sourced first."
     }
   ]
 }
