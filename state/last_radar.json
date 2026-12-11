@@ -1,28 +1,27 @@
 {
-  "at": "2026-12-11T00:18:35+00:00",
+  "at": "2026-12-11T01:01:33+00:00",
   "ranked": [
     {
-      "topic": "The Game Awards 2026 and Half-Life 3 rumors",
-      "score": 3.67,
-      "stage": "rising",
-      "growth": 2.1,
-      "sources": [
-        "bluesky",
-        "google_news",
-        "google_trends"
-      ],
-      "why": "The event is trending across several sources, the Half-Life 3 leak and speculation give it a hook, and gaming footage works well as a generic visual."
-    },
-    {
-      "topic": "Nvidia CEO Jensen Huang's $1 pay and the chip smuggling pledge",
-      "score": 2.09,
+      "topic": "Game Awards 2026 reveals and winners",
+      "score": 1.74,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "It has a curiosity hook and broad interest in Nvidia, but the signals give little detail on the pay cut, so the facts need checking."
+      "why": "High interest, but the signals contain no actual winners or reveals, so the script needs a source list. Footage is limited to generic gaming stock."
+    },
+    {
+      "topic": "Nvidia CEO Jensen Huang: $1 pay and congressional testimony",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Curious business hook, but the signals partly conflict or lack detail. It borders on politics and stock news, so it needs careful fact-checking and a non-financial-advice framing."
     },
     {
       "topic": "Geminid meteor shower",
@@ -32,27 +31,27 @@
       "sources": [
         "google_news"
       ],
-      "why": "It has broad appeal, a timely hook, and night-sky stock footage fits easily."
+      "why": "Broad appeal, timely, and easy to show with night-sky stock footage. The asteroid-origin claim is general knowledge and still needs to go on the fact-check list."
     },
     {
-      "topic": "6,000+ newfound objects in the Solar System",
-      "score": 1.39,
+      "topic": "Mercury arrival after a near-decade journey",
+      "score": 1.4,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "It is a surprising space fact that works with generic space footage, but the signals give few details."
+      "why": "A dramatic space story that works with generic space and planet stock footage. It needs a fact-check on the mission name and details before scripting, since the signal gives few specifics."
     },
     {
       "topic": "TIME Person of the Year: Dario Amodei",
-      "score": 1.33,
+      "score": 1.21,
       "stage": "early",
-      "growth": 1.3,
+      "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "It is a recognizable annual event on a hot AI topic, but it needs facts beyond the headline."
+      "why": "Strong, broadly interesting 'why everyone's talking about it' story. The selection must be confirmed with a TIME source first, because only a Bluesky trend mentions it."
     },
     {
       "topic": "Roman Space Telescope begins observing",
@@ -62,37 +61,47 @@
       "sources": [
         "google_news"
       ],
-      "why": "It has a space-science hook with good stock visuals, but the facts need to be verified in the script."
+      "why": "Visual space topic with wide interest. The signal is a single headline, so the facts need to come from additional sourcing."
     },
     {
       "topic": "Ancient chemical-coated weapons found in Saudi Arabia",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A strong curiosity hook that suits archaeology and desert stock footage. The headline alone gives too few facts, so the script needs a source article."
+    },
+    {
+      "topic": "Hurricane forecasters' early 2027 warning",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Weather stock footage is easy to find and the topic has broad appeal. The framing must stay factual and avoid scaremongering."
+    },
+    {
+      "topic": "Kai Cenat's Amazon deal and the Twitch/GTA 6 boom",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Pop-culture and creator-economy hook with a surprising stat. Deal terms and the '41,000 years' figure need verification."
+    },
+    {
+      "topic": "Google's Gemini eyewear and Chrome AI skills",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "It is a curiosity-driven archaeology story that works with desert and artifact stock, but there is only a headline to go on."
-    },
-    {
-      "topic": "Samsung Android XR glasses launch",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Consumer tech is popular and fits stock footage, but there are few facts in the signals."
-    },
-    {
-      "topic": "Brookline owl mix-up",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "It is a quirky local story with animal footage appeal, but the signals say very little about it."
+      "why": "Consumer-tech curiosity that works with generic tech footage. The signals are only review headlines, so facts are thin."
     }
   ]
 }
