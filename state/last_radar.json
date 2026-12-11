@@ -1,85 +1,137 @@
 {
-  "at": "2026-12-11T13:01:43+00:00",
+  "at": "2026-12-11T16:39:55+00:00",
   "ranked": [
     {
-      "topic": "NASA IMAP finds new structures at the edge of the solar system",
+      "topic": "Spaceballs: The New One / Mel Brooks",
+      "score": 2.97,
+      "stage": "early",
+      "growth": 29.8,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "Nostalgic pop-culture hook with broad appeal, but the signals are Wikipedia page views only, so the facts need checking."
+    },
+    {
+      "topic": "Time Person of the Year",
+      "score": 2.89,
+      "stage": "early",
+      "growth": 26.4,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "Evergreen explainer with a trending hook, but it must avoid partisan framing and the signal has no current context."
+    },
+    {
+      "topic": "Passport data leak of high-profile figures",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "google_news",
+        "google_trends"
+      ],
+      "why": "Wide curiosity and a clear digital-security takeaway, but it must stay on the breach and avoid speculation about the individuals involved."
+    },
+    {
+      "topic": "Voyager 1 sending data again",
+      "score": 1.86,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Broad awe-factor space story that works with generic space stock footage, though the signals hold few details, so the facts need checking."
+    },
+    {
+      "topic": "GTA VI's Jason and Lucia",
+      "score": 1.81,
+      "stage": "rising",
+      "growth": 1.0,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "High-interest gaming topic with a big audience, though stock footage is limited and details are thin."
+    },
+    {
+      "topic": "Joint mission reaches Mercury",
       "score": 1.6,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "google_news"
       ],
-      "why": "Space curiosity with broad appeal that works well with generic space stock footage, though the facts need checking against NASA's release."
+      "why": "It has a built-in suspense arc and plenty of space visuals, but it needs fact-checking of mission details beyond the one headline."
     },
     {
-      "topic": "How much RAM was in your first computer?",
-      "score": 1.56,
-      "stage": "early",
-      "growth": 2.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Nostalgic tech explainer with lots of verifiable historical facts and a natural fit for generic tech footage."
-    },
-    {
-      "topic": "Voyager 1 is sending data to Earth again",
+      "topic": "Roman Space Telescope opens its eyes",
       "score": 1.4,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "google_news"
       ],
-      "why": "A strong human-interest space story with a clear hook, but the timeline must be checked because the signals mix a past glitch with a recovery."
+      "why": "Strong science-curiosity story with easy stock visuals, but the signal is a single headline."
     },
     {
-      "topic": "Avengers: Doomsday premiere streaming on Disney+",
+      "topic": "RAM in your first computer",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Relatable nostalgia and an easy 'then vs now' comparison with generic tech footage, but it needs sourced RAM figures."
+    },
+    {
+      "topic": "Geminid meteor shower peaks",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "google_news"
       ],
-      "why": "Broad fandom appeal and an easy fit for stock footage, but the signals give few details beyond the premiere date."
+      "why": "Timely, broad-appeal and visual, with practical viewing tips, though the signal is regional and short on facts."
     },
     {
-      "topic": "Lady Gaga in the Witcher 4 trailer",
-      "score": 1.2,
+      "topic": "Minimalist phones and e-ink Android devices",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.5,
       "sources": [
-        "bluesky"
+        "google_news"
       ],
-      "why": "A surprising celebrity and gaming crossover with broad curiosity, but the signal has no details on her role, so those must be sourced first."
+      "why": "Interesting tech trend with product visuals, but the signals are only review headlines."
     },
     {
-      "topic": "Simpsons Hit and Run remake",
-      "score": 1.04,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Strong nostalgia hook, but the signal gives no details on whether the remake is official."
-    },
-    {
-      "topic": "Unseasonably warm December weather",
-      "score": 1.01,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Relatable topic with easy stock footage, but the signal has no specific data, so the weather explanation needs sourcing."
-    },
-    {
-      "topic": "Nvidia cuts Jensen Huang's pay to $1",
+      "topic": "The Office cast reunion",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_news"
       ],
-      "why": "Curiosity-driven business story with high volume, but the signal gives only a headline, so the details must be verified and no financial advice given."
+      "why": "Broad nostalgic appeal, but there are few facts in the signal and no licensed footage of the cast."
+    },
+    {
+      "topic": "Pistons OneCourt haptic technology",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Feel-good, surprising accessibility tech, but the signal is limited and the 'ticket master' search term is only loosely related."
+    },
+    {
+      "topic": "White Christmas forecast and El Niño",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Seasonal, broadly relatable and visual, but the forecasts are regional and uncertain."
     }
   ]
 }
