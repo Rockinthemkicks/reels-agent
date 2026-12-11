@@ -424,6 +424,10 @@
       {
         "t": "2026-12-09T00:09:10+00:00",
         "volume": 86775
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 263558
       }
     ]
   },
@@ -434,6 +438,10 @@
       {
         "t": "2026-12-08T11:54:58+00:00",
         "volume": 40921
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 158409
       }
     ]
   },
@@ -1240,6 +1248,10 @@
       {
         "t": "2026-12-11T01:01:12+00:00",
         "volume": 1232.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 1403.0
       }
     ]
   },
@@ -1294,6 +1306,10 @@
       {
         "t": "2026-12-11T01:01:12+00:00",
         "volume": 6888.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 7166.0
       }
     ]
   },
@@ -1404,6 +1420,10 @@
       {
         "t": "2026-12-11T00:18:22+00:00",
         "volume": 1938.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 2062.0
       }
     ]
   },
@@ -1482,6 +1502,10 @@
       {
         "t": "2026-12-11T01:01:12+00:00",
         "volume": 2914.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 3022.0
       }
     ]
   },
@@ -1944,6 +1968,10 @@
       {
         "t": "2026-12-11T01:01:12+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
       }
     ]
   },
@@ -2082,6 +2110,10 @@
       {
         "t": "2026-12-11T01:01:12+00:00",
         "volume": 2032.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 2591.0
       }
     ]
   },
@@ -2096,6 +2128,10 @@
       {
         "t": "2026-12-11T01:01:12+00:00",
         "volume": 4367.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 4812.0
       }
     ]
   },
@@ -2134,6 +2170,10 @@
       {
         "t": "2026-12-11T00:18:22+00:00",
         "volume": 514.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 588.0
       }
     ]
   },
@@ -2186,6 +2226,10 @@
       {
         "t": "2026-12-11T00:18:22+00:00",
         "volume": 944.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 962.0
       }
     ]
   },
@@ -2206,6 +2250,10 @@
       {
         "t": "2026-12-11T00:18:22+00:00",
         "volume": 1019.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 1143.0
       }
     ]
   },
@@ -2263,6 +2311,10 @@
       },
       {
         "t": "2026-12-11T01:01:12+00:00",
+        "volume": 0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
         "volume": 0
       }
     ]
@@ -2544,6 +2596,10 @@
       {
         "t": "2026-12-11T01:01:12+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
       }
     ]
   },
@@ -2609,6 +2665,10 @@
       },
       {
         "t": "2026-12-11T01:01:12+00:00",
+        "volume": 0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
         "volume": 0
       }
     ]
@@ -2834,6 +2894,10 @@
       {
         "t": "2026-12-11T01:01:12+00:00",
         "volume": 131.0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 184.0
       }
     ]
   },
@@ -2954,6 +3018,10 @@
       {
         "t": "2026-12-11T01:01:12+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
       }
     ]
   },
@@ -3053,6 +3121,620 @@
     "obs": [
       {
         "t": "2026-12-11T01:01:12+00:00",
+        "volume": 0
+      },
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "wikipedia:eamonn holmes": {
+    "title": "Eamonn Holmes",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 490657
+      }
+    ]
+  },
+  "wikipedia:don mclean": {
+    "title": "Don McLean",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 192046
+      }
+    ]
+  },
+  "wikipedia:jake dickert": {
+    "title": "Jake Dickert",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 140057
+      }
+    ]
+  },
+  "wikipedia:killing of jonben t ramsey": {
+    "title": "Killing of JonBenét Ramsey",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 139972
+      }
+    ]
+  },
+  "google_trends:thunderbolts": {
+    "title": "thunderbolts",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:timberwolves vs sacramento kings": {
+    "title": "timberwolves vs sacramento kings",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "google_trends:rui hachimura": {
+    "title": "rui hachimura",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:colin farrell": {
+    "title": "colin farrell",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:reed sheppard": {
+    "title": "reed sheppard",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:lakers standings": {
+    "title": "lakers standings",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:duskbloods switch 2": {
+    "title": "duskbloods switch 2",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:darryn peterson": {
+    "title": "darryn peterson",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:lakers": {
+    "title": "lakers",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 20000.0
+      }
+    ]
+  },
+  "google_trends:lakers game today": {
+    "title": "lakers game today",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "bluesky:the game awards ceremony": {
+    "title": "The Game Awards ceremony",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 1465.0
+      }
+    ]
+  },
+  "bluesky:ace attorney 7 announced": {
+    "title": "Ace Attorney 7 announced",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 1398.0
+      }
+    ]
+  },
+  "bluesky:ram in your first computer": {
+    "title": "RAM in your first computer",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 528.0
+      }
+    ]
+  },
+  "bluesky:albums heard on cassette tape": {
+    "title": "Albums heard on cassette tape",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 385.0
+      }
+    ]
+  },
+  "bluesky:cyberattacks hit australia": {
+    "title": "Cyberattacks hit Australia",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 195.0
+      }
+    ]
+  },
+  "bluesky:advent calendar day 10": {
+    "title": "Advent calendar day 10",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 6089.0
+      }
+    ]
+  },
+  "bluesky:rubio may leave trump administration": {
+    "title": "Rubio may leave Trump administration",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 298.0
+      }
+    ]
+  },
+  "bluesky:nets trade for trey murphy iii": {
+    "title": "Nets trade for Trey Murphy III",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 102.0
+      }
+    ]
+  },
+  "bluesky:simpsons hit and run remake": {
+    "title": "Simpsons Hit and Run remake",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 888.0
+      }
+    ]
+  },
+  "bluesky:tales of the abyss remake limits play to luke": {
+    "title": "Tales of the Abyss remake limits play to Luke",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 1066.0
+      }
+    ]
+  },
+  "bluesky:unseasonably warm december weather": {
+    "title": "Unseasonably warm December weather",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 1953.0
+      }
+    ]
+  },
+  "bluesky:boreen daily trivia scores": {
+    "title": "Boreen daily trivia scores",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 3200.0
+      }
+    ]
+  },
+  "bluesky:harry potter s politics": {
+    "title": "Harry Potter's politics",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 108.0
+      }
+    ]
+  },
+  "bluesky:ragna joins guilty gear strive": {
+    "title": "Ragna joins Guilty Gear Strive",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 276.0
+      }
+    ]
+  },
+  "bluesky:combine two tv shows game": {
+    "title": "Combine two TV shows game",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 118.0
+      }
+    ]
+  },
+  "google_news:gadi eisenkot becomes israel s new prime minister replacing netanyahu": {
+    "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:senate lawmakers shift focus to narrow spending bill as shutdown clock ticks": {
+    "title": "Senate lawmakers shift focus to narrow spending bill as shutdown clock ticks",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:70 year old linda beall found dead after going missing garland co officials confirm": {
+    "title": "70-year-old Linda Beall found dead after going missing, Garland Co. officials confirm",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:defense policy bill would block trump s department of war rebranding and push for iran war details": {
+    "title": "Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:sanitized did us military hide blood in firing squad execution": {
+    "title": "'Sanitized': Did US military hide blood in firing squad execution?",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:democrats new term limits poised to upend their party": {
+    "title": "Democrats' new term limits poised to upend their party",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:former gavin newsom aide is sentenced on fraud charges": {
+    "title": "Former Gavin Newsom aide is sentenced on fraud charges",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:top general grilled by senators about deadly kuwait attack early in iran war": {
+    "title": "Top general grilled by senators about deadly Kuwait attack early in Iran war",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:salman rushdie s attacker will spend more than 30 years in prison": {
+    "title": "Salman Rushdie’s Attacker Will Spend More Than 30 Years in Prison",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:putin s war in ukraine and his economy is in trouble so he spent four hours rambling about chicken and tolstoy": {
+    "title": "Putin’s war in Ukraine and his economy is in trouble. So he spent four hours rambling about chicken and Tolstoy",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:the eu s year of chaos arrives a month early": {
+    "title": "The EU’s year of chaos arrives a month early",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:exclusive us warns china s expanding arsenal poses evolving challenge to stability": {
+    "title": "EXCLUSIVE: US warns China's expanding arsenal poses 'evolving challenge' to stability",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:canada launches first foreign spy agency to determine own destiny": {
+    "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:stock futures dip after thursday s broad sell off rocks major indexes live updates": {
+    "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:cyberattacks are affecting unemployment claims and government paychecks in multiple states": {
+    "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:nvidia stock falls anew after disclosure of risks": {
+    "title": "Nvidia Stock Falls Anew After Disclosure Of Risks",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:the game awards 2026 winners gta 6 dominates with 10 wins full list": {
+    "title": "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:big walk developer says free palestine and calls for xbox boycott at the game awards": {
+    "title": "Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:samsung s intelligent eyewear glasses are available in the us and korea again gsmarena com news": {
+    "title": "Samsung's Intelligent Eyewear glasses are available in the US and Korea again - GSMArena.com news",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:microsoft releases emergency patch for another actively exploited iis remote code execution flaw": {
+    "title": "Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code Execution Flaw",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:justin timberlake says finding out britney spears cheated stunted him": {
+    "title": "Justin Timberlake Says Finding Out Britney Spears Cheated ‘Stunted’ Him",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:don mclean american pie singer songwriter dies at 81": {
+    "title": "Don McLean, “American Pie” Singer-Songwriter, Dies at 81",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:billionaire heiress nicky hilton apologizes for insensitive nanny comments after lobster salad backlash": {
+    "title": "Billionaire heiress Nicky Hilton apologizes for ‘insensitive’ nanny comments after lobster salad backlash",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:dune part three oscar hopes decline beyond the crafts what about denis villeneuve and zendaya": {
+    "title": "‘Dune: Part Three’ Oscar Hopes Decline Beyond the Crafts — What About Denis Villeneuve and Zendaya?",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:michigan to hire wake forest s jake dickert as head coach": {
+    "title": "Michigan to hire Wake Forest's Jake Dickert as head coach",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:vikings 10 9 patriots dec 10 2026 game recap": {
+    "title": "Vikings 10-9 Patriots (Dec 10, 2026) Game Recap",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:reports nets deal michael porter jr to pelicans in 4 player swap": {
+    "title": "Reports: Nets deal Michael Porter Jr. to Pelicans in 4-player swap",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:shorthanded pistons stomp philadelphia 76ers on road 110 93": {
+    "title": "Shorthanded Pistons stomp Philadelphia 76ers on road, 110-93",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:geminid meteor shower peaks this weekend when to watch in south central texas": {
+    "title": "Geminid Meteor Shower peaks this weekend. When to watch in South Central Texas",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:a 212 foot moon rocket core stage with two boosters strapped to its sides and nothing on top is set to roll out to its florida launch pad no earlier than december 28 so it can be filled with liquid hydrogen and oxygen to test new fittings meant to stop its leaks": {
+    "title": "A 212-foot moon rocket core stage with two boosters strapped to its sides and nothing on top is set to roll out to its Florida launch pad no earlier than December 28, so it can be filled with liquid hydrogen and oxygen to test new fittings meant to stop its leaks",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:with measles spreading us pediatricians advise vaccinating more babies early": {
+    "title": "With measles spreading, US pediatricians advise vaccinating more babies early",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:walz takes action against vaccine misinformation as measles cases surge in minnesota": {
+    "title": "Walz takes action against vaccine misinformation as measles cases surge in Minnesota",
+    "first_seen": "2026-12-11T07:00:42+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T07:00:42+00:00",
         "volume": 0
       }
     ]

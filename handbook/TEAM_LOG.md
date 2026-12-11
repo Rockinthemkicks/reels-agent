@@ -21,6 +21,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-11 00:01 · Workflow 01
+• Did: Run finished
+• Key findings: top trends: GTA 6 sweeps The Game Awards 2026 (rising), Cyberattacks hitting government systems (rising), Nvidia's Jensen Huang pay cut to $1 (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked:
+   – couldn't make "GTA 6 sweeps The Game Awards 2026": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
+   – couldn't make "Cyberattacks hitting government systems": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-10 18:01 · Workflow 01
 • Did: no reel drafted this run: no trend scored 2.0 or more
 • Key findings: top trends: Game Awards 2026 reveals and winners (rising), Nvidia CEO Jensen Huang: $1 pay and congressional testimony (rising), Geminid meteor shower (early)

@@ -1,107 +1,98 @@
 {
-  "at": "2026-12-11T01:01:33+00:00",
+  "at": "2026-12-11T07:01:01+00:00",
   "ranked": [
     {
-      "topic": "Game Awards 2026 reveals and winners",
-      "score": 1.74,
+      "topic": "GTA 6 sweeps The Game Awards 2026",
+      "score": 2.1,
+      "stage": "rising",
+      "growth": 1.0,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Broad gaming appeal with a clear headline number, and it works over generic gaming and stock footage. Signal 12 (a developer's political speech) is left out on purpose."
+    },
+    {
+      "topic": "Cyberattacks hitting government systems",
+      "score": 2.09,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "High interest, but the signals contain no actual winners or reveals, so the script needs a source list. Footage is limited to generic gaming stock."
+      "why": "Affects real people and fits generic cyber stock footage. The signals only loosely link the incidents, so the fact check must confirm they are connected."
     },
     {
-      "topic": "Nvidia CEO Jensen Huang: $1 pay and congressional testimony",
-      "score": 1.74,
+      "topic": "Nvidia's Jensen Huang pay cut to $1",
+      "score": 1.83,
       "stage": "rising",
-      "growth": 1.5,
+      "growth": 1.0,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "Curious business hook, but the signals partly conflict or lack detail. It borders on politics and stock news, so it needs careful fact-checking and a non-financial-advice framing."
+      "why": "A curiosity-driven business hook with high Bluesky volume. We must avoid any stock advice, and the testimony and stock-fall signals are only background."
     },
     {
-      "topic": "Geminid meteor shower",
-      "score": 1.63,
+      "topic": "BepiColombo reaches Mercury",
+      "score": 1.6,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "Broad appeal, timely, and easy to show with night-sky stock footage. The asteroid-origin claim is general knowledge and still needs to go on the fact-check list."
+      "why": "A strong space story with built-in drama and a long journey, and it works with stock space footage. The signal is thin, so the facts need checking before scripting."
     },
     {
-      "topic": "Mercury arrival after a near-decade journey",
+      "topic": "Geminid Meteor Shower peak",
       "score": 1.4,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "A dramatic space story that works with generic space and planet stock footage. It needs a fact-check on the mission name and details before scripting, since the signal gives few specifics."
+      "why": "Timely and useful, with wide appeal and easy stock night-sky visuals. The viewing times need confirming from a reliable source."
     },
     {
-      "topic": "TIME Person of the Year: Dario Amodei",
-      "score": 1.21,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Strong, broadly interesting 'why everyone's talking about it' story. The selection must be confirmed with a TIME source first, because only a Bluesky trend mentions it."
-    },
-    {
-      "topic": "Roman Space Telescope begins observing",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Visual space topic with wide interest. The signal is a single headline, so the facts need to come from additional sourcing."
-    },
-    {
-      "topic": "Ancient chemical-coated weapons found in Saudi Arabia",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A strong curiosity hook that suits archaeology and desert stock footage. The headline alone gives too few facts, so the script needs a source article."
-    },
-    {
-      "topic": "Hurricane forecasters' early 2027 warning",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Weather stock footage is easy to find and the topic has broad appeal. The framing must stay factual and avoid scaremongering."
-    },
-    {
-      "topic": "Kai Cenat's Amazon deal and the Twitch/GTA 6 boom",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Pop-culture and creator-economy hook with a surprising stat. Deal terms and the '41,000 years' figure need verification."
-    },
-    {
-      "topic": "Google's Gemini eyewear and Chrome AI skills",
+      "topic": "Canada launches its first foreign spy agency",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "Consumer-tech curiosity that works with generic tech footage. The signals are only review headlines, so facts are thin."
+      "why": "A surprising fact that fits an explainer, and the framing is non-partisan. There are few details in the signals, so more sources are needed."
+    },
+    {
+      "topic": "The Duskbloods release date",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "FromSoftware has a loyal audience and the news is clear. It works with generic gaming footage, but the signal has few facts."
+    },
+    {
+      "topic": "Roman Space Telescope begins operations",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Strong space visuals with general appeal, but the signal has little detail, so the facts need checking."
+    },
+    {
+      "topic": "Thunderbolts streaming hit",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Marvel has broad fan interest, but the signal has little data and stock footage of the film is not allowed, so visuals would be generic."
     }
   ]
 }
