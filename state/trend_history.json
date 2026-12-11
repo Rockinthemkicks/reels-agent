@@ -704,6 +704,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 105195
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 105195
       }
     ]
   },
@@ -726,6 +730,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 144351
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 144351
       }
     ]
   },
@@ -747,6 +755,10 @@
       },
       {
         "t": "2026-12-10T19:00:50+00:00",
+        "volume": 161742
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
         "volume": 161742
       }
     ]
@@ -992,6 +1004,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 262426
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 262426
       }
     ]
   },
@@ -1200,6 +1216,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 233.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1186.0
       }
     ]
   },
@@ -1210,6 +1230,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 959.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1990.0
       }
     ]
   },
@@ -1220,6 +1244,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 1595.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 2619.0
       }
     ]
   },
@@ -1230,6 +1258,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 6155.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 6817.0
       }
     ]
   },
@@ -1250,6 +1282,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 1105.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1467.0
       }
     ]
   },
@@ -1260,6 +1296,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 1653.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1846.0
       }
     ]
   },
@@ -1320,6 +1360,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 1658.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1938.0
       }
     ]
   },
@@ -1340,6 +1384,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 843.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1151.0
       }
     ]
   },
@@ -1350,6 +1398,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 1760.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1873.0
       }
     ]
   },
@@ -1360,6 +1412,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 2118.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 2256.0
       }
     ]
   },
@@ -1370,6 +1426,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 2721.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 2895.0
       }
     ]
   },
@@ -1390,6 +1450,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 788.0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 891.0
       }
     ]
   },
@@ -1480,6 +1544,10 @@
       {
         "t": "2026-12-10T19:00:50+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
       }
     ]
   },
@@ -1549,6 +1617,10 @@
     "obs": [
       {
         "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
         "volume": 0
       }
     ]
@@ -1669,6 +1741,10 @@
     "obs": [
       {
         "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      },
+      {
+        "t": "2026-12-11T00:18:22+00:00",
         "volume": 0
       }
     ]
@@ -1809,6 +1885,586 @@
     "obs": [
       {
         "t": "2026-12-10T19:00:50+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_trends:raptors vs bucks": {
+    "title": "raptors vs bucks",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:trail blazers vs mavericks": {
+    "title": "trail blazers vs mavericks",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:dylan mcdermott": {
+    "title": "dylan mcdermott",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "google_trends:jordan addison": {
+    "title": "jordan addison",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:how long is the game awards": {
+    "title": "how long is the game awards",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:vikings game today": {
+    "title": "vikings game today",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1000.0
+      }
+    ]
+  },
+  "google_trends:ncaa volleyball": {
+    "title": "ncaa volleyball",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:ted williams": {
+    "title": "ted williams",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:half life 3": {
+    "title": "half life 3",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:blackhawks vs jets": {
+    "title": "blackhawks vs jets",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "bluesky:ice detention and family deportations": {
+    "title": "ICE detention and family deportations",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 121.0
+      }
+    ]
+  },
+  "bluesky:don mclean dies": {
+    "title": "Don McLean dies",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1840.0
+      }
+    ]
+  },
+  "bluesky:israeli government formation": {
+    "title": "Israeli government formation",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 4270.0
+      }
+    ]
+  },
+  "bluesky:michigan pursues wake forest coach": {
+    "title": "Michigan pursues Wake Forest coach",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 312.0
+      }
+    ]
+  },
+  "bluesky:brookline may have caught wrong owl": {
+    "title": "Brookline may have caught wrong owl",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 601.0
+      }
+    ]
+  },
+  "bluesky:dow falls below 50 000": {
+    "title": "Dow falls below 50,000",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 514.0
+      }
+    ]
+  },
+  "bluesky:house stock trading ban vote": {
+    "title": "House stock trading ban vote",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 564.0
+      }
+    ]
+  },
+  "bluesky:haley stevens targets el sayed book deal": {
+    "title": "Haley Stevens targets El-Sayed book deal",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 249.0
+      }
+    ]
+  },
+  "bluesky:haley stevens to meet trump": {
+    "title": "Haley Stevens to meet Trump",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 106.0
+      }
+    ]
+  },
+  "bluesky:trump praises aoc s senate bid": {
+    "title": "Trump praises AOC's Senate bid",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 944.0
+      }
+    ]
+  },
+  "bluesky:us cyber command networks reportedly hacked": {
+    "title": "US Cyber Command networks reportedly hacked",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 206.0
+      }
+    ]
+  },
+  "bluesky:trump says us winning iran war": {
+    "title": "Trump says US winning Iran war",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 1019.0
+      }
+    ]
+  },
+  "bluesky:us measles cases surge": {
+    "title": "US measles cases surge",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 243.0
+      }
+    ]
+  },
+  "google_news:eisenkot ousts netanyahu and forms new israeli government live updates": {
+    "title": "Eisenkot ousts Netanyahu and forms new Israeli government: live updates",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:as government shutdown clock ticks senate lawmakers shift focus to narrow spending bill": {
+    "title": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:trump praises aoc": {
+    "title": "Trump praises AOC",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:trial delayed for teen accused of provoking chef s fatal nyc subway attack": {
+    "title": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:luigi mangione must face state murder trial new york court rules": {
+    "title": "Luigi Mangione must face state murder trial, New York court rules",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:another measure to end iran war clears the house after 4 republicans vote to constrain trump": {
+    "title": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:author salman rushdie s attacker gets 10 more years tacked onto prison time": {
+    "title": "Author Salman Rushdie’s attacker gets 10 more years tacked onto prison time",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:fbi names trump an honorary special agent despite his 34 felony convictions": {
+    "title": "FBI names Trump an ‘honorary special agent’ despite his 34 felony convictions",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:newsom s convicted former chief of staff a high profile lawsuit and the outstanding questions": {
+    "title": "Newsom's convicted former chief of staff, a high-profile lawsuit and the outstanding questions",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:putin boasts about russia s position in ukraine and nuclear arsenal in his year end news conference": {
+    "title": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:russian ballistic missiles rock kyiv key infrastructure reportedly hit at least 3 injured": {
+    "title": "Russian ballistic missiles rock Kyiv, key infrastructure reportedly hit, at least 3 injured",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:vladimir putin vows to expand crimea corridor and fortify kaliningrad": {
+    "title": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:stock market today stocks slide after cpi data cements fed hike expectations": {
+    "title": "Stock Market Today: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:here s the inflation breakdown for november 2026 in one chart": {
+    "title": "Here's the inflation breakdown for November 2026 — in one chart",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:jensen huang pledges to remake nvidia s chip business to prevent smuggling": {
+    "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:nvidia backed nscale halts work on anthropic data center over funding crunch": {
+    "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:the game awards 2026 live updates all of the winners big game reveals and surprises": {
+    "title": "The Game Awards 2026 Live Updates: All Of The Winners, Big Game Reveals, And Surprises",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:samsung s android xr glasses go on sale in the us today and they re selling out fast elsewhere": {
+    "title": "Samsung's Android XR glasses go on sale in the US today, and they're selling out fast elsewhere",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:gemini in chrome can now automatically apply saved ai skills": {
+    "title": "Gemini in Chrome can now automatically apply saved AI skills",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:critical windows vulnerability is under mass exploitation by dozens of adversaries": {
+    "title": "Critical Windows vulnerability is under mass exploitation by dozens of adversaries",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:don mclean american pie and vincent singer songwriter dies aged 81": {
+    "title": "Don McLean, American Pie and Vincent singer-songwriter, dies aged 81",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:fit check zendaya anya taylor joy and florence pugh channel the cosmos at the dune part three london premiere": {
+    "title": "Fit Check: Zendaya, Anya Taylor-Joy, and Florence Pugh Channel the Cosmos at the 'Dune: Part Three' London Premiere",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:thomas markle pleads not guilty in los angeles to child sex abuse material charges": {
+    "title": "Thomas Markle pleads not guilty in Los Angeles to child sex abuse material charges",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:michigan is reportedly finalizing a deal to hire wake forest s jake dickert": {
+    "title": "Michigan is reportedly finalizing a deal to hire Wake Forest’s Jake Dickert",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:thursday night football prediction odds spread time vikings patriots picks via expert on a 41 18 roll": {
+    "title": "'Thursday Night Football' prediction, odds, spread, time: Vikings-Patriots picks via expert on a 41-18 roll",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:former ufc fighters and coach charged in fight fixing case": {
+    "title": "Former UFC fighters and coach charged in fight fixing case",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:nfl week 14 picks upset and score predictions matchup breakdowns for every game": {
+    "title": "NFL Week 14 picks: Upset and score predictions, matchup breakdowns for every game",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:roman space telescope opens eyes starts new era": {
+    "title": "Roman Space Telescope Opens Eyes, Starts New Era",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:the geminid meteor shower will light up the sky this weekend here s what to know": {
+    "title": "The Geminid meteor shower will light up the sky this weekend. Here’s what to know",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:saudi arabian sands yield ancient chemical coated weapons": {
+    "title": "Saudi Arabian Sands Yield Ancient Chemical-Coated Weapons",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:more than 6 000 newfound objects are cruising through the solar system": {
+    "title": "More Than 6,000 Newfound Objects Are Cruising Through the Solar System",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:us pediatricians urge early measles vaccination for more infants amid widespread outbreaks": {
+    "title": "US pediatricians urge early measles vaccination for more infants amid widespread outbreaks",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:drinking doesn t help the heart and cannabis may hurt it new guidelines say": {
+    "title": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:st paul school officials report measles infection within district": {
+    "title": "St. Paul school officials report measles infection within district",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:major california county issues concerning alert as deadly sickness rips across the state": {
+    "title": "Major California county issues concerning alert as deadly sickness rips across the state",
+    "first_seen": "2026-12-11T00:18:22+00:00",
+    "obs": [
+      {
+        "t": "2026-12-11T00:18:22+00:00",
         "volume": 0
       }
     ]

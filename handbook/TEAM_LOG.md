@@ -21,6 +21,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-10 17:19 · Workflow 01
+• Did: Run finished
+• Key findings: top trends: The Game Awards 2026 and Half-Life 3 rumors (rising), Nvidia CEO Jensen Huang's $1 pay and the chip smuggling pledge (rising), Geminid meteor shower (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked:
+   – couldn't make "The Game Awards 2026 and Half-Life 3 rumors": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
+   – couldn't make "Nvidia CEO Jensen Huang's $1 pay and the chip smuggling pledge": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-10 12:01 · Workflow 01
 • Did: drafted a reel about "GTA VI at the Game Awards" (rising), sent for approval
 • Key findings: top trends: GTA VI at the Game Awards (rising), Nvidia cuts Jensen Huang's pay to $1 / AI sell-off (rising), NASA ends Mars Odyssey mission (early)

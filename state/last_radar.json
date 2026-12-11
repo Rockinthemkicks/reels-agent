@@ -1,19 +1,20 @@
 {
-  "at": "2026-12-10T19:01:08+00:00",
+  "at": "2026-12-11T00:18:35+00:00",
   "ranked": [
     {
-      "topic": "GTA VI at the Game Awards",
-      "score": 2.1,
+      "topic": "The Game Awards 2026 and Half-Life 3 rumors",
+      "score": 3.67,
       "stage": "rising",
-      "growth": 1.0,
+      "growth": 2.1,
       "sources": [
         "bluesky",
-        "google_news"
+        "google_news",
+        "google_trends"
       ],
-      "why": "Several sources agree on a broad-appeal topic that works with generic gaming and tech stock footage."
+      "why": "The event is trending across several sources, the Half-Life 3 leak and speculation give it a hook, and gaming footage works well as a generic visual."
     },
     {
-      "topic": "Nvidia cuts Jensen Huang's pay to $1 / AI sell-off",
+      "topic": "Nvidia CEO Jensen Huang's $1 pay and the chip smuggling pledge",
       "score": 2.09,
       "stage": "rising",
       "growth": 1.5,
@@ -21,87 +22,77 @@
         "bluesky",
         "google_news"
       ],
-      "why": "High Bluesky volume and broad curiosity. It must be framed as explainer only, with no investing advice, and the pay claim needs fact-checking."
+      "why": "It has a curiosity hook and broad interest in Nvidia, but the signals give little detail on the pay cut, so the facts need checking."
     },
     {
-      "topic": "NASA ends Mars Odyssey mission",
+      "topic": "Geminid meteor shower",
       "score": 1.63,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Space stories have strong curiosity and plenty of free footage, though the facts will need to be verified from NASA sources."
+      "why": "It has broad appeal, a timely hook, and night-sky stock footage fits easily."
     },
     {
-      "topic": "UK bans an entire country's citizens from visiting",
+      "topic": "6,000+ newfound objects in the Solar System",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "A 'first time ever' hook with broad appeal, though the signal has only the headline, so the country and reasons need confirming and the framing must stay neutral."
-    },
-    {
-      "topic": "BepiColombo arrives at Mercury",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A visual space story with a clear hook, though the signal has only one headline, so more facts are needed."
+      "why": "It is a surprising space fact that works with generic space footage, but the signals give few details."
     },
     {
       "topic": "TIME Person of the Year: Dario Amodei",
+      "score": 1.33,
+      "stage": "early",
+      "growth": 1.3,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "It is a recognizable annual event on a hot AI topic, but it needs facts beyond the headline."
+    },
+    {
+      "topic": "Roman Space Telescope begins observing",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
-      ],
-      "why": "Broad AI interest and a 'who is this person' hook, but the facts must be verified against TIME's own announcement."
-    },
-    {
-      "topic": "Google smart glasses vs Meta",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
         "google_news"
       ],
-      "why": "Consumer tech with broad appeal, but there is little detail in the signal beyond a review headline."
+      "why": "It has a space-science hook with good stock visuals, but the facts need to be verified in the script."
     },
     {
-      "topic": "Fury vs Joshua finally happening",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Big sports names and a strong hook, but only one signal and generic footage is limited."
-    },
-    {
-      "topic": "Radcliffe Wave superbubble",
+      "topic": "Ancient chemical-coated weapons found in Saudi Arabia",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "Strong wow factor and easy to show with space footage, but the science is complex and the signal is a single Nature headline."
+      "why": "It is a curiosity-driven archaeology story that works with desert and artifact stock, but there is only a headline to go on."
     },
     {
-      "topic": "Human Rights Day",
+      "topic": "Samsung Android XR glasses launch",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Consumer tech is popular and fits stock footage, but there are few facts in the signals."
+    },
+    {
+      "topic": "Brookline owl mix-up",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "Timely and educational with a solid historical backbone, though the Bluesky signal is tagged politics, so the framing must stay non-partisan."
+      "why": "It is a quirky local story with animal footage appeal, but the signals say very little about it."
     }
   ]
 }
