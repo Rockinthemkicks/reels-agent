@@ -21,6 +21,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-11 06:01 · Workflow 01
+• Did: no reel drafted this run: no trend scored 2.0 or more
+• Key findings: top trends: NASA IMAP finds new structures at the edge of the solar system (early), How much RAM was in your first computer? (early), Voyager 1 is sending data to Earth again (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-11 00:01 · Workflow 01
 • Did: Run finished
 • Key findings: top trends: GTA 6 sweeps The Game Awards 2026 (rising), Cyberattacks hitting government systems (rising), Nvidia's Jensen Huang pay cut to $1 (rising)

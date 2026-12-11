@@ -1,98 +1,85 @@
 {
-  "at": "2026-12-11T07:01:01+00:00",
+  "at": "2026-12-11T13:01:43+00:00",
   "ranked": [
     {
-      "topic": "GTA 6 sweeps The Game Awards 2026",
-      "score": 2.1,
-      "stage": "rising",
-      "growth": 1.0,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "Broad gaming appeal with a clear headline number, and it works over generic gaming and stock footage. Signal 12 (a developer's political speech) is left out on purpose."
-    },
-    {
-      "topic": "Cyberattacks hitting government systems",
-      "score": 2.09,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "Affects real people and fits generic cyber stock footage. The signals only loosely link the incidents, so the fact check must confirm they are connected."
-    },
-    {
-      "topic": "Nvidia's Jensen Huang pay cut to $1",
-      "score": 1.83,
-      "stage": "rising",
-      "growth": 1.0,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "A curiosity-driven business hook with high Bluesky volume. We must avoid any stock advice, and the testimony and stock-fall signals are only background."
-    },
-    {
-      "topic": "BepiColombo reaches Mercury",
+      "topic": "NASA IMAP finds new structures at the edge of the solar system",
       "score": 1.6,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_news"
+        "google_trends"
       ],
-      "why": "A strong space story with built-in drama and a long journey, and it works with stock space footage. The signal is thin, so the facts need checking before scripting."
+      "why": "Space curiosity with broad appeal that works well with generic space stock footage, though the facts need checking against NASA's release."
     },
     {
-      "topic": "Geminid Meteor Shower peak",
+      "topic": "How much RAM was in your first computer?",
+      "score": 1.56,
+      "stage": "early",
+      "growth": 2.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Nostalgic tech explainer with lots of verifiable historical facts and a natural fit for generic tech footage."
+    },
+    {
+      "topic": "Voyager 1 is sending data to Earth again",
       "score": 1.4,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_news"
+        "google_trends"
       ],
-      "why": "Timely and useful, with wide appeal and easy stock night-sky visuals. The viewing times need confirming from a reliable source."
+      "why": "A strong human-interest space story with a clear hook, but the timeline must be checked because the signals mix a past glitch with a recovery."
     },
     {
-      "topic": "Canada launches its first foreign spy agency",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A surprising fact that fits an explainer, and the framing is non-partisan. There are few details in the signals, so more sources are needed."
-    },
-    {
-      "topic": "The Duskbloods release date",
-      "score": 1.0,
+      "topic": "Avengers: Doomsday premiere streaming on Disney+",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "FromSoftware has a loyal audience and the news is clear. It works with generic gaming footage, but the signal has few facts."
+      "why": "Broad fandom appeal and an easy fit for stock footage, but the signals give few details beyond the premiere date."
     },
     {
-      "topic": "Roman Space Telescope begins operations",
+      "topic": "Lady Gaga in the Witcher 4 trailer",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A surprising celebrity and gaming crossover with broad curiosity, but the signal has no details on her role, so those must be sourced first."
+    },
+    {
+      "topic": "Simpsons Hit and Run remake",
+      "score": 1.04,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Strong nostalgia hook, but the signal gives no details on whether the remake is official."
+    },
+    {
+      "topic": "Unseasonably warm December weather",
+      "score": 1.01,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Relatable topic with easy stock footage, but the signal has no specific data, so the weather explanation needs sourcing."
+    },
+    {
+      "topic": "Nvidia cuts Jensen Huang's pay to $1",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_news"
+        "bluesky"
       ],
-      "why": "Strong space visuals with general appeal, but the signal has little detail, so the facts need checking."
-    },
-    {
-      "topic": "Thunderbolts streaming hit",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Marvel has broad fan interest, but the signal has little data and stock footage of the film is not allowed, so visuals would be generic."
+      "why": "Curiosity-driven business story with high volume, but the signal gives only a headline, so the details must be verified and no financial advice given."
     }
   ]
 }
