@@ -1,129 +1,67 @@
 {
-  "at": "2026-12-12T01:01:29+00:00",
+  "at": "2026-12-12T07:00:56+00:00",
   "ranked": [
     {
-      "topic": "Fury, Usyk and Joshua boxing talk",
-      "score": 3.23,
-      "stage": "rising",
-      "growth": 3.7,
-      "sources": [
-        "google_news",
-        "google_trends",
-        "wikipedia"
-      ],
-      "why": "Sports interest is high, but the signals are thin and the 'Fury vs Joshua' result page is ambiguous, so it needs checking. Avoid betting talk."
-    },
-    {
-      "topic": "Spaceballs: The New One",
-      "score": 2.97,
-      "stage": "early",
-      "growth": 29.8,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "Nostalgic hook, and Wikipedia traffic is up 30x. The signal holds no facts, so it needs research first."
-    },
-    {
-      "topic": "Gotye sues Doechii over 'Anxiety' sample",
-      "score": 2.44,
-      "stage": "rising",
-      "growth": 1.5,
+      "topic": "The Game Awards 2026 biggest reveals",
+      "score": 2.99,
+      "stage": "late",
+      "growth": 11.8,
       "sources": [
         "bluesky",
-        "google_news"
+        "wikipedia",
+        "youtube"
       ],
-      "why": "Two sources agree, and it has a broad pop-culture hook and a clear $10M number. It is a public legal dispute between public artists. Keep claims to 'sues' and 'alleges' only."
+      "why": "Huge combined view counts, broad gamer appeal, and plenty of named announcements to explain accurately over stock gaming footage."
     },
     {
-      "topic": "The Game Awards 2026 announcements",
-      "score": 2.09,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "A broad gaming audience and a clear list of announcements from the Game Informer source. It needs licensed footage or generic gaming visuals only."
-    },
-    {
-      "topic": "Voyager 1 goes silent, NASA tries turning it off and on",
-      "score": 1.86,
+      "topic": "Doctor Doom everywhere (Avengers: Doomsday and Marvel Rivals)",
+      "score": 1.96,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 3.8,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "Universal curiosity hook, easy to show with generic space footage, and the 'IT crowd' twist is memorable. Exact technical details need checking against the Ars Technica source."
+      "why": "Strong fandom pull, and the signals give a Season 12 hook (Robert Downey Jr. requesting Doom) and Doomsday trailer details, though some of the trailer analysis is speculative."
     },
     {
-      "topic": "India's hunt for an escaped tiger",
-      "score": 1.4,
+      "topic": "GTA VI music and soundtrack reveal",
+      "score": 1.73,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 2.7,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "A visual, surprising story that generic wildlife stock footage can cover. The signal gives only a headline, so the details need verifying and no human harm should be mentioned."
+      "why": "GTA VI is a huge draw and the signals name the artists and tracks. Avoid signal 22, which looks like a satirical or unreliable video about GTA 6 being out."
     },
     {
-      "topic": "Geminid meteor shower peaks this weekend",
-      "score": 1.4,
-      "stage": "early",
-      "growth": 1.0,
+      "topic": "2027 movie trailer wave (Sonic 4, Spaceballs, Dragon 2)",
+      "score": 1.39,
+      "stage": "late",
+      "growth": 14.8,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "Timely, broad appeal, and easy to show with night-sky stock footage. The facts are well known but must be fact-checked."
+      "why": "Trailers have tens of millions of views, the release dates are in the signals (Sonic 4 on March 19, Spaceballs on April 23, Dragon 2 in summer 2027), and the topic suits a nostalgia hook."
     },
     {
-      "topic": "6,000+ newfound objects in the solar system",
-      "score": 1.2,
+      "topic": "TIME Person of the Year: Dario Amodei",
+      "score": 1.24,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.1,
       "sources": [
-        "google_news"
+        "bluesky"
       ],
-      "why": "Strong curiosity hook with space stock footage, but the signal has only the headline, so details need checking."
+      "why": "Broad curiosity and a clear 'who is this person' hook, but there is only one signal, so more fact-checking is needed before scripting."
     },
     {
-      "topic": "Roman Space Telescope's 10-billion-pixel images",
-      "score": 1.2,
+      "topic": "World's most popular cuisines survey",
+      "score": 1.12,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.4,
       "sources": [
-        "google_news"
+        "bluesky"
       ],
-      "why": "The big-number hook suits visuals, but the signal has only a headline and the details need sourcing."
-    },
-    {
-      "topic": "NBA Cup final moved to Hinkle Fieldhouse",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A fun sports-history angle. The 'Hoosiers' link and the history need verifying, and the signal gives only a headline."
-    },
-    {
-      "topic": "AirPods Custom EQ",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Broad tech appeal and easy product-style stock footage, but only a headline is available."
-    },
-    {
-      "topic": "Women's World Cup 2027 draw",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Timely sports news with concrete facts in the Guardian headline, but visuals will be generic."
+      "why": "Universal appeal and easy food stock footage, but the signal has no ranking details, so the actual results must be sourced first."
     }
   ]
 }
