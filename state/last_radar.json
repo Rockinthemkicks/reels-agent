@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-12T13:01:42+00:00",
+  "at": "2026-12-12T19:01:09+00:00",
   "ranked": [
     {
       "topic": "The Game Awards 2026 biggest reveals",
@@ -11,68 +11,68 @@
         "wikipedia",
         "youtube"
       ],
-      "why": "The signals span YouTube, Wikipedia and Bluesky with a lot of named reveals, so there are plenty of facts, broad gamer appeal and easy trailer-style stock visuals."
+      "why": "The show is the top trend on Wikipedia, YouTube and Bluesky, and the signals name many specific reveals that generic gaming footage can illustrate."
     },
     {
       "topic": "Punch the monkey",
-      "score": 3.57,
+      "score": 2.98,
       "stage": "early",
       "growth": 307.2,
       "sources": [
         "wikipedia"
       ],
-      "why": "The Wikipedia page is spiking about 300x with a cute animal story that has wide appeal, but the signals have no context, so the facts must be sourced before scripting."
+      "why": "Animal stories have broad appeal and growth is very high (+307), but the signal has no context, so facts must be researched and verified before scripting."
     },
     {
-      "topic": "Joshua beats Tyson Fury",
-      "score": 2.09,
+      "topic": "Avengers: Doomsday hype and Doctor Doom",
+      "score": 2.89,
       "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "The result is reported by Google News and trending on Bluesky, and it has broad appeal. It's a sports result with no betting angle, but the details need checking against the report before scripting."
-    },
-    {
-      "topic": "GTA VI: The Album",
-      "score": 1.69,
-      "stage": "early",
-      "growth": 2.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Multiple tracks are charting on YouTube with named artists and a Game Awards performance, which is a strong curiosity hook that stock music-themed footage can carry. Avoid explicit lyrics and unverified claims."
-    },
-    {
-      "topic": "Avengers: Doomsday trailer",
-      "score": 1.6,
-      "stage": "early",
       "growth": 3.6,
       "sources": [
+        "bluesky",
         "youtube"
       ],
-      "why": "Strong fan interest, but the facts are mostly fan analysis, so the script must stick to what is officially confirmed. The fan-made AI concept (16) is excluded."
+      "why": "Strong broad appeal and several corroborating signals, but fan-made AI clips (id 16) must be excluded and trailer claims need fact-checking."
     },
     {
-      "topic": "Ford Mustang Cobra R returns",
-      "score": 1.2,
+      "topic": "Grand Theft Auto VI: The Album",
+      "score": 1.98,
+      "stage": "early",
+      "growth": 2.6,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Several tracks trend at once and the signals give artist and track names. Visuals can use licensed generic music-themed stock, with no copyrighted audio."
+    },
+    {
+      "topic": "Cristiano Ronaldo nears 1,000 career goals",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "A comeback story with a clear hook and numbers that suits generic car stock footage, though the signal is a single Google Trends entry and needs more sourcing."
+      "why": "A clear milestone hook with broad global appeal, though the signals mention tensions at the club and the numbers need verification."
     },
     {
-      "topic": "2027 movie sequel trailers",
-      "score": 1.17,
+      "topic": "Gotham Chess terrifying new bot",
+      "score": 0.9,
       "stage": "late",
-      "growth": 13.7,
+      "growth": 10.2,
       "sources": [
         "youtube"
       ],
-      "why": "All three have massive view counts and clear release dates in the signals, and the topic suits a quick roundup."
+      "why": "Chess is a curiosity topic that works with stock footage, but the signal contains few facts about how the bot works."
+    },
+    {
+      "topic": "A Knight of the Seven Kingdoms Season 2",
+      "score": 0.82,
+      "stage": "late",
+      "growth": 7.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The teaser has 7.5M views and a clear premiere date, but only the official description is available as a fact source and stock footage fits poorly."
     }
   ]
 }

@@ -21,6 +21,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-12 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: The Game Awards 2026 biggest reveals (late), Punch the monkey (early), Avengers: Doomsday hype and Doctor Doom (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-12 06:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: The Game Awards 2026 biggest reveals (late), Punch the monkey (early), Joshua beats Tyson Fury (rising)
