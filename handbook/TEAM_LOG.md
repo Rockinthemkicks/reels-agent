@@ -21,6 +21,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-11 18:03 · Workflow 01
+• Did:
+   – drafted a reel about "Fury, Usyk and Joshua boxing talk" (rising), sent for approval
+   – drafted a reel about "Spaceballs: The New One" (early), sent for approval
+• Key findings: top trends: Fury, Usyk and Joshua boxing talk (rising), Spaceballs: The New One (early), Gotye sues Doechii over 'Anxiety' sample (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-11 12:01 · Workflow 01
 • Did: Run finished
 • Key findings: top trends: Voyager 1 phones home (early), 401(k) provider cyber incident lockout (rising), Game Awards big announcements (rising)

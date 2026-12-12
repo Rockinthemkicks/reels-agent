@@ -383,5 +383,153 @@
       "message_id": 30,
       "file_id": "BAACAgEAAxkDAAMeaxr3Jmuwj8oa2x4g_dakEt9cVEEAAl8ZAAKQ5tlER7YEvQ74JAc9BA"
     }
+  },
+  "44a62a9e": {
+    "created": "2026-12-12T01:02:28+00:00",
+    "day": "2026-12-12",
+    "status": "pending",
+    "trend": {
+      "topic": "Fury, Usyk and Joshua boxing talk",
+      "angle": "Usyk says he's open to a Fury trilogy but has only two options for his next fight. What's on the table?",
+      "score": 3.23,
+      "stage": "rising",
+      "sources": [
+        "google_news",
+        "google_trends",
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Usyk open to Fury trilogy, two options for next fight",
+      "scenes": [
+        {
+          "text": "Usyk just opened the door to a Fury trilogy.",
+          "broll": "boxing ring spotlight"
+        },
+        {
+          "text": "Reportedly, he's revealed he only has two options for his next fight.",
+          "broll": "boxer training gym"
+        },
+        {
+          "text": "Fury isn't ruled out. Usyk is reportedly open to a third fight.",
+          "broll": "boxing gloves close up"
+        },
+        {
+          "text": "Remember, Fury is a former unified champion who held the WBC title from 2020 to 2024.",
+          "broll": "championship belt close up"
+        },
+        {
+          "text": "Usyk spoke to media on the red carpet at the Fury versus Joshua event.",
+          "broll": "red carpet photographers"
+        },
+        {
+          "text": "Reportedly, he says fighting Fury again is no problem, but one man will never be his friend.",
+          "broll": "boxers staring face off"
+        },
+        {
+          "text": "So what are the two options? Nothing's confirmed yet. Who should he fight next?",
+          "broll": "crowd arena cheering"
+        }
+      ],
+      "caption": "Usyk is reportedly open to a Fury trilogy, but says he only has two options for his next fight. Who do you want to see him face?",
+      "hashtags": [
+        "boxing",
+        "usyk",
+        "tysonfury",
+        "anthonyjoshua",
+        "heavyweight",
+        "boxingnews",
+        "furyusyk",
+        "sports"
+      ],
+      "youtube_title": "Usyk Open to Fury Trilogy? Only Two Options Left",
+      "fact_check": [
+        "Google Trends headline: Oleksandr Usyk is open to a Tyson Fury trilogy after revealing only two options for his next fight (the script says 'reportedly').",
+        "The two options themselves are not named in our source material; the script says nothing is confirmed.",
+        "Google Trends headline: 'Fight greedy Fury again? No problem — but never my friend AJ'. The script paraphrases this as 'reportedly' fine with fighting Fury again, with one man never being his friend. The reviewer should confirm that 'AJ' refers to Joshua before posting, or cut that line.",
+        "Wikipedia: Tyson Fury is a British professional boxer who held the WBC title from 2020 to 2024, and unified titles from 2015 to 2016 (script says 'former unified champion').",
+        "Google Trends headline: Usyk interviewed media at the Fury v Joshua red carpet.",
+        "Google News lists live results and scorecards for Fury vs Joshua. The script does not state any result, date or outcome."
+      ],
+      "narration": "Usyk just opened the door to a Fury trilogy. Reportedly, he's revealed he only has two options for his next fight. Fury isn't ruled out. Usyk is reportedly open to a third fight. Remember, Fury is a former unified champion who held the WBC title from 2020 to 2024. Usyk spoke to media on the red carpet at the Fury versus Joshua event. Reportedly, he says fighting Fury again is no problem, but one man will never be his friend. So what are the two options? Nothing's confirmed yet. Who should he fight next?"
+    },
+    "telegram": {
+      "message_id": 53,
+      "file_id": "BAACAgEAAxkDAAM1axydIwnsyYo4PDgNOgIIEb7QohoAAkUIAAL5WeFEw131EhDJM2E9BA"
+    }
+  },
+  "00ff2df5": {
+    "created": "2026-12-12T01:03:29+00:00",
+    "day": "2026-12-12",
+    "status": "pending",
+    "trend": {
+      "topic": "Spaceballs: The New One",
+      "angle": "Spaceballs is getting a sequel. What we know about 'The New One'.",
+      "score": 2.97,
+      "stage": "early",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Spaceballs: The New One – what we know",
+      "scenes": [
+        {
+          "text": "Spaceballs is getting a sequel. Seriously.",
+          "broll": "spaceship galaxy stars"
+        },
+        {
+          "text": "It's called Spaceballs: The New One, and the original came out way back in 1987.",
+          "broll": "retro movie theater"
+        },
+        {
+          "text": "Josh Greenbaum is directing. Josh Gad, Dan Hernandez and Benji Samit wrote it.",
+          "broll": "film director set"
+        },
+        {
+          "text": "Back for more: Rick Moranis, Bill Pullman, Daphne Zuniga, George Wyner, and Mel Brooks.",
+          "broll": "cinema audience laughing"
+        },
+        {
+          "text": "Joining them: Josh Gad, Keke Palmer, Lewis Pullman and Anthony Carrigan.",
+          "broll": "movie cast red carpet"
+        },
+        {
+          "text": "It's a space opera comedy. And just like the first film, a broad parody of Star Wars.",
+          "broll": "futuristic spaceship cockpit"
+        },
+        {
+          "text": "So which moment from the original has to come back? Drop your pick below. And who steals the show?",
+          "broll": "person watching movie popcorn"
+        }
+      ],
+      "caption": "Spaceballs is getting a sequel, and the cast list is stacked. Which classic moment do you need to see again?",
+      "hashtags": [
+        "spaceballs",
+        "spaceballsthenewone",
+        "movies",
+        "moviesequel",
+        "comedy",
+        "melbrooks",
+        "starwarsparody",
+        "filmnews"
+      ],
+      "youtube_title": "Spaceballs 2 Is Happening: What We Know So Far",
+      "fact_check": [
+        "Spaceballs: The New One is an upcoming American space opera comedy film",
+        "It is a sequel to Spaceballs (1987)",
+        "The film is directed by Josh Greenbaum",
+        "It is written by Josh Gad, Dan Hernandez and Benji Samit",
+        "Rick Moranis, George Wyner, Bill Pullman, Daphne Zuniga and Mel Brooks reprise their roles from the previous film",
+        "Josh Gad, Keke Palmer, Lewis Pullman and Anthony Carrigan join the cast",
+        "Like its predecessor, the film will be a broad parody of the Star Wars franchise",
+        "Source for all claims: Wikipedia summary of Spaceballs: The New One. No release date, plot or other details are stated in the script."
+      ],
+      "narration": "Spaceballs is getting a sequel. Seriously. It's called Spaceballs: The New One, and the original came out way back in 1987. Josh Greenbaum is directing. Josh Gad, Dan Hernandez and Benji Samit wrote it. Back for more: Rick Moranis, Bill Pullman, Daphne Zuniga, George Wyner, and Mel Brooks. Joining them: Josh Gad, Keke Palmer, Lewis Pullman and Anthony Carrigan. It's a space opera comedy. And just like the first film, a broad parody of Star Wars. So which moment from the original has to come back? Drop your pick below. And who steals the show?"
+    },
+    "telegram": {
+      "message_id": 54,
+      "file_id": "BAACAgEAAxkDAAM2axydYXUOOJFQac6pXrDAKiG1-dAAAkYIAAL5WeFEb2K5nHK4Hg09BA"
+    }
   }
 }

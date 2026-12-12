@@ -1,29 +1,41 @@
 {
-  "at": "2026-12-11T19:01:13+00:00",
+  "at": "2026-12-12T01:01:29+00:00",
   "ranked": [
     {
-      "topic": "Voyager 1 phones home",
-      "score": 2.09,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Strong curiosity hook, broad appeal, and space stock footage fits easily. Facts should be checked against the Space article."
-    },
-    {
-      "topic": "401(k) provider cyber incident lockout",
-      "score": 2.09,
+      "topic": "Fury, Usyk and Joshua boxing talk",
+      "score": 3.23,
       "stage": "rising",
-      "growth": 1.5,
+      "growth": 3.7,
       "sources": [
         "google_news",
-        "google_trends"
+        "google_trends",
+        "wikipedia"
       ],
-      "why": "High-stakes, relatable story, as long as it is explained factually with no financial advice."
+      "why": "Sports interest is high, but the signals are thin and the 'Fury vs Joshua' result page is ambiguous, so it needs checking. Avoid betting talk."
     },
     {
-      "topic": "Game Awards big announcements",
+      "topic": "Spaceballs: The New One",
+      "score": 2.97,
+      "stage": "early",
+      "growth": 29.8,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "Nostalgic hook, and Wikipedia traffic is up 30x. The signal holds no facts, so it needs research first."
+    },
+    {
+      "topic": "Gotye sues Doechii over 'Anxiety' sample",
+      "score": 2.44,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Two sources agree, and it has a broad pop-culture hook and a clear $10M number. It is a public legal dispute between public artists. Keep claims to 'sues' and 'alleges' only."
+    },
+    {
+      "topic": "The Game Awards 2026 announcements",
       "score": 2.09,
       "stage": "rising",
       "growth": 1.5,
@@ -31,130 +43,87 @@
         "bluesky",
         "google_news"
       ],
-      "why": "Big gaming audience and easy recap format. Stock footage is less direct, so it needs generic gaming visuals."
+      "why": "A broad gaming audience and a clear list of announcements from the Game Informer source. It needs licensed footage or generic gaming visuals only."
     },
     {
-      "topic": "Women's World Cup 2027 draw and Netflix rights",
-      "score": 2.09,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "Broad sports interest, and football stock footage is available. The Netflix rights claim needs verifying."
-    },
-    {
-      "topic": "Hemp THC restrictions take effect",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "Timely consumer story. It must be told as neutral policy explanation, with no health claims or political framing."
-    },
-    {
-      "topic": "Geminid meteor shower",
-      "score": 1.63,
+      "topic": "Voyager 1 goes silent, NASA tries turning it off and on",
+      "score": 1.86,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Timely and relatable, and night-sky stock footage is easy to find."
+      "why": "Universal curiosity hook, easy to show with generic space footage, and the 'IT crowd' twist is memorable. Exact technical details need checking against the Ars Technica source."
     },
     {
-      "topic": "Warm December and winter storms",
-      "score": 1.53,
-      "stage": "rising",
-      "growth": 1.0,
-      "sources": [
-        "bluesky",
-        "google_trends"
-      ],
-      "why": "Relatable weather curiosity with plenty of stock footage, though the signals are thin on facts."
-    },
-    {
-      "topic": "Mission reaches Mercury",
+      "topic": "India's hunt for an escaped tiger",
       "score": 1.4,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "It has a clear story arc and suspense, and generic space footage works. The writer needs to verify the mission details first."
+      "why": "A visual, surprising story that generic wildlife stock footage can cover. The signal gives only a headline, so the details need verifying and no human harm should be mentioned."
     },
     {
-      "topic": "Google AI smart glasses",
-      "score": 1.39,
+      "topic": "Geminid meteor shower peaks this weekend",
+      "score": 1.4,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "Broad tech interest, and generic tech footage works. The signals offer few specifics."
+      "why": "Timely, broad appeal, and easy to show with night-sky stock footage. The facts are well known but must be fact-checked."
     },
     {
-      "topic": "RAM in your first computer",
-      "score": 1.24,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Nostalgic, with lots of well-known facts and generic tech stock footage available."
-    },
-    {
-      "topic": "Roman Space Telescope 10-billion-pixel image",
+      "topic": "6,000+ newfound objects in the solar system",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "Visual, and the big number makes a good hook. Facts are only moderately detailed in the signal."
+      "why": "Strong curiosity hook with space stock footage, but the signal has only the headline, so details need checking."
     },
     {
-      "topic": "The Office cast reunion",
+      "topic": "Roman Space Telescope's 10-billion-pixel images",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_news"
       ],
-      "why": "Strong nostalgia and a broad audience. The facts are light, and cast footage can't be used because of copyright."
+      "why": "The big-number hook suits visuals, but the signal has only a headline and the details need sourcing."
     },
     {
-      "topic": "Harry and Meghan passport data breach",
+      "topic": "NBA Cup final moved to Hinkle Fieldhouse",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A fun sports-history angle. The 'Hoosiers' link and the history need verifying, and the signal gives only a headline."
+    },
+    {
+      "topic": "AirPods Custom EQ",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "A big-number breach with a celebrity hook, but the signal has few details to build on."
+      "why": "Broad tech appeal and easy product-style stock footage, but only a headline is available."
     },
     {
-      "topic": "Janet Jackson on Timberlake and Super Bowl",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Strong pop-culture hook. Keep to on-record quotes only, and there is limited stock footage."
-    },
-    {
-      "topic": "World's most popular cuisines survey",
+      "topic": "Women's World Cup 2027 draw",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_news"
       ],
-      "why": "Broad, light and shareable, with easy food stock footage. The ranking data must be sourced first."
+      "why": "Timely sports news with concrete facts in the Guardian headline, but visuals will be generic."
     }
   ]
 }
