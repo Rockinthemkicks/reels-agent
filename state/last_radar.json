@@ -1,66 +1,78 @@
 {
-  "at": "2026-12-12T10:10:53+00:00",
+  "at": "2026-12-12T13:01:42+00:00",
   "ranked": [
     {
-      "topic": "Punch the monkey goes viral",
+      "topic": "The Game Awards 2026 biggest reveals",
+      "score": 3.81,
+      "stage": "late",
+      "growth": 61.9,
+      "sources": [
+        "bluesky",
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "The signals span YouTube, Wikipedia and Bluesky with a lot of named reveals, so there are plenty of facts, broad gamer appeal and easy trailer-style stock visuals."
+    },
+    {
+      "topic": "Punch the monkey",
       "score": 3.57,
       "stage": "early",
       "growth": 307.2,
       "sources": [
         "wikipedia"
       ],
-      "why": "Animal stories have broad appeal and work with stock animal footage, but the signals give only a Wikipedia spike. The Writer must source the facts (where he lives, why he went viral) before drafting."
+      "why": "The Wikipedia page is spiking about 300x with a cute animal story that has wide appeal, but the signals have no context, so the facts must be sourced before scripting."
     },
     {
-      "topic": "The Game Awards 2026 biggest reveals",
-      "score": 2.5,
-      "stage": "late",
-      "growth": 61.9,
+      "topic": "Joshua beats Tyson Fury",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "wikipedia",
-        "youtube"
+        "bluesky",
+        "google_news"
       ],
-      "why": "It is a huge multi-signal event with strong gamer interest and plenty of named announcements. Use only licensed stock or generic gaming footage, not the trailer clips."
+      "why": "The result is reported by Google News and trending on Bluesky, and it has broad appeal. It's a sports result with no betting angle, but the details need checking against the report before scripting."
     },
     {
-      "topic": "GTA VI: The Album lineup",
+      "topic": "GTA VI: The Album",
       "score": 1.69,
       "stage": "early",
       "growth": 2.5,
       "sources": [
         "youtube"
       ],
-      "why": "Several signals name artists and tracks, and the mix of genres is a curiosity hook. Signal 22 is a clickbait claim about the game's release, so don't use it as a fact, and don't use copyrighted music."
+      "why": "Multiple tracks are charting on YouTube with named artists and a Game Awards performance, which is a strong curiosity hook that stock music-themed footage can carry. Avoid explicit lyrics and unverified claims."
     },
     {
-      "topic": "2027 movie sequels and trailers",
-      "score": 1.19,
-      "stage": "late",
-      "growth": 14.4,
+      "topic": "Avengers: Doomsday trailer",
+      "score": 1.6,
+      "stage": "early",
+      "growth": 3.6,
       "sources": [
         "youtube"
       ],
-      "why": "Franchise names have broad appeal and the signals include release dates. Avoid using the trailer clips themselves, and treat the fan-made plot claims for Avengers: Doomsday as unverified."
+      "why": "Strong fan interest, but the facts are mostly fan analysis, so the script must stick to what is officially confirmed. The fan-made AI concept (16) is excluded."
     },
     {
-      "topic": "Celtics win first NBA Cup",
-      "score": 1.16,
+      "topic": "Ford Mustang Cobra R returns",
+      "score": 1.2,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.0,
       "sources": [
-        "google_news"
+        "google_trends"
       ],
-      "why": "It is a clear, safe sports result with a human angle, but only one signal supports it, so the Writer needs extra fact-checking."
+      "why": "A comeback story with a clear hook and numbers that suits generic car stock footage, though the signal is a single Google Trends entry and needs more sourcing."
     },
     {
-      "topic": "Gotye sues Doechii over sample",
-      "score": 1.05,
-      "stage": "early",
-      "growth": 1.2,
+      "topic": "2027 movie sequel trailers",
+      "score": 1.17,
+      "stage": "late",
+      "growth": 13.7,
       "sources": [
-        "bluesky"
+        "youtube"
       ],
-      "why": "It pairs a well-known name with an easy music-law explainer, but there is just one low-volume signal. The script must state the claim only as reported and stay neutral."
+      "why": "All three have massive view counts and clear release dates in the signals, and the topic suits a quick roundup."
     }
   ]
 }
