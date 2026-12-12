@@ -1,67 +1,66 @@
 {
-  "at": "2026-12-12T07:00:56+00:00",
+  "at": "2026-12-12T10:10:53+00:00",
   "ranked": [
     {
-      "topic": "The Game Awards 2026 biggest reveals",
-      "score": 2.99,
-      "stage": "late",
-      "growth": 11.8,
+      "topic": "Punch the monkey goes viral",
+      "score": 3.57,
+      "stage": "early",
+      "growth": 307.2,
       "sources": [
-        "bluesky",
+        "wikipedia"
+      ],
+      "why": "Animal stories have broad appeal and work with stock animal footage, but the signals give only a Wikipedia spike. The Writer must source the facts (where he lives, why he went viral) before drafting."
+    },
+    {
+      "topic": "The Game Awards 2026 biggest reveals",
+      "score": 2.5,
+      "stage": "late",
+      "growth": 61.9,
+      "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "Huge combined view counts, broad gamer appeal, and plenty of named announcements to explain accurately over stock gaming footage."
+      "why": "It is a huge multi-signal event with strong gamer interest and plenty of named announcements. Use only licensed stock or generic gaming footage, not the trailer clips."
     },
     {
-      "topic": "Doctor Doom everywhere (Avengers: Doomsday and Marvel Rivals)",
-      "score": 1.96,
+      "topic": "GTA VI: The Album lineup",
+      "score": 1.69,
       "stage": "early",
-      "growth": 3.8,
+      "growth": 2.5,
       "sources": [
         "youtube"
       ],
-      "why": "Strong fandom pull, and the signals give a Season 12 hook (Robert Downey Jr. requesting Doom) and Doomsday trailer details, though some of the trailer analysis is speculative."
+      "why": "Several signals name artists and tracks, and the mix of genres is a curiosity hook. Signal 22 is a clickbait claim about the game's release, so don't use it as a fact, and don't use copyrighted music."
     },
     {
-      "topic": "GTA VI music and soundtrack reveal",
-      "score": 1.73,
-      "stage": "early",
-      "growth": 2.7,
-      "sources": [
-        "youtube"
-      ],
-      "why": "GTA VI is a huge draw and the signals name the artists and tracks. Avoid signal 22, which looks like a satirical or unreliable video about GTA 6 being out."
-    },
-    {
-      "topic": "2027 movie trailer wave (Sonic 4, Spaceballs, Dragon 2)",
-      "score": 1.39,
+      "topic": "2027 movie sequels and trailers",
+      "score": 1.19,
       "stage": "late",
-      "growth": 14.8,
+      "growth": 14.4,
       "sources": [
         "youtube"
       ],
-      "why": "Trailers have tens of millions of views, the release dates are in the signals (Sonic 4 on March 19, Spaceballs on April 23, Dragon 2 in summer 2027), and the topic suits a nostalgia hook."
+      "why": "Franchise names have broad appeal and the signals include release dates. Avoid using the trailer clips themselves, and treat the fan-made plot claims for Avengers: Doomsday as unverified."
     },
     {
-      "topic": "TIME Person of the Year: Dario Amodei",
-      "score": 1.24,
+      "topic": "Celtics win first NBA Cup",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.1,
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It is a clear, safe sports result with a human angle, but only one signal supports it, so the Writer needs extra fact-checking."
+    },
+    {
+      "topic": "Gotye sues Doechii over sample",
+      "score": 1.05,
+      "stage": "early",
+      "growth": 1.2,
       "sources": [
         "bluesky"
       ],
-      "why": "Broad curiosity and a clear 'who is this person' hook, but there is only one signal, so more fact-checking is needed before scripting."
-    },
-    {
-      "topic": "World's most popular cuisines survey",
-      "score": 1.12,
-      "stage": "early",
-      "growth": 1.4,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Universal appeal and easy food stock footage, but the signal has no ranking details, so the actual results must be sourced first."
+      "why": "It pairs a well-known name with an easy music-law explainer, but there is just one low-volume signal. The script must state the claim only as reported and stay neutral."
     }
   ]
 }
