@@ -1,78 +1,76 @@
 {
-  "at": "2026-12-12T19:01:09+00:00",
+  "at": "2026-12-13T01:01:28+00:00",
   "ranked": [
     {
-      "topic": "The Game Awards 2026 biggest reveals",
-      "score": 3.81,
-      "stage": "late",
-      "growth": 61.9,
-      "sources": [
-        "bluesky",
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "The show is the top trend on Wikipedia, YouTube and Bluesky, and the signals name many specific reveals that generic gaming footage can illustrate."
-    },
-    {
       "topic": "Punch the monkey",
-      "score": 2.98,
+      "score": 3.57,
       "stage": "early",
       "growth": 307.2,
       "sources": [
         "wikipedia"
       ],
-      "why": "Animal stories have broad appeal and growth is very high (+307), but the signal has no context, so facts must be researched and verified before scripting."
-    },
-    {
-      "topic": "Avengers: Doomsday hype and Doctor Doom",
-      "score": 2.89,
-      "stage": "rising",
-      "growth": 3.6,
-      "sources": [
-        "bluesky",
-        "youtube"
-      ],
-      "why": "Strong broad appeal and several corroborating signals, but fan-made AI clips (id 16) must be excluded and trailer claims need fact-checking."
+      "why": "A cute animal story with broad appeal that works with generic animal stock footage, but the signals give only the title and pageviews, so the script needs verified facts from reliable sources."
     },
     {
       "topic": "Grand Theft Auto VI: The Album",
-      "score": 1.98,
+      "score": 2.57,
       "stage": "early",
-      "growth": 2.6,
+      "growth": 5.4,
       "sources": [
         "youtube"
       ],
-      "why": "Several tracks trend at once and the signals give artist and track names. Visuals can use licensed generic music-themed stock, with no copyrighted audio."
+      "why": "Many separate tracks are charting on YouTube at once, and the GTA VI name has broad appeal. The artist list is a strong hook and the signals name the artists."
     },
     {
-      "topic": "Cristiano Ronaldo nears 1,000 career goals",
-      "score": 1.0,
+      "topic": "The Game Awards 2026 reveals",
+      "score": 2.5,
+      "stage": "late",
+      "growth": 61.9,
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "The Wikipedia pageviews and several YouTube trailer uploads all spike together, and the trailers give plenty of concrete named reveals to list."
+    },
+    {
+      "topic": "Geminid meteor shower",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Evergreen, time-sensitive and visual, and it works well with licensed night-sky stock footage. The Google News item (NPR) is the only source, so facts must come from it."
+    },
+    {
+      "topic": "NASA Roman telescope first images",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "bluesky"
       ],
-      "why": "A clear milestone hook with broad global appeal, though the signals mention tensions at the club and the numbers need verification."
+      "why": "Space news has broad appeal and works with stock space footage, but the signal has no detail, so the facts need to be sourced from NASA's release."
     },
     {
-      "topic": "Gotham Chess terrifying new bot",
-      "score": 0.9,
-      "stage": "late",
-      "growth": 10.2,
+      "topic": "Researchers used video games to derail AI cyberattacks",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "Chess is a curiosity topic that works with stock footage, but the signal contains few facts about how the bot works."
+      "why": "It's a curious, unexpected angle and The Verge is a credible source, but the signal has only the headline and no details."
     },
     {
-      "topic": "A Knight of the Seven Kingdoms Season 2",
-      "score": 0.82,
-      "stage": "late",
-      "growth": 7.4,
+      "topic": "Why sunsets get later before the shortest day",
+      "score": 1.03,
+      "stage": "early",
+      "growth": 1.1,
       "sources": [
-        "youtube"
+        "bluesky"
       ],
-      "why": "The teaser has 7.5M views and a clear premiere date, but only the official description is available as a fact source and stock footage fits poorly."
+      "why": "A surprising, well-documented astronomy fact that's easy to show with sunset stock footage. The Bluesky signal is small, so the explanation has to come from established science."
     }
   ]
 }

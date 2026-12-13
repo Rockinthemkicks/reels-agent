@@ -531,5 +531,163 @@
       "message_id": 54,
       "file_id": "BAACAgEAAxkDAAM2axydYXUOOJFQac6pXrDAKiG1-dAAAkYIAAL5WeFEb2K5nHK4Hg09BA"
     }
+  },
+  "7551d5e2": {
+    "created": "2026-12-13T01:02:29+00:00",
+    "day": "2026-12-13",
+    "status": "pending",
+    "trend": {
+      "topic": "Punch the monkey",
+      "angle": "Why is everyone suddenly talking about Punch, the monkey that went viral?",
+      "score": 3.57,
+      "stage": "early",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Punch the monkey: the viral baby macaque and his orangutan plush",
+      "scenes": [
+        {
+          "text": "A baby monkey and a stuffed orangutan took over the internet.",
+          "broll": "baby monkey zoo"
+        },
+        {
+          "text": "Meet Punch, a baby Japanese macaque at Ichikawa City Zoo in Japan.",
+          "broll": "snow monkey close up"
+        },
+        {
+          "text": "He clung to a huge orangutan stuffed toy, and people couldn't look away.",
+          "broll": "plush toy hug"
+        },
+        {
+          "text": "His fame spread worldwide on social media.",
+          "broll": "phone scrolling social media"
+        },
+        {
+          "text": "That online buzz led to a surge in zoo visitors starting in February 2026.",
+          "broll": "zoo visitors crowd"
+        },
+        {
+          "text": "Sadly, Punch died on December 11, at just sixteen months old.",
+          "broll": "candle flame dark"
+        },
+        {
+          "text": "He was suspected of having a parasitic illness.",
+          "broll": "empty zoo path"
+        },
+        {
+          "text": "Why do we get so attached to animals we've never met? Tell us below.",
+          "broll": "hands holding plush toy"
+        }
+      ],
+      "caption": "Punch, a baby macaque who clung to an orangutan plush, touched people around the world. Why do you think his story connected with so many of us?",
+      "hashtags": [
+        "punchmonkey",
+        "punchthemonkey",
+        "snowmonkey",
+        "japanesemacaque",
+        "viralanimals",
+        "ichikawazoo",
+        "animalstories",
+        "internetculture"
+      ],
+      "youtube_title": "Punch the Monkey: The Baby Macaque the Internet Loved",
+      "fact_check": [
+        "OWNER REVIEW NOTE: This topic involves an animal's death, which touches the 'tragedies' hard limit. Approve only if you're comfortable with it. The brief says the trend is 'just starting', but the source says the surge began in February 2026 and Punch died on December 11, so the script is framed as his story, not an emerging trend. Please verify before posting.",
+        "Punch (Punch-kun, Punch the Monkey) was a baby Japanese macaque, or snow monkey (Wikipedia)",
+        "He lived at the Ichikawa City Zoo in Japan (Wikipedia)",
+        "He gained global attention on social media for his attachment to a large orangutan stuffed toy (Wikipedia)",
+        "His Internet popularity led to a surge in zoo visitors starting in February 2026 (Wikipedia)",
+        "He died on December 11 of that year, at 16 months old (Wikipedia)",
+        "He was suspected of having contracted a parasitic illness (Wikipedia says 'suspected'; the script keeps that wording)",
+        "Not from the source and not a factual claim: 'people couldn't look away' and the closing question are framing and opinion"
+      ],
+      "narration": "A baby monkey and a stuffed orangutan took over the internet. Meet Punch, a baby Japanese macaque at Ichikawa City Zoo in Japan. He clung to a huge orangutan stuffed toy, and people couldn't look away. His fame spread worldwide on social media. That online buzz led to a surge in zoo visitors starting in February 2026. Sadly, Punch died on December 11, at just sixteen months old. He was suspected of having a parasitic illness. Why do we get so attached to animals we've never met? Tell us below."
+    },
+    "telegram": {
+      "message_id": 65,
+      "file_id": "BAACAgEAAxkDAANBax3upJ2xc452mLZzBIr6MGVLWHoAAgILAAKYRehEjEjWju8ikw49BA"
+    }
+  },
+  "5b96cd4d": {
+    "created": "2026-12-13T01:03:28+00:00",
+    "day": "2026-12-13",
+    "status": "pending",
+    "trend": {
+      "topic": "Grand Theft Auto VI: The Album",
+      "angle": "GTA VI has its own album, with Dua Lipa, Morgan Wallen, Don Toliver, Fuerza Regida, Justice and The Weeknd. Who's on it, and what does it say about how big GTA VI is?",
+      "score": 2.57,
+      "stage": "early",
+      "sources": [
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "GTA VI The Album: Who's On It",
+      "scenes": [
+        {
+          "text": "GTA VI has its own album, and the lineup is wild.",
+          "broll": "vinyl record spinning"
+        },
+        {
+          "text": "It's called Grand Theft Auto VI: The Album, and the tracks are already on YouTube.",
+          "broll": "person scrolling phone night"
+        },
+        {
+          "text": "Dua Lipa has a track called Go Easy. Morgan Wallen brings Last Thing You Need.",
+          "broll": "concert stage lights"
+        },
+        {
+          "text": "Don Toliver has TF. Fuerza Regida has Suzuki.",
+          "broll": "recording studio microphone"
+        },
+        {
+          "text": "Justice's Flower In A Hurricane features Tame Impala, SZA, and King Gizzard and the Lizard Wizard.",
+          "broll": "headphones music mixing"
+        },
+        {
+          "text": "Separately, The Weeknd joined Justice at The Game Awards to perform My Only Vice, from the GTA VI score.",
+          "broll": "awards show stage audience"
+        },
+        {
+          "text": "That's a lot of big names for one game's soundtrack. Atlantic Records and Rockstar are both behind it.",
+          "broll": "crowd cheering festival"
+        },
+        {
+          "text": "So which track are you playing first?",
+          "broll": "neon city night drive"
+        }
+      ],
+      "caption": "GTA VI has its own album, with Dua Lipa, Morgan Wallen, Don Toliver, Fuerza Regida and Justice. Which track are you playing first?",
+      "hashtags": [
+        "GTAVI",
+        "GrandTheftAutoVI",
+        "DuaLipa",
+        "MorganWallen",
+        "DonToliver",
+        "TheWeeknd",
+        "Justice",
+        "gaming"
+      ],
+      "youtube_title": "GTA VI Has Its Own Album: Who's On It?",
+      "fact_check": [
+        "An album titled 'Grand Theft Auto VI: The Album' exists (listed in YouTube 'Provided to YouTube by Atlantic Records' track entries, ℗ 2026).",
+        "The album's tracks are on YouTube (the source entries are YouTube auto-generated music uploads).",
+        "Dua Lipa has a track called 'Go Easy' on the album.",
+        "Morgan Wallen has a track called 'Last Thing You Need' on the album.",
+        "Don Toliver has a track called 'TF?' on the album.",
+        "Fuerza Regida has a track called 'Suzuki' on the album.",
+        "Justice's 'Flower In A Hurricane' is on the album and features Tame Impala, SZA, and King Gizzard & The Lizard Wizard.",
+        "The Weeknd performed 'My Only Vice' with Justice at The Game Awards, as part of a presentation of the music of Grand Theft Auto VI (from the Original Score). Note: the source does not confirm The Weeknd is on The Album itself, so the script says 'separately' and refers to the score.",
+        "Atlantic Records and Rockstar Games / Take-Two Interactive are the licensors named in the track credits.",
+        "'A lot of big names for one game's soundtrack' is an editorial opinion, not a sourced fact."
+      ],
+      "narration": "GTA VI has its own album, and the lineup is wild. It's called Grand Theft Auto VI: The Album, and the tracks are already on YouTube. Dua Lipa has a track called Go Easy. Morgan Wallen brings Last Thing You Need. Don Toliver has TF. Fuerza Regida has Suzuki. Justice's Flower In A Hurricane features Tame Impala, SZA, and King Gizzard and the Lizard Wizard. Separately, The Weeknd joined Justice at The Game Awards to perform My Only Vice, from the GTA VI score. That's a lot of big names for one game's soundtrack. Atlantic Records and Rockstar are both behind it. So which track are you playing first?"
+    },
+    "telegram": {
+      "message_id": 66,
+      "file_id": "BAACAgEAAxkDAANCax3u4PeR6zrRTY_ZAAHh5qOmUHuzAAIDCwACmEXoRKtaVbZHcjs7PQQ"
+    }
   }
 }
