@@ -1,76 +1,96 @@
 {
-  "at": "2026-12-13T01:01:28+00:00",
+  "at": "2026-12-13T05:16:48+00:00",
   "ranked": [
     {
-      "topic": "Punch the monkey",
-      "score": 3.57,
+      "topic": "Heavyweight boxing buzz",
+      "score": 2.98,
       "stage": "early",
-      "growth": 307.2,
+      "growth": 89.6,
       "sources": [
         "wikipedia"
       ],
-      "why": "A cute animal story with broad appeal that works with generic animal stock footage, but the signals give only the title and pageviews, so the script needs verified facts from reliable sources."
+      "why": "Five heavyweight names trending together points to a big fight or news story, but the signals give no context, so there are too few verified facts to write from yet."
     },
     {
-      "topic": "Grand Theft Auto VI: The Album",
-      "score": 2.57,
+      "topic": "TIME Person of the Year: Dario Amodei",
+      "score": 1.49,
       "stage": "early",
-      "growth": 5.4,
+      "growth": 1.8,
       "sources": [
-        "youtube"
+        "bluesky"
       ],
-      "why": "Many separate tracks are charting on YouTube at once, and the GTA VI name has broad appeal. The artist list is a strong hook and the signals name the artists."
+      "why": "It's a topical, curiosity-driven tech story with broad appeal. The signal is only a title, and the GPT-6.3 Astra signal is low-volume and should be treated as unverified."
     },
     {
-      "topic": "The Game Awards 2026 reveals",
-      "score": 2.5,
-      "stage": "late",
-      "growth": 61.9,
-      "sources": [
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "The Wikipedia pageviews and several YouTube trailer uploads all spike together, and the trailers give plenty of concrete named reveals to list."
-    },
-    {
-      "topic": "Geminid meteor shower",
-      "score": 1.39,
+      "topic": "Why sunsets start getting later before the shortest day",
+      "score": 1.46,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.1,
       "sources": [
-        "google_news"
+        "bluesky"
       ],
-      "why": "Evergreen, time-sensitive and visual, and it works well with licensed night-sky stock footage. The Google News item (NPR) is the only source, so facts must come from it."
+      "why": "It's a surprising, evergreen and well-documented astronomy fact that suits stock sky and sunset footage, and it matches a current trend. The unseasonably warm weather is a weaker tie-in."
     },
     {
-      "topic": "NASA Roman telescope first images",
+      "topic": "What is the UFC BMF title?",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_trends"
       ],
-      "why": "Space news has broad appeal and works with stock space footage, but the signal has no detail, so the facts need to be sourced from NASA's release."
+      "why": "It's a classic 'what is X' explainer that suits sports stock footage. The related signal about a fighter's teammate dying (83) is excluded and should not be mentioned."
     },
     {
-      "topic": "Researchers used video games to derail AI cyberattacks",
+      "topic": "Escaped tiger recaptured in India",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It's a curious, unexpected angle and The Verge is a credible source, but the signal has only the headline and no details."
+      "why": "It's an animal story with a happy ending and generic big-cat footage, but it rests on one headline, so the details would need checking."
     },
     {
-      "topic": "Why sunsets get later before the shortest day",
-      "score": 1.03,
-      "stage": "early",
-      "growth": 1.1,
+      "topic": "Avengers: Doomsday hype",
+      "score": 1.05,
+      "stage": "late",
+      "growth": 4.7,
       "sources": [
-        "bluesky"
+        "bluesky",
+        "youtube"
       ],
-      "why": "A surprising, well-documented astronomy fact that's easy to show with sunset stock footage. The Bluesky signal is small, so the explanation has to come from established science."
+      "why": "It's a high-interest franchise, but several signals are fan-made or AI concepts (including #16), so only confirmed facts can be used and clips can't be reused."
+    },
+    {
+      "topic": "The Game Awards 2026 biggest reveals",
+      "score": 0.89,
+      "stage": "late",
+      "growth": 5.6,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It's a broad, timely roundup with a clear list of reveals in the signals. Trailers can't be reused, so it would need generic gaming stock footage."
+    },
+    {
+      "topic": "Gotham Chess bot",
+      "score": 0.86,
+      "stage": "late",
+      "growth": 8.9,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The hook is curious and the footage is easy, but the signal gives few facts and the video is partly promotional."
+    },
+    {
+      "topic": "GTA VI: The Album and the Game Awards reveals",
+      "score": 0.85,
+      "stage": "late",
+      "growth": 4.9,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Many high-view tracks from big artists show strong interest, and the artist names appear directly in the signals. Footage would be generic music and gaming visuals, since no official clips are licensed."
     }
   ]
 }
