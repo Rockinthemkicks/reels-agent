@@ -1,66 +1,86 @@
 {
-  "at": "2026-12-13T13:01:00+00:00",
+  "at": "2026-12-13T19:01:38+00:00",
   "ranked": [
     {
-      "topic": "Heavyweight boxing buzz (Joshua, Fury, Usyk, Wilder, Bakole)",
+      "topic": "Heavyweight boxing names trending",
       "score": 2.98,
       "stage": "early",
       "growth": 89.6,
       "sources": [
         "wikipedia"
       ],
-      "why": "Five boxers spiking together suggests a real event, but the signals give no context, so the facts would have to be verified before drafting."
+      "why": "Strong traffic and interest, but the signals contain only names with no context, so the reason for the spike is unknown."
     },
     {
-      "topic": "GTA VI: The Album and the airport",
-      "score": 2.0,
+      "topic": "Avengers: Doomsday new trailers",
+      "score": 2.37,
       "stage": "early",
-      "growth": 4.1,
+      "growth": 6.7,
       "sources": [
         "youtube"
       ],
-      "why": "High-interest franchise with several corroborating music-release signals, but the music itself can't be used and the facts in the signals are thin."
+      "why": "Marvel has broad appeal and a confirmed release date, but the signals only give trailer descriptions and not much plot detail."
     },
     {
-      "topic": "The Game Awards 2026 reveals",
-      "score": 1.87,
-      "stage": "late",
-      "growth": 6.4,
+      "topic": "GTA VI hype: airport and album",
+      "score": 2.25,
+      "stage": "early",
+      "growth": 3.6,
+      "sources": [
+        "youtube"
+      ],
+      "why": "GTA VI has huge broad appeal and several signals across video and music, though the facts come from video descriptions only."
+    },
+    {
+      "topic": "Jeremiah Smith wins the Heisman",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
         "bluesky",
-        "youtube"
+        "google_news"
       ],
-      "why": "Many corroborating signals across YouTube and Bluesky, with concrete facts and dates, and broad gaming appeal."
+      "why": "A timely sports story across two sources, though it is US-centric and the signals give few facts."
     },
     {
-      "topic": "Grand Canyon: only 1% reach the bottom",
-      "score": 1.6,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "A surprising, curiosity-driven fact that works well with generic nature stock footage, though the signal gives only the headline statistic, so the rest needs fact-checking."
-    },
-    {
-      "topic": "Kaliningrad: Russia's isolated exclave",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "A map-based explainer that suits stock footage, but it touches on Russia-Europe tensions, so it needs a neutral tone and careful fact-checking."
-    },
-    {
-      "topic": "How to Train Your Dragon 2 live-action trailer",
-      "score": 0.92,
+      "topic": "The Game Awards 2026 biggest reveals",
+      "score": 1.22,
       "stage": "late",
-      "growth": 11.2,
+      "growth": 6.0,
       "sources": [
         "youtube"
       ],
-      "why": "Broad nostalgic appeal and a confirmed release window, though the signal has limited detail beyond the trailer."
+      "why": "Several trailers with named titles and dates make a broad-appeal gaming recap, and generic gaming and cinematic stock footage can carry it."
+    },
+    {
+      "topic": "iPhone's 20th birthday Apple plans",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Apple stories have broad appeal and work with tech stock footage, but only one headline supplies facts, so the claims would need verifying."
+    },
+    {
+      "topic": "Global baby bust / underpopulation",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "It is a curiosity-driven topic that suits generic stock footage, but the signal is thin and would need extra sourcing."
+    },
+    {
+      "topic": "A Knight of the Seven Kingdoms Season 2",
+      "score": 0.74,
+      "stage": "late",
+      "growth": 5.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The Game of Thrones universe has a big fanbase and a confirmed date, but the signal has limited facts and the footage would have to come from licensed stock."
     }
   ]
 }

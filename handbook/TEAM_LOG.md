@@ -21,6 +21,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-13 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Heavyweight boxing names trending (early), Avengers: Doomsday new trailers (early), GTA VI hype: airport and album (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-13 06:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Heavyweight boxing buzz (Joshua, Fury, Usyk, Wilder, Bakole) (early), GTA VI: The Album and the airport (early), The Game Awards 2026 reveals (late)
