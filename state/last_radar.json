@@ -1,46 +1,66 @@
 {
-  "at": "2026-12-13T07:01:08+00:00",
+  "at": "2026-12-13T13:01:00+00:00",
   "ranked": [
     {
-      "topic": "Heavyweight boxing buzz (Fury, Joshua, Usyk, Wilder)",
-      "score": 3.57,
+      "topic": "Heavyweight boxing buzz (Joshua, Fury, Usyk, Wilder, Bakole)",
+      "score": 2.98,
       "stage": "early",
-      "growth": 114.4,
+      "growth": 89.6,
       "sources": [
         "wikipedia"
       ],
-      "why": "Many boxing pages are spiking at once, which shows strong interest, but the signals have no context on the trigger, so facts must be verified before writing."
+      "why": "Five boxers spiking together suggests a real event, but the signals give no context, so the facts would have to be verified before drafting."
     },
     {
-      "topic": "Game Awards 2026 biggest reveals",
-      "score": 1.75,
-      "stage": "late",
-      "growth": 8.0,
-      "sources": [
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "Broad gaming appeal, several concrete announcements in the signals, and easy to show with generic gaming stock footage."
-    },
-    {
-      "topic": "GTA VI music and airport",
-      "score": 0.98,
-      "stage": "late",
-      "growth": 4.7,
+      "topic": "GTA VI: The Album and the airport",
+      "score": 2.0,
+      "stage": "early",
+      "growth": 4.1,
       "sources": [
         "youtube"
       ],
-      "why": "GTA VI has huge broad interest and the signals name specific artists and tracks, though the airport angle has few facts."
+      "why": "High-interest franchise with several corroborating music-release signals, but the music itself can't be used and the facts in the signals are thin."
+    },
+    {
+      "topic": "The Game Awards 2026 reveals",
+      "score": 1.87,
+      "stage": "late",
+      "growth": 6.4,
+      "sources": [
+        "bluesky",
+        "youtube"
+      ],
+      "why": "Many corroborating signals across YouTube and Bluesky, with concrete facts and dates, and broad gaming appeal."
+    },
+    {
+      "topic": "Grand Canyon: only 1% reach the bottom",
+      "score": 1.6,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A surprising, curiosity-driven fact that works well with generic nature stock footage, though the signal gives only the headline statistic, so the rest needs fact-checking."
+    },
+    {
+      "topic": "Kaliningrad: Russia's isolated exclave",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A map-based explainer that suits stock footage, but it touches on Russia-Europe tensions, so it needs a neutral tone and careful fact-checking."
     },
     {
       "topic": "How to Train Your Dragon 2 live-action trailer",
-      "score": 0.9,
+      "score": 0.92,
       "stage": "late",
-      "growth": 10.4,
+      "growth": 11.2,
       "sources": [
         "youtube"
       ],
-      "why": "Popular franchise with a very high-view trailer, but the signals hold few facts beyond the release window."
+      "why": "Broad nostalgic appeal and a confirmed release window, though the signal has limited detail beyond the trailer."
     }
   ]
 }
