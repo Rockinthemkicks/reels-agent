@@ -1,96 +1,46 @@
 {
-  "at": "2026-12-13T05:16:48+00:00",
+  "at": "2026-12-13T07:01:08+00:00",
   "ranked": [
     {
-      "topic": "Heavyweight boxing buzz",
-      "score": 2.98,
+      "topic": "Heavyweight boxing buzz (Fury, Joshua, Usyk, Wilder)",
+      "score": 3.57,
       "stage": "early",
-      "growth": 89.6,
+      "growth": 114.4,
       "sources": [
         "wikipedia"
       ],
-      "why": "Five heavyweight names trending together points to a big fight or news story, but the signals give no context, so there are too few verified facts to write from yet."
+      "why": "Many boxing pages are spiking at once, which shows strong interest, but the signals have no context on the trigger, so facts must be verified before writing."
     },
     {
-      "topic": "TIME Person of the Year: Dario Amodei",
-      "score": 1.49,
-      "stage": "early",
-      "growth": 1.8,
+      "topic": "Game Awards 2026 biggest reveals",
+      "score": 1.75,
+      "stage": "late",
+      "growth": 8.0,
       "sources": [
-        "bluesky"
+        "wikipedia",
+        "youtube"
       ],
-      "why": "It's a topical, curiosity-driven tech story with broad appeal. The signal is only a title, and the GPT-6.3 Astra signal is low-volume and should be treated as unverified."
+      "why": "Broad gaming appeal, several concrete announcements in the signals, and easy to show with generic gaming stock footage."
     },
     {
-      "topic": "Why sunsets start getting later before the shortest day",
-      "score": 1.46,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "It's a surprising, evergreen and well-documented astronomy fact that suits stock sky and sunset footage, and it matches a current trend. The unseasonably warm weather is a weaker tie-in."
-    },
-    {
-      "topic": "What is the UFC BMF title?",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It's a classic 'what is X' explainer that suits sports stock footage. The related signal about a fighter's teammate dying (83) is excluded and should not be mentioned."
-    },
-    {
-      "topic": "Escaped tiger recaptured in India",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It's an animal story with a happy ending and generic big-cat footage, but it rests on one headline, so the details would need checking."
-    },
-    {
-      "topic": "Avengers: Doomsday hype",
-      "score": 1.05,
+      "topic": "GTA VI music and airport",
+      "score": 0.98,
       "stage": "late",
       "growth": 4.7,
       "sources": [
-        "bluesky",
         "youtube"
       ],
-      "why": "It's a high-interest franchise, but several signals are fan-made or AI concepts (including #16), so only confirmed facts can be used and clips can't be reused."
+      "why": "GTA VI has huge broad interest and the signals name specific artists and tracks, though the airport angle has few facts."
     },
     {
-      "topic": "The Game Awards 2026 biggest reveals",
-      "score": 0.89,
+      "topic": "How to Train Your Dragon 2 live-action trailer",
+      "score": 0.9,
       "stage": "late",
-      "growth": 5.6,
+      "growth": 10.4,
       "sources": [
         "youtube"
       ],
-      "why": "It's a broad, timely roundup with a clear list of reveals in the signals. Trailers can't be reused, so it would need generic gaming stock footage."
-    },
-    {
-      "topic": "Gotham Chess bot",
-      "score": 0.86,
-      "stage": "late",
-      "growth": 8.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The hook is curious and the footage is easy, but the signal gives few facts and the video is partly promotional."
-    },
-    {
-      "topic": "GTA VI: The Album and the Game Awards reveals",
-      "score": 0.85,
-      "stage": "late",
-      "growth": 4.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Many high-view tracks from big artists show strong interest, and the artist names appear directly in the signals. Footage would be generic music and gaming visuals, since no official clips are licensed."
+      "why": "Popular franchise with a very high-view trailer, but the signals hold few facts beyond the release window."
     }
   ]
 }
