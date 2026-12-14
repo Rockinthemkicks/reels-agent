@@ -16,3 +16,11 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - APPROVED (2026-12-09, owner): Workflow 07: add a note that the Instagram/Facebook insights read needs the pages_read_engagement permission (the #10 error), so Sunday's run doesn't hit it.
 
 ### 2026-12-09 — owner approved all 5 proposals above; Claude implemented them (see workflow docs' Improvement notes).
+
+### 2026-12-14 11:00 — proposed by the Manager (waiting for the owner)
+- PROPOSED: Workflow 01 / make_reels.py: if voicing or rendering fails for every candidate, end the report as NEEDS ATTENTION (not 'Finished') with the likely cause, e.g. ElevenLabs 401 means check the key.
+- PROPOSED: Workflow 01 doc: document the daily cap of 2 drafts and when it resets. The cap was hit at the 18:03 run most days, and about eight later runs this week only reported 'limit reached'.
+- PROPOSED: Workflow 01 / make_reels.py: add a 7-day duplicate-topic check before drafting, and include a one-line safety screen result (politics, tragedy, crime, medical, minors) in the draft message. Primitive accumulation was drafted twice.
+- PROPOSED: Workflow 02 / process_approvals.py: retry network errors 3 times with backoff before failing the run.
+- PROPOSED: Workflow 07 doc: replace the permission note with 'pages_read_user_content or Page Public Content Access, plus read_insights, instagram_manage_insights and pages_read_engagement' (the Dec 14 error was #10 for pages_read_user_content).
+- PROPOSED: Workflow 07 / social/insights.py: when posts or followers read 0, add a line saying whether the posts were really absent or the read failed.

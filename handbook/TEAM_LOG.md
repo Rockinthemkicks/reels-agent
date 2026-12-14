@@ -7,10 +7,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#5** (2026-12-09, Manager → Publisher): Meta check errors have different fixes. 'Cannot parse access token' means the saved key is malformed or truncated, so re-paste it. 'Session invalidated' means a password change or Facebook security reset, so regenerate the token. '(#10) needs pages_read_engagement' means the app or token lacks that permission, so re-authorize with it. Name the likely cause in the report instead of repeating the raw error.
 - **#6** (2026-12-09, Manager → Publisher): Only request Instagram fields the endpoint supports (account_type caused a #100 error). After any Meta password change or reconnect, run Workflow 06 by hand to confirm all platforms before the next posting window.
 - **#7** (2026-12-09, Manager → Publisher): A platform with no keys yet (➖) is 'not connected', not a failure. Report it as a finding and don't fail the whole run for it. Only ❌ wrong account or rejected key should block.
-- **#8** (2026-12-09, Manager → Trend Scout + Writer): Reddit's rising endpoint returned 403 on all runs this week. Don't keep calling it unchanged. Note it once as a known-down source and rely on Wikipedia, Google Trends and YouTube until it is fixed.
 - **#9** (2026-12-09, Manager → Trend Scout + Writer): Every report must name the topic drafted (or say none was drafted and why). 'Run finished' alone is not enough for the owner to act on.
 - **#10** (2026-12-10, Claude (engineer)): Reddit closed self-service API keys in Nov 2025; use Bluesky trends or Google News RSS for free trend signals instead
-- **#11** (2026-12-14, Publisher → Publisher): Workflow 02 failed with:     raise ConnectionError(err, request=request) requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')). Check this before repeating the step.
+- **#12** (2026-12-14, Manager → Trend Scout + Writer): A 401 from ElevenLabs means the voice key is rejected (expired, revoked or out of quota). Don't keep retrying topics on every run. Report it as NEEDS ATTENTION, tell the owner to check the ElevenLabs key and plan, and leave the topics undrafted. Dec 10-11 lost four runs this way.
+- **#13** (2026-12-14, Manager → Trend Scout + Writer): Google News returns 429 when called too often. Call it once per run, reuse the last good result if it fails, report it as one 'source down' line, and continue with the other sources.
+- **#14** (2026-12-14, Manager → Publisher): A one-off 'Connection reset by peer' on a Workflow 02 run is a transient network error. Retry up to 3 times with a short wait before failing. Only escalate if the next hourly run also fails or an approved reel has waited more than 2 hours.
+- **#15** (2026-12-14, Manager → Trend Scout + Writer): Before drafting, compare the topic with drafts from the last 7 days. Don't draft the same subject or a near-duplicate angle (Primitive accumulation twice, boxing twice, GTA VI three times) unless there is a clear new development, and say what is new.
+- **#16** (2026-12-14, Manager → Insights): Facebook insights error '(#10) needs pages_read_user_content or Page Public Content Access' means the token lacks that permission. Add it to the System User token and regenerate it. Report that cause instead of the raw error.
 
 ## Recent problems
 
@@ -21,6 +24,34 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Manager] Finished — 2026-12-14 11:00 · Workflow weekly review
+• Did:
+   – Weekly review of the team log
+   – New lesson: A 401 from ElevenLabs means the voice key is rejected (expired, revoked or out of quota). Don't keep retrying topics on every run. Report it as NEEDS ATTENTION, tell the owner to check the ElevenLabs key and plan, and leave the topics undrafted. Dec 10-11 lost four runs this way.
+   – New lesson: Google News returns 429 when called too often. Call it once per run, reuse the last good result if it fails, report it as one 'source down' line, and continue with the other sources.
+   – New lesson: A one-off 'Connection reset by peer' on a Workflow 02 run is a transient network error. Retry up to 3 times with a short wait before failing. Only escalate if the next hourly run also fails or an approved reel has waited more than 2 hours.
+   – New lesson: Before drafting, compare the topic with drafts from the last 7 days. Don't draft the same subject or a near-duplicate angle (Primitive accumulation twice, boxing twice, GTA VI three times) unless there is a clear new development, and say what is new.
+   – New lesson: Facebook insights error '(#10) needs pages_read_user_content or Page Public Content Access' means the token lacks that permission. Add it to the System User token and regenerate it. Report that cause instead of the raw error.
+   – Retired lesson #8 (Stale: Reddit is now off by default and replaced by Bluesky and Google News (PR #8), so the instruction to work around it no longer applies.)
+   – Retired lesson #11 (Raw mistake; replaced by the clear retry rule for transient connection resets.)
+• Key findings:
+   – The Trend Scout kept producing: about 10 drafts on 9 topics (Spider-Man, GTA VI, boxing, Punch the monkey, Avengers: Doomsday and others), nearly all tagged early or rising. Reddit is replaced by Bluesky and Google News (PR #8). Two things broke: ElevenLabs returned 401 on four runs (Dec 10-11, no drafts made, fixed by Dec 11 18:03) and Google News returned 429 twice. Those four runs were logged as plain 'Finished'. No agent filed zero reports. The reports show no ✅/❌ taps, so I can't give an approval rate or rejection reasons. Insights (Dec 14) shows Instagram with 0 posts and 0 followers this week, and Facebook insights failed on a permission error. There is no earlier week to compare against. So I can't tell whether nothing was approved or something is wrong with posting. Please check this.
+   – Trend Scout + Writer: Topic choice is good: the 'late' Game Awards story was correctly left out. But Primitive accumulation was drafted twice (Dec 9), boxing twice (Dec 11, Dec 13) and GTA VI three times, so check recent drafts before writing another. When a run fails, the Did line should say 'no reel drafted: reason' instead of 'Run finished' (Dec 10-11 voice failures).
+   – Publisher: Only one Workflow 02 report this week: a connection reset on Dec 14 06:00. Please confirm the next hourly run recovered and no approved reel waited more than 2 hours. Workflow 06 was all green by Dec 9; the next Monday check is the thing to watch.
+   – Insights: The Sunday run reported, which is good. Facebook failed with #10 asking for 'pages_read_user_content', not the permission the doc lists. Instagram showing 0 posts and 0 followers needs a sanity check against the live account.
+   – Claude (engineer): Replacing Reddit quickly was the right call. The reports show Google News firing (and hitting 429) but never show Bluesky signal counts, so confirm Bluesky is actually contributing.
+   – Waiting for your OK (in decisions.md): Workflow 01 / make_reels.py: if voicing or rendering fails for every candidate, end the report as NEEDS ATTENTION (not 'Finished') with the likely cause, e.g. ElevenLabs 401 means check the key. / Workflow 01 doc: document the daily cap of 2 drafts and when it resets. The cap was hit at the 18:03 run most days, and about eight later runs this week only reported 'limit reached'. / Workflow 01 / make_reels.py: add a 7-day duplicate-topic check before drafting, and include a one-line safety screen result (politics, tragedy, crime, medical, minors) in the draft message. Primitive accumulation was drafted twice. / Workflow 02 / process_approvals.py: retry network errors 3 times with backoff before failing the run. / Workflow 07 doc: replace the permission note with 'pages_read_user_content or Page Public Content Access, plus read_insights, instagram_manage_insights and pages_read_engagement' (the Dec 14 error was #10 for pages_read_user_content). / Workflow 07 / social/insights.py: when posts or followers read 0, add a line saying whether the posts were really absent or the read failed.
+• Next:
+   – Owner: tap ✅/❌ on the pending drafts. Reports show about 10 drafts but no approvals or posts, and Instagram shows 0 posts this week, so I can't yet give an approval rate.
+   – Owner: check the ElevenLabs key and plan. It returned 401 on four runs on Dec 10-11, and the cause is unknown.
+   – Owner/Insights: add the missing Facebook permission to the token and re-run Workflow 07 by hand. Use the next Sunday run to get a first week-over-week comparison.
+   – Publisher: confirm the Dec 14 connection reset didn't leave an approved reel unposted, and re-run Workflow 06 on Monday.
+   – Trend Scout: confirm Bluesky counts appear in reports and make failed runs say 'no reel drafted: reason'.
+   – No agent filed zero reports this week.
+• Blocked: nothing
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-14 08:47 · Workflow 01
