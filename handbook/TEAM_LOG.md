@@ -26,6 +26,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-14 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: The Hunt for Gollum trailer (rising), Avengers: Doomsday and Doctor Doom Fortnite crossover (early), Iron Lung explained (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Manager] Finished — 2026-12-14 11:00 · Workflow weekly review
 • Did:
    – Weekly review of the team log

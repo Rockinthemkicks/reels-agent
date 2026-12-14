@@ -1,57 +1,66 @@
 {
-  "at": "2026-12-14T15:47:50+00:00",
+  "at": "2026-12-14T19:01:07+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday hype and the 'DunesDay' ticket rush",
-      "score": 4.62,
+      "topic": "The Hunt for Gollum trailer",
+      "score": 5.72,
       "stage": "rising",
-      "growth": 3.9,
+      "growth": 20.8,
       "sources": [
-        "bluesky",
         "google_news",
         "youtube"
       ],
-      "why": "Broad appeal and several corroborating signals (trailers, TV spots, Fortnite crossover, Variety ticket numbers), and it can be shown with generic cinema and crowd stock footage."
+      "why": "Broad fandom appeal and an 830K-view teaser. The date and the Kate Winslet and Anya Taylor-Joy casting are in the signals, and generic fantasy-landscape stock footage fits."
     },
     {
-      "topic": "Iron Lung movie explained",
-      "score": 2.37,
+      "topic": "Avengers: Doomsday and Doctor Doom Fortnite crossover",
+      "score": 2.41,
       "stage": "early",
-      "growth": 12.4,
+      "growth": 4.4,
       "sources": [
         "youtube"
       ],
-      "why": "Very high views, but the signal has no plot facts and footage would likely be copyrighted, so accuracy and visuals are weak."
+      "why": "Several high-view Marvel and Fortnite videos are trending together, which shows strong interest. Verify the film's release date and plot details before scripting, since the signals don't give them reliably."
     },
     {
-      "topic": "Evil Gotham Chess bot vs Mittens, and Jynxzi vs Hikaru",
-      "score": 1.94,
+      "topic": "Iron Lung explained",
+      "score": 2.22,
       "stage": "early",
-      "growth": 6.4,
+      "growth": 9.8,
       "sources": [
         "youtube"
       ],
-      "why": "Chess is easy to cover with generic footage and the view counts are high, but the signals have little factual detail and the clips themselves can't be reused."
+      "why": "A 2.9M-view explainer shows real curiosity, but the signals hold almost no plot facts, so the writer needs a verified source. Stock footage would be abstract."
     },
     {
-      "topic": "Geminid meteor shower 2026",
-      "score": 1.39,
+      "topic": "Xbox moderation exploited over GTA VI achievement",
+      "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Universal appeal and night-sky stock footage fits perfectly, but there is only one signal, so the science facts need to be verified separately."
+      "why": "It's a fresh gaming-tech angle with broad appeal, but it rests on a single Ars Technica headline. Check the last 7 days of drafts for earlier GTA VI reels and name what is new."
     },
     {
-      "topic": "Big game reveals: Injustice 3, KOTOR Remake and The Game Awards",
-      "score": 0.69,
-      "stage": "late",
-      "growth": 2.6,
+      "topic": "Warren Buffett's will and Berkshire HQ employees",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "Large view counts and a clear 'what was announced' structure, but the signals only give release dates and a few facts, so the script needs careful fact-checking."
+      "why": "It's a curiosity-driven human-interest story with broad appeal. It is thin on facts (one AP headline), so confirm details from the source, and give no financial advice."
+    },
+    {
+      "topic": "Hunger Games: Sunrise on the Reaping",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Popular franchise with broad appeal, but the signals are low-volume and mostly headlines, so facts must be verified before drafting."
     }
   ]
 }
