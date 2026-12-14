@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T07:00:58+00:00",
+  "at": "2026-12-14T13:01:24+00:00",
   "ranked": [
     {
       "topic": "Dick Van Dyke turns 101",
@@ -10,68 +10,89 @@
         "bluesky",
         "wikipedia"
       ],
-      "why": "It's a feel-good milestone with broad appeal and well-documented facts. The script must stay on career highlights and not speculate about his health."
+      "why": "A positive, wide-appeal story with a Wikipedia spike and a Bluesky trend. Facts must be checked against reliable sources."
     },
     {
-      "topic": "Avengers: Doomsday hype (Doctor Doom, Magneto, Thor)",
-      "score": 3.33,
-      "stage": "rising",
-      "growth": 3.5,
-      "sources": [
-        "google_trends",
-        "youtube"
-      ],
-      "why": "Six signals from different sources show broad appeal, and generic cinematic or comic stock footage can carry it. The risk is that most facts come from trailer descriptions, so the script must be checked against official sources."
-    },
-    {
-      "topic": "Iron Lung explained",
-      "score": 2.98,
+      "topic": "Iron Lung movie explained",
+      "score": 2.54,
       "stage": "early",
-      "growth": 48.3,
+      "growth": 16.0,
       "sources": [
         "youtube"
       ],
-      "why": "The video has 2.6M views and the topic is popular with younger viewers, but the signal has little plot detail and stock footage would be hard to find."
+      "why": "2.8M views show strong interest, but the signal holds few concrete facts and the topic needs film footage that stock can't supply."
     },
     {
-      "topic": "GTA 6 airport and soundtrack album",
-      "score": 2.13,
+      "topic": "Avengers: Doomsday / Doctor Doom hype",
+      "score": 2.31,
       "stage": "early",
-      "growth": 3.1,
+      "growth": 3.9,
       "sources": [
         "youtube"
       ],
-      "why": "GTA 6 has huge broad appeal, and the signals give two concrete hooks: the airport realism video (2.2M views) and the album tracks by Fuerza Regida and Morgan Wallen."
+      "why": "Many signals about the same story, broad fan appeal, and trailer-style stock footage works. Stick to what the official clips and spots show."
     },
     {
-      "topic": "Geminid meteor shower",
+      "topic": "Why do we dream?",
       "score": 1.63,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It's a timely, family-friendly science topic that works well with generic night-sky stock footage. The signals are thin, so the script's facts need checking."
+      "why": "An evergreen curiosity topic with universal appeal and easy generic footage. It needs the NYT piece or other reliable science sources for facts, and no medical advice."
     },
     {
-      "topic": "Escaped tiger captured in India",
-      "score": 1.2,
-      "stage": "early",
+      "topic": "White Christmas forecast",
+      "score": 1.52,
+      "stage": "rising",
       "growth": 1.0,
       "sources": [
-        "google_news"
+        "bluesky",
+        "google_trends"
       ],
-      "why": "It has a strong curiosity hook and works with generic wildlife and forest stock footage. The only source is one NPR headline, so details need verifying."
+      "why": "Seasonal, broad appeal and easy weather stock footage, but the signals are local and thin on facts."
     },
     {
-      "topic": "Game Awards 2026 reveals (KOTOR Remake, Injustice 3)",
-      "score": 0.71,
+      "topic": "The Game Awards 2026 big reveals",
+      "score": 1.28,
       "stage": "late",
-      "growth": 2.9,
+      "growth": 3.1,
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "Injustice 3 has 4.4M views and the KOTOR Remake has 2.6M, so there is strong interest and clear facts. Stock gaming footage works."
+    },
+    {
+      "topic": "GTA VI: The Album",
+      "score": 1.27,
+      "stage": "early",
+      "growth": 1.9,
       "sources": [
         "youtube"
       ],
-      "why": "The three trailers have millions of views between them and clear dates and facts. Footage would come mostly from official trailers, so stock-only visuals are a limitation."
+      "why": "Music from Fuerza Regida and Morgan Wallen tied to a huge game brand, but the signals give little detail and we can't use the music."
+    },
+    {
+      "topic": "Viral MultiPail bucket meme",
+      "score": 1.18,
+      "stage": "early",
+      "growth": 1.6,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A curious internet-culture story, but the signals give very little context and the facts would need verifying."
+    },
+    {
+      "topic": "John Cena Classic",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A recognisable name with a fresh news hook, but the signals give few facts to work with."
     }
   ]
 }
