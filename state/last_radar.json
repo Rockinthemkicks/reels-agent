@@ -1,98 +1,57 @@
 {
-  "at": "2026-12-14T13:01:24+00:00",
+  "at": "2026-12-14T15:47:50+00:00",
   "ranked": [
     {
-      "topic": "Dick Van Dyke turns 101",
-      "score": 4.45,
+      "topic": "Avengers: Doomsday hype and the 'DunesDay' ticket rush",
+      "score": 4.62,
       "stage": "rising",
-      "growth": 14.4,
+      "growth": 3.9,
       "sources": [
         "bluesky",
-        "wikipedia"
+        "google_news",
+        "youtube"
       ],
-      "why": "A positive, wide-appeal story with a Wikipedia spike and a Bluesky trend. Facts must be checked against reliable sources."
+      "why": "Broad appeal and several corroborating signals (trailers, TV spots, Fortnite crossover, Variety ticket numbers), and it can be shown with generic cinema and crowd stock footage."
     },
     {
       "topic": "Iron Lung movie explained",
-      "score": 2.54,
+      "score": 2.37,
       "stage": "early",
-      "growth": 16.0,
+      "growth": 12.4,
       "sources": [
         "youtube"
       ],
-      "why": "2.8M views show strong interest, but the signal holds few concrete facts and the topic needs film footage that stock can't supply."
+      "why": "Very high views, but the signal has no plot facts and footage would likely be copyrighted, so accuracy and visuals are weak."
     },
     {
-      "topic": "Avengers: Doomsday / Doctor Doom hype",
-      "score": 2.31,
+      "topic": "Evil Gotham Chess bot vs Mittens, and Jynxzi vs Hikaru",
+      "score": 1.94,
       "stage": "early",
-      "growth": 3.9,
+      "growth": 6.4,
       "sources": [
         "youtube"
       ],
-      "why": "Many signals about the same story, broad fan appeal, and trailer-style stock footage works. Stick to what the official clips and spots show."
+      "why": "Chess is easy to cover with generic footage and the view counts are high, but the signals have little factual detail and the clips themselves can't be reused."
     },
     {
-      "topic": "Why do we dream?",
-      "score": 1.63,
+      "topic": "Geminid meteor shower 2026",
+      "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "An evergreen curiosity topic with universal appeal and easy generic footage. It needs the NYT piece or other reliable science sources for facts, and no medical advice."
+      "why": "Universal appeal and night-sky stock footage fits perfectly, but there is only one signal, so the science facts need to be verified separately."
     },
     {
-      "topic": "White Christmas forecast",
-      "score": 1.52,
-      "stage": "rising",
-      "growth": 1.0,
-      "sources": [
-        "bluesky",
-        "google_trends"
-      ],
-      "why": "Seasonal, broad appeal and easy weather stock footage, but the signals are local and thin on facts."
-    },
-    {
-      "topic": "The Game Awards 2026 big reveals",
-      "score": 1.28,
+      "topic": "Big game reveals: Injustice 3, KOTOR Remake and The Game Awards",
+      "score": 0.69,
       "stage": "late",
-      "growth": 3.1,
-      "sources": [
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "Injustice 3 has 4.4M views and the KOTOR Remake has 2.6M, so there is strong interest and clear facts. Stock gaming footage works."
-    },
-    {
-      "topic": "GTA VI: The Album",
-      "score": 1.27,
-      "stage": "early",
-      "growth": 1.9,
+      "growth": 2.6,
       "sources": [
         "youtube"
       ],
-      "why": "Music from Fuerza Regida and Morgan Wallen tied to a huge game brand, but the signals give little detail and we can't use the music."
-    },
-    {
-      "topic": "Viral MultiPail bucket meme",
-      "score": 1.18,
-      "stage": "early",
-      "growth": 1.6,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "A curious internet-culture story, but the signals give very little context and the facts would need verifying."
-    },
-    {
-      "topic": "John Cena Classic",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "A recognisable name with a fresh news hook, but the signals give few facts to work with."
+      "why": "Large view counts and a clear 'what was announced' structure, but the signals only give release dates and a few facts, so the script needs careful fact-checking."
     }
   ]
 }

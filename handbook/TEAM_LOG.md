@@ -23,6 +23,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-14 08:47 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday hype and the 'DunesDay' ticket rush (rising), Iron Lung movie explained (early), Evil Gotham Chess bot vs Mittens, and Jynxzi vs Hikaru (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Insights] Finished — 2026-12-14 07:00 · Workflow 07
 • Did: read this week's Instagram/Facebook numbers (since 2026-12-07)
 • Key findings: Instagram @theattentionindexmedia: 0 posts this week, 0 followers
