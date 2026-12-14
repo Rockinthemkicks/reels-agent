@@ -1,68 +1,67 @@
 {
-  "at": "2026-12-13T22:59:46+00:00",
+  "at": "2026-12-14T01:01:26+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday hype ahead of December 18",
-      "score": 3.81,
+      "topic": "Avengers: Doomsday hype",
+      "score": 3.64,
       "stage": "rising",
-      "growth": 5.2,
+      "growth": 4.5,
       "sources": [
         "bluesky",
         "youtube"
       ],
-      "why": "Mass-appeal franchise with a release date and several trailer and clip signals, so there is enough to explain. Facts should stay to what the trailers show, and the plot summary should be checked."
+      "why": "It has a firm release date, constant trailer activity and broad Marvel appeal. Only the plot and trailer details in the signals can be stated as fact."
     },
     {
-      "topic": "GTA VI hype: the soundtrack album, the airport and Jason & Lucia",
-      "score": 3.8,
-      "stage": "rising",
-      "growth": 3.5,
-      "sources": [
-        "bluesky",
-        "youtube"
-      ],
-      "why": "Broad gaming and music appeal across several sources, and generic stock footage plus the trailer-style framing would work. Facts must be limited to what the signals say: the album artists, the airport analysis and the character trend."
-    },
-    {
-      "topic": "Heavyweight boxing names surging on Wikipedia",
+      "topic": "Heavyweight boxing names surging",
       "score": 2.98,
       "stage": "early",
       "growth": 89.6,
       "sources": [
         "wikipedia"
       ],
-      "why": "The simultaneous spikes suggest a big event, but the signals give no context, so the reason must be verified before scripting. Skip if no source confirms it."
+      "why": "Five big names spiking together suggests a major event, but the signals don't say which one, so the facts would have to be verified first. No betting or predictions."
     },
     {
-      "topic": "Astartes II (Warhammer+) premiere",
-      "score": 2.21,
-      "stage": "rising",
-      "growth": 2.9,
+      "topic": "Army–Navy Game",
+      "score": 2.73,
+      "stage": "early",
+      "growth": 20.9,
       "sources": [
-        "google_news",
+        "wikipedia"
+      ],
+      "why": "It's a traditions-heavy story with broad appeal and easy stock footage. The signals give no specifics, so the facts must come from verified history."
+    },
+    {
+      "topic": "GTA VI: The Album and the airport",
+      "score": 2.2,
+      "stage": "early",
+      "growth": 3.4,
+      "sources": [
         "youtube"
       ],
-      "why": "Strong niche interest and a clear release date, but broad appeal is limited and the signals hold few facts."
+      "why": "GTA is a huge draw, and several signals show a music tie-in and a fan-analysis angle. The facts need checking against the album tracklist and the airport video."
     },
     {
-      "topic": "Dick Van Dyke turns 101",
-      "score": 1.4,
+      "topic": "The Game Awards 2026 reveals",
+      "score": 2.0,
+      "stage": "late",
+      "growth": 8.0,
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "Several large trailers dropped at once, so there are plenty of facts, broad gamer appeal, and trailer and gaming stock footage works as visuals."
+    },
+    {
+      "topic": "December 13 celebrity birthdays: Dick Van Dyke at 101, Taylor Swift at 37",
+      "score": 1.24,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.1,
       "sources": [
         "bluesky"
       ],
-      "why": "Feel-good, broadly known and easy to illustrate with stock footage. The signal has only a headline, so every claim needs fact-checking."
-    },
-    {
-      "topic": "The Game Awards 2026 biggest reveals",
-      "score": 1.05,
-      "stage": "late",
-      "growth": 5.7,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Strong view counts, many named reveals and dates in the signals, and an easy listicle format."
+      "why": "It's a light, positive, broad-appeal story with well-documented career facts. Both birthdays are public record, not private rumours."
     }
   ]
 }

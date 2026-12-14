@@ -689,5 +689,163 @@
       "message_id": 66,
       "file_id": "BAACAgEAAxkDAANCax3u4PeR6zrRTY_ZAAHh5qOmUHuzAAIDCwACmEXoRKtaVbZHcjs7PQQ"
     }
+  },
+  "61b72a50": {
+    "created": "2026-12-14T01:02:35+00:00",
+    "day": "2026-12-14",
+    "status": "pending",
+    "trend": {
+      "topic": "Avengers: Doomsday hype",
+      "angle": "Avengers: Doomsday hits theaters December 18. What the new trailers and TV spots show about Doctor Doom and the Avengers vs X-Men tease.",
+      "score": 3.64,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Avengers: Doomsday hype",
+      "scenes": [
+        {
+          "text": "Avengers: Doomsday is suddenly everywhere. Here's why.",
+          "broll": "movie theater audience"
+        },
+        {
+          "text": "It hits theaters December 18, and new trailers keep dropping.",
+          "broll": "cinema screen glowing"
+        },
+        {
+          "text": "There's a Storming the Castle trailer. Plus a TV spot called Better.",
+          "broll": "castle at night"
+        },
+        {
+          "text": "The plot, reportedly: fourteen months after Thunderbolts, the Avengers, Wakandans, Fantastic Four, New Avengers and the original X-Men unite.",
+          "broll": "superhero team silhouette"
+        },
+        {
+          "text": "Their enemy? Doctor Doom, reportedly played by Robert Downey Jr.",
+          "broll": "dark armor helmet"
+        },
+        {
+          "text": "Doom has armor, genius-level tech, and magic. That's a scary combo.",
+          "broll": "glowing magic energy"
+        },
+        {
+          "text": "Then there's a clip labeled Avengers versus X-Men. Is that a team-up, or a fight?",
+          "broll": "fighters clashing sparks"
+        },
+        {
+          "text": "Which trailer hooked you most? Comment, and I'll tell you what I'm watching for next.",
+          "broll": "person watching phone"
+        }
+      ],
+      "caption": "Avengers: Doomsday is set for theaters December 18, and the trailers are already stirring up debate. Which trailer hooked you most?",
+      "hashtags": [
+        "AvengersDoomsday",
+        "Marvel",
+        "DoctorDoom",
+        "MCU",
+        "XMen",
+        "MovieTrailer",
+        "Avengers",
+        "FilmTok"
+      ],
+      "youtube_title": "Avengers: Doomsday Hype: Doctor Doom & the X-Men Tease",
+      "fact_check": [
+        "Avengers: Doomsday arrives in theaters December 18 (source: official 'Storming The Castle' trailer description).",
+        "New trailers are being released, including one titled 'Storming The Castle' (source: YouTube trailer title).",
+        "A TV spot titled 'Better' exists (source: YouTube TV spot title).",
+        "Plot, per a YouTube description: fourteen months after Thunderbolts* (2025), the Avengers, Wakandans, Fantastic Four, New Avengers and the 'original' X-Men team up to face Doctor Doom. Described as 'reportedly' because the source is an unofficial description.",
+        "Doctor Doom is reportedly played by Robert Downey Jr. (source: YouTube TV spot description, not an official studio statement). Reviewer: verify before posting.",
+        "Doctor Doom is described as a powerful genius with advanced technology, armor and magic (source: TV spot description).",
+        "A clip titled 'Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP' is circulating on YouTube. The script only says it is 'labeled' that way and does not claim it is official footage. Reviewer: confirm whether the clip is official or fan-made.",
+        "Avengers: Doomsday is trending on Bluesky in entertainment (source: Bluesky trend signal)."
+      ],
+      "narration": "Avengers: Doomsday is suddenly everywhere. Here's why. It hits theaters December 18, and new trailers keep dropping. There's a Storming the Castle trailer. Plus a TV spot called Better. The plot, reportedly: fourteen months after Thunderbolts, the Avengers, Wakandans, Fantastic Four, New Avengers and the original X-Men unite. Their enemy? Doctor Doom, reportedly played by Robert Downey Jr. Doom has armor, genius-level tech, and magic. That's a scary combo. Then there's a clip labeled Avengers versus X-Men. Is that a team-up, or a fight? Which trailer hooked you most? Comment, and I'll tell you what I'm watching for next."
+    },
+    "telegram": {
+      "message_id": 79,
+      "file_id": "BAACAgEAAxkDAANPax9AK_f6jJqNdnJyVMcrFH0T1WgAAhcIAAKYRfhE0gLoT0Nc4gM9BA"
+    }
+  },
+  "c023233d": {
+    "created": "2026-12-14T01:03:46+00:00",
+    "day": "2026-12-14",
+    "status": "pending",
+    "trend": {
+      "topic": "Heavyweight boxing names surging",
+      "angle": "Why Bakole, Wilder, Joshua, Fury and Usyk are all trending at once: a quick guide to the heavyweight division.",
+      "score": 2.98,
+      "stage": "early",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Heavyweight Boxing Cheat Sheet: Bakole, Wilder, Joshua, Fury, Usyk",
+      "scenes": [
+        {
+          "text": "Five heavyweights are trending at once. Here's your cheat sheet.",
+          "broll": "boxing ring spotlight"
+        },
+        {
+          "text": "Martin Bakole is Congolese and the current WBA gold champion. His brother Makabu was a cruiserweight world champ.",
+          "broll": "boxer training gym"
+        },
+        {
+          "text": "Deontay Wilder held the WBC title from 2015 to 2020. He was the first American heavyweight champ since 2007.",
+          "broll": "boxing gloves close up"
+        },
+        {
+          "text": "Anthony Joshua is a three-time heavyweight champion. He held the unified title twice between 2017 and 2021.",
+          "broll": "boxer shadowboxing"
+        },
+        {
+          "text": "Tyson Fury held the WBC title from 2020 to 2024. He's also won The Ring title twice.",
+          "broll": "boxing match crowd"
+        },
+        {
+          "text": "Oleksandr Usyk is the first male boxer to be undisputed champion three times in the four-belt era.",
+          "broll": "championship belt"
+        },
+        {
+          "text": "He's given up his belts, but he's still seen as lineal champ. So who's number one? Comment your pick.",
+          "broll": "empty boxing ring"
+        }
+      ],
+      "caption": "Five heavyweight names are trending at once, so here's a 40-second guide to the division. Who's your number one?",
+      "hashtags": [
+        "boxing",
+        "heavyweight",
+        "usyk",
+        "fury",
+        "joshua",
+        "wilder",
+        "bakole",
+        "sports"
+      ],
+      "youtube_title": "Why 5 Heavyweight Boxers Are Trending Right Now",
+      "fact_check": [
+        "Martin Bakole is a Congolese professional boxer (Wikipedia).",
+        "Bakole is the current WBA gold heavyweight champion (Wikipedia).",
+        "Bakole's brother is Ilunga Makabu, a former cruiserweight world champion (Wikipedia). Bakole is the younger brother.",
+        "Deontay Wilder held the WBC heavyweight title from 2015 to 2020 (Wikipedia).",
+        "Wilder was the first American world heavyweight champion since 2007 (Wikipedia).",
+        "Anthony Joshua is a three-time heavyweight champion (Wikipedia).",
+        "Joshua held the unified heavyweight championship twice between 2017 and 2021 (Wikipedia).",
+        "Tyson Fury held the WBC title from 2020 to 2024 (Wikipedia).",
+        "Fury held the Ring magazine title twice between 2015 and 2022 (Wikipedia).",
+        "Oleksandr Usyk is the first male boxer to become a three-time undisputed champion in the four-belt era (Wikipedia).",
+        "Usyk vacated his sanctioning body titles and is still considered lineal heavyweight champion (Wikipedia). The script gives no date for this because the source dates are uncertain.",
+        "Reviewer note: the Wikipedia summaries contain dates that look odd or forward-dated, namely Joshua's WBA title 'since December 2026' and Usyk vacating in 'June 2026'. They were left out of the script. Please verify them before using them anywhere.",
+        "Reviewer note: the source material does not say why these five are trending. The script does not claim a reason and only presents the guide."
+      ],
+      "narration": "Five heavyweights are trending at once. Here's your cheat sheet. Martin Bakole is Congolese and the current WBA gold champion. His brother Makabu was a cruiserweight world champ. Deontay Wilder held the WBC title from 2015 to 2020. He was the first American heavyweight champ since 2007. Anthony Joshua is a three-time heavyweight champion. He held the unified title twice between 2017 and 2021. Tyson Fury held the WBC title from 2020 to 2024. He's also won The Ring title twice. Oleksandr Usyk is the first male boxer to be undisputed champion three times in the four-belt era. He's given up his belts, but he's still seen as lineal champ. So who's number one? Comment your pick."
+    },
+    "telegram": {
+      "message_id": 80,
+      "file_id": "BAACAgEAAxkDAANQax9Acu5J-fR1HVFVAxqtER9lKb4AAhkIAAKYRfhElTdeL25FuhU9BA"
+    }
   }
 }

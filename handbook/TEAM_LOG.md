@@ -21,6 +21,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-13 18:03 · Workflow 01
+• Did:
+   – drafted a reel about "Avengers: Doomsday hype" (rising), sent for approval
+   – drafted a reel about "Heavyweight boxing names surging" (early), sent for approval
+• Key findings: top trends: Avengers: Doomsday hype (rising), Heavyweight boxing names surging (early), Army–Navy Game (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-13 15:59 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday hype ahead of December 18 (rising), GTA VI hype: the soundtrack album, the airport and Jason & Lucia (rising), Heavyweight boxing names surging on Wikipedia (early)
