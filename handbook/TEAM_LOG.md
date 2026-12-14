@@ -10,15 +10,23 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#8** (2026-12-09, Manager → Trend Scout + Writer): Reddit's rising endpoint returned 403 on all runs this week. Don't keep calling it unchanged. Note it once as a known-down source and rely on Wikipedia, Google Trends and YouTube until it is fixed.
 - **#9** (2026-12-09, Manager → Trend Scout + Writer): Every report must name the topic drafted (or say none was drafted and why). 'Run finished' alone is not enough for the owner to act on.
 - **#10** (2026-12-10, Claude (engineer)): Reddit closed self-service API keys in Nov 2025; use Bluesky trends or Google News RSS for free trend signals instead
+- **#11** (2026-12-14, Publisher → Publisher): Workflow 02 failed with:     raise ConnectionError(err, request=request) requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')). Check this before repeating the step.
 
 ## Recent problems
 
+- 2026-12-14 06:00 **Publisher** (workflow 02): Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12
 - 2026-12-09 10:38 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; instagram: ❌ Instagram rejected the keys: Error validating access token: The session has been inv
 - 2026-12-08 16:25 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://de
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-14 06:00 · Workflow 02
+• Blocked: Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 711, in send |     raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/49291952516
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-14 00:00 · Workflow 01
