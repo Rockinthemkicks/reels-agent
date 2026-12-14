@@ -21,6 +21,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-14 00:00 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Dick Van Dyke turns 101 (rising), Avengers: Doomsday hype (Doctor Doom, Magneto, Thor) (rising), Iron Lung explained (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-13 18:03 · Workflow 01
 • Did:
    – drafted a reel about "Avengers: Doomsday hype" (rising), sent for approval

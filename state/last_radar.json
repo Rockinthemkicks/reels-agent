@@ -1,67 +1,77 @@
 {
-  "at": "2026-12-14T01:01:26+00:00",
+  "at": "2026-12-14T07:00:58+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday hype",
-      "score": 3.64,
+      "topic": "Dick Van Dyke turns 101",
+      "score": 4.45,
       "stage": "rising",
-      "growth": 4.5,
+      "growth": 14.4,
       "sources": [
         "bluesky",
-        "youtube"
+        "wikipedia"
       ],
-      "why": "It has a firm release date, constant trailer activity and broad Marvel appeal. Only the plot and trailer details in the signals can be stated as fact."
+      "why": "It's a feel-good milestone with broad appeal and well-documented facts. The script must stay on career highlights and not speculate about his health."
     },
     {
-      "topic": "Heavyweight boxing names surging",
+      "topic": "Avengers: Doomsday hype (Doctor Doom, Magneto, Thor)",
+      "score": 3.33,
+      "stage": "rising",
+      "growth": 3.5,
+      "sources": [
+        "google_trends",
+        "youtube"
+      ],
+      "why": "Six signals from different sources show broad appeal, and generic cinematic or comic stock footage can carry it. The risk is that most facts come from trailer descriptions, so the script must be checked against official sources."
+    },
+    {
+      "topic": "Iron Lung explained",
       "score": 2.98,
       "stage": "early",
-      "growth": 89.6,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "Five big names spiking together suggests a major event, but the signals don't say which one, so the facts would have to be verified first. No betting or predictions."
-    },
-    {
-      "topic": "Army–Navy Game",
-      "score": 2.73,
-      "stage": "early",
-      "growth": 20.9,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "It's a traditions-heavy story with broad appeal and easy stock footage. The signals give no specifics, so the facts must come from verified history."
-    },
-    {
-      "topic": "GTA VI: The Album and the airport",
-      "score": 2.2,
-      "stage": "early",
-      "growth": 3.4,
+      "growth": 48.3,
       "sources": [
         "youtube"
       ],
-      "why": "GTA is a huge draw, and several signals show a music tie-in and a fan-analysis angle. The facts need checking against the album tracklist and the airport video."
+      "why": "The video has 2.6M views and the topic is popular with younger viewers, but the signal has little plot detail and stock footage would be hard to find."
     },
     {
-      "topic": "The Game Awards 2026 reveals",
-      "score": 2.0,
+      "topic": "GTA 6 airport and soundtrack album",
+      "score": 2.13,
+      "stage": "early",
+      "growth": 3.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "GTA 6 has huge broad appeal, and the signals give two concrete hooks: the airport realism video (2.2M views) and the album tracks by Fuerza Regida and Morgan Wallen."
+    },
+    {
+      "topic": "Geminid meteor shower",
+      "score": 1.63,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It's a timely, family-friendly science topic that works well with generic night-sky stock footage. The signals are thin, so the script's facts need checking."
+    },
+    {
+      "topic": "Escaped tiger captured in India",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It has a strong curiosity hook and works with generic wildlife and forest stock footage. The only source is one NPR headline, so details need verifying."
+    },
+    {
+      "topic": "Game Awards 2026 reveals (KOTOR Remake, Injustice 3)",
+      "score": 0.71,
       "stage": "late",
-      "growth": 8.0,
+      "growth": 2.9,
       "sources": [
-        "wikipedia",
         "youtube"
       ],
-      "why": "Several large trailers dropped at once, so there are plenty of facts, broad gamer appeal, and trailer and gaming stock footage works as visuals."
-    },
-    {
-      "topic": "December 13 celebrity birthdays: Dick Van Dyke at 101, Taylor Swift at 37",
-      "score": 1.24,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "It's a light, positive, broad-appeal story with well-documented career facts. Both birthdays are public record, not private rumours."
+      "why": "The three trailers have millions of views between them and clear dates and facts. Footage would come mostly from official trailers, so stock-only visuals are a limitation."
     }
   ]
 }
