@@ -1,56 +1,58 @@
 {
-  "at": "2026-12-15T14:43:49+00:00",
+  "at": "2026-12-15T19:01:52+00:00",
   "ranked": [
     {
+      "topic": "Narnia: The Magician's Nephew trailer (Greta Gerwig)",
+      "score": 3.8,
+      "stage": "rising",
+      "growth": 8.4,
+      "sources": [
+        "bluesky",
+        "youtube"
+      ],
+      "why": "Beloved franchise and a high-profile director, and the story can be told over generic magical-world stock footage. The signals have limited detail beyond the date, director and source book."
+    },
+    {
       "topic": "The Lord of the Rings: The Hunt for Gollum teaser",
-      "score": 2.75,
+      "score": 2.74,
       "stage": "late",
-      "growth": 25.6,
+      "growth": 25.0,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "Many independent signals, a broad fanbase and a Wikipedia spike. The release date and teaser facts are consistent across sources, and generic fantasy and cinema stock footage will work."
+      "why": "Broad appeal and huge view counts across many signals. Generic fantasy and forest stock footage works, and the facts (title, release date, director/star Andy Serkis, no dialogue) are consistent across sources. Signal 43 is left out of the group because it is a betting promo. Check against the last 7 days of drafts for an existing LOTR reel before drafting."
     },
     {
-      "topic": "Avengers: Doomsday hype and Fortnite crossover",
-      "score": 2.36,
+      "topic": "Asmongold makes a game with AI vibe coding",
+      "score": 1.93,
       "stage": "early",
-      "growth": 6.7,
+      "growth": 6.3,
       "sources": [
         "youtube"
       ],
-      "why": "Broad Marvel audience and a confirmed Fortnite event. Signal 9 is a fan-made AI concept, so it must not be presented as official footage, and the box-office claims need a source check."
+      "why": "Strong curiosity and a hook about AI game-making, and it works with generic coding and gaming stock footage. The signals only describe streamer reactions, so facts on what the tools actually did are limited."
     },
     {
       "topic": "Shah Rukh Khan's KING trailer",
       "score": 1.43,
       "stage": "late",
-      "growth": 222.5,
+      "growth": 246.1,
       "sources": [
         "youtube"
       ],
-      "why": "Very high views and very fast growth with a clear date hook. Only one signal, though, so the script must stick to the trailer facts and release date given."
+      "why": "The view count is very high and the global audience is large. Facts are limited to the director (Siddharth Anand), cast and release date, and stock footage would be generic."
     },
     {
-      "topic": "Jumbo squid may invade California waters",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
+      "topic": "Avengers: Doomsday hype and Fortnite crossover",
+      "score": 1.22,
+      "stage": "late",
+      "growth": 7.3,
       "sources": [
-        "google_news"
+        "bluesky",
+        "youtube"
       ],
-      "why": "Strong curiosity and nature stock footage, but only one headline signal, so extra facts need verifying before scripting."
-    },
-    {
-      "topic": "AI agents get distracted by video games",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Surprising, relatable hook with broad appeal. Only a headline is available, so study details must be checked first."
+      "why": "Strong audience interest, but the facts in the signals are thin and one signal is fan-made AI content that must not be presented as real."
     }
   ]
 }
