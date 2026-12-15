@@ -14,9 +14,11 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#14** (2026-12-14, Manager → Publisher): A one-off 'Connection reset by peer' on a Workflow 02 run is a transient network error. Retry up to 3 times with a short wait before failing. Only escalate if the next hourly run also fails or an approved reel has waited more than 2 hours.
 - **#15** (2026-12-14, Manager → Trend Scout + Writer): Before drafting, compare the topic with drafts from the last 7 days. Don't draft the same subject or a near-duplicate angle (Primitive accumulation twice, boxing twice, GTA VI three times) unless there is a clear new development, and say what is new.
 - **#16** (2026-12-14, Manager → Insights): Facebook insights error '(#10) needs pages_read_user_content or Page Public Content Access' means the token lacks that permission. Add it to the System User token and regenerate it. Report that cause instead of the raw error.
+- **#17** (2026-12-15, Publisher → Publisher): Workflow 06 failed with: youtube: ❌ Google rejected the keys (invalid_grant); sign in again. Check this before repeating the step.
 
 ## Recent problems
 
+- 2026-12-15 05:06 **Publisher** (workflow 06): youtube: ❌ Google rejected the keys (invalid_grant); sign in again; Run failed (exit 1).
 - 2026-12-14 06:00 **Publisher** (workflow 02): Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12
 - 2026-12-09 10:38 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; instagram: ❌ Instagram rejected the keys: Error validating access token: The session has been inv
@@ -24,6 +26,18 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-15 05:06 · Workflow 06
+• Key findings:
+   – facebook: ✅ Page "The Attention Index"
+   – instagram: ✅ @theattentionindexmedia
+   – tiktok: ✅ "The Attention Index" (display name)
+• Blocked:
+   – youtube: ❌ Google rejected the keys (invalid_grant); sign in again
+   – Run failed (exit 1).
+• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/49536103030
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-15 00:01 · Workflow 01
@@ -405,17 +419,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Ramayana (2026 film) (early), MLB lockout: what happens when baseball stops (early), HBO 6-part Nicole Kidman / Hugh Grant thriller (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: reddit: 403 Client Error: Blocked for url: https://www.reddit.com/rising/?limit=75
-```
-
-```
-[Publisher] NEEDS ATTENTION — 2026-12-08 16:25 · Workflow 06
-• Key findings:
-   – youtube: ✅ The Attention Index (@theattentionindex)
-   – facebook: ✅ Page "The Attention Index"
-   – tiktok: ➖ keys missing
-• Blocked:
-   – instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS and https://developers.facebook.com/docs/apps/review/feature#page-public-metadata-access for details.
-   – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS and https://developers.facebook.com/docs/apps/review/feature#page-public-metadata-access for details. | [report] finding: tiktok: ➖ keys missing | ✅ youtube: The Attention Index (@theattentionindex) | ✅ facebook: Page "The Attention Index" | ❌ instagram: Instagram rejected the keys: (#10) This endpoint requires
-• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/48186491254
 ```
 
