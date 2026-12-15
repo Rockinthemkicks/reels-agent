@@ -1,47 +1,56 @@
 {
-  "at": "2026-12-15T13:01:14+00:00",
+  "at": "2026-12-15T14:43:49+00:00",
   "ranked": [
     {
-      "topic": "G20 summit in Miami",
-      "score": 4.1,
-      "stage": "rising",
-      "growth": 21.1,
-      "sources": [
-        "google_news",
-        "wikipedia"
-      ],
-      "why": "Strong interest and easy stock footage, but the news signals lean political, so the reel must stay a neutral 'what is the G20' explainer with no partisan framing."
-    },
-    {
       "topic": "The Lord of the Rings: The Hunt for Gollum teaser",
-      "score": 2.78,
+      "score": 2.75,
       "stage": "late",
-      "growth": 26.9,
+      "growth": 25.6,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "Many sources cover it, it has broad appeal, the teaser and release date are confirmed, and it can be shown with generic fantasy and cinema stock footage."
+      "why": "Many independent signals, a broad fanbase and a Wikipedia spike. The release date and teaser facts are consistent across sources, and generic fantasy and cinema stock footage will work."
     },
     {
-      "topic": "Avengers: Doomsday arrives in Fortnite",
-      "score": 1.97,
+      "topic": "Avengers: Doomsday hype and Fortnite crossover",
+      "score": 2.36,
       "stage": "early",
       "growth": 6.7,
       "sources": [
         "youtube"
       ],
-      "why": "It combines a gaming crossover with a Marvel movie, and the signals include some concrete items (Stormbreaker, Cyclops' Visor, Gambit's Cards). Note that signal 18 is a fan-made AI concept and not official."
+      "why": "Broad Marvel audience and a confirmed Fortnite event. Signal 9 is a fan-made AI concept, so it must not be presented as official footage, and the box-office claims need a source check."
     },
     {
       "topic": "Shah Rukh Khan's KING trailer",
       "score": 1.43,
       "stage": "late",
-      "growth": 198.3,
+      "growth": 222.5,
       "sources": [
         "youtube"
       ],
-      "why": "Huge view count and a clear release date, but the signals give few plot facts and the footage would be generic cinema or crowd stock."
+      "why": "Very high views and very fast growth with a clear date hook. Only one signal, though, so the script must stick to the trailer facts and release date given."
+    },
+    {
+      "topic": "Jumbo squid may invade California waters",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Strong curiosity and nature stock footage, but only one headline signal, so extra facts need verifying before scripting."
+    },
+    {
+      "topic": "AI agents get distracted by video games",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Surprising, relatable hook with broad appeal. Only a headline is available, so study details must be checked first."
     }
   ]
 }

@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-15 07:43 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: The Lord of the Rings: The Hunt for Gollum teaser (late), Avengers: Doomsday hype and Fortnite crossover (early), Shah Rukh Khan's KING trailer (late)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-15 06:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: G20 summit in Miami (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), Avengers: Doomsday arrives in Fortnite (early)
@@ -411,13 +419,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – instagram: ❌ Instagram rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.
    – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. | [report] finding: tiktok: ➖ keys missing | ✅ youtube: The Attention Index (@theattentionindex) | ❌ facebook: Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons. | ❌ instagram: Instagram rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the s
 • Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/48362720607
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-09 05:55 · Workflow 01
-• Did: drafted a reel about "Primitive accumulation" (early), sent for approval
-• Key findings: top trends: Primitive accumulation (early), United 777 diverts three times to Alaska (early), Ganges water treaty between India and Bangladesh (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: reddit: 403 Client Error: Blocked for url: https://www.reddit.com/rising/?limit=75
 ```
 
