@@ -1,66 +1,46 @@
 {
-  "at": "2026-12-14T19:01:07+00:00",
+  "at": "2026-12-15T01:01:14+00:00",
   "ranked": [
     {
-      "topic": "The Hunt for Gollum trailer",
-      "score": 5.72,
+      "topic": "Avengers: Doomsday and Doctor Doom",
+      "score": 3.37,
       "stage": "rising",
-      "growth": 20.8,
+      "growth": 3.6,
       "sources": [
-        "google_news",
+        "bluesky",
         "youtube"
       ],
-      "why": "Broad fandom appeal and an 830K-view teaser. The date and the Kate Winslet and Anya Taylor-Joy casting are in the signals, and generic fantasy-landscape stock footage fits."
+      "why": "Several sources show a big, growing story with broad appeal that generic stock footage can cover. Use only the official trailer, TV spot and Fortnite facts, not the fan-made AI concept (signal 20)."
     },
     {
-      "topic": "Avengers: Doomsday and Doctor Doom Fortnite crossover",
-      "score": 2.41,
-      "stage": "early",
-      "growth": 4.4,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Several high-view Marvel and Fortnite videos are trending together, which shows strong interest. Verify the film's release date and plot details before scripting, since the signals don't give them reliably."
-    },
-    {
-      "topic": "Iron Lung explained",
-      "score": 2.22,
-      "stage": "early",
-      "growth": 9.8,
+      "topic": "The Lord of the Rings: The Hunt for Gollum teaser",
+      "score": 1.67,
+      "stage": "late",
+      "growth": 41.6,
       "sources": [
         "youtube"
       ],
-      "why": "A 2.9M-view explainer shows real curiosity, but the signals hold almost no plot facts, so the writer needs a verified source. Stock footage would be abstract."
+      "why": "The teaser has millions of views, LOTR has broad appeal, and the release date and Serkis connection are in the signals, though plot details are thin."
     },
     {
-      "topic": "Xbox moderation exploited over GTA VI achievement",
+      "topic": "Apple delays AI features for watches that listen to conversations",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It's a fresh gaming-tech angle with broad appeal, but it rests on a single Ars Technica headline. Check the last 7 days of drafts for earlier GTA VI reels and name what is new."
+      "why": "It's a broad-appeal tech story with a curiosity angle, but the signal gives only the headline, so the facts need confirming from the WSJ report."
     },
     {
-      "topic": "Warren Buffett's will and Berkshire HQ employees",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It's a curiosity-driven human-interest story with broad appeal. It is thin on facts (one AP headline), so confirm details from the source, and give no financial advice."
-    },
-    {
-      "topic": "Hunger Games: Sunrise on the Reaping",
+      "topic": "HBO Harry Potter series character changes",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Popular franchise with broad appeal, but the signals are low-volume and mostly headlines, so facts must be verified before drafting."
+      "why": "Harry Potter has huge appeal, but there is only one signal with limited detail, so the script would need careful fact-checking."
     }
   ]
 }

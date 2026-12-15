@@ -847,5 +847,87 @@
       "message_id": 80,
       "file_id": "BAACAgEAAxkDAANQax9Acu5J-fR1HVFVAxqtER9lKb4AAhkIAAKYRfhElTdeL25FuhU9BA"
     }
+  },
+  "f8b17af7": {
+    "created": "2026-12-15T01:02:11+00:00",
+    "day": "2026-12-15",
+    "status": "pending",
+    "trend": {
+      "topic": "Avengers: Doomsday and Doctor Doom",
+      "angle": "Why everyone is talking about Avengers: Doomsday. Doctor Doom is the villain, he has already arrived in Fortnite Reload, and the new footage and TV spots keep stirring up fan theories.",
+      "score": 3.37,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Avengers: Doomsday and Doctor Doom is everywhere",
+      "scenes": [
+        {
+          "text": "Everyone's suddenly talking about Avengers: Doomsday. Here's why.",
+          "broll": "crowd phones scrolling"
+        },
+        {
+          "text": "The villain is Doctor Doom. And he's already showing up in Fortnite Reload.",
+          "broll": "gamer playing video game"
+        },
+        {
+          "text": "There's a whole Doomsday Island. Fight for the Avengers, or fight for Doom.",
+          "broll": "dark castle night"
+        },
+        {
+          "text": "Grab Stormbreaker, Cyclops' Visor or Gambit's Cards. Capture Doom's Cauldron, and you can Ultra Doom yourself.",
+          "broll": "glowing cauldron smoke"
+        },
+        {
+          "text": "The movie reportedly unites the Avengers, Wakandans, Fantastic Four, New Avengers and the original X-Men against him.",
+          "broll": "group silhouettes walking"
+        },
+        {
+          "text": "Then a new TV spot dropped, with Thor wielding the Odinforce. Fan theories exploded.",
+          "broll": "lightning storm sky"
+        },
+        {
+          "text": "A Doom versus Magneto fight clip is floating around too.",
+          "broll": "magnets metal sparks"
+        },
+        {
+          "text": "So who actually wins that fight? Tell me below.",
+          "broll": "person typing comment"
+        }
+      ],
+      "caption": "Doctor Doom is already in Fortnite Reload, and new Avengers: Doomsday footage keeps fueling fan theories. Who do you think wins, Doom or Magneto?",
+      "hashtags": [
+        "avengersdoomsday",
+        "doctordoom",
+        "marvel",
+        "fortnite",
+        "fortnitereload",
+        "mcu",
+        "movietok",
+        "fantheories"
+      ],
+      "youtube_title": "Why Everyone's Talking About Avengers: Doomsday",
+      "fact_check": [
+        "Doctor Doom is the villain of Avengers: Doomsday (source: movie plot summary, YouTube clip description)",
+        "Doctor Doom has arrived in Fortnite Reload with a Marvel-themed map (source: IGN/Fortnite Reload trailer description; 'lands December 17')",
+        "Fortnite Reload has a Doomsday Island where players fight for the Avengers or Doctor Doom (source: Doomsday x Fortnite Reload trailer description)",
+        "Players can wield Stormbreaker, Cyclops' Visor and Gambit's Cards (source: same trailer description)",
+        "Capturing Doctor Doom's Cauldron on the map lets you 'Ultra Doom' yourself (source: same trailer description)",
+        "The plot reportedly has the Avengers, Wakandans, Fantastic Four, New Avengers and the 'original' X-Men team up against Doctor Doom (source: plot summary in a YouTube clip description; unofficial, so the script says 'reportedly')",
+        "A new TV spot titled 'Odinforce' shows Thor with the Odinforce (source: YouTube TV spot description)",
+        "Fan theories are being stirred by new footage and TV spots (source: topic angle; no specific theory is stated in the script)",
+        "A Doom vs Magneto fight clip is circulating (source: YouTube clip title; it may be a fan-labeled or unofficial clip, so verify before posting)",
+        "Release date and runtime are not stated in the script because the source text is cut off",
+        "The 7-day duplicate-topic check could not be run from this prompt. Compare against recent drafts before approving."
+      ],
+      "narration": "Everyone's suddenly talking about Avengers: Doomsday. Here's why. The villain is Doctor Doom. And he's already showing up in Fortnite Reload. There's a whole Doomsday Island. Fight for the Avengers, or fight for Doom. Grab Stormbreaker, Cyclops' Visor or Gambit's Cards. Capture Doom's Cauldron, and you can Ultra Doom yourself. The movie reportedly unites the Avengers, Wakandans, Fantastic Four, New Avengers and the original X-Men against him. Then a new TV spot dropped, with Thor wielding the Odinforce. Fan theories exploded. A Doom versus Magneto fight clip is floating around too. So who actually wins that fight? Tell me below."
+    },
+    "telegram": {
+      "message_id": 93,
+      "file_id": "BAACAgEAAxkDAANdayCRk-MGI_qIyOZ4wsKLH8ricSIAAhEJAAKOLQhFFROiZvsmDfE9BA"
+    }
   }
 }
