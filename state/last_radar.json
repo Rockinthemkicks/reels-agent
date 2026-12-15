@@ -1,46 +1,58 @@
 {
-  "at": "2026-12-15T01:01:14+00:00",
+  "at": "2026-12-15T07:00:46+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday and Doctor Doom",
-      "score": 3.37,
+      "topic": "Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in)",
+      "score": 4.21,
       "stage": "rising",
-      "growth": 3.6,
+      "growth": 7.1,
       "sources": [
-        "bluesky",
+        "google_news",
         "youtube"
       ],
-      "why": "Several sources show a big, growing story with broad appeal that generic stock footage can cover. Use only the official trailer, TV spot and Fortnite facts, not the fan-made AI concept (signal 20)."
+      "why": "Several sources agree on a big franchise story with plenty of facts. Treat signal 10 as a fan-made AI concept and don't present it as official footage."
     },
     {
       "topic": "The Lord of the Rings: The Hunt for Gollum teaser",
-      "score": 1.67,
+      "score": 2.86,
       "stage": "late",
-      "growth": 41.6,
+      "growth": 32.4,
       "sources": [
+        "wikipedia",
         "youtube"
       ],
-      "why": "The teaser has millions of views, LOTR has broad appeal, and the release date and Serkis connection are in the signals, though plot details are thin."
+      "why": "The teaser has millions of views across many sources, a firm release date (Dec 17, 2027) and Andy Serkis attached. It also has broad franchise appeal and works with generic fantasy stock footage."
     },
     {
-      "topic": "Apple delays AI features for watches that listen to conversations",
+      "topic": "GTA 6 new March 2027 release date",
+      "score": 2.05,
+      "stage": "rising",
+      "growth": 1.4,
+      "sources": [
+        "google_trends",
+        "youtube"
+      ],
+      "why": "Broad appeal and a stock-friendly topic, but GTA VI has been drafted several times recently. Only draft it if the date change is a clear new development, and say what is new."
+    },
+    {
+      "topic": "Chemistry textbooks challenged by a century-old concept",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It is a curiosity-driven science story that fits generic lab stock footage. There is only one signal, so the details need to be checked against the source before writing."
+    },
+    {
+      "topic": "OpenAI voice-controlled computer interface",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It's a broad-appeal tech story with a curiosity angle, but the signal gives only the headline, so the facts need confirming from the WSJ report."
-    },
-    {
-      "topic": "HBO Harry Potter series character changes",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Harry Potter has huge appeal, but there is only one signal with limited detail, so the script would need careful fact-checking."
+      "why": "AI topics have broad appeal and suit stock footage, but there is only one headline, so the facts need to be filled in from the source."
     }
   ]
 }

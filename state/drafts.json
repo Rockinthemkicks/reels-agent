@@ -929,5 +929,85 @@
       "message_id": 93,
       "file_id": "BAACAgEAAxkDAANdayCRk-MGI_qIyOZ4wsKLH8ricSIAAhEJAAKOLQhFFROiZvsmDfE9BA"
     }
+  },
+  "5f4d2311": {
+    "created": "2026-12-15T07:01:56+00:00",
+    "day": "2026-12-15",
+    "status": "pending",
+    "trend": {
+      "topic": "Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in)",
+      "angle": "Why Avengers: Doomsday has everyone talking. The cast reunion at the premiere, Doctor Doom as the villain, and a Fortnite Reload island that lets you play as either side.",
+      "score": 4.21,
+      "stage": "rising",
+      "sources": [
+        "google_news",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Avengers: Doomsday hype - premiere, Doom, Fortnite Reload",
+      "scenes": [
+        {
+          "text": "Everyone's suddenly talking about Avengers: Doomsday. Here's why.",
+          "broll": "crowd cinema premiere"
+        },
+        {
+          "text": "The premiere just reunited the cast. Robert Downey Jr. and Chris Evans were among the stars photographed, according to Variety.",
+          "broll": "red carpet cameras flashing"
+        },
+        {
+          "text": "And Doctor Doom is front and center in the trailer footage.",
+          "broll": "dark castle silhouette"
+        },
+        {
+          "text": "Now the hype is jumping into Fortnite Reload, with a brand new Doomsday Island.",
+          "broll": "gamer playing video game"
+        },
+        {
+          "text": "You pick a side. Fight alongside the Avengers, or fight for Doctor Doom.",
+          "broll": "two armies facing off"
+        },
+        {
+          "text": "Wield Stormbreaker, Cyclops' Visor or Gambit's Cards.",
+          "broll": "glowing hammer lightning"
+        },
+        {
+          "text": "Or capture Doom's Cauldron on the map to become Ultra Doom yourself. Doom's Castle is back too.",
+          "broll": "bubbling cauldron green glow"
+        },
+        {
+          "text": "So which side are you picking: heroes or Doom?",
+          "broll": "person deciding crossroads"
+        }
+      ],
+      "caption": "Avengers: Doomsday is everywhere right now, from the premiere to a Fortnite Reload island where you can play either side. Heroes or Doom: which side are you on?",
+      "hashtags": [
+        "AvengersDoomsday",
+        "DoctorDoom",
+        "Fortnite",
+        "FortniteReload",
+        "Marvel",
+        "MCU",
+        "MovieNews",
+        "Gaming"
+      ],
+      "youtube_title": "Why Everyone's Talking About Avengers: Doomsday",
+      "fact_check": [
+        "Variety's Google News top story covers Avengers: Doomsday premiere photos with Robert Downey Jr., Chris Evans and more assembling (source: Google News / Variety headline).",
+        "Script says the premiere 'reunited the cast'. This is based only on the headline's 'and More Assemble'. Reviewer should confirm against the Variety article before posting.",
+        "Doctor Doom features prominently in Doomsday trailer footage (source: YouTube video 'Doctor Doom Destroys The Marvel Universe | Avengers Doomsday' and the official 'Doomsday x Fortnite Reload | Trailer'). Reviewer should confirm Doom is the main villain before posting.",
+        "A new 'Doomsday Island' is in Fortnite Reload (source: 'Doomsday x Fortnite Reload | Trailer' description).",
+        "Players can fight alongside the Avengers or Doctor Doom (same source).",
+        "Players can wield Stormbreaker, Cyclops' Visor and Gambit's Cards (same source).",
+        "Players can capture Doctor Doom's Cauldron on the map to become 'Ultra Doom' (same source).",
+        "Doom's Castle is described as 'returning' on the island (same source).",
+        "The fan-made AI 'Thor and Steve vs Doom' video was NOT used as a fact source, because it is a fictional fan concept and not official."
+      ],
+      "narration": "Everyone's suddenly talking about Avengers: Doomsday. Here's why. The premiere just reunited the cast. Robert Downey Jr. and Chris Evans were among the stars photographed, according to Variety. And Doctor Doom is front and center in the trailer footage. Now the hype is jumping into Fortnite Reload, with a brand new Doomsday Island. You pick a side. Fight alongside the Avengers, or fight for Doctor Doom. Wield Stormbreaker, Cyclops' Visor or Gambit's Cards. Or capture Doom's Cauldron on the map to become Ultra Doom yourself. Doom's Castle is back too. So which side are you picking: heroes or Doom?"
+    },
+    "telegram": {
+      "message_id": 96,
+      "file_id": "BAACAgEAAxkDAANgayDl45SkWV_I2H7-025MAlN3Nh4AAkYJAAKOLQhFWMzCrpJMEX09BA"
+    }
   }
 }

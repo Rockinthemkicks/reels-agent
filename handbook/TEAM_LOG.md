@@ -26,6 +26,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-15 00:01 · Workflow 01
+• Did: drafted a reel about "Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in)" (rising), sent for approval
+• Key findings: top trends: Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in) (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), GTA 6 new March 2027 release date (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-14 18:02 · Workflow 01
 • Did: drafted a reel about "Avengers: Doomsday and Doctor Doom" (rising), sent for approval
 • Key findings: top trends: Avengers: Doomsday and Doctor Doom (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), Apple delays AI features for watches that listen to conversations (early)
@@ -409,17 +417,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS and https://developers.facebook.com/docs/apps/review/feature#page-public-metadata-access for details.
    – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS and https://developers.facebook.com/docs/apps/review/feature#page-public-metadata-access for details. | [report] finding: tiktok: ➖ keys missing | ✅ youtube: The Attention Index (@theattentionindex) | ✅ facebook: Page "The Attention Index" | ❌ instagram: Instagram rejected the keys: (#10) This endpoint requires
 • Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/48186491254
-```
-
-```
-[Publisher] NEEDS ATTENTION — 2026-12-08 11:39 · Workflow 06
-• Key findings:
-   – youtube: ✅ The Attention Index (@theattentionindex)
-   – tiktok: ➖ keys missing
-• Blocked:
-   – facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token
-   – instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token
-   – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token | [report] finding: tiktok: ➖ keys missing | ✅ youtube: The Attention Index (@theattentionindex) | ❌ facebook: Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token | ❌ instagram: Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token | ➖ tiktok: keys missing
-• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/48132710257
 ```
 
