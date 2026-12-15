@@ -1,58 +1,47 @@
 {
-  "at": "2026-12-15T07:00:46+00:00",
+  "at": "2026-12-15T13:01:14+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in)",
-      "score": 4.21,
+      "topic": "G20 summit in Miami",
+      "score": 4.1,
       "stage": "rising",
-      "growth": 7.1,
+      "growth": 21.1,
       "sources": [
         "google_news",
-        "youtube"
+        "wikipedia"
       ],
-      "why": "Several sources agree on a big franchise story with plenty of facts. Treat signal 10 as a fan-made AI concept and don't present it as official footage."
+      "why": "Strong interest and easy stock footage, but the news signals lean political, so the reel must stay a neutral 'what is the G20' explainer with no partisan framing."
     },
     {
       "topic": "The Lord of the Rings: The Hunt for Gollum teaser",
-      "score": 2.86,
+      "score": 2.78,
       "stage": "late",
-      "growth": 32.4,
+      "growth": 26.9,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "The teaser has millions of views across many sources, a firm release date (Dec 17, 2027) and Andy Serkis attached. It also has broad franchise appeal and works with generic fantasy stock footage."
+      "why": "Many sources cover it, it has broad appeal, the teaser and release date are confirmed, and it can be shown with generic fantasy and cinema stock footage."
     },
     {
-      "topic": "GTA 6 new March 2027 release date",
-      "score": 2.05,
-      "stage": "rising",
-      "growth": 1.4,
+      "topic": "Avengers: Doomsday arrives in Fortnite",
+      "score": 1.97,
+      "stage": "early",
+      "growth": 6.7,
       "sources": [
-        "google_trends",
         "youtube"
       ],
-      "why": "Broad appeal and a stock-friendly topic, but GTA VI has been drafted several times recently. Only draft it if the date change is a clear new development, and say what is new."
+      "why": "It combines a gaming crossover with a Marvel movie, and the signals include some concrete items (Stormbreaker, Cyclops' Visor, Gambit's Cards). Note that signal 18 is a fan-made AI concept and not official."
     },
     {
-      "topic": "Chemistry textbooks challenged by a century-old concept",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
+      "topic": "Shah Rukh Khan's KING trailer",
+      "score": 1.43,
+      "stage": "late",
+      "growth": 198.3,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "It is a curiosity-driven science story that fits generic lab stock footage. There is only one signal, so the details need to be checked against the source before writing."
-    },
-    {
-      "topic": "OpenAI voice-controlled computer interface",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "AI topics have broad appeal and suit stock footage, but there is only one headline, so the facts need to be filled in from the source."
+      "why": "Huge view count and a clear release date, but the signals give few plot facts and the footage would be generic cinema or crowd stock."
     }
   ]
 }
