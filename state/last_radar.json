@@ -1,48 +1,69 @@
 {
-  "at": "2026-12-16T13:01:22+00:00",
+  "at": "2026-12-16T19:01:26+00:00",
   "ranked": [
     {
-      "topic": "Earth's inner core",
-      "score": 4.17,
-      "stage": "early",
-      "growth": 108.3,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "Wikipedia views are up about 108x, which suggests a new study. The topic has broad curiosity appeal and works with generic Earth, space and lava stock footage. The writer must find the specific new finding and fact-check it, because the signal has no context."
-    },
-    {
-      "topic": "KING (2026) Shah Rukh Khan trailer",
+      "topic": "KING (Shah Rukh Khan) trailer",
       "score": 2.14,
       "stage": "late",
-      "growth": 134.4,
+      "growth": 118.9,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "Strong cross-source signals (Wikipedia plus 3 YouTube videos) and huge views. Facts are limited to the trailer details and release date, so keep the script to confirmed information."
+      "why": "Very high volume and growth, a Wikipedia page and review videos all point to strong interest. The signals give only limited facts: director, release date and view count."
     },
     {
-      "topic": "Avengers: Doomsday buzz",
-      "score": 1.79,
+      "topic": "Narnia: The Magician's Nephew trailer",
+      "score": 1.67,
       "stage": "late",
-      "growth": 5.6,
+      "growth": 39.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A new trailer with 23M views and a famous director gives broad appeal. The release dates are confirmed. Cast details differ between sources, so the script should leave them out or verify them first."
+    },
+    {
+      "topic": "Geoff Keighley and the Star Wars: Knights of the Old Republic trailer leak",
+      "score": 1.5,
+      "stage": "rising",
+      "growth": 1.0,
+      "sources": [
+        "bluesky",
+        "youtube"
+      ],
+      "why": "It's a curious gaming-industry story, and a Bluesky trend plus a YouTube video point to real interest. It rests on one Bloomberg report, so the script must attribute it carefully."
+    },
+    {
+      "topic": "Avengers: Doomsday buzz and early critic reviews",
+      "score": 1.46,
+      "stage": "late",
+      "growth": 5.3,
       "sources": [
         "bluesky",
         "wikipedia",
         "youtube"
       ],
-      "why": "Large Wikipedia volume (595k) plus Bluesky review chatter. Only cite verified review facts and clearly label the AI concept video as fan-made."
+      "why": "Marvel has broad appeal and a large Wikipedia page spike. The facts in the signals are thin, and the viral clip is explicitly fan-made AI, which the script must say."
     },
     {
-      "topic": "Narnia: The Magician's Nephew trailer",
-      "score": 1.43,
-      "stage": "late",
-      "growth": 43.5,
+      "topic": "Christmas week cross-country storm",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
       "sources": [
-        "youtube"
+        "google_trends"
       ],
-      "why": "The trailer has 20M+ views and a reaction video is also in the signals. The release date is inconsistent (theaters February 12 vs a 2027 title), so confirm it before scripting. No trailer clips."
+      "why": "Very high search volume (200k) and universal relevance, and weather stock footage is easy to find. The script should stay general and defer to official forecasts."
+    },
+    {
+      "topic": "Cristiano Ronaldo closing in on 1,000 goals",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Ronaldo has global appeal and football footage is easy to source. The exact goal count isn't in the signals, so it must be verified before scripting."
     }
   ]
 }
