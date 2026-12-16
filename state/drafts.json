@@ -1009,5 +1009,161 @@
       "message_id": 96,
       "file_id": "BAACAgEAAxkDAANgayDl45SkWV_I2H7-025MAlN3Nh4AAkYJAAKOLQhFWMzCrpJMEX09BA"
     }
+  },
+  "7ab32533": {
+    "created": "2026-12-16T01:02:13+00:00",
+    "day": "2026-12-16",
+    "status": "pending",
+    "trend": {
+      "topic": "Avengers: Doomsday release, premiere and reviews",
+      "angle": "Avengers: Doomsday has had its world premiere, one review calls it the worst film in Marvel history, and a Fortnite Doomsday Island tie-in is live. What's the buzz?",
+      "score": 2.81,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "google_news",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Avengers: Doomsday premiere, harsh review and Fortnite Doomsday Island",
+      "scenes": [
+        {
+          "text": "One critic just called Avengers: Doomsday the worst Marvel film ever.",
+          "broll": "shocked man watching screen"
+        },
+        {
+          "text": "The movie has had its world premiere, and it's trending on Bluesky.",
+          "broll": "red carpet premiere night"
+        },
+        {
+          "text": "The Independent's headline? This is the worst film in Marvel history. Ouch.",
+          "broll": "newspaper headline close up"
+        },
+        {
+          "text": "But that's one review. Plenty of fans will want to judge for themselves.",
+          "broll": "movie theater audience"
+        },
+        {
+          "text": "Meanwhile, Fortnite Reload has a Doomsday Island, and it's live now.",
+          "broll": "gamer playing console"
+        },
+        {
+          "text": "Fight alongside the Avengers or Doctor Doom. Wield Stormbreaker, Cyclops' Visor and Gambit's Cards.",
+          "broll": "video game controller neon"
+        },
+        {
+          "text": "Capture Doctor Doom's Cauldron, and you can become Ultra Doom yourself.",
+          "broll": "dark castle fortress"
+        },
+        {
+          "text": "So, is Doomsday a disaster or a hit? Are you team Avengers or team Doom?",
+          "broll": "crowd cheering cinema"
+        }
+      ],
+      "caption": "Avengers: Doomsday has had its world premiere, one review calls it the worst film in Marvel history, and a Fortnite Doomsday Island tie-in is live. Are you team Avengers or team Doom?",
+      "hashtags": [
+        "AvengersDoomsday",
+        "Marvel",
+        "MCU",
+        "Fortnite",
+        "MovieReview",
+        "DoctorDoom",
+        "Avengers",
+        "FilmTok"
+      ],
+      "youtube_title": "Avengers: Doomsday Review Shock + Fortnite Doomsday Island",
+      "fact_check": [
+        "Avengers: Doomsday has had its world premiere (Bluesky entertainment trend 'Avengers: Doomsday world premiere'; the premiere detail comes from the brief's angle)",
+        "The Independent's review of Avengers: Doomsday is headlined 'This is the worst film in Marvel history' (Google News top story). The script attributes it to one critic and does not present it as consensus.",
+        "Avengers: Doomsday is trending on Bluesky (entertainment trend)",
+        "A Doomsday Island is available in Fortnite Reload, tied to Doomsday (YouTube trailer 'Doomsday x Fortnite Reload'; 'live now' comes from the brief's angle, not the trailer text)",
+        "Players can fight alongside the Avengers or Doctor Doom (YouTube trailer description)",
+        "Players can wield Stormbreaker, Cyclops' Visor and Gambit's Cards (YouTube trailer description)",
+        "Players can capture Doctor Doom's Cauldron on the map to become Ultra Doom (YouTube trailer description: 'to Ultra Doom himself')",
+        "No box office, release date, ratings or other-critic claims are made; none were in the source material"
+      ],
+      "narration": "One critic just called Avengers: Doomsday the worst Marvel film ever. The movie has had its world premiere, and it's trending on Bluesky. The Independent's headline? This is the worst film in Marvel history. Ouch. But that's one review. Plenty of fans will want to judge for themselves. Meanwhile, Fortnite Reload has a Doomsday Island, and it's live now. Fight alongside the Avengers or Doctor Doom. Wield Stormbreaker, Cyclops' Visor and Gambit's Cards. Capture Doctor Doom's Cauldron, and you can become Ultra Doom yourself. So, is Doomsday a disaster or a hit? Are you team Avengers or team Doom?"
+    },
+    "telegram": {
+      "message_id": 106,
+      "file_id": "BAACAgEAAxkDAANqayHjFdSfGCqoujCPgVQaEj1iJLoAAh4KAAJ3LRBF0uX0h2-tIxo9BA"
+    }
+  },
+  "4d4ab83f": {
+    "created": "2026-12-16T01:03:15+00:00",
+    "day": "2026-12-16",
+    "status": "pending",
+    "trend": {
+      "topic": "The Lord of the Rings: The Hunt for Gollum teaser",
+      "angle": "The first teaser for Andy Serkis's Gollum movie is out (release Dec 17, 2027). Why fans say it has their attention after years of mixed Middle-earth projects, and what the dialogue-free teaser shows.",
+      "score": 2.74,
+      "stage": "late",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "The Hunt for Gollum teaser has fans' attention",
+      "scenes": [
+        {
+          "text": "Why is everyone suddenly talking about Gollum?",
+          "broll": "dark misty forest"
+        },
+        {
+          "text": "The first teaser for The Hunt for Gollum just dropped. It has no dialogue at all.",
+          "broll": "silent cinema screen"
+        },
+        {
+          "text": "Andy Serkis directs, and he stars as Gollum. Ian McKellen, Elijah Wood and Lee Pace return.",
+          "broll": "film director camera"
+        },
+        {
+          "text": "Kate Winslet and Anya Taylor-Joy join the cast. Winslet also performs a song credited with the teaser.",
+          "broll": "woman singing microphone"
+        },
+        {
+          "text": "The story follows Strider's hunt for Gollum, set between the two trilogies.",
+          "broll": "lone traveler mountains"
+        },
+        {
+          "text": "Some creators say recent Middle-earth projects haven't been covered in glory. This teaser has their attention.",
+          "broll": "people watching screen"
+        },
+        {
+          "text": "It hits theaters December 17, 2027. Is this the return Middle-earth needed?",
+          "broll": "calendar page turning"
+        }
+      ],
+      "caption": "The first teaser for The Hunt for Gollum has no dialogue, but it's already getting fans talking. Is this the Middle-earth comeback you've been waiting for?",
+      "hashtags": [
+        "LOTR",
+        "TheHuntForGollum",
+        "LordOfTheRings",
+        "Gollum",
+        "AndySerkis",
+        "MiddleEarth",
+        "MovieTeaser",
+        "Tolkien"
+      ],
+      "youtube_title": "Why fans are talking about The Hunt for Gollum teaser",
+      "fact_check": [
+        "The first teaser for The Lord of the Rings: The Hunt for Gollum is out (YouTube official teaser listings, Warner Bros.)",
+        "The teaser has no dialogue (YouTube 'Teaser BREAKDOWN' description)",
+        "Andy Serkis directs the film and stars as Gollum (Wikipedia)",
+        "Ian McKellen, Elijah Wood and Lee Pace are returning cast members (Wikipedia)",
+        "Kate Winslet and Anya Taylor-Joy are joining the cast (Wikipedia)",
+        "Kate Winslet performs 'Of Wishes and Fishes', credited in the official teaser description (YouTube)",
+        "The film follows Strider's hunt for Gollum, between the events of the two trilogies and during The Fellowship of the Ring (Wikipedia)",
+        "A YouTube creator says the LOTR universe 'hasn't exactly been covered in glory in recent years' and titled their video 'Now You Have My Attention!' (YouTube). The script frames this as 'some creators', not all fans",
+        "Release date is December 17, 2027 (official YouTube teaser descriptions)"
+      ],
+      "narration": "Why is everyone suddenly talking about Gollum? The first teaser for The Hunt for Gollum just dropped. It has no dialogue at all. Andy Serkis directs, and he stars as Gollum. Ian McKellen, Elijah Wood and Lee Pace return. Kate Winslet and Anya Taylor-Joy join the cast. Winslet also performs a song credited with the teaser. The story follows Strider's hunt for Gollum, set between the two trilogies. Some creators say recent Middle-earth projects haven't been covered in glory. This teaser has their attention. It hits theaters December 17, 2027. Is this the return Middle-earth needed?"
+    },
+    "telegram": {
+      "message_id": 107,
+      "file_id": "BAACAgEAAxkDAANrayHjU8UvTA_kOwx0-9foe-8JJ0YAAh8KAAJ3LRBFOD8_83IoUOQ9BA"
+    }
   }
 }

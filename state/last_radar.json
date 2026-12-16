@@ -1,16 +1,17 @@
 {
-  "at": "2026-12-15T19:01:52+00:00",
+  "at": "2026-12-16T01:01:04+00:00",
   "ranked": [
     {
-      "topic": "Narnia: The Magician's Nephew trailer (Greta Gerwig)",
-      "score": 3.8,
+      "topic": "Avengers: Doomsday release, premiere and reviews",
+      "score": 2.81,
       "stage": "rising",
-      "growth": 8.4,
+      "growth": 1.5,
       "sources": [
         "bluesky",
+        "google_news",
         "youtube"
       ],
-      "why": "Beloved franchise and a high-profile director, and the story can be told over generic magical-world stock footage. The signals have limited detail beyond the date, director and source book."
+      "why": "It has broad fan interest and a clear controversy angle. Attribute the harsh verdict to a single review, and don't use the fan-made AI concept video (id 11) as a source."
     },
     {
       "topic": "The Lord of the Rings: The Hunt for Gollum teaser",
@@ -21,38 +22,47 @@
         "wikipedia",
         "youtube"
       ],
-      "why": "Broad appeal and huge view counts across many signals. Generic fantasy and forest stock footage works, and the facts (title, release date, director/star Andy Serkis, no dialogue) are consistent across sources. Signal 43 is left out of the group because it is a betting promo. Check against the last 7 days of drafts for an existing LOTR reel before drafting."
+      "why": "Several sources show strong, broad interest. The release date and director are in the signals, and generic fantasy stock footage fits."
     },
     {
-      "topic": "Asmongold makes a game with AI vibe coding",
-      "score": 1.93,
+      "topic": "First new land mammal found in the US in 88 years",
+      "score": 1.63,
       "stage": "early",
-      "growth": 6.3,
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "Strong curiosity and a hook about AI game-making, and it works with generic coding and gaming stock footage. The signals only describe streamer reactions, so facts on what the tools actually did are limited."
+      "why": "It has a strong curiosity hook and broad appeal, with nature stock footage available. The signal is only a headline, so the writer must verify the details before scripting."
     },
     {
-      "topic": "Shah Rukh Khan's KING trailer",
+      "topic": "KING trailer with Shah Rukh Khan",
       "score": 1.43,
       "stage": "late",
-      "growth": 246.1,
+      "growth": 176.4,
       "sources": [
         "youtube"
       ],
-      "why": "The view count is very high and the global audience is large. Facts are limited to the director (Siddharth Anand), cast and release date, and stock footage would be generic."
+      "why": "The view count and release date are in the signals and the audience is huge. Stock footage is limited, so the visuals will be generic cinema imagery."
     },
     {
-      "topic": "Avengers: Doomsday hype and Fortnite crossover",
-      "score": 1.22,
-      "stage": "late",
-      "growth": 7.3,
+      "topic": "AI bot earns a college degree",
+      "score": 1.4,
+      "stage": "early",
+      "growth": 1.0,
       "sources": [
-        "bluesky",
+        "google_trends"
+      ],
+      "why": "It is a surprising, widely relatable AI story, and the signals carry a clear headline and source. Generic tech and campus stock footage works."
+    },
+    {
+      "topic": "Greta Gerwig's Narnia: The Magician's Nephew trailer",
+      "score": 1.19,
+      "stage": "late",
+      "growth": 34.8,
+      "sources": [
         "youtube"
       ],
-      "why": "Strong audience interest, but the facts in the signals are thin and one signal is fan-made AI content that must not be presented as real."
+      "why": "It is a well-known franchise with a notable director, but the signals hold few facts beyond the trailer and date."
     }
   ]
 }

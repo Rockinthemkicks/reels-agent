@@ -28,6 +28,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-15 18:03 · Workflow 01
+• Did:
+   – drafted a reel about "Avengers: Doomsday release, premiere and reviews" (rising), sent for approval
+   – drafted a reel about "The Lord of the Rings: The Hunt for Gollum teaser" (late), sent for approval
+• Key findings: top trends: Avengers: Doomsday release, premiere and reviews (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), First new land mammal found in the US in 88 years (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-15 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Narnia: The Magician's Nephew trailer (Greta Gerwig) (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), Asmongold makes a game with AI vibe coding (early)
@@ -403,17 +413,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – instagram: ✅ @theattentionindexmedia
    – tiktok: ➖ keys missing
 • Blocked: nothing
-```
-
-```
-[Publisher] NEEDS ATTENTION — 2026-12-09 10:38 · Workflow 06
-• Key findings:
-   – youtube: ✅ The Attention Index (@theattentionindex)
-   – facebook: ✅ Page "The Attention Index"
-   – tiktok: ➖ keys missing
-• Blocked:
-   – instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type)
-   – Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ youtube: The Attention Index (@theattentionindex) | ✅ facebook: Page "The Attention Index" | ❌ instagram: Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | ➖ tiktok: keys missing
-• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/48364059527
 ```
 
