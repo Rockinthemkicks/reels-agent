@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-16 14:49 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday analyst warning (rising), The Lord of the Rings: The Hunt for Gollum (late), Google AI Mode FTC settlement (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-16 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: KING (Shah Rukh Khan) trailer (late), Narnia: The Magician's Nephew trailer (late), Geoff Keighley and the Star Wars: Knights of the Old Republic trailer leak (rising)
@@ -374,16 +382,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings:
    – source down: reddit: Reddit is blocking us (add REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET to make it work)
    – top trends: Super El Niño forecast for 2027 (early), Concert ticket prices and Ticketmaster sales (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-09 21:18 · Workflow 01
-• Did: drafted a reel about "Primitive accumulation (Wikipedia spike)" (early), sent for approval
-• Key findings:
-   – source down: reddit: Reddit is blocking us (add REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET to make it work)
-   – top trends: Primitive accumulation (Wikipedia spike) (early), Iraq bans GTA VI (early), Barbara Corcoran's business rule (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
