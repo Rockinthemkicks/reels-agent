@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-16 00:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday reviews split critics (rising), Shah Rukh Khan's KING trailer (late), Narnia: The Magician's Nephew trailer (late)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-15 18:03 · Workflow 01
 • Did:
    – drafted a reel about "Avengers: Doomsday release, premiere and reviews" (rising), sent for approval
@@ -401,17 +409,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – facebook: ✅ Page "The Attention Index"
    – instagram: ✅ @theattentionindexmedia
    – tiktok: ✅ "The Attention Index" (display name)
-• Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-09 12:54 · Workflow 06
-• Did: Run finished
-• Key findings:
-   – youtube: ✅ The Attention Index (@theattentionindex)
-   – facebook: ✅ Page "The Attention Index"
-   – instagram: ✅ @theattentionindexmedia
-   – tiktok: ➖ keys missing
 • Blocked: nothing
 ```
 

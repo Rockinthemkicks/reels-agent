@@ -1,68 +1,58 @@
 {
-  "at": "2026-12-16T01:01:04+00:00",
+  "at": "2026-12-16T07:01:01+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday release, premiere and reviews",
-      "score": 2.81,
+      "topic": "Avengers: Doomsday reviews split critics",
+      "score": 5.1,
       "stage": "rising",
-      "growth": 1.5,
+      "growth": 5.2,
       "sources": [
         "bluesky",
-        "google_news",
-        "youtube"
+        "google_trends",
+        "wikipedia"
       ],
-      "why": "It has broad fan interest and a clear controversy angle. Attribute the harsh verdict to a single review, and don't use the fan-made AI concept video (id 11) as a source."
+      "why": "Marvel has huge broad appeal and reviews are trending now. Signal 10 is a fan-made AI concept and must not be used as fact, and the signals give only thin detail on the reasons for the split, so the script should stay general and avoid spoilers."
     },
     {
-      "topic": "The Lord of the Rings: The Hunt for Gollum teaser",
-      "score": 2.74,
+      "topic": "Shah Rukh Khan's KING trailer",
+      "score": 2.14,
       "stage": "late",
-      "growth": 25.0,
+      "growth": 147.8,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "Several sources show strong, broad interest. The release date and director are in the signals, and generic fantasy stock footage fits."
+      "why": "The view count is very high and the audience is global. The signals confirm the director, cast and release date, but the plot is not covered, so the script must stick to those facts."
     },
     {
-      "topic": "First new land mammal found in the US in 88 years",
-      "score": 1.63,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It has a strong curiosity hook and broad appeal, with nature stock footage available. The signal is only a headline, so the writer must verify the details before scripting."
-    },
-    {
-      "topic": "KING trailer with Shah Rukh Khan",
+      "topic": "Narnia: The Magician's Nephew trailer",
       "score": 1.43,
       "stage": "late",
-      "growth": 176.4,
+      "growth": 47.5,
       "sources": [
         "youtube"
       ],
-      "why": "The view count and release date are in the signals and the audience is huge. Stock footage is limited, so the visuals will be generic cinema imagery."
+      "why": "Narnia is a beloved franchise and the trailer has 17M views. Signal 39 may be unofficial because its cast list looks inconsistent, so use only the official trailer details (Gerwig, Feb 12 in theaters) and verify the cast before scripting."
     },
     {
-      "topic": "AI bot earns a college degree",
-      "score": 1.4,
+      "topic": "World's most stable places to live as the planet warms",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "It is a surprising, widely relatable AI story, and the signals carry a clear headline and source. Generic tech and campus stock footage works."
+      "why": "It has a strong curiosity hook and works with generic landscape footage, but the signal is only a headline. The ranking would have to be sourced and fact-checked before scripting."
     },
     {
-      "topic": "Greta Gerwig's Narnia: The Magician's Nephew trailer",
-      "score": 1.19,
-      "stage": "late",
-      "growth": 34.8,
+      "topic": "Justin Bieber's $25 Skylrk earbuds at Target",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
       "sources": [
-        "youtube"
+        "google_trends"
       ],
-      "why": "It is a well-known franchise with a notable director, but the signals hold few facts beyond the trailer and date."
+      "why": "It's a quirky consumer story with a famous name and a clear price hook. The facts in the signal are thin and rely on a viral video, so the claims need checking."
     }
   ]
 }
