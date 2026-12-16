@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-16 06:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Earth's inner core (early), KING (2026) Shah Rukh Khan trailer (late), Avengers: Doomsday buzz (late)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-16 01:57 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Shah Rukh Khan's KING trailer (late), Avengers: Doomsday reviews and post-credits scene (late), Narnia: The Magician's Nephew trailer and Aslan casting (late)
@@ -395,17 +403,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – Owner: tap ✅/❌ on pending drafts so the next review has approval and skip data.
    – Trend Scout: decide how to handle the Reddit 403, and screen candidate topics against the safety rules before drafting.
    – Publisher: re-run Workflow 06 on Monday to confirm all four platforms stay green.
-• Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-09 15:06 · Workflow 06
-• Did: Run finished
-• Key findings:
-   – youtube: ✅ The Attention Index (@theattentionindex)
-   – facebook: ✅ Page "The Attention Index"
-   – instagram: ✅ @theattentionindexmedia
-   – tiktok: ✅ "The Attention Index" (display name)
 • Blocked: nothing
 ```
 

@@ -1,38 +1,48 @@
 {
-  "at": "2026-12-16T08:57:42+00:00",
+  "at": "2026-12-16T13:01:22+00:00",
   "ranked": [
     {
-      "topic": "Shah Rukh Khan's KING trailer",
+      "topic": "Earth's inner core",
+      "score": 4.17,
+      "stage": "early",
+      "growth": 108.3,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "Wikipedia views are up about 108x, which suggests a new study. The topic has broad curiosity appeal and works with generic Earth, space and lava stock footage. The writer must find the specific new finding and fact-check it, because the signal has no context."
+    },
+    {
+      "topic": "KING (2026) Shah Rukh Khan trailer",
       "score": 2.14,
       "stage": "late",
-      "growth": 151.9,
+      "growth": 134.4,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "Huge view count and wide appeal, with the key facts in the signals. Plot detail is thin, so the reel should focus on the numbers and the cast and avoid speculation."
+      "why": "Strong cross-source signals (Wikipedia plus 3 YouTube videos) and huge views. Facts are limited to the trailer details and release date, so keep the script to confirmed information."
     },
     {
-      "topic": "Avengers: Doomsday reviews and post-credits scene",
-      "score": 1.53,
+      "topic": "Avengers: Doomsday buzz",
+      "score": 1.79,
       "stage": "late",
-      "growth": 6.0,
+      "growth": 5.6,
       "sources": [
         "bluesky",
         "wikipedia",
         "youtube"
       ],
-      "why": "Strong Wikipedia and Bluesky interest, but the signals give no actual review content and signal 9 is a fan-made AI concept, not an official clip. Only draft it if the writer can find confirmed facts, and avoid spoilers."
+      "why": "Large Wikipedia volume (595k) plus Bluesky review chatter. Only cite verified review facts and clearly label the AI concept video as fan-made."
     },
     {
-      "topic": "Narnia: The Magician's Nephew trailer and Aslan casting",
+      "topic": "Narnia: The Magician's Nephew trailer",
       "score": 1.43,
       "stage": "late",
-      "growth": 46.4,
+      "growth": 43.5,
       "sources": [
         "youtube"
       ],
-      "why": "Known franchise with a lot of trailer views and a built-in debate. Signals disagree on the release date (Feb 12 vs 2027) and on casting, so the script should state only the confirmed facts."
+      "why": "The trailer has 20M+ views and a reaction video is also in the signals. The release date is inconsistent (theaters February 12 vs a 2027 title), so confirm it before scripting. No trailer clips."
     }
   ]
 }
