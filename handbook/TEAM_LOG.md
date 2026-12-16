@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-16 01:57 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Shah Rukh Khan's KING trailer (late), Avengers: Doomsday reviews and post-credits scene (late), Narnia: The Magician's Nephew trailer and Aslan casting (late)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-16 00:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday reviews split critics (rising), Shah Rukh Khan's KING trailer (late), Narnia: The Magician's Nephew trailer (late)
@@ -392,17 +400,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ```
 [Publisher] Finished — 2026-12-09 15:06 · Workflow 06
-• Did: Run finished
-• Key findings:
-   – youtube: ✅ The Attention Index (@theattentionindex)
-   – facebook: ✅ Page "The Attention Index"
-   – instagram: ✅ @theattentionindexmedia
-   – tiktok: ✅ "The Attention Index" (display name)
-• Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-09 14:43 · Workflow 06
 • Did: Run finished
 • Key findings:
    – youtube: ✅ The Attention Index (@theattentionindex)

@@ -1,58 +1,38 @@
 {
-  "at": "2026-12-16T07:01:01+00:00",
+  "at": "2026-12-16T08:57:42+00:00",
   "ranked": [
-    {
-      "topic": "Avengers: Doomsday reviews split critics",
-      "score": 5.1,
-      "stage": "rising",
-      "growth": 5.2,
-      "sources": [
-        "bluesky",
-        "google_trends",
-        "wikipedia"
-      ],
-      "why": "Marvel has huge broad appeal and reviews are trending now. Signal 10 is a fan-made AI concept and must not be used as fact, and the signals give only thin detail on the reasons for the split, so the script should stay general and avoid spoilers."
-    },
     {
       "topic": "Shah Rukh Khan's KING trailer",
       "score": 2.14,
       "stage": "late",
-      "growth": 147.8,
+      "growth": 151.9,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "The view count is very high and the audience is global. The signals confirm the director, cast and release date, but the plot is not covered, so the script must stick to those facts."
+      "why": "Huge view count and wide appeal, with the key facts in the signals. Plot detail is thin, so the reel should focus on the numbers and the cast and avoid speculation."
     },
     {
-      "topic": "Narnia: The Magician's Nephew trailer",
+      "topic": "Avengers: Doomsday reviews and post-credits scene",
+      "score": 1.53,
+      "stage": "late",
+      "growth": 6.0,
+      "sources": [
+        "bluesky",
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "Strong Wikipedia and Bluesky interest, but the signals give no actual review content and signal 9 is a fan-made AI concept, not an official clip. Only draft it if the writer can find confirmed facts, and avoid spoilers."
+    },
+    {
+      "topic": "Narnia: The Magician's Nephew trailer and Aslan casting",
       "score": 1.43,
       "stage": "late",
-      "growth": 47.5,
+      "growth": 46.4,
       "sources": [
         "youtube"
       ],
-      "why": "Narnia is a beloved franchise and the trailer has 17M views. Signal 39 may be unofficial because its cast list looks inconsistent, so use only the official trailer details (Gerwig, Feb 12 in theaters) and verify the cast before scripting."
-    },
-    {
-      "topic": "World's most stable places to live as the planet warms",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It has a strong curiosity hook and works with generic landscape footage, but the signal is only a headline. The ranking would have to be sourced and fact-checked before scripting."
-    },
-    {
-      "topic": "Justin Bieber's $25 Skylrk earbuds at Target",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It's a quirky consumer story with a famous name and a clear price hook. The facts in the signal are thin and rely on a viral video, so the claims need checking."
+      "why": "Known franchise with a lot of trailer views and a built-in debate. Signals disagree on the release date (Feb 12 vs 2027) and on casting, so the script should state only the confirmed facts."
     }
   ]
 }
