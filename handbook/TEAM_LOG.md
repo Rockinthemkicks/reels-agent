@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-17 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday and Secret Wars hype (rising), Ah Meng, the Singapore Zoo orangutan (early), Anna's Archive likely shutdown (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-17 07:29 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday and Secret Wars hype (rising), Ah Meng, the famous Singapore Zoo orangutan (early), Anna's Archive announces likely shutdown (rising)
@@ -373,15 +381,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: NASA IMAP finds new structures at the edge of the solar system (early), How much RAM was in your first computer? (early), Voyager 1 is sending data to Earth again (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-11 00:01 · Workflow 01
-• Did: Run finished
-• Key findings: top trends: GTA 6 sweeps The Game Awards 2026 (rising), Cyberattacks hitting government systems (rising), Nvidia's Jensen Huang pay cut to $1 (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked:
-   – couldn't make "GTA 6 sweeps The Game Awards 2026": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
-   – couldn't make "Cyberattacks hitting government systems": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
 ```
 

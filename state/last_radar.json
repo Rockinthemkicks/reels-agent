@@ -1,29 +1,29 @@
 {
-  "at": "2026-12-17T14:29:46+00:00",
+  "at": "2026-12-17T19:01:32+00:00",
   "ranked": [
     {
       "topic": "Avengers: Doomsday and Secret Wars hype",
-      "score": 4.32,
+      "score": 3.6,
       "stage": "rising",
       "growth": 12.9,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "Big audience and constant interest. The signals have no specific news hook, so the script needs a verified new development. Otherwise skip it as a repeat."
+      "why": "Volume is very high (1.5M views on Doomsday), but the signals contain no concrete facts. The writer needs verified release and cast details and must avoid copyrighted clips."
     },
     {
-      "topic": "Ah Meng, the famous Singapore Zoo orangutan",
-      "score": 3.57,
+      "topic": "Ah Meng, the Singapore Zoo orangutan",
+      "score": 2.98,
       "stage": "early",
       "growth": 1918.7,
       "sources": [
         "wikipedia"
       ],
-      "why": "Huge Wikipedia growth (about 1,900x) and a charming animal story that works with generic zoo and animal footage. The signals don't say why it's trending, so the cause (for example a Doodle or anniversary) must be verified before drafting."
+      "why": "Views are up about 1900% and the story is charming with broad appeal, but the signal has no context, so the cause of the spike needs checking before drafting."
     },
     {
-      "topic": "Anna's Archive announces likely shutdown",
+      "topic": "Anna's Archive likely shutdown",
       "score": 2.93,
       "stage": "rising",
       "growth": 3.8,
@@ -31,58 +31,68 @@
         "bluesky",
         "wikipedia"
       ],
-      "why": "Strong curiosity and a tech and internet-culture story. It touches piracy and copyright, so keep it neutral and don't encourage use."
+      "why": "Wikipedia views are high and Bluesky is discussing the shutdown, but the reason for the announcement isn't in the signals and must be fact-checked. Keep the tone neutral and don't encourage piracy."
     },
     {
-      "topic": "Narnia: The Magician's Nephew trailer and the Meryl Streep Aslan debate",
+      "topic": "Big movies coming in 2027",
       "score": 2.5,
       "stage": "late",
-      "growth": 34.1,
+      "growth": 32.8,
       "sources": [
-        "google_news",
+        "wikipedia",
         "youtube"
       ],
-      "why": "A big franchise with a built-in debate and plenty of fan interest. The release-date details differ between signals (theaters Feb 12, Netflix Apr 2) and need fact-checking. Quote the criticism only as reported by Page Six."
+      "why": "Several trailers are trending with dates in the signals, and the reel can use generic cinema and popcorn stock footage instead of copyrighted clips."
     },
     {
-      "topic": "GTA VI rooftops and alleys: did Rockstar overpromise?",
-      "score": 1.95,
-      "stage": "early",
-      "growth": 6.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "High interest, but GTA VI has already been drafted three times recently. Only draft it if there is a clear new development, and say what is new."
-    },
-    {
-      "topic": "TikTok's record $2 billion EU fine over addictive design",
-      "score": 1.86,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Broad appeal and easy to show with generic phone and scrolling footage. The signals only give the headline, so the script must stick to verified facts about the ruling and the cited features."
-    },
-    {
-      "topic": "Luka Dončić breaks Kobe Bryant's Lakers first-quarter record",
+      "topic": "Nvidia's influence campaign and China chip exports",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Clear, surprising stat that sports fans will share. The signals have only one source line, so the exact record wording and the opponent need fact-checking."
+      "why": "Two major outlets (NYT, BBC) cover it, it has broad appeal, and it works with generic chip and data-center footage. Keep it to the business and tech angle and avoid partisan framing."
     },
     {
-      "topic": "Star Wars: Knights of the Old Republic trailer leak at The Game Awards",
+      "topic": "US population growth slows sharply",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It's a surprising data story that works with city and map stock footage. The writer will need exact figures from the NPR source."
+    },
+    {
+      "topic": "Spotify lets you stream your own uploaded files",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It's an easy-to-grasp tech feature with broad appeal and generic phone and headphone footage, but it is a single source."
+    },
+    {
+      "topic": "HBO's Harry Potter series first reactions",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It's a huge fandom with broad appeal, but there is only one source and no footage can be used, so the reel would rely on generic book and castle visuals."
+    },
+    {
+      "topic": "Sam Altman's AI token income idea",
       "score": 1.01,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "youtube"
+        "bluesky"
       ],
-      "why": "A gaming-news story with a clear hook. It rests on a single Bloomberg-based report, so attribute it carefully."
+      "why": "It's a curiosity-driven AI concept, but the signal has no detail, so the writer must source the proposal carefully and avoid anything that sounds like financial advice."
     }
   ]
 }
