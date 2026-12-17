@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-17 00:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday / Secret Wars hype (rising), Anna's Archive likely shutdown (rising), GTA VI: rooftops and alleys / The Album (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-16 18:03 · Workflow 01
 • Did:
    – drafted a reel about "Avengers: Doomsday critics reaction" (rising), sent for approval
@@ -377,12 +385,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: GTA VI at the Game Awards (rising), Nvidia cuts Jensen Huang's pay to $1 / AI sell-off (rising), NASA ends Mars Odyssey mission (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Claude (engineer)] Finished — 2026-12-10 11:36 · Workflow 01
-• Did: Swapped the trend radar's Reddit source for Bluesky trending topics and Google News top stories (PR #8); Reddit off by default
-• Next: After merge, check the next Trend radar run shows bluesky and google_news signal counts
-• Blocked: Reddit API needs Reddit's approval (Responsible Builder Policy); not pursuing
 ```
 

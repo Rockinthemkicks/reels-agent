@@ -1,78 +1,77 @@
 {
-  "at": "2026-12-17T01:01:17+00:00",
+  "at": "2026-12-17T07:01:41+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday critics reaction",
-      "score": 3.28,
+      "topic": "Avengers: Doomsday / Secret Wars hype",
+      "score": 5.36,
       "stage": "rising",
-      "growth": 5.2,
-      "sources": [
-        "google_news",
-        "wikipedia"
-      ],
-      "why": "Big Wikipedia interest and a mainstream news angle, but only the headline is known, so the script should stick to what is confirmed."
-    },
-    {
-      "topic": "Shah Rukh Khan's KING trailer",
-      "score": 2.14,
-      "stage": "late",
-      "growth": 104.4,
-      "sources": [
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "Very high view count, a global fan base, and a confirmed release date. The signals give limited plot detail, so keep the facts to what is confirmed."
-    },
-    {
-      "topic": "Google FTC settlement over AI mode",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
+      "growth": 53.4,
       "sources": [
         "bluesky",
-        "google_news"
+        "wikipedia"
       ],
-      "why": "An AI and tech story relevant to many viewers, trending on Bluesky and in the news. Facts come from a Reuters exclusive headline, so the script needs a careful fact-check."
+      "why": "Big, broad searches and Bluesky anticipation, but the signals contain few concrete facts. Needs confirmed details (release dates, cast) before drafting."
     },
     {
-      "topic": "Narnia: The Magician's Nephew (Greta Gerwig, Netflix)",
-      "score": 1.43,
+      "topic": "Anna's Archive likely shutdown",
+      "score": 2.93,
+      "stage": "rising",
+      "growth": 3.8,
+      "sources": [
+        "bluesky",
+        "wikipedia"
+      ],
+      "why": "Curiosity-driven tech story with high Wikipedia views and a Bluesky trend. Keep it factual and neutral, and avoid advice on using piracy sites."
+    },
+    {
+      "topic": "GTA VI: rooftops and alleys / The Album",
+      "score": 2.05,
+      "stage": "early",
+      "growth": 7.6,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Large audience, but GTA VI has already been drafted several times recently. Only draft it if there is a clear new angle (the album release or the rooftop controversy) and say what is new."
+    },
+    {
+      "topic": "Narnia: The Magician's Nephew (Greta Gerwig)",
+      "score": 1.67,
       "stage": "late",
-      "growth": 34.8,
+      "growth": 36.2,
       "sources": [
         "youtube"
       ],
-      "why": "Strong trailer numbers (25M+), a well-loved book, and a clear release window. Signal 24 was left out because its transgender Aslan angle is culture-war framing."
+      "why": "Two trailers with 30M+ views, broad nostalgia appeal, and the signals give a clear release timeline, director and streaming plan. Generic fantasy and cinema stock footage will work."
     },
     {
-      "topic": "First new U.S. land mammal discovered in decades (shrew)",
-      "score": 1.39,
+      "topic": "Neuromancer on Apple TV",
+      "score": 1.22,
       "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A surprising, wholesome science fact with broad appeal that works with nature stock footage. Only the headline is in the signals, so the script needs verified details."
-    },
-    {
-      "topic": "Squadron 42 release date trailer",
-      "score": 1.18,
-      "stage": "early",
-      "growth": 1.6,
+      "growth": 1.7,
       "sources": [
         "youtube"
       ],
-      "why": "Gaming interest with a long-running story and plenty of trailer footage. The signals give few facts, and the release date is not in them."
+      "why": "Strong 'the book that inspired The Matrix' hook and a known release date, but there is only one signal, so extra facts are needed."
     },
     {
-      "topic": "Room-temperature-range superconductivity claim (La–Sc–H)",
-      "score": 1.16,
+      "topic": "Star Wars: Knights of the Old Republic trailer leak at The Game Awards",
+      "score": 1.07,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.2,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "Strong curiosity hook that works with lab and tech stock footage. The script must say it requires extreme pressure and is not a practical room-temperature breakthrough yet."
+      "why": "Interesting gaming-industry story citing a Bloomberg report, but only one signal, so more facts are needed. Attribute every claim to the report."
+    },
+    {
+      "topic": "SpaceX launch for the U.S. Space Force",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Easy to show with generic rocket and space stock footage, but classified details are limited, so the script must stay factual and avoid speculation."
     }
   ]
 }
