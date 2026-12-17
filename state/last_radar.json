@@ -1,16 +1,27 @@
 {
-  "at": "2026-12-17T07:01:41+00:00",
+  "at": "2026-12-17T07:22:48+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday / Secret Wars hype",
-      "score": 5.36,
+      "topic": "Avengers: Doomsday premiere and cast",
+      "score": 6.72,
       "stage": "rising",
-      "growth": 53.4,
+      "growth": 12.9,
       "sources": [
         "bluesky",
+        "google_trends",
         "wikipedia"
       ],
-      "why": "Big, broad searches and Bluesky anticipation, but the signals contain few concrete facts. Needs confirmed details (release dates, cast) before drafting."
+      "why": "Several sources agree (Wikipedia spike, premiere news, Bluesky chatter), the appeal is broad, and trailer or cinema-style stock footage works. Check that the facts are limited to what the sources confirm."
+    },
+    {
+      "topic": "Ah Meng the orangutan",
+      "score": 3.57,
+      "stage": "early",
+      "growth": 1918.7,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "The Wikipedia spike is huge (about 1,900x), and animal stories have broad appeal and work with generic zoo and primate footage. The signal gives no reason for the spike, so confirm the trigger before drafting. Her death was in 2008 and should only be mentioned lightly."
     },
     {
       "topic": "Anna's Archive likely shutdown",
@@ -21,57 +32,47 @@
         "bluesky",
         "wikipedia"
       ],
-      "why": "Curiosity-driven tech story with high Wikipedia views and a Bluesky trend. Keep it factual and neutral, and avoid advice on using piracy sites."
+      "why": "Wikipedia and Bluesky both show rising interest and the topic is curious and tech-related. Stick to the facts, avoid legal advice, and note that the shutdown is only 'likely' per the announcement."
     },
     {
-      "topic": "GTA VI: rooftops and alleys / The Album",
-      "score": 2.05,
-      "stage": "early",
-      "growth": 7.6,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Large audience, but GTA VI has already been drafted several times recently. Only draft it if there is a clear new angle (the album release or the rooftop controversy) and say what is new."
-    },
-    {
-      "topic": "Narnia: The Magician's Nephew (Greta Gerwig)",
-      "score": 1.67,
+      "topic": "Narnia: The Magician's Nephew trailer",
+      "score": 1.43,
       "stage": "late",
       "growth": 36.2,
       "sources": [
         "youtube"
       ],
-      "why": "Two trailers with 30M+ views, broad nostalgia appeal, and the signals give a clear release timeline, director and streaming plan. Generic fantasy and cinema stock footage will work."
+      "why": "Two trailer signals with large view counts. The release dates are in the signals (theaters Feb 12, 2027; Netflix in April), and the topic has broad family appeal."
     },
     {
-      "topic": "Neuromancer on Apple TV",
-      "score": 1.22,
+      "topic": "UN heads toward 'caretaker' chief",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.7,
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "An unusual institutional story that works as an explainer if kept neutral. Only one headline is available, so details are thin and we must avoid partisan framing."
+    },
+    {
+      "topic": "LOTR: The Hunt for Gollum teaser",
+      "score": 1.15,
+      "stage": "late",
+      "growth": 12.7,
       "sources": [
         "youtube"
       ],
-      "why": "Strong 'the book that inspired The Matrix' hook and a known release date, but there is only one signal, so extra facts are needed."
+      "why": "Two trailer signals, a well-known franchise and a confirmed release date. Footage will be generic stock, so the script should stay on confirmed facts only."
     },
     {
-      "topic": "Star Wars: Knights of the Old Republic trailer leak at The Game Awards",
-      "score": 1.07,
-      "stage": "early",
-      "growth": 1.2,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Interesting gaming-industry story citing a Bloomberg report, but only one signal, so more facts are needed. Attribute every claim to the report."
-    },
-    {
-      "topic": "SpaceX launch for the U.S. Space Force",
+      "topic": "Star Wars: KOTOR trailer leak and Game Awards",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "youtube"
       ],
-      "why": "Easy to show with generic rocket and space stock footage, but classified details are limited, so the script must stay factual and avoid speculation."
+      "why": "A curious behind-the-scenes gaming story with a Bloomberg source, but there is only one signal with limited context, so the facts need checking against the source."
     }
   ]
 }
