@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-17 15:52 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday and Secret Wars (rising), Ah Meng the orangutan (early), Anna Anderson, the Anastasia claimant (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-17 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday and Secret Wars hype (rising), Ah Meng, the Singapore Zoo orangutan (early), Anna's Archive likely shutdown (rising)
@@ -373,13 +381,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Blocked:
    – couldn't make "Spaceballs: The New One / Mel Brooks": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
    – couldn't make "Time Person of the Year": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-11 06:01 · Workflow 01
-• Did: no reel drafted this run: no trend scored 2.0 or more
-• Key findings: top trends: NASA IMAP finds new structures at the edge of the solar system (early), How much RAM was in your first computer? (early), Voyager 1 is sending data to Earth again (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 

@@ -1,98 +1,76 @@
 {
-  "at": "2026-12-17T19:01:32+00:00",
+  "at": "2026-12-17T22:52:51+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday and Secret Wars hype",
-      "score": 3.6,
+      "topic": "Avengers: Doomsday and Secret Wars",
+      "score": 5.04,
       "stage": "rising",
       "growth": 12.9,
       "sources": [
-        "bluesky",
+        "google_trends",
         "wikipedia"
       ],
-      "why": "Volume is very high (1.5M views on Doomsday), but the signals contain no concrete facts. The writer needs verified release and cast details and must avoid copyrighted clips."
+      "why": "Huge audience and rising searches, plus a concrete Feige confirmation in the signals. Use generic cinema footage and avoid copyrighted clips."
     },
     {
-      "topic": "Ah Meng, the Singapore Zoo orangutan",
-      "score": 2.98,
+      "topic": "Ah Meng the orangutan",
+      "score": 3.57,
       "stage": "early",
       "growth": 1918.7,
       "sources": [
         "wikipedia"
       ],
-      "why": "Views are up about 1900% and the story is charming with broad appeal, but the signal has no context, so the cause of the spike needs checking before drafting."
+      "why": "The spike is huge (about 1,900x growth), and an animal-celebrity story has wide appeal and works with zoo and animal stock footage. The reason for the spike is not in the signals, so check the facts and the trigger (possibly an anniversary or doodle) before scripting."
     },
     {
-      "topic": "Anna's Archive likely shutdown",
-      "score": 2.93,
-      "stage": "rising",
-      "growth": 3.8,
+      "topic": "Anna Anderson, the Anastasia claimant",
+      "score": 3.57,
+      "stage": "early",
+      "growth": 109.8,
       "sources": [
-        "bluesky",
         "wikipedia"
       ],
-      "why": "Wikipedia views are high and Bluesky is discussing the shutdown, but the reason for the announcement isn't in the signals and must be fact-checked. Keep the tone neutral and don't encourage piracy."
+      "why": "A classic historical mystery with a clear twist. It is a long-past event, but the Romanov backstory touches on executions, so keep the tone factual. The signals don't say why it is trending, so verify the facts."
     },
     {
-      "topic": "Big movies coming in 2027",
-      "score": 2.5,
-      "stage": "late",
-      "growth": 32.8,
+      "topic": "TikTok €1.9bn EU fine over 'slot machine-like' app",
+      "score": 1.86,
+      "stage": "early",
+      "growth": 1.5,
       "sources": [
-        "wikipedia",
+        "google_news"
+      ],
+      "why": "Broad appeal and a strong hook. The fine is a regulatory story, not a partisan one, and it works over generic phone and scrolling stock footage. The signals give only the headline, so the specific findings need verifying before scripting."
+    },
+    {
+      "topic": "Greta Gerwig's Narnia: The Magician's Nephew",
+      "score": 1.67,
+      "stage": "late",
+      "growth": 32.1,
+      "sources": [
         "youtube"
       ],
-      "why": "Several trailers are trending with dates in the signals, and the reel can use generic cinema and popcorn stock footage instead of copyrighted clips."
+      "why": "A beloved franchise with a new trailer, a known director and release dates in the signals. The explainer can lean on the book's prequel story. Cinema and fantasy stock footage should cover it."
     },
     {
-      "topic": "Nvidia's influence campaign and China chip exports",
-      "score": 1.39,
+      "topic": "Neuromancer on Apple TV",
+      "score": 1.07,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.2,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "Two major outlets (NYT, BBC) cover it, it has broad appeal, and it works with generic chip and data-center footage. Keep it to the business and tech angle and avoid partisan framing."
+      "why": "Strong curiosity for sci-fi fans, and the book's influence on cyberpunk gives plenty of facts. Appeal is narrower than the bigger franchises above."
     },
     {
-      "topic": "US population growth slows sharply",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It's a surprising data story that works with city and map stock footage. The writer will need exact figures from the NPR source."
-    },
-    {
-      "topic": "Spotify lets you stream your own uploaded files",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It's an easy-to-grasp tech feature with broad appeal and generic phone and headphone footage, but it is a single source."
-    },
-    {
-      "topic": "HBO's Harry Potter series first reactions",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It's a huge fandom with broad appeal, but there is only one source and no footage can be used, so the reel would rely on generic book and castle visuals."
-    },
-    {
-      "topic": "Sam Altman's AI token income idea",
-      "score": 1.01,
+      "topic": "Oreo's leaked new logo",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_trends"
       ],
-      "why": "It's a curiosity-driven AI concept, but the signal has no detail, so the writer must source the proposal carefully and avoid anything that sounds like financial advice."
+      "why": "A light, relatable brand story that works with food and packaging stock footage. The signals offer only headlines, so details about the design are thin."
     }
   ]
 }
