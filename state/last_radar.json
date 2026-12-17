@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-16T21:49:40+00:00",
+  "at": "2026-12-17T01:01:17+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday analyst warning",
+      "topic": "Avengers: Doomsday critics reaction",
       "score": 3.28,
       "stage": "rising",
       "growth": 5.2,
@@ -10,101 +10,69 @@
         "google_news",
         "wikipedia"
       ],
-      "why": "Marvel has broad appeal and Wikipedia interest is high (595K). The Deadline report supplies the angle, but it is one analyst's opinion, so it must be framed as such."
+      "why": "Big Wikipedia interest and a mainstream news angle, but only the headline is known, so the script should stick to what is confirmed."
     },
     {
-      "topic": "The Lord of the Rings: The Hunt for Gollum",
-      "score": 2.79,
-      "stage": "late",
-      "growth": 27.0,
-      "sources": [
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "Four signals, including a 15M-view teaser and a Wikipedia surge. It has broad appeal and a known release date (Dec 17, 2027), and generic fantasy stock footage fits."
-    },
-    {
-      "topic": "Google AI Mode FTC settlement",
-      "score": 2.27,
-      "stage": "rising",
-      "growth": 1.9,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "Reuters reports it and Bluesky is discussing it. It is a clear tech story, but the details are still thin and the settlement is described as an exclusive report."
-    },
-    {
-      "topic": "KING (Shah Rukh Khan) trailer",
+      "topic": "Shah Rukh Khan's KING trailer",
       "score": 2.14,
       "stage": "late",
-      "growth": 112.4,
+      "growth": 104.4,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "Very high view volume and a clear release date, but the signals hold few facts beyond the trailer description, so the script risks being thin."
+      "why": "Very high view count, a global fan base, and a confirmed release date. The signals give limited plot detail, so keep the facts to what is confirmed."
     },
     {
-      "topic": "Narnia: The Magician's Nephew (Greta Gerwig)",
-      "score": 1.67,
+      "topic": "Google FTC settlement over AI mode",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "An AI and tech story relevant to many viewers, trending on Bluesky and in the news. Facts come from a Reuters exclusive headline, so the script needs a careful fact-check."
+    },
+    {
+      "topic": "Narnia: The Magician's Nephew (Greta Gerwig, Netflix)",
+      "score": 1.43,
       "stage": "late",
-      "growth": 36.9,
+      "growth": 34.8,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 24M views and is widely discussed. The facts are solid (Gerwig directing, cinemas Feb 12, 2027, Netflix later), but the third-party cast claims in the trailer titles should not be repeated without checking."
+      "why": "Strong trailer numbers (25M+), a well-loved book, and a clear release window. Signal 24 was left out because its transgender Aslan angle is culture-war framing."
     },
     {
-      "topic": "White Christmas snow forecast 2026",
-      "score": 1.52,
-      "stage": "rising",
-      "growth": 1.0,
-      "sources": [
-        "bluesky",
-        "google_trends"
-      ],
-      "why": "It is seasonal, relatable and visual with generic snow footage, but the specific forecast data is thin and the Christmas-decorating signal adds little."
-    },
-    {
-      "topic": "First new U.S. land mammal discovered in decades (a shrew)",
+      "topic": "First new U.S. land mammal discovered in decades (shrew)",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It is a surprising, feel-good science fact with wide appeal and easy nature stock footage, but there is only one headline, so the details need verifying before drafting."
+      "why": "A surprising, wholesome science fact with broad appeal that works with nature stock footage. Only the headline is in the signals, so the script needs verified details."
     },
     {
-      "topic": "NASA looked at Earth the way an alien astronomer would",
-      "score": 1.39,
+      "topic": "Squadron 42 release date trailer",
+      "score": 1.18,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.6,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "It is a curiosity hook that works with space stock footage, but only one headline supports it, so more facts are needed."
+      "why": "Gaming interest with a long-running story and plenty of trailer footage. The signals give few facts, and the release date is not in them."
     },
     {
-      "topic": "NBA expansion to Las Vegas and Seattle",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It has broad sports appeal and eye-catching numbers. It must stay a business explainer with no betting or financial tips, and it needs confirmation that this is only 'reportedly'."
-    },
-    {
-      "topic": "Apple scales back Vision Pro",
+      "topic": "Room-temperature-range superconductivity claim (La–Sc–H)",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It is a recognisable brand with a clear 'why' hook, but there is only one Bloomberg headline, so facts are limited."
+      "why": "Strong curiosity hook that works with lab and tech stock footage. The script must say it requires extreme pressure and is not a practical room-temperature breakthrough yet."
     }
   ]
 }

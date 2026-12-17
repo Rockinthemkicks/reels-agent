@@ -28,6 +28,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-16 18:03 · Workflow 01
+• Did:
+   – drafted a reel about "Avengers: Doomsday critics reaction" (rising), sent for approval
+   – drafted a reel about "Shah Rukh Khan's KING trailer" (late), sent for approval
+• Key findings: top trends: Avengers: Doomsday critics reaction (rising), Shah Rukh Khan's KING trailer (late), Google FTC settlement over AI mode (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-16 14:49 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday analyst warning (rising), The Lord of the Rings: The Hunt for Gollum (late), Google AI Mode FTC settlement (rising)
@@ -374,15 +384,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Did: Swapped the trend radar's Reddit source for Bluesky trending topics and Google News top stories (PR #8); Reddit off by default
 • Next: After merge, check the next Trend radar run shows bluesky and google_news signal counts
 • Blocked: Reddit API needs Reddit's approval (Responsible Builder Policy); not pursuing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-10 11:24 · Workflow 01
-• Did: no reel drafted this run: no trend scored 2.0 or more
-• Key findings:
-   – source down: reddit: Reddit is blocking us (add REDDIT_CLIENT_ID/REDDIT_CLIENT_SECRET to make it work)
-   – top trends: Super El Niño forecast for 2027 (early), Concert ticket prices and Ticketmaster sales (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 

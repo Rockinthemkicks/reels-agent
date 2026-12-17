@@ -1165,5 +1165,168 @@
       "message_id": 107,
       "file_id": "BAACAgEAAxkDAANrayHjU8UvTA_kOwx0-9foe-8JJ0YAAh8KAAJ3LRBFOD8_83IoUOQ9BA"
     }
+  },
+  "83534f68": {
+    "created": "2026-12-17T01:02:16+00:00",
+    "day": "2026-12-17",
+    "status": "pending",
+    "trend": {
+      "topic": "Avengers: Doomsday critics reaction",
+      "angle": "Marvel's biggest crossover is out, and some critics are panning it. Why this film matters so much to Marvel's future.",
+      "score": 3.28,
+      "stage": "rising",
+      "sources": [
+        "google_news",
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Avengers: Doomsday critics reaction",
+      "scenes": [
+        {
+          "text": "Why are some critics panning Marvel's biggest crossover?",
+          "broll": "movie theater audience"
+        },
+        {
+          "text": "Avengers: Doomsday is here, and the reviews are split. Some critics are not impressed.",
+          "broll": "person reading newspaper"
+        },
+        {
+          "text": "It's the sequel to Endgame, and the 39th film in the Marvel Cinematic Universe.",
+          "broll": "film reel closeup"
+        },
+        {
+          "text": "The Russo brothers are back as directors. Robert Downey Jr. leads the ensemble as Doctor Doom.",
+          "broll": "director film set"
+        },
+        {
+          "text": "The Avengers, the Fantastic Four and the X-Men all converge from different universes as the multiverse collapses.",
+          "broll": "galaxy space swirl"
+        },
+        {
+          "text": "That's a huge amount of weight on one movie.",
+          "broll": "heavy storm clouds"
+        },
+        {
+          "text": "NBC News says Marvel now faces its own doomsday.",
+          "broll": "city skyline dramatic"
+        },
+        {
+          "text": "So are the critics right, or is this still a must-see? Tell me below.",
+          "broll": "friends watching movie"
+        }
+      ],
+      "caption": "Avengers: Doomsday is out, and some critics are panning it, even with the Avengers, Fantastic Four and X-Men all on screen. Are the critics right, or is it still worth seeing?",
+      "hashtags": [
+        "AvengersDoomsday",
+        "Marvel",
+        "MCU",
+        "MovieReview",
+        "DoctorDoom",
+        "Avengers",
+        "BoxOffice",
+        "FilmTok"
+      ],
+      "youtube_title": "Why Critics Are Panning Avengers: Doomsday",
+      "fact_check": [
+        "Avengers: Doomsday is a 2026 American superhero film from Marvel Studios (Wikipedia).",
+        "Some critics are panning the film. NBC News headline: 'Disney's Marvel faces its own 'doomsday' as some critics pan latest 'Avengers'' (Google News top story).",
+        "Reviews described as 'split': the source says only that 'some critics' pan it. The reviewer should confirm the wider picture, or cut the word 'split'.",
+        "It is the sequel to Avengers: Endgame (2019) (Wikipedia).",
+        "It is the 39th film in the Marvel Cinematic Universe (Wikipedia).",
+        "Directed by Anthony and Joe Russo, the 'Russo brothers' (Wikipedia).",
+        "The ensemble cast is led by Robert Downey Jr. as Doctor Doom (Wikipedia).",
+        "The Avengers, Wakandans, New Avengers, Fantastic Four and X-Men converge from different universes to face Doom amid the collapse of the multiverse (Wikipedia).",
+        "'Biggest crossover' is the angle's framing, not a sourced superlative. It is supported only by the large multi-team ensemble described by Wikipedia. Soften it if the reviewer prefers.",
+        "'A huge amount of weight on one movie' is commentary, not a sourced fact.",
+        "'NBC News says Marvel now faces its own doomsday' paraphrases the NBC News headline, which is the source for this framing."
+      ],
+      "narration": "Why are some critics panning Marvel's biggest crossover? Avengers: Doomsday is here, and the reviews are split. Some critics are not impressed. It's the sequel to Endgame, and the 39th film in the Marvel Cinematic Universe. The Russo brothers are back as directors. Robert Downey Jr. leads the ensemble as Doctor Doom. The Avengers, the Fantastic Four and the X-Men all converge from different universes as the multiverse collapses. That's a huge amount of weight on one movie. NBC News says Marvel now faces its own doomsday. So are the critics right, or is this still a must-see? Tell me below."
+    },
+    "telegram": {
+      "message_id": 120,
+      "file_id": "BAACAgEAAxkDAAN4ayM0lxfe47uNYHqCdnS5luWSOe4AAnkHAAJ3LSBF-bdMuLJD_VU9BA"
+    }
+  },
+  "1bea4fc2": {
+    "created": "2026-12-17T01:03:27+00:00",
+    "day": "2026-12-17",
+    "status": "pending",
+    "trend": {
+      "topic": "Shah Rukh Khan's KING trailer",
+      "angle": "Why the Hindi trailer for Shah Rukh Khan's KING hit 88M views, and what we know about the Dec 24, 2026 release.",
+      "score": 2.14,
+      "stage": "late",
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "KING trailer: 88M views and the Dec 24, 2026 release",
+      "scenes": [
+        {
+          "text": "Why is everyone suddenly watching this one trailer?",
+          "broll": "crowd watching phones"
+        },
+        {
+          "text": "The Hindi trailer for KING has reportedly hit 88 million views. And it's only just getting started.",
+          "broll": "phone scrolling night"
+        },
+        {
+          "text": "Shah Rukh Khan stars. Siddharth Anand directs. Gauri Khan and Mamta Anand produce this action thriller.",
+          "broll": "film set camera crew"
+        },
+        {
+          "text": "The cast list is huge. Suhana Khan, Deepika Padukone, Abhishek Bachchan, Anil Kapoor, Rani Mukerji, and more.",
+          "broll": "red carpet premiere"
+        },
+        {
+          "text": "The tagline? In the world of KING, everyone has a game to play.",
+          "broll": "chess pieces closeup"
+        },
+        {
+          "text": "The trailer says vengeance has a new date: December 24, 2026.",
+          "broll": "calendar december page"
+        },
+        {
+          "text": "It's heading to cinemas worldwide, in Hindi, Tamil and Telugu.",
+          "broll": "cinema audience seats"
+        },
+        {
+          "text": "So, can KING live up to the hype? Tell me in the comments.",
+          "broll": "popcorn movie theater"
+        }
+      ],
+      "caption": "The Hindi trailer for KING has reportedly passed 88M views, and the film lands in cinemas on Dec 24, 2026. Will it live up to the hype?",
+      "hashtags": [
+        "KING",
+        "KINGTrailer",
+        "ShahRukhKhan",
+        "SiddharthAnand",
+        "Bollywood",
+        "MovieTrailer",
+        "Cinema",
+        "Trending"
+      ],
+      "youtube_title": "KING Trailer Hits 88M Views: What We Know So Far",
+      "fact_check": [
+        "The Hindi trailer for KING has reportedly hit 88 million views. This figure comes from the assignment brief and is NOT in the supplied source text, so verify the current count on YouTube before posting.",
+        "The film stars Shah Rukh Khan (YouTube description, Wikipedia).",
+        "Siddharth Anand is the director (YouTube credits, Wikipedia).",
+        "Gauri Khan and Mamta Anand are the producers (YouTube credits, Wikipedia).",
+        "KING is described as an action thriller (Wikipedia).",
+        "The cast includes Suhana Khan, Deepika Padukone, Abhishek Bachchan, Anil Kapoor and Rani Mukerji (Wikipedia).",
+        "The tagline is 'In the world of KING, everyone has a game to play' (YouTube description).",
+        "The YouTube description says 'Vengeance has a new date- 24.12.26', which the script reads as December 24, 2026.",
+        "The film releases in cinemas worldwide in Hindi, Tamil and Telugu (YouTube description).",
+        "'Just getting started' is an editorial framing, not a sourced fact. Remove it if the reviewer wants strictly sourced claims."
+      ],
+      "narration": "Why is everyone suddenly watching this one trailer? The Hindi trailer for KING has reportedly hit 88 million views. And it's only just getting started. Shah Rukh Khan stars. Siddharth Anand directs. Gauri Khan and Mamta Anand produce this action thriller. The cast list is huge. Suhana Khan, Deepika Padukone, Abhishek Bachchan, Anil Kapoor, Rani Mukerji, and more. The tagline? In the world of KING, everyone has a game to play. The trailer says vengeance has a new date: December 24, 2026. It's heading to cinemas worldwide, in Hindi, Tamil and Telugu. So, can KING live up to the hype? Tell me in the comments."
+    },
+    "telegram": {
+      "message_id": 121,
+      "file_id": "BAACAgEAAxkDAAN5ayM038-npmYv14MkbPHMKwFVwFgAAnoHAAJ3LSBFoUoJ42fvyIg9BA"
+    }
   }
 }
