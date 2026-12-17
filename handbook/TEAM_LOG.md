@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-17 07:29 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday and Secret Wars hype (rising), Ah Meng, the famous Singapore Zoo orangutan (early), Anna's Archive announces likely shutdown (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-17 06:02 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday / Doctor Doom / Robert Downey Jr. (rising), Ah Meng (early), Anna's Archive likely shutdown (rising)
@@ -375,13 +383,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Blocked:
    – couldn't make "GTA 6 sweeps The Game Awards 2026": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
    – couldn't make "Cyberattacks hitting government systems": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-10 18:01 · Workflow 01
-• Did: no reel drafted this run: no trend scored 2.0 or more
-• Key findings: top trends: Game Awards 2026 reveals and winners (rising), Nvidia CEO Jensen Huang: $1 pay and congressional testimony (rising), Geminid meteor shower (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 
