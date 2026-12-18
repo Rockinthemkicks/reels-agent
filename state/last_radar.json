@@ -1,57 +1,90 @@
 {
-  "at": "2026-12-18T01:01:14+00:00",
+  "at": "2026-12-18T06:43:09+00:00",
   "ranked": [
     {
-      "topic": "NYC Amazon delivery law",
-      "score": 2.09,
+      "topic": "Avengers: Doomsday",
+      "score": 9.7,
       "stage": "rising",
-      "growth": 1.5,
+      "growth": 11.3,
       "sources": [
         "bluesky",
-        "google_news"
+        "google_news",
+        "google_trends",
+        "wikipedia",
+        "youtube"
       ],
-      "why": "Everyday shopping relevance and visual stock footage of parcels and delivery vans. The signals lack details of the law, so the script needs a fact-check of the provisions before drafting."
+      "why": "It shows up in many sources with huge volume and broad appeal, and the signals include facts like the Chris Evans pitch and the premiere. Keep it spoiler-light and check it against drafts from the last 7 days first."
     },
     {
-      "topic": "TikTok record EU fine",
-      "score": 1.86,
+      "topic": "Harvest now, decrypt later",
+      "score": 4.17,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 274.4,
       "sources": [
-        "google_news"
+        "wikipedia"
       ],
-      "why": "Broad appeal and a direct link to the audience's own scrolling habits. It is a regulatory story, not partisan, and it works over generic phone and app stock footage. Fact-check the fine amount and the regulator's stated reasons before drafting."
+      "why": "It's a surprising and easy-to-grasp concept with high Wikipedia interest, and generic tech and server footage fits it. The signal has no context, so the script will need verified facts on quantum risk and post-quantum encryption."
     },
     {
-      "topic": "US Chinese car ban vote",
-      "score": 1.74,
+      "topic": "Shadow libraries: Library Genesis and Anna's Archive",
+      "score": 3.09,
+      "stage": "early",
+      "growth": 16.8,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "Both are spiking on Wikipedia and the topic is curious and widely relevant. Keep the tone neutral and explanatory, and check the facts, since the signals have no context."
+    },
+    {
+      "topic": "Ah Meng",
+      "score": 2.98,
+      "stage": "early",
+      "growth": 859.8,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "The Wikipedia spike is large (growth 859.8) and animal stories have broad appeal, but the signal has no context to explain why it's spiking. Verify the facts and the reason for the spike before drafting."
+    },
+    {
+      "topic": "Dune: Part Three",
+      "score": 2.74,
       "stage": "rising",
-      "growth": 1.5,
+      "growth": 3.1,
       "sources": [
         "bluesky",
-        "google_news"
+        "wikipedia"
       ],
-      "why": "Strong curiosity for car fans with plenty of car stock footage. It is trade and legislation rather than a partisan fight, but the signals conflict on where the bill stands (House passed vs Senate vote), so verify first."
+      "why": "Interest is steady across Wikipedia and Bluesky and the franchise is popular, but the signals include few specific facts."
     },
     {
-      "topic": "Narnia: The Magician's Nephew (Greta Gerwig)",
-      "score": 1.67,
+      "topic": "Narnia: The Magician's Nephew trailer",
+      "score": 1.43,
       "stage": "late",
-      "growth": 32.6,
+      "growth": 33.9,
       "sources": [
         "youtube"
       ],
-      "why": "Two trailer signals with strong views and a well-known story. The signals give the release dates and the director, but the Netflix and theater dates come from the 2027 trailer listing and need checking."
+      "why": "The trailer has 44M views and wide nostalgic appeal, and the signals give release dates (theaters Feb 12, Netflix in April), though footage would be mostly generic."
     },
     {
-      "topic": "Bluesky post editing beta",
-      "score": 1.03,
+      "topic": "Anthropic CEO warns about persuasive AI",
+      "score": 1.0,
       "stage": "early",
-      "growth": 1.1,
+      "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_trends"
       ],
-      "why": "Easy tech explainer with an audience on social platforms. The signals have almost no detail, so facts must be sourced before drafting."
+      "why": "AI risk is a popular topic and works with generic tech footage, but the signal is thin, so claims must be tied to verified sources."
+    },
+    {
+      "topic": "GTA 6 rooftops and alleys debate",
+      "score": 0.71,
+      "stage": "late",
+      "growth": 4.9,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The topic has big YouTube reach, but GTA VI has already been drafted three times, so only use it if there is a clear new development."
     }
   ]
 }

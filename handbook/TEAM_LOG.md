@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-17 23:43 · Workflow 01
+• Did: Run finished
+• Key findings: top trends: Avengers: Doomsday (rising), Harvest now, decrypt later (early), Shadow libraries: Library Genesis and Anna's Archive (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: couldn't make "Avengers: Doomsday": 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2021/01/25/62825-505080344_large.mp4
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-17 18:02 · Workflow 01
 • Did: drafted a reel about "NYC Amazon delivery law" (rising), sent for approval
 • Key findings: top trends: NYC Amazon delivery law (rising), TikTok record EU fine (early), US Chinese car ban vote (rising)
@@ -369,15 +377,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Fury, Usyk and Joshua boxing talk (rising), Spaceballs: The New One (early), Gotye sues Doechii over 'Anxiety' sample (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-11 12:01 · Workflow 01
-• Did: Run finished
-• Key findings: top trends: Voyager 1 phones home (early), 401(k) provider cyber incident lockout (rising), Game Awards big announcements (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked:
-   – couldn't make "Voyager 1 phones home": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
-   – couldn't make "401(k) provider cyber incident lockout": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
 ```
 
