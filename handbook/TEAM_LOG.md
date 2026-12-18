@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-18 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday / Doctor Doom / Marvel's next phase (rising), Harvest now, decrypt later (early), Shadow libraries (Library Genesis, Anna's Archive, Z-Library) (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-18 06:59 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday (rising), Library Genesis and Anna's Archive (early), Ah Meng (early)
@@ -365,14 +373,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-12 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: The Game Awards 2026 biggest reveals (late), Punch the monkey (early), Avengers: Doomsday hype and Doctor Doom (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-12 06:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: The Game Awards 2026 biggest reveals (late), Punch the monkey (early), Joshua beats Tyson Fury (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

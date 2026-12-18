@@ -1,98 +1,98 @@
 {
-  "at": "2026-12-18T13:59:09+00:00",
+  "at": "2026-12-18T19:01:32+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday",
-      "score": 6.47,
+      "topic": "Avengers: Doomsday / Doctor Doom / Marvel's next phase",
+      "score": 5.57,
       "stage": "rising",
-      "growth": 11.3,
+      "growth": 18.8,
       "sources": [
         "bluesky",
-        "wikipedia",
-        "youtube"
+        "wikipedia"
       ],
-      "why": "Very high search volume (Doomsday 1.37M, Secret Wars 231k) and broad appeal, and it works with generic cinema stock footage. The signals only give review and post-credit buzz, so the script should stick to confirmed facts."
+      "why": "Doomsday has by far the largest volume of any signal, plus related spikes on Bluesky and Wikipedia, and the topic suits stock cinema and comic footage. Facts must stick to confirmed casting and release info, not rumours."
     },
     {
-      "topic": "Library Genesis and Anna's Archive",
-      "score": 3.09,
+      "topic": "Harvest now, decrypt later",
+      "score": 4.76,
+      "stage": "early",
+      "growth": 274.4,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "A surprising, easy-to-grasp cybersecurity concept with broad appeal that works with generic server, code and lock footage, and it is growing fast on Wikipedia."
+    },
+    {
+      "topic": "Shadow libraries (Library Genesis, Anna's Archive, Z-Library)",
+      "score": 3.61,
       "stage": "early",
       "growth": 16.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "Both pages are spiking on Wikipedia and the topic is curiosity-driven. The signals give no reason for the spike, so the script needs a verified news hook and should stay neutral on the legal side, not encourage piracy."
+      "why": "Three related pages are trending together, and the topic is an explainer on access to knowledge versus copyright. Keep it neutral and don't tell viewers how to use the sites."
     },
     {
-      "topic": "Ah Meng",
-      "score": 2.98,
+      "topic": "Ah Meng, Singapore's famous orangutan",
+      "score": 3.57,
       "stage": "early",
       "growth": 859.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "Huge growth (860x) on Wikipedia and a feel-good animal story, but the signals give no cause for the spike or any facts, so a trigger needs to be confirmed before drafting."
+      "why": "It's a feel-good animal story with a huge growth spike (859.8) and a charming angle. The reason for the spike isn't clear from the signals, so check it before writing, and avoid dwelling on her death."
+    },
+    {
+      "topic": "Christmas traditions: Santa Claus and tree decorating",
+      "score": 2.6,
+      "stage": "rising",
+      "growth": 2.7,
+      "sources": [
+        "bluesky",
+        "wikipedia"
+      ],
+      "why": "It's seasonal, broadly appealing and easy to show with stock footage. The signals are thin, so the facts would need checking against reliable sources."
+    },
+    {
+      "topic": "Megabonk: how a solo dev made a viral game",
+      "score": 2.44,
+      "stage": "early",
+      "growth": 13.7,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Indie success stories appeal to gamers and aspiring creators, but the signal has few concrete facts and the footage would be mostly generic."
     },
     {
       "topic": "Dune: Part Three",
-      "score": 2.74,
+      "score": 2.28,
       "stage": "rising",
       "growth": 3.1,
       "sources": [
-        "google_news",
+        "bluesky",
         "wikipedia"
       ],
-      "why": "Strong interest (199k Wikipedia views) and a fresh New York Times item, but the signals contain few concrete plot facts."
+      "why": "It has strong volume and an established fanbase, but the signals give little beyond the release itself, so the facts would need confirming."
     },
     {
-      "topic": "Magnus Carlsen 5000 Elo",
-      "score": 1.7,
-      "stage": "early",
-      "growth": 4.3,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The video has 1.6M views and chess has broad curiosity appeal, but the signals hold few facts, so a second source is needed."
-    },
-    {
-      "topic": "Narnia: The Magician's Nephew trailer",
-      "score": 1.67,
+      "topic": "Narnia: The Magician's Nephew trailer (Greta Gerwig)",
+      "score": 1.19,
       "stage": "late",
-      "growth": 32.6,
+      "growth": 31.8,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 47M views, a beloved franchise and clear dates (theaters Feb 12, Netflix later), so there are enough facts."
+      "why": "The trailer has strong views (49M) and wide fan appeal. It's a standard trailer story, so the angle has to be about the book's lore."
     },
     {
-      "topic": "Washington's reading program",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Surprising education story from NPR with broad appeal, but only one headline of context and it touches on policy, so keep it neutral."
-    },
-    {
-      "topic": "Daniela Amodei, richest self-made woman",
-      "score": 1.01,
+      "topic": "Guggenheim Abu Dhabi opens",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_trends"
       ],
-      "why": "Curiosity hook with a business and tech angle, but there is only a headline and no figures, so the facts must be checked first. It must not turn into financial advice."
-    },
-    {
-      "topic": "Play House horror trailer",
-      "score": 0.9,
-      "stage": "late",
-      "growth": 10.3,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The trailer has 4.5M views and a clear release date, but it is a niche original film with little context in the signals."
+      "why": "It's a quirky culture-and-money story with decent visuals, but the volume is low and the signals are limited."
     }
   ]
 }
