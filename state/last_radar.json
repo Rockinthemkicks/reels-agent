@@ -1,39 +1,37 @@
 {
-  "at": "2026-12-18T07:01:19+00:00",
+  "at": "2026-12-18T13:01:23+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday and the road to Secret Wars",
-      "score": 9.7,
+      "topic": "Avengers: Doomsday / Secret Wars",
+      "score": 5.55,
       "stage": "rising",
       "growth": 11.3,
       "sources": [
         "bluesky",
-        "google_news",
-        "google_trends",
         "wikipedia",
         "youtube"
       ],
-      "why": "Several sources agree (Wikipedia, YouTube, Bluesky, Google News/Trends), it has broad appeal, and it works with generic cinema and comic stock footage. Keep it spoiler-free, and don't state deaths or survivors as fact beyond what Variety reports."
+      "why": "Wikipedia volume is very high (1.37M for Doomsday) and the reviews and post-credit chatter show real interest, but the signals have few hard facts, so the script needs verified sources and should avoid spoilers."
     },
     {
-      "topic": "Ah Meng, Singapore Zoo's famous orangutan",
-      "score": 3.57,
+      "topic": "Ah Meng",
+      "score": 2.98,
       "stage": "early",
       "growth": 859.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "The Wikipedia spike is huge (about 860x growth) and the story is wholesome, with an animal and old history, but the signal gives no reason for the spike. Find the trigger before drafting and fact-check every claim."
+      "why": "The Wikipedia spike is huge (growth 859.8, 172K views) but the signal gives no reason for it, so only draft if a verified trigger such as an anniversary or Doodle is found."
     },
     {
-      "topic": "Library Genesis and Anna's Archive shadow libraries",
-      "score": 3.09,
+      "topic": "Library Genesis and Anna's Archive",
+      "score": 2.58,
       "stage": "early",
       "growth": 16.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "Two Wikipedia pages are spiking together and the topic is curious and widely relatable. The signals give no context for the spike, so research the trigger and keep the framing neutral and factual, not instructional."
+      "why": "It is a curious internet-culture story with strong Wikipedia growth, but the signals give no reason for the spike, so the script must stay neutral about the legal issues and rely on a verified recent news hook."
     },
     {
       "topic": "Dune: Part Three",
@@ -44,47 +42,58 @@
         "bluesky",
         "wikipedia"
       ],
-      "why": "Moderate volume on Wikipedia and Bluesky, and good for stock-footage desert visuals. The signals have few hard facts, so verify the release details first."
+      "why": "Interest is steady across Wikipedia (199K) and Bluesky, but the signals lack specifics, so the script needs verified release details."
     },
     {
-      "topic": "Narnia: The Magician's Nephew (Greta Gerwig)",
-      "score": 1.67,
-      "stage": "late",
-      "growth": 34.0,
+      "topic": "GTA VI: The Album and GTA 6 streams",
+      "score": 1.84,
+      "stage": "early",
+      "growth": 5.4,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 44M views and a dated release plan (theaters Feb 12, then Netflix), and the origin story gives plenty to explain."
+      "why": "Gaming interest is high, but GTA VI has been drafted several times before, so check the last 7 days of drafts and only proceed with the album as a clearly new angle."
     },
     {
-      "topic": "Bluesky post editing beta",
-      "score": 1.0,
-      "stage": "early",
+      "topic": "US bill banning Chinese cars",
+      "score": 1.8,
+      "stage": "rising",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "bluesky",
+        "google_trends"
       ],
-      "why": "It has real engagement (5,100) and a clear, simple news hook, but the signal has little detail, so confirm the specifics before drafting."
+      "why": "It is a clear consumer and business story with broad curiosity, but it must be presented neutrally with no partisan framing, and the facts need checking against the news items."
     },
     {
-      "topic": "Anthropic CEO on AI persuasion risk",
+      "topic": "Magnus Carlsen and the 5000 Elo question",
+      "score": 1.72,
+      "stage": "early",
+      "growth": 4.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The video has 1.6M views and chess has a curious, wide audience, but the signals have no rating facts, so every figure must be fact-checked."
+    },
+    {
+      "topic": "Narnia: The Magician's Nephew trailer",
+      "score": 1.67,
+      "stage": "late",
+      "growth": 32.9,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The trailer has 47M views, broad family appeal, concrete release dates and Gerwig's name, and generic fantasy stock footage would work."
+    },
+    {
+      "topic": "Texas Tech QB Thomas Castellanos and the CFP",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "AI safety has wide curiosity appeal and the angle is fresh. Volume is low and the signal is a single headline, so quote the source carefully and don't invent claims."
-    },
-    {
-      "topic": "GTA VI rooftops and alleys claim",
-      "score": 0.71,
-      "stage": "late",
-      "growth": 4.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The video has 3.2M views, but GTA VI has already been drafted several times. Only draft it if there is a clearly new development, and say what is new."
+      "why": "The turnaround is dramatic and easy to explain, but the signal is a single headline, so the script needs a verified source for the eligibility details."
     }
   ]
 }
