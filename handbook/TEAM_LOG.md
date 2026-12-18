@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-18 00:02 · Workflow 01
+• Did: drafted a reel about "Avengers: Doomsday and the road to Secret Wars" (rising), sent for approval
+• Key findings: top trends: Avengers: Doomsday and the road to Secret Wars (rising), Ah Meng, Singapore Zoo's famous orangutan (early), Library Genesis and Anna's Archive shadow libraries (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-17 23:43 · Workflow 01
 • Did: Run finished
 • Key findings: top trends: Avengers: Doomsday (rising), Harvest now, decrypt later (early), Shadow libraries: Library Genesis and Anna's Archive (early)
@@ -365,16 +373,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-12 00:00 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: The Game Awards 2026 biggest reveals (late), Doctor Doom everywhere (Avengers: Doomsday and Marvel Rivals) (early), GTA VI music and soundtrack reveal (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-11 18:03 · Workflow 01
-• Did:
-   – drafted a reel about "Fury, Usyk and Joshua boxing talk" (rising), sent for approval
-   – drafted a reel about "Spaceballs: The New One" (early), sent for approval
-• Key findings: top trends: Fury, Usyk and Joshua boxing talk (rising), Spaceballs: The New One (early), Gotye sues Doechii over 'Anxiety' sample (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

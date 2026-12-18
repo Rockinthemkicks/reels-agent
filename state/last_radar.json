@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-18T06:43:09+00:00",
+  "at": "2026-12-18T07:01:19+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday",
+      "topic": "Avengers: Doomsday and the road to Secret Wars",
       "score": 9.7,
       "stage": "rising",
       "growth": 11.3,
@@ -13,78 +13,78 @@
         "wikipedia",
         "youtube"
       ],
-      "why": "It shows up in many sources with huge volume and broad appeal, and the signals include facts like the Chris Evans pitch and the premiere. Keep it spoiler-light and check it against drafts from the last 7 days first."
+      "why": "Several sources agree (Wikipedia, YouTube, Bluesky, Google News/Trends), it has broad appeal, and it works with generic cinema and comic stock footage. Keep it spoiler-free, and don't state deaths or survivors as fact beyond what Variety reports."
     },
     {
-      "topic": "Harvest now, decrypt later",
-      "score": 4.17,
+      "topic": "Ah Meng, Singapore Zoo's famous orangutan",
+      "score": 3.57,
       "stage": "early",
-      "growth": 274.4,
+      "growth": 859.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "It's a surprising and easy-to-grasp concept with high Wikipedia interest, and generic tech and server footage fits it. The signal has no context, so the script will need verified facts on quantum risk and post-quantum encryption."
+      "why": "The Wikipedia spike is huge (about 860x growth) and the story is wholesome, with an animal and old history, but the signal gives no reason for the spike. Find the trigger before drafting and fact-check every claim."
     },
     {
-      "topic": "Shadow libraries: Library Genesis and Anna's Archive",
+      "topic": "Library Genesis and Anna's Archive shadow libraries",
       "score": 3.09,
       "stage": "early",
       "growth": 16.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "Both are spiking on Wikipedia and the topic is curious and widely relevant. Keep the tone neutral and explanatory, and check the facts, since the signals have no context."
-    },
-    {
-      "topic": "Ah Meng",
-      "score": 2.98,
-      "stage": "early",
-      "growth": 859.8,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "The Wikipedia spike is large (growth 859.8) and animal stories have broad appeal, but the signal has no context to explain why it's spiking. Verify the facts and the reason for the spike before drafting."
+      "why": "Two Wikipedia pages are spiking together and the topic is curious and widely relatable. The signals give no context for the spike, so research the trigger and keep the framing neutral and factual, not instructional."
     },
     {
       "topic": "Dune: Part Three",
-      "score": 2.74,
+      "score": 2.28,
       "stage": "rising",
       "growth": 3.1,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "Interest is steady across Wikipedia and Bluesky and the franchise is popular, but the signals include few specific facts."
+      "why": "Moderate volume on Wikipedia and Bluesky, and good for stock-footage desert visuals. The signals have few hard facts, so verify the release details first."
     },
     {
-      "topic": "Narnia: The Magician's Nephew trailer",
-      "score": 1.43,
+      "topic": "Narnia: The Magician's Nephew (Greta Gerwig)",
+      "score": 1.67,
       "stage": "late",
-      "growth": 33.9,
+      "growth": 34.0,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 44M views and wide nostalgic appeal, and the signals give release dates (theaters Feb 12, Netflix in April), though footage would be mostly generic."
+      "why": "The trailer has 44M views and a dated release plan (theaters Feb 12, then Netflix), and the origin story gives plenty to explain."
     },
     {
-      "topic": "Anthropic CEO warns about persuasive AI",
+      "topic": "Bluesky post editing beta",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "It has real engagement (5,100) and a clear, simple news hook, but the signal has little detail, so confirm the specifics before drafting."
+    },
+    {
+      "topic": "Anthropic CEO on AI persuasion risk",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "AI risk is a popular topic and works with generic tech footage, but the signal is thin, so claims must be tied to verified sources."
+      "why": "AI safety has wide curiosity appeal and the angle is fresh. Volume is low and the signal is a single headline, so quote the source carefully and don't invent claims."
     },
     {
-      "topic": "GTA 6 rooftops and alleys debate",
+      "topic": "GTA VI rooftops and alleys claim",
       "score": 0.71,
       "stage": "late",
       "growth": 4.9,
       "sources": [
         "youtube"
       ],
-      "why": "The topic has big YouTube reach, but GTA VI has already been drafted three times, so only use it if there is a clear new development."
+      "why": "The video has 3.2M views, but GTA VI has already been drafted several times. Only draft it if there is a clearly new development, and say what is new."
     }
   ]
 }

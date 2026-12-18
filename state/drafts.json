@@ -1406,5 +1406,89 @@
       "message_id": 136,
       "file_id": "BAACAgEAAxkDAAOIaySGF4GPr-ELknOccX7NLuZ5n-0AAsIJAAIH8CFFpvcJqy5ViNc9BA"
     }
+  },
+  "f776a139": {
+    "created": "2026-12-18T07:02:33+00:00",
+    "day": "2026-12-18",
+    "status": "pending",
+    "trend": {
+      "topic": "Avengers: Doomsday and the road to Secret Wars",
+      "angle": "Why Avengers: Doomsday is dominating the internet. Chris Evans' return pitch, the post-credit scene (spoiler-free), and what it sets up for Secret Wars.",
+      "score": 9.7,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "google_news",
+        "google_trends",
+        "wikipedia",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Avengers: Doomsday and the road to Secret Wars",
+      "scenes": [
+        {
+          "text": "Why is everyone suddenly talking about Doomsday?",
+          "broll": "crowd phones scrolling"
+        },
+        {
+          "text": "Avengers: Doomsday is Marvel's 39th film, with Robert Downey Jr. leading as Doctor Doom.",
+          "broll": "movie theater audience"
+        },
+        {
+          "text": "Doom triggers the collapse of the multiverse. Avengers, Fantastic Four and X-Men have to unite.",
+          "broll": "swirling light portal"
+        },
+        {
+          "text": "Fans are already dissecting the post-credit scene online. No spoilers here, I promise.",
+          "broll": "cinema screen credits"
+        },
+        {
+          "text": "It all points to Secret Wars, the direct sequel, directed by the Russo brothers.",
+          "broll": "dramatic storm sky"
+        },
+        {
+          "text": "Chris Evans is on that cast list too.",
+          "broll": "comic books stack"
+        },
+        {
+          "text": "Variety is already asking who survives to get there. Reviews are trending on Bluesky too.",
+          "broll": "person reading tablet"
+        },
+        {
+          "text": "Who do you think makes it to Secret Wars? And who doesn't? Tell me below.",
+          "broll": "city skyline night"
+        }
+      ],
+      "caption": "Avengers: Doomsday has everyone talking, and Secret Wars is already looming. Who do you think survives to make it there?",
+      "hashtags": [
+        "AvengersDoomsday",
+        "SecretWars",
+        "Marvel",
+        "MCU",
+        "DoctorDoom",
+        "MarvelStudios",
+        "MovieNews",
+        "Avengers"
+      ],
+      "youtube_title": "Why Avengers: Doomsday Is Taking Over the Internet",
+      "fact_check": [
+        "Avengers: Doomsday is a 2026 film and the 39th film in the MCU (Wikipedia).",
+        "Robert Downey Jr. leads the ensemble cast as Victor von Doom / Doctor Doom (Wikipedia).",
+        "Doom triggers the collapse of the multiverse, and members of the Avengers, Fantastic Four and X-Men unite to try to save their universes (Wikipedia).",
+        "A post-credit scene for Doomsday is being discussed on YouTube; the script reveals nothing about it (YouTube result title).",
+        "Avengers: Secret Wars is intended as a direct sequel to Doomsday and is directed by Anthony and Joe Russo (Wikipedia).",
+        "Chris Evans is listed in the Secret Wars ensemble cast (Wikipedia).",
+        "Variety ran a story on Doomsday cast deaths and who survives for Secret Wars (Google News headline). The script only says Variety is asking who survives and reveals no details.",
+        "'Avengers: Doomsday reviews' appeared as a Bluesky entertainment trend (Bluesky source).",
+        "NOTE for reviewer: the angle mentioned a Chris Evans 'return pitch', but nothing in the source material supports it. It was left out, and the script says only that he is on the Secret Wars cast list.",
+        "NOTE for reviewer: no list of the last 7 days of drafts was provided, so the duplicate-topic check against recent drafts could not be done."
+      ],
+      "narration": "Why is everyone suddenly talking about Doomsday? Avengers: Doomsday is Marvel's 39th film, with Robert Downey Jr. leading as Doctor Doom. Doom triggers the collapse of the multiverse. Avengers, Fantastic Four and X-Men have to unite. Fans are already dissecting the post-credit scene online. No spoilers here, I promise. It all points to Secret Wars, the direct sequel, directed by the Russo brothers. Chris Evans is on that cast list too. Variety is already asking who survives to get there. Reviews are trending on Bluesky too. Who do you think makes it to Secret Wars? And who doesn't? Tell me below."
+    },
+    "telegram": {
+      "message_id": 142,
+      "file_id": "BAACAgEAAxkDAAOOayTaiHWDGHqRbc9p-JQ2S-jLwaoAAvQMAAIH8ClFFS9oCAEJiOA9BA"
+    }
   }
 }
