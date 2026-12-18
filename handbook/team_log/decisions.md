@@ -29,3 +29,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - APPROVED: Five repeatable series formats: Early Signal; Why Is Everyone Talking About…?; The 40-Second Catch-Up; Wait, That's Real?; Today's Index (The Week's Index on Sundays). Beat sheets and pick rules live in `reels/formats.py`.
 - APPROVED: Build them into the repo: format-aware writer (`reels/writer.py`), pick rules and roundups (`make_reels.py`), a series title card (`reels/render.py`). The daily cap stays at 2; the day's 2nd draft becomes the roundup when 3+ eligible topics are left over.
 - APPROVED: 7-day duplicate-topic check before drafting (the Manager's 2026-12-14 proposal). A repeat is drafted only with a clear new development, which is shown in the Telegram draft.
+
+### 2026-12-18 (later) — approved by the owner: make reels less "AI-looking"
+- APPROVED: Faster editing: a new shot about every 2.2 s, slow zooms and pans, soft whoosh on scene changes, captions that pop in (lower third), a progress bar, and optional royalty-free music from `assets/music/` ducked under the voice.
+- APPROVED: Real images: free-licence (public domain, CC0, CC BY, CC BY-SA) Wikimedia Commons photos of the actual subject, credited in the post caption. Never pages about people or fictional characters, never posters, logos or screenshots.
+- APPROVED: Livelier ElevenLabs voice settings (stability 0.32, style 0.35, speed 1.08, in config.yaml).
+- APPROVED: Human scripts: banned stock phrases, hook templates used as direction not wording, no reuse of recent openers or closers.

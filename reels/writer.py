@@ -44,18 +44,33 @@ Hook template for this series: "{hook}"
 WHAT HAS WORKED ON OUR CHANNELS SO FAR:
 {learnings}
 
+VOICE — sound like a sharp friend telling you something cool, not an AI narrator:
+- Contractions, plain words, one specific detail per line (a name, a number, a place) instead of
+  general statements. Vary sentence length; a 3-word line now and then hits hard.
+- Never use these: "here's why", "here's the thing", "let's dive in", "buckle up", "you won't believe",
+  "game-changer", "in today's world", "tell me below", "let me know in the comments", "the internet
+  is buzzing", "it's not just", "but here's the twist", "mind-blowing", "fascinating", "delve",
+  "landscape", "testament", "whether you're".
+- The hook template is a direction, not wording: write a fresh hook in its spirit.
+- Don't reuse any of these recent openers or closers:
+{recent_lines}
+
 Style:
 - First line is the hook, under 12 words.
 - Short punchy sentences, ~{words} words total, conversational, no filler, no "in this video".
 - Don't say the series name in the narration (it is shown on screen).
-- 5-8 scenes. Each scene gets a stock-footage search query (2-4 plain English words describing
-  something filmable, e.g. "city skyline night", "scientist microscope" — no names of real people,
-  brands or logos).
+- 5-8 scenes.
+- Each scene gets "broll": 2-3 DIFFERENT stock-footage searches (2-4 plain English words each,
+  concrete and filmable, matching what that line says — e.g. ["frozen lake aerial", "ice cracking
+  closeup"]; no names of real people, brands or logos). The editor cuts between them every ~2 seconds.
+- Where a scene names a real place, object, animal, building, artwork, event or idea that has an English
+  Wikipedia article, set "image" to that article's exact title so a real photo of it can be shown.
+  Never for a person, a film, show, game or fictional character. Otherwise "image": "".
 
 Return JSON only:
 {{
   "title": "internal title",
-  "scenes": [{{"text": "narration for this scene", "broll": "stock footage query"}}],
+  "scenes": [{{"text": "narration for this scene", "broll": ["search 1", "search 2"], "image": ""}}],
   "caption": "post caption, 1-2 sentences + a question",
   "hashtags": ["5-8 tags without #"],
   "youtube_title": "under 70 chars",
@@ -77,18 +92,33 @@ Hook template for this series: "{hook}"
 WHAT HAS WORKED ON OUR CHANNELS SO FAR:
 {learnings}
 
+VOICE — sound like a sharp friend telling you something cool, not an AI narrator:
+- Contractions, plain words, one specific detail per line (a name, a number, a place) instead of
+  general statements. Vary sentence length; a 3-word line now and then hits hard.
+- Never use these: "here's why", "here's the thing", "let's dive in", "buckle up", "you won't believe",
+  "game-changer", "in today's world", "tell me below", "let me know in the comments", "the internet
+  is buzzing", "it's not just", "but here's the twist", "mind-blowing", "fascinating", "delve",
+  "landscape", "testament", "whether you're".
+- The hook template is a direction, not wording: write a fresh hook in its spirit.
+- Don't reuse any of these recent openers or closers:
+{recent_lines}
+
 Style:
 - First line is the hook, under 12 words.
 - Short punchy sentences, ~{words} words total, conversational, no filler.
 - Don't say the series name in the narration (it is shown on screen).
-- One or two scenes per topic, plus a hook scene and a closing scene. Each scene gets a stock-footage
-  search query (2-4 plain English words describing something filmable — no names of real people,
-  brands or logos).
+- One or two scenes per topic, plus a hook scene and a closing scene.
+- Each scene gets "broll": 2-3 DIFFERENT stock-footage searches (2-4 plain English words each,
+  concrete and filmable, matching what that line says — e.g. ["frozen lake aerial", "ice cracking
+  closeup"]; no names of real people, brands or logos). The editor cuts between them every ~2 seconds.
+- Where a scene names a real place, object, animal, building, artwork, event or idea that has an English
+  Wikipedia article, set "image" to that article's exact title so a real photo of it can be shown.
+  Never for a person, a film, show, game or fictional character. Otherwise "image": "".
 
 Return JSON only:
 {{
   "title": "internal title",
-  "scenes": [{{"text": "narration for this scene", "broll": "stock footage query"}}],
+  "scenes": [{{"text": "narration for this scene", "broll": ["search 1", "search 2"], "image": ""}}],
   "caption": "post caption naming the topics in 1-2 sentences + a question",
   "hashtags": ["5-8 tags without #"],
   "youtube_title": "under 70 chars",
@@ -112,8 +142,20 @@ def _format_bits(fmt_key: str, cfg: dict) -> dict:
             "beats": "\n".join(f"{i}. {b}" for i, b in enumerate(f["beats"], 1))}
 
 
-def write_script(trend: dict, cfg: dict, learnings: str, fmt_key: str = "why_everyone") -> dict:
+def recent_lines(drafts: dict | None, n: int = 12) -> str:
+    """Openers and closers of the latest drafts, so new scripts don't repeat them."""
+    out = []
+    for d in sorted((drafts or {}).values(), key=lambda d: d.get("created", ""))[-n:]:
+        sc = d.get("script", {}).get("scenes") or []
+        if sc:
+            out.append(f'- "{sc[0]["text"]}" … "{sc[-1]["text"]}"')
+    return "\n".join(out) or "- (none yet)"
+
+
+def write_script(trend: dict, cfg: dict, learnings: str, fmt_key: str = "why_everyone",
+                 drafts: dict | None = None) -> dict:
     bits = _format_bits(fmt_key, cfg)
+    bits["recent_lines"] = recent_lines(drafts)
     whats_new = f"\nWHAT'S NEW SINCE WE LAST COVERED IT: {trend['whats_new']}" if trend.get("whats_new") else ""
     script = llm.ask_json(SCRIPT_PROMPT.format(
         topic=trend["topic"], angle=trend["angle"], whats_new=whats_new,
@@ -123,9 +165,11 @@ def write_script(trend: dict, cfg: dict, learnings: str, fmt_key: str = "why_eve
     return script
 
 
-def write_roundup(topics: list[dict], cfg: dict, learnings: str, fmt_key: str) -> dict:
+def write_roundup(topics: list[dict], cfg: dict, learnings: str, fmt_key: str,
+                  drafts: dict | None = None) -> dict:
     """topics are in countdown order for The Week's Index (last = number one)."""
     bits = _format_bits(fmt_key, cfg)
+    bits["recent_lines"] = recent_lines(drafts)
     blocks = []
     for i, t in enumerate(topics, 1):
         blocks.append(f"[{i}] {t['topic']} — {t.get('angle', '')}\n{gather_context(t, max_signals=3, wiki_chars=500)}")

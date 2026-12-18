@@ -20,7 +20,7 @@ Last updated 2026-12-07.
 
 - Nothing is posted without the owner's ✅ in Telegram.
 - Reject unsafe topics: tragedies, politics, crime, medical, minors.
-- Stock footage only from licensed sources (Pixabay/Pexels); no copyrighted clips or music.
+- Stock footage only from licensed sources (Pixabay/Pexels), plus free-licence Wikimedia Commons pictures of non-person subjects credited in the caption (approved 2026-12-18); music only from tracks the owner put in `assets/music/`; no copyrighted clips, posters, logos or music.
 - Every claim in a script goes on the fact-check list sent with the draft.
 - AI voice is the channel's ElevenLabs voice; never imitate a real person.
 - Claim a task in handbook/TASK_BACKLOG.md (put your name in Owner) before starting it; never take over or overwrite another agent's in-progress task or branch.

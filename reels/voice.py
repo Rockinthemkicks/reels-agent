@@ -15,8 +15,13 @@ def narrate(text: str, out_mp3: Path, cfg: dict) -> list[dict]:
         f"https://api.elevenlabs.io/v1/text-to-speech/{voice_id}/with-timestamps",
         headers={"xi-api-key": key, "Content-Type": "application/json"},
         json={"text": text, "model_id": cfg["voice"]["model_id"],
-              "voice_settings": {"stability": 0.45, "similarity_boost": 0.8,
-                                 "speed": cfg["voice"].get("speed", 1.0)}},
+              "voice_settings": {
+                  # lower stability + some style = more expressive, less "AI narrator" (2026-12-18)
+                  "stability": cfg["voice"].get("stability", 0.32),
+                  "similarity_boost": cfg["voice"].get("similarity_boost", 0.8),
+                  "style": cfg["voice"].get("style", 0.35),
+                  "use_speaker_boost": True,
+                  "speed": cfg["voice"].get("speed", 1.0)}},
         timeout=180)
     r.raise_for_status()
     data = r.json()

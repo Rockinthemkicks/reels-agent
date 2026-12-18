@@ -20,7 +20,7 @@ FORMATS = {
             "say it's 'just starting to spike' instead.",
             "What it is, in one line.",
             "Why it's catching on right now.",
-            "Close with: follow so you hear about the next one first.",
+            "End on a line in the spirit of: follow so you hear about the next one first.",
         ],
     },
     "why_everyone": {
@@ -44,7 +44,7 @@ FORMATS = {
             "What it is and when it's out (only if the date is in the sources).",
             "The 2-3 things worth knowing beforehand.",
             "Say plainly: no spoilers here.",
-            "Close with: are you seeing it?",
+            "End on a line in the spirit of: are you seeing it?",
             "B-roll must be generic (cinema, audience, popcorn, screens) — never trailers, posters or actors.",
         ],
     },
@@ -58,7 +58,7 @@ FORMATS = {
             "Surprising fact two — start with 'Two:'.",
             "Surprising fact three — start with 'Three:'.",
             "Why it's trending now.",
-            "Close with: which one surprised you?",
+            "End on a line in the spirit of: which one surprised you?",
         ],
     },
     "todays_index": {
@@ -70,7 +70,7 @@ FORMATS = {
             "Topic 1 in about 12 seconds: what it is and why people care. Start with 'Number one:'.",
             "Topic 2 the same way ('Number two:').",
             "Topic 3 the same way ('Number three:').",
-            "Close with: which one will last?",
+            "End on a line in the spirit of: which one will last?",
         ],
     },
     "weeks_index": {
@@ -81,7 +81,7 @@ FORMATS = {
             "Hook (use or adapt the hook template).",
             "Topics 5 down to 1, about 8 seconds each, counted down ('Number five:' … 'Number one:'). "
             "Use the order given (it is already ranked; the last listed is number one).",
-            "Close with: what did we miss?",
+            "End on a line in the spirit of: what did we miss?",
         ],
     },
 }

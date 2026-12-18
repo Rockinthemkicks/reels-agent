@@ -60,7 +60,21 @@ voice:
   # ElevenLabs. Leave voice_id blank to use the ELEVENLABS_VOICE_ID secret.
   voice_id: ""
   model_id: eleven_multilingual_v2
-  speed: 1.05
+  speed: 1.08
+  stability: 0.32          # lower = more expressive (0.25-0.5 is sensible)
+  similarity_boost: 0.8
+  style: 0.35              # 0 = flat read, higher = more emotion (above ~0.5 can sound odd)
+
+# Editing style (2026-12-18): fast cuts, motion, whooshes, music, progress bar
+editing:
+  cut_seconds: 2.2         # new shot about every N seconds
+  motion_amount: 0.10      # how far each shot zooms or pans (0.10 = 10%)
+  real_images: true        # use free-licence Wikimedia Commons pictures of the actual subject
+  max_images: 3            # per reel
+  whooshes: true           # soft whoosh on each scene change
+  music_folder: assets/music   # put royalty-free tracks here; one is picked at random (empty = no music)
+  music_volume: 0.18       # music level under the voice (it also ducks while the voice speaks)
+  progress_bar_px: 12
 
 captions:
   words_per_chunk: 3
