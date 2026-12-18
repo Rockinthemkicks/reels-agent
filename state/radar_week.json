@@ -1,0 +1,256 @@
+{
+  "avengers: doomsday": {
+    "topic": "Avengers: Doomsday",
+    "angle": "Why everyone is talking about Avengers: Doomsday as reviews land, and how it sets up Secret Wars",
+    "score": 5.55,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday reviews",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
+        "context": "Bluesky trend (entertainment)"
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "ah meng": {
+    "topic": "Ah Meng",
+    "angle": "Who was Ah Meng, the orangutan who became a global tourism icon, and why is she trending again?",
+    "score": 3.57,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Ah Meng",
+        "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "dune: part three": {
+    "topic": "Dune: Part Three",
+    "angle": "Dune: Part Three hits theaters. What to remember from the first two films before you watch.",
+    "score": 3.19,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Dune: Part Three",
+        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Dune: Part Three hits theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "megabonk viral game": {
+    "topic": "Megabonk viral game",
+    "angle": "A solo dev secretly made a viral game called Megabonk. How did it blow up?",
+    "score": 3.13,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "I Secretly Made a Viral Game",
+        "url": "https://youtu.be/-sGBeJfB8MU",
+        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "first chess update in 2000 years": {
+    "topic": "First chess update in 2000 years",
+    "angle": "Chess is getting a rules update. What is changing?",
+    "score": 2.51,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "FIRST CHESS UPDATE IN 2000 YEARS",
+        "url": "https://youtu.be/hO22ksNdfmg",
+        "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "raft: the deep expansion": {
+    "topic": "Raft: The Deep expansion",
+    "angle": "Raft is getting a deep-sea expansion. What the reveal trailer shows.",
+    "score": 2.22,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Raft: The Deep - Expansion Reveal Trailer",
+        "url": "https://youtu.be/v_J1i9PC65k",
+        "context": "Get ready to dive into the depths of the upcoming Raft expansion ‘The Deep’. Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles and the sunken ruins of a hopeful past. Coming early 2027. \n\nGet Raft here: https://store.steampowered.com/app/648800/Raft/"
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "the star of bethlehem": {
+    "topic": "The Star of Bethlehem",
+    "angle": "The Star of Bethlehem may not have been a star at all. Here is what astronomers now suggest.",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "The Star of Bethlehem may not have been a star at all — or any other cosmic object",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdmYxamJ2akVoT3VoTnNWZEZlemprRVNVY3FFUmw2QWFlLTl5dDZqNmI1dGVuWDN6eFRyTU9obkM3Yjc5RUVLODB1Y3dEZmhpX0RTMVhWeFVnOVl2c0Vod1B2amg1SDd5VVdUVnAycWVkdnJCbERWTHhlOEl0TS04dTVHNENldHdxR3NSYjRleURyX1Z0Mi10V1hqUW9zZVdXeTZ4dVJRa0tIeVVCcjNIMXo2ZHduMVNmYWc?oc=5",
+        "context": "Google News top story (Space)"
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "jumanji: open world final trailer": {
+    "topic": "Jumanji: Open World final trailer",
+    "angle": "The final Jumanji: Open World trailer is out. Here is what we know a week before release.",
+    "score": 1.5,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "JUMANJI: OPEN WORLD - Final Trailer (4K)",
+        "url": "https://youtu.be/SLiWA0DIMQw",
+        "context": "Donuts, baby!\n\nWatch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets.\n\nFollow Us On Social:\nhttps://www.facebook.com/JumanjiMovie\nhttps://www.twitter.com/JumanjiMovie\nhttps://www.instagram.com/JumanjiMovie\nhttps://www.tiktok.com/@jumanjimovie\n\nTh"
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "golmaal 5 trailer": {
+    "topic": "Golmaal 5 trailer",
+    "angle": "The Golmaal gang is back. What to know about Golmaal 5 before its Jan 2027 release.",
+    "score": 1.43,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
+        "url": "https://youtu.be/Olfqn9XLvdI",
+        "context": "The OG gang is back with a whole new dose of madness! ❤️\nThe official trailer of #Golmaal5 is out now.\nIn cinemas 8th January 2027.\n.\n.\n.\n#AjayDevgn #AkshayKumar #ArshadWarsi #TussharKapoor #KunalKemmu #ShreyasTalpade #SharmanJoshi\n\nCredits: Rohit Shetty Picturez, Authum Entertainment, Katha Studios"
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "spaceballs 2: the new one": {
+    "topic": "Spaceballs 2: The New One",
+    "angle": "Spaceballs is getting a sequel, with Rick Moranis back. What the teaser reveals.",
+    "score": 1.35,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
+        "url": "https://youtu.be/GBfZabLT1I8",
+        "context": "Official Spaceballs 2: The New One Movie Teaser Trailer 2027 | More ➤ https://KinoCheck.com/App | Rick Moranis Movie Trailer | Cinema: 23 Apr 2027 | Details ➤ https://KinoCheck.com/movie/wde/spaceballs-2-the-new-one-2027?utm_source=youtube&utm_medium=description\nForty years after the events of the f"
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "why florida's population growth slowed": {
+    "topic": "Why Florida's population growth slowed",
+    "angle": "Where did everyone go? Why Florida's boom is cooling.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Where did everyone go? Why Florida’s population growth has slowed",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWtqSVdadGQ0aThweE9xQVNpNTJ0aEswMmNuN080WnVwanM2T2hrMFdiX2xNSHVfd1pCa3RMZlBrdkVSQVdWWjNuSVBmUHFsN3BEbThLUnN2U3YycXV1b1A0ZURRakNqd2dCM01mOC0tU1VsdDJOMFRXeHZIX09lRk1XSWM4U0JqUWlzYnFEcjNQUzNoNjl4SXVwdUV0N09rdkww?oc=5",
+        "context": "Google News top story (Tampa Bay Times)"
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "play house horror trailer": {
+    "topic": "Play House horror trailer",
+    "angle": "A couple renovates a dilapidated house in the new horror Play House. Here is what the trailer shows.",
+    "score": 1.05,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
+        "url": "https://youtu.be/UYVF-4ZTXFw",
+        "context": "\"The stuff of nightmares.\" Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.\n\nWhile renovating a dilapidated house in hopes of winning back his ex, Elliot (Will Harrison) discovers VHS tapes of a forgotten children’s TV show, Mr. Morton’s Monster Alley."
+      },
+      {
+        "source": "youtube",
+        "title": "PLAY HOUSE | Official Trailer",
+        "url": "https://youtu.be/BebPcLANCgg",
+        "context": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.\n\nDirected by: Nicolas Curcio\nWritten by: Nicolas Curcio, Kirby Gladstein\nStarring: Will Harrison, James Urbaniak, Jessica Sula, Jordan Gonzalez\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van"
+      }
+    ],
+    "seen": "2026-12-18T22:52:12+00:00"
+  }
+}

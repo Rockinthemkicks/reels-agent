@@ -30,6 +30,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-18 15:52 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday (rising), Ah Meng (early), Dune: Part Three (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Claude (engineer)] Finished — 2026-12-18 12:49 · Workflow 01
 • Did: Owner-approved new reel style: fast cuts with motion, Wikimedia Commons photos, whooshes, pop captions, progress bar, music support, livelier voice, banned stock phrases
 • Next: Check the first real draft's look; owner to add royalty-free tracks to assets/music
@@ -361,14 +369,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-13 06:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Heavyweight boxing buzz (Joshua, Fury, Usyk, Wilder, Bakole) (early), GTA VI: The Album and the airport (early), The Game Awards 2026 reveals (late)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-13 00:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Heavyweight boxing buzz (Fury, Joshua, Usyk, Wilder) (early), Game Awards 2026 biggest reveals (late), GTA VI music and airport (late)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

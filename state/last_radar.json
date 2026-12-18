@@ -1,98 +1,127 @@
 {
-  "at": "2026-12-18T19:01:32+00:00",
+  "at": "2026-12-18T22:52:12+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday / Doctor Doom / Marvel's next phase",
-      "score": 5.57,
+      "topic": "Avengers: Doomsday",
+      "score": 5.55,
       "stage": "rising",
-      "growth": 18.8,
+      "growth": 11.3,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "Doomsday has by far the largest volume of any signal, plus related spikes on Bluesky and Wikipedia, and the topic suits stock cinema and comic footage. Facts must stick to confirmed casting and release info, not rumours."
+      "why": "Very high search volume, broad appeal, and easy to cover with generic cinema stock footage."
     },
     {
-      "topic": "Harvest now, decrypt later",
-      "score": 4.76,
-      "stage": "early",
-      "growth": 274.4,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "A surprising, easy-to-grasp cybersecurity concept with broad appeal that works with generic server, code and lock footage, and it is growing fast on Wikipedia."
-    },
-    {
-      "topic": "Shadow libraries (Library Genesis, Anna's Archive, Z-Library)",
-      "score": 3.61,
-      "stage": "early",
-      "growth": 16.8,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "Three related pages are trending together, and the topic is an explainer on access to knowledge versus copyright. Keep it neutral and don't tell viewers how to use the sites."
-    },
-    {
-      "topic": "Ah Meng, Singapore's famous orangutan",
+      "topic": "Ah Meng",
       "score": 3.57,
       "stage": "early",
       "growth": 859.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "It's a feel-good animal story with a huge growth spike (859.8) and a charming angle. The reason for the spike isn't clear from the signals, so check it before writing, and avoid dwelling on her death."
-    },
-    {
-      "topic": "Christmas traditions: Santa Claus and tree decorating",
-      "score": 2.6,
-      "stage": "rising",
-      "growth": 2.7,
-      "sources": [
-        "bluesky",
-        "wikipedia"
-      ],
-      "why": "It's seasonal, broadly appealing and easy to show with stock footage. The signals are thin, so the facts would need checking against reliable sources."
-    },
-    {
-      "topic": "Megabonk: how a solo dev made a viral game",
-      "score": 2.44,
-      "stage": "early",
-      "growth": 13.7,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Indie success stories appeal to gamers and aspiring creators, but the signal has few concrete facts and the footage would be mostly generic."
+      "why": "Huge Wikipedia spike for an animal celebrity, but the signals don't say why she is trending, so the facts need checking."
     },
     {
       "topic": "Dune: Part Three",
-      "score": 2.28,
+      "score": 3.19,
       "stage": "rising",
       "growth": 3.1,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "It has strong volume and an established fanbase, but the signals give little beyond the release itself, so the facts would need confirming."
+      "why": "Major release with strong Wikipedia and Bluesky interest and broad sci-fi appeal."
     },
     {
-      "topic": "Narnia: The Magician's Nephew trailer (Greta Gerwig)",
-      "score": 1.19,
-      "stage": "late",
-      "growth": 31.8,
+      "topic": "Megabonk viral game",
+      "score": 3.13,
+      "stage": "early",
+      "growth": 17.6,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has strong views (49M) and wide fan appeal. It's a standard trailer story, so the angle has to be about the book's lore."
+      "why": "A solo-dev success story with broad gaming appeal, but the signals hold few hard facts."
     },
     {
-      "topic": "Guggenheim Abu Dhabi opens",
-      "score": 1.0,
+      "topic": "First chess update in 2000 years",
+      "score": 2.51,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 8.1,
       "sources": [
-        "google_trends"
+        "youtube"
       ],
-      "why": "It's a quirky culture-and-money story with decent visuals, but the volume is low and the signals are limited."
+      "why": "A curiosity hook with broad appeal, but the specific rule change must be verified before drafting."
+    },
+    {
+      "topic": "Raft: The Deep expansion",
+      "score": 2.22,
+      "stage": "early",
+      "growth": 9.8,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A well-known survival game with a clear hook, but a narrower audience and limited facts."
+    },
+    {
+      "topic": "The Star of Bethlehem",
+      "score": 1.63,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A seasonal, curiosity-driven science story that works well with night-sky stock footage."
+    },
+    {
+      "topic": "Jumanji: Open World final trailer",
+      "score": 1.5,
+      "stage": "early",
+      "growth": 1.8,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Family-friendly franchise with 1M+ views and an imminent release date."
+    },
+    {
+      "topic": "Golmaal 5 trailer",
+      "score": 1.43,
+      "stage": "late",
+      "growth": 31.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Trailer with 9.7M views and strong regional demand, though the audience is narrower."
+    },
+    {
+      "topic": "Spaceballs 2: The New One",
+      "score": 1.35,
+      "stage": "early",
+      "growth": 1.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Nostalgic hook with a confirmed 2027 date and a teaser to explain."
+    },
+    {
+      "topic": "Why Florida's population growth slowed",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A curiosity-driven explainer on a broad topic, but the signals hold few facts and politics must be kept out."
+    },
+    {
+      "topic": "Play House horror trailer",
+      "score": 1.05,
+      "stage": "late",
+      "growth": 9.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Two trailer signals with high views and a clear horror hook, shown easily with stock footage."
     }
   ]
 }
