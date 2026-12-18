@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-17 18:02 · Workflow 01
+• Did: drafted a reel about "NYC Amazon delivery law" (rising), sent for approval
+• Key findings: top trends: NYC Amazon delivery law (rising), TikTok record EU fine (early), US Chinese car ban vote (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-17 15:52 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday and Secret Wars (rising), Ah Meng the orangutan (early), Anna Anderson, the Anastasia claimant (early)
@@ -371,15 +379,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Blocked:
    – couldn't make "Voyager 1 phones home": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
    – couldn't make "401(k) provider cyber incident lockout": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-11 09:40 · Workflow 01
-• Did: Run finished
-• Key findings: top trends: Spaceballs: The New One / Mel Brooks (early), Time Person of the Year (early), Passport data leak of high-profile figures (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked:
-   – couldn't make "Spaceballs: The New One / Mel Brooks": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
-   – couldn't make "Time Person of the Year": 401 Client Error: Unauthorized for url: https://api.elevenlabs.io/v1/text-to-speech/g14YnDYCsy3k7XLlcKlO/with-timestamps
 ```
 

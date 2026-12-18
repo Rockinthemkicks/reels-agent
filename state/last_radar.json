@@ -1,76 +1,57 @@
 {
-  "at": "2026-12-17T22:52:51+00:00",
+  "at": "2026-12-18T01:01:14+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday and Secret Wars",
-      "score": 5.04,
+      "topic": "NYC Amazon delivery law",
+      "score": 2.09,
       "stage": "rising",
-      "growth": 12.9,
+      "growth": 1.5,
       "sources": [
-        "google_trends",
-        "wikipedia"
+        "bluesky",
+        "google_news"
       ],
-      "why": "Huge audience and rising searches, plus a concrete Feige confirmation in the signals. Use generic cinema footage and avoid copyrighted clips."
+      "why": "Everyday shopping relevance and visual stock footage of parcels and delivery vans. The signals lack details of the law, so the script needs a fact-check of the provisions before drafting."
     },
     {
-      "topic": "Ah Meng the orangutan",
-      "score": 3.57,
-      "stage": "early",
-      "growth": 1918.7,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "The spike is huge (about 1,900x growth), and an animal-celebrity story has wide appeal and works with zoo and animal stock footage. The reason for the spike is not in the signals, so check the facts and the trigger (possibly an anniversary or doodle) before scripting."
-    },
-    {
-      "topic": "Anna Anderson, the Anastasia claimant",
-      "score": 3.57,
-      "stage": "early",
-      "growth": 109.8,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "A classic historical mystery with a clear twist. It is a long-past event, but the Romanov backstory touches on executions, so keep the tone factual. The signals don't say why it is trending, so verify the facts."
-    },
-    {
-      "topic": "TikTok €1.9bn EU fine over 'slot machine-like' app",
+      "topic": "TikTok record EU fine",
       "score": 1.86,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Broad appeal and a strong hook. The fine is a regulatory story, not a partisan one, and it works over generic phone and scrolling stock footage. The signals give only the headline, so the specific findings need verifying before scripting."
+      "why": "Broad appeal and a direct link to the audience's own scrolling habits. It is a regulatory story, not partisan, and it works over generic phone and app stock footage. Fact-check the fine amount and the regulator's stated reasons before drafting."
     },
     {
-      "topic": "Greta Gerwig's Narnia: The Magician's Nephew",
+      "topic": "US Chinese car ban vote",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Strong curiosity for car fans with plenty of car stock footage. It is trade and legislation rather than a partisan fight, but the signals conflict on where the bill stands (House passed vs Senate vote), so verify first."
+    },
+    {
+      "topic": "Narnia: The Magician's Nephew (Greta Gerwig)",
       "score": 1.67,
       "stage": "late",
-      "growth": 32.1,
+      "growth": 32.6,
       "sources": [
         "youtube"
       ],
-      "why": "A beloved franchise with a new trailer, a known director and release dates in the signals. The explainer can lean on the book's prequel story. Cinema and fantasy stock footage should cover it."
+      "why": "Two trailer signals with strong views and a well-known story. The signals give the release dates and the director, but the Netflix and theater dates come from the 2027 trailer listing and need checking."
     },
     {
-      "topic": "Neuromancer on Apple TV",
-      "score": 1.07,
+      "topic": "Bluesky post editing beta",
+      "score": 1.03,
       "stage": "early",
-      "growth": 1.2,
+      "growth": 1.1,
       "sources": [
-        "youtube"
+        "bluesky"
       ],
-      "why": "Strong curiosity for sci-fi fans, and the book's influence on cyberpunk gives plenty of facts. Appeal is narrower than the bigger franchises above."
-    },
-    {
-      "topic": "Oreo's leaked new logo",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "A light, relatable brand story that works with food and packaging stock footage. The signals offer only headlines, so details about the design are thin."
+      "why": "Easy tech explainer with an audience on social platforms. The signals have almost no detail, so facts must be sourced before drafting."
     }
   ]
 }

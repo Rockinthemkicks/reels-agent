@@ -1328,5 +1328,83 @@
       "message_id": 121,
       "file_id": "BAACAgEAAxkDAAN5ayM038-npmYv14MkbPHMKwFVwFgAAnoHAAJ3LSBFoUoJ42fvyIg9BA"
     }
+  },
+  "cd0ef689": {
+    "created": "2026-12-18T01:02:15+00:00",
+    "day": "2026-12-18",
+    "status": "pending",
+    "trend": {
+      "topic": "NYC Amazon delivery law",
+      "angle": "New York City just passed a law that changes how Amazon delivers your packages. Here is what could be different at your door.",
+      "score": 2.09,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "google_news"
+      ]
+    },
+    "script": {
+      "title": "NYC Amazon delivery law",
+      "scenes": [
+        {
+          "text": "New York just changed how Amazon delivers your packages.",
+          "broll": "delivery boxes doorstep"
+        },
+        {
+          "text": "The City Council reportedly passed a new law, and people are already talking about it online.",
+          "broll": "city hall building"
+        },
+        {
+          "text": "Headlines say it changes how packages get delivered in the city.",
+          "broll": "delivery van street"
+        },
+        {
+          "text": "The full details are still coming out, so we won't guess.",
+          "broll": "person reading phone"
+        },
+        {
+          "text": "But think about everything delivery touches. Your doorstep. The driver. The timing. The truck on your block.",
+          "broll": "apartment building entrance"
+        },
+        {
+          "text": "Any of those could look different, depending on the final rules.",
+          "broll": "city traffic aerial"
+        },
+        {
+          "text": "If you order in New York, watch your next delivery closely.",
+          "broll": "package arriving door"
+        },
+        {
+          "text": "What's the one thing you'd change about how packages reach you? Tell me below.",
+          "broll": "person opening package"
+        }
+      ],
+      "caption": "New York City just passed a law that reportedly changes how Amazon delivers packages. The details are still emerging, so what would you want to see change at your door?",
+      "hashtags": [
+        "nyc",
+        "amazon",
+        "newyork",
+        "delivery",
+        "packages",
+        "news",
+        "shopping",
+        "trending"
+      ],
+      "youtube_title": "NYC just changed how Amazon delivers your packages",
+      "fact_check": [
+        "NYC Council passed a law that changes how Amazon delivers packages (source: Google News top story, WSJ headline: 'NYC Council Passes Law That Changes How Amazon Delivers Packages').",
+        "The NYC Amazon delivery bill vote is a trending topic on Bluesky (source: Bluesky trend, tagged politics).",
+        "'Reportedly' is used because the source material is a headline only. The script makes no claims about what the law requires, when it takes effect, the vote count, or who sponsored it.",
+        "The 'doorstep, driver, timing, truck' lines are framing questions, not claims about the law's contents.",
+        "REVIEWER NOTE: the Bluesky trend is tagged 'politics'. The script stays neutral and takes no side, but the owner should confirm this fits the unsafe-topics rule before approving.",
+        "REVIEWER NOTE: I could not check drafts from the last 7 days for duplicates. Please confirm this topic hasn't been drafted recently.",
+        "REVIEWER NOTE: before posting, check the WSJ article for the actual details. The script could then be updated with specifics."
+      ],
+      "narration": "New York just changed how Amazon delivers your packages. The City Council reportedly passed a new law, and people are already talking about it online. Headlines say it changes how packages get delivered in the city. The full details are still coming out, so we won't guess. But think about everything delivery touches. Your doorstep. The driver. The timing. The truck on your block. Any of those could look different, depending on the final rules. If you order in New York, watch your next delivery closely. What's the one thing you'd change about how packages reach you? Tell me below."
+    },
+    "telegram": {
+      "message_id": 136,
+      "file_id": "BAACAgEAAxkDAAOIaySGF4GPr-ELknOccX7NLuZ5n-0AAsIJAAIH8CFFpvcJqy5ViNc9BA"
+    }
   }
 }
