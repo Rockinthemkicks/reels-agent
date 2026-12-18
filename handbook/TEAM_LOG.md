@@ -28,6 +28,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-18 06:59 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday (rising), Library Genesis and Anna's Archive (early), Ah Meng (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-18 06:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday / Secret Wars (rising), Ah Meng (early), Library Genesis and Anna's Archive (early)
@@ -365,14 +373,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-12 06:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: The Game Awards 2026 biggest reveals (late), Punch the monkey (early), Joshua beats Tyson Fury (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-12 03:10 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Punch the monkey goes viral (early), The Game Awards 2026 biggest reveals (late), GTA VI: The Album lineup (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
