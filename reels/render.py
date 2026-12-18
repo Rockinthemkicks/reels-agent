@@ -31,7 +31,7 @@ def _ts(t: float) -> str:
     return f"{int(h)}:{int(m):02d}:{s:05.2f}"
 
 
-def write_ass(words: list[dict], path: Path, cfg: dict) -> None:
+def write_ass(words: list[dict], path: Path, cfg: dict, series: str = "") -> None:
     c, r = cfg["captions"], cfg["reel"]
     n = c["words_per_chunk"]
     header = f"""[Script Info]
@@ -42,11 +42,17 @@ PlayResY: {r['height']}
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,{c['font']},{c['font_size']},&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,3,5,80,80,0,1
+Style: Series,{c['font']},{int(c['font_size'] * 0.62)},&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,2,0,3,18,0,8,80,80,{int(r['height'] * 0.12)},1
+Style: Brand,{c['font']},{int(c['font_size'] * 0.38)},{c['highlight_color']},&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,4,0,1,3,0,8,80,80,{int(r['height'] * 0.12) - int(c['font_size'] * 0.5)},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines = []
+    if series:  # series title card for the first ~2 seconds (boxed, top of frame)
+        secs = cfg.get("series_card_seconds", 2.2)
+        lines.append(f"Dialogue: 1,{_ts(0)},{_ts(secs)},Brand,,0,0,0,,{{\\fad(150,250)}}THE ATTENTION INDEX")
+        lines.append(f"Dialogue: 1,{_ts(0)},{_ts(secs)},Series,,0,0,0,,{{\\fad(150,250)}}{series.upper()}")
     for i in range(0, len(words), n):
         chunk = words[i:i + n]
         chunk_end = words[i + n]["start"] if i + n < len(words) else chunk[-1]["end"] + 0.3
@@ -61,7 +67,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     path.write_text(header + "\n".join(lines) + "\n")
 
 
-def build_reel(scenes, words, voice_mp3: Path, clips: list[Path], out: Path, cfg: dict) -> Path:
+def build_reel(scenes, words, voice_mp3: Path, clips: list[Path], out: Path, cfg: dict,
+               series: str = "") -> Path:
     r = cfg["reel"]
     W, H, fps = r["width"], r["height"], r["fps"]
     work = out.parent
@@ -84,7 +91,7 @@ def build_reel(scenes, words, voice_mp3: Path, clips: list[Path], out: Path, cfg
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(concat), "-c", "copy", str(joined)])
 
     subs = work / "captions.ass"
-    write_ass(words, subs, cfg)
+    write_ass(words, subs, cfg, series)
 
     # bitrate capped so a 45s reel stays < 19 MB (Telegram bot download limit is 20 MB)
     run_in(work, ["ffmpeg", "-y", "-i", joined.name, "-i", str(voice_mp3.resolve()),

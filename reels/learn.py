@@ -37,9 +37,37 @@ def learnings(drafts: dict) -> str:
         posted.sort(key=lambda d: d["stats"]["views"], reverse=True)
 
         def fmt(d):
-            return (f"- {d['stats']['views']} views | stage={d['trend']['stage']} | "
+            return (f"- {d['stats']['views']} views | format={d.get('format', 'why_everyone')} | "
+                    f"stage={d['trend']['stage']} | "
                     f"topic: {d['trend']['topic']} | hook: \"{d['script']['scenes'][0]['text']}\"")
         out += "Best performers:\n" + "\n".join(map(fmt, posted[:3]))
         out += "\nWorst performers:\n" + "\n".join(map(fmt, posted[-3:]))
         out += "\nCopy what the best hooks do; avoid what the worst ones do."
+    out += format_summary(drafts)
     return out
+
+
+def format_summary(drafts: dict) -> str:
+    """Approval rate and average views per series, once a series has 3+ decided drafts."""
+    by = {}
+    for d in drafts.values():
+        f = d.get("format")
+        if not f:
+            continue
+        b = by.setdefault(f, {"approved": 0, "rejected": 0, "views": []})
+        if d.get("status") in ("approved", "posted", "published"):
+            b["approved"] += 1
+        elif d.get("status") == "rejected":
+            b["rejected"] += 1
+        if d.get("stats"):
+            b["views"].append(d["stats"]["views"])
+    lines = []
+    for f, b in sorted(by.items()):
+        decided = b["approved"] + b["rejected"]
+        if decided < 3:
+            continue
+        line = f"- {f}: {b['approved']}/{decided} approved"
+        if b["views"]:
+            line += f", avg {sum(b['views']) // len(b['views'])} views over {len(b['views'])} posts"
+        lines.append(line)
+    return ("\nBy series:\n" + "\n".join(lines)) if lines else ""

@@ -24,3 +24,8 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - PROPOSED: Workflow 02 / process_approvals.py: retry network errors 3 times with backoff before failing the run.
 - PROPOSED: Workflow 07 doc: replace the permission note with 'pages_read_user_content or Page Public Content Access, plus read_insights, instagram_manage_insights and pages_read_engagement' (the Dec 14 error was #10 for pages_read_user_content).
 - PROPOSED: Workflow 07 / social/insights.py: when posts or followers read 0, add a line saying whether the posts were really absent or the read failed.
+
+### 2026-12-18 — approved by the owner
+- APPROVED: Five repeatable series formats: Early Signal; Why Is Everyone Talking About…?; The 40-Second Catch-Up; Wait, That's Real?; Today's Index (The Week's Index on Sundays). Beat sheets and pick rules live in `reels/formats.py`.
+- APPROVED: Build them into the repo: format-aware writer (`reels/writer.py`), pick rules and roundups (`make_reels.py`), a series title card (`reels/render.py`). The daily cap stays at 2; the day's 2nd draft becomes the roundup when 3+ eligible topics are left over.
+- APPROVED: 7-day duplicate-topic check before drafting (the Manager's 2026-12-14 proposal). A repeat is drafted only with a clear new development, which is shown in the Telegram draft.

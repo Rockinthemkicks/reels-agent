@@ -15,6 +15,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#15** (2026-12-14, Manager → Trend Scout + Writer): Before drafting, compare the topic with drafts from the last 7 days. Don't draft the same subject or a near-duplicate angle (Primitive accumulation twice, boxing twice, GTA VI three times) unless there is a clear new development, and say what is new.
 - **#16** (2026-12-14, Manager → Insights): Facebook insights error '(#10) needs pages_read_user_content or Page Public Content Access' means the token lacks that permission. Add it to the System User token and regenerate it. Report that cause instead of the raw error.
 - **#17** (2026-12-15, Publisher → Publisher): Workflow 06 failed with: youtube: ❌ Google rejected the keys (invalid_grant); sign in again. Check this before repeating the step.
+- **#18** (2026-12-18, Claude (engineer)): Each draft now records its series in drafts[id]['format']; roundup drafts also list 'topics'. Keep both when changing the draft record, because the duplicate check and per-series stats read them.
 
 ## Recent problems
 
@@ -26,6 +27,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Claude (engineer)] Finished — 2026-12-18 12:29 · Workflow 01
+• Did: Added five owner-approved series formats (beat sheets, pick rules, roundups, title card) and the 7-day duplicate check
+• Next: Watch the next Workflow 01 run and the first draft's title card; compare series after 20 posts
+• Blocked: No reel has posted yet: 19 drafts await approval, YouTube needs a fresh sign-in, TikTok not connected
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-18 12:01 · Workflow 01
@@ -365,14 +373,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – drafted a reel about "Punch the monkey" (early), sent for approval
    – drafted a reel about "Grand Theft Auto VI: The Album" (early), sent for approval
 • Key findings: top trends: Punch the monkey (early), Grand Theft Auto VI: The Album (early), The Game Awards 2026 reveals (late)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-12 12:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: The Game Awards 2026 biggest reveals (late), Punch the monkey (early), Avengers: Doomsday hype and Doctor Doom (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

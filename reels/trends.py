@@ -275,10 +275,14 @@ Rules:
 - reel_potential 0-10: curiosity, broad appeal, can be shown with generic stock footage,
   enough facts in the signals to explain it accurately.
 - Only include groups with reel_potential >= 5.
+- kind: "release" for a film, TV show, game or album release/trailer/premiere; "oddity" for an
+  obscure or surprising subject that isn't breaking news (an old concept, animal, place, fact or
+  internet curiosity); "news" for a fresh event or announcement; "other" for anything else.
 
 Return JSON only:
 [{{"topic": "short name", "signal_ids": [ids], "angle": "the hook/angle for the reel",
-   "reel_potential": 0-10, "safe": true/false, "why": "one sentence"}}]
+   "reel_potential": 0-10, "safe": true/false, "kind": "release|oddity|news|other",
+   "why": "one sentence"}}]
 
 Signals (id | source | title | volume | growth | context):
 {signals}"""
@@ -317,6 +321,7 @@ def rank(signals: list[Signal], cfg: dict, made_topics: list[str]) -> list[dict]
             * (sc["saturated_penalty"] if saturated else 1.0)
         ranked.append({
             "topic": g["topic"], "angle": g.get("angle", ""), "why": g.get("why", ""),
+            "kind": g.get("kind", "other") if g.get("kind") in ("release", "oddity", "news") else "other",
             "score": round(score, 2), "growth": round(growth, 1), "sources": sorted(sources),
             "stage": "late" if saturated else ("early" if len(sources) == 1 else "rising"),
             "signals": [asdict(m) for m in members],

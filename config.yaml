@@ -44,10 +44,17 @@ llm:
   max_tokens: 4000
 
 reel:
-  target_seconds: 40       # keep under ~45 so the file stays small for Telegram
+  target_seconds: 40       # default length; each series sets its own (reels/formats.py)
+  max_seconds: 50          # hard ceiling so the file stays under Telegram's 20 MB limit
   width: 1080
   height: 1920
   fps: 30
+
+# Series formats (approved 2026-12-18). Rules for picking one live in reels/formats.py.
+formats:
+  roundups: true           # the day's 2nd draft becomes Today's Index (Sunday: The Week's Index)
+                           # when 3+ eligible topics are left over; false = single reels only
+series_card_seconds: 2.2   # how long the series title card shows at the start
 
 voice:
   # ElevenLabs. Leave voice_id blank to use the ELEVENLABS_VOICE_ID secret.
