@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-19T07:01:01+00:00",
+  "at": "2026-12-19T13:01:33+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday reactions and Doctor Doom theories",
+      "topic": "Avengers: Doomsday reviews and reactions",
       "score": 6.78,
       "stage": "rising",
       "growth": 10.5,
@@ -12,7 +12,7 @@
         "wikipedia",
         "youtube"
       ],
-      "why": "The topic appears across Wikipedia, YouTube, Bluesky and Google Trends, so interest is high. Footage must be generic only (no studio clips), and it must be checked against the last 7 days of drafts."
+      "why": "It is the biggest cross-source signal and has huge volume, but studio clips can't be used, so it relies on generic cinema footage and review quotes."
     },
     {
       "topic": "Harvest now, decrypt later",
@@ -22,80 +22,99 @@
       "sources": [
         "wikipedia"
       ],
-      "why": "The Wikipedia page is spiking (+314 growth). It's a surprising, easy-to-explain concept that works with generic server and data-center stock footage."
+      "why": "The concept is surprising and easy to explain, it affects everyone, and generic server and code footage fits it well."
     },
     {
-      "topic": "Dune: Part Three hits theaters",
-      "score": 2.44,
+      "topic": "Dune: Part Three release and China pulling screenings",
+      "score": 3.9,
       "stage": "rising",
       "growth": 3.8,
       "sources": [
         "bluesky",
+        "google_news",
         "wikipedia"
       ],
-      "why": "It's a major franchise release trending on Wikipedia and Bluesky, but only generic footage can be used and the signals add few details."
+      "why": "A big film release plus a surprising news hook from three sources. The reason for the China pull isn't in the signals, so it needs a fact-check."
     },
     {
-      "topic": "Skydance and Xbox: Halo movie and Warcraft TV show",
-      "score": 2.09,
-      "stage": "rising",
-      "growth": 1.5,
+      "topic": "Ah Meng the orangutan",
+      "score": 3.57,
+      "stage": "early",
+      "growth": 486.8,
       "sources": [
-        "bluesky",
-        "google_news"
+        "wikipedia"
       ],
-      "why": "Gamers have wide interest in this fresh announcement, and it's confirmed by both Variety and Bluesky trends."
-    },
-    {
-      "topic": "Whitecaps win MLS Cup amid relocation threat",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "It's an emotional sports story with a clear narrative, but the signals give limited detail on the relocation threat."
-    },
-    {
-      "topic": "Megabonk viral game",
-      "score": 1.22,
-      "stage": "late",
-      "growth": 15.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The source video has over 5M views and the underdog story has broad appeal, but the signals hold few hard facts, so the script needs verification."
+      "why": "A surge in interest in a famous zoo animal is a charming curiosity, but the signals give few facts, so it needs checking against Wikipedia."
     },
     {
       "topic": "Kagurabachi anime announcement",
-      "score": 1.21,
+      "score": 2.98,
       "stage": "early",
-      "growth": 1.7,
+      "growth": 68.8,
       "sources": [
         "youtube"
       ],
-      "why": "The date and premise are confirmed in two trailers and anime fans are an engaged audience, but the audience is niche and there's no licensed footage."
+      "why": "Strong anime fan interest from two trailer signals, but it has narrower appeal and trailer clips can't be used."
+    },
+    {
+      "topic": "First chess update in 2000 years",
+      "score": 1.98,
+      "stage": "early",
+      "growth": 6.8,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It's a curiosity hook with 2.5M views, but the signal gives no details, so the real change must be verified before scripting."
+    },
+    {
+      "topic": "Megabonk: the viral game made by one dev",
+      "score": 1.38,
+      "stage": "late",
+      "growth": 14.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A solo-dev success story has broad appeal and can be shown with generic gaming and desk footage, though the signal has limited detail on the game itself."
     },
     {
       "topic": "FAA pushes AI for air traffic control",
-      "score": 1.05,
+      "score": 1.18,
       "stage": "early",
-      "growth": 1.1,
+      "growth": 1.6,
       "sources": [
         "bluesky"
       ],
-      "why": "Airport and aircraft stock footage is easy to find and the topic is relatable, but only one low-volume signal supports it."
+      "why": "It's a broad-interest tech story that works with generic airport footage, but the signal has very little detail."
     },
     {
-      "topic": "Play House horror movie",
-      "score": 0.9,
-      "stage": "late",
-      "growth": 10.4,
+      "topic": "Hamlet: first feature-length animated Shakespeare adaptation",
+      "score": 1.12,
+      "stage": "early",
+      "growth": 1.3,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has over 8M views and a clear hook, but the signals give few plot details."
+      "why": "A 'world first' framing is a good hook, but there's only one signal with modest volume."
+    },
+    {
+      "topic": "Golmaal 5 trailer",
+      "score": 1.08,
+      "stage": "late",
+      "growth": 20.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Huge view count and a polarised reaction, but the audience is mostly regional and licensed footage is limited."
+    },
+    {
+      "topic": "Play House horror film",
+      "score": 0.89,
+      "stage": "late",
+      "growth": 10.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It has high trailer views from two signals, but the context is thin and trailer clips can't be used."
     }
   ]
 }
