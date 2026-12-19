@@ -93,7 +93,7 @@
         "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
       }
     ],
-    "seen": "2026-12-18T22:52:12+00:00"
+    "seen": "2026-12-19T07:01:01+00:00"
   },
   "first chess update in 2000 years": {
     "topic": "First chess update in 2000 years",
@@ -311,7 +311,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T06:23:52+00:00"
+    "seen": "2026-12-19T07:01:01+00:00"
   },
   "ah meng the orangutan": {
     "topic": "Ah Meng the orangutan",
@@ -356,7 +356,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-19T06:23:52+00:00"
+    "seen": "2026-12-19T07:01:01+00:00"
   },
   "chess's first update in 2000 years": {
     "topic": "Chess's first update in 2000 years",
@@ -712,5 +712,160 @@
       }
     ],
     "seen": "2026-12-19T06:23:52+00:00"
+  },
+  "avengers: doomsday reactions and doctor doom theories": {
+    "topic": "Avengers: Doomsday reactions and Doctor Doom theories",
+    "angle": "Why everyone is talking about Avengers: Doomsday, covering the reviews, fan theories and the Doctor Doom / Tony Stark variant question, kept spoiler-light.",
+    "score": 6.78,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_trends",
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "New DELETED SCENE In Avengers Doomsday Revealed - Doctor Doom Footage",
+        "url": "https://youtu.be/9Nb3hEiIxv4",
+        "context": "Every Avengers: Doomsday deleted scene and missing trailer moment explained! We break down Letitia Wright's deleted Black Panther fight scenes, Robert Downey Jr.'s missing Doctor Doom speech, the rumored Deadpool vs. Mister Fantastic fight, and the mysterious masked sorcerer Boris. Plus, deleted Ste"
+      }
+    ],
+    "seen": "2026-12-19T07:01:01+00:00"
+  },
+  "skydance and xbox: halo movie and warcraft tv show": {
+    "topic": "Skydance and Xbox: Halo movie and Warcraft TV show",
+    "angle": "Skydance is expanding its Xbox partnership to make a Halo movie and a Warcraft TV series. Explain what's confirmed.",
+    "score": 2.09,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Skydance Expands Partnership With Xbox to Develop ‘Halo’ Movie and ‘Warcraft’ TV Show",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNFp3emVmUnFMRDMwcjZfOFVpdDhsc195ektKS04zSnFzQlZLc2I3Z19UN2UxWENFM2Q0a1RhSGw1dlJTd3BmYUV3RlRSWnR0SlZNXzBEMzZaUlhyWkRuSGJmR2ZkNlpXMGVqNk8zNmp0d2R2RTVJdG04VGZiZFVmU0VHZWh3Q0hkVk9mUEN3NElHbkZa?oc=5",
+        "context": "Google News top story (Variety)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Skydance develops Halo movie",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75c9388762f0",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-19T07:01:01+00:00"
+  },
+  "whitecaps win mls cup amid relocation threat": {
+    "topic": "Whitecaps win MLS Cup amid relocation threat",
+    "angle": "Vancouver nearly lost its team, then won the MLS Cup. Tell the underdog story.",
+    "score": 1.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN0FyUmZQRVpxY0hULVlZZ2xTQXI1R3lnMGc3UnZqLWZleml2Rkk0ZnBnc1FpWkE0YzNqQi0tN3ctZ1VTbXQ1R1VQNmZ0R2tIbkdkQW9PeU91Vkstd3BxTU9vWVpkbTFIX0gtNlBDYVNFVG02RGtkU2ZLWjhodjhOVmxOY0xSMzBORlVJaHE1UXF3SnJI?oc=5",
+        "context": "Google News top story (ESPN)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Matt Turner's performance against Vancouver",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/daf0a2eda45b",
+        "context": "Bluesky trend (sports)"
+      }
+    ],
+    "seen": "2026-12-19T07:01:01+00:00"
+  },
+  "kagurabachi anime announcement": {
+    "topic": "Kagurabachi anime announcement",
+    "angle": "The hit manga Kagurabachi is becoming an anime on April 3, 2027. Here's the premise.",
+    "score": 1.21,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Kagurabachi | Official Trailer | Crunchyroll",
+        "url": "https://youtu.be/h3oz5l1aq2I",
+        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
+      },
+      {
+        "source": "youtube",
+        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
+        "url": "https://youtu.be/WKxTx5WL7nA",
+        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
+      }
+    ],
+    "seen": "2026-12-19T07:01:01+00:00"
+  },
+  "faa pushes ai for air traffic control": {
+    "topic": "FAA pushes AI for air traffic control",
+    "angle": "The FAA wants AI helping to direct planes. Explain what that could change in the sky.",
+    "score": 1.05,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "FAA pushes AI for air traffic control",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/85b0e113ed3c",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-19T07:01:01+00:00"
+  },
+  "play house horror movie": {
+    "topic": "Play House horror movie",
+    "angle": "A twisted original horror film about renovating a dilapidated house, in theaters April 2.",
+    "score": 0.9,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
+        "url": "https://youtu.be/UYVF-4ZTXFw",
+        "context": "\"The stuff of nightmares.\" Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.\n\nWhile renovating a dilapidated house in hopes of winning back his ex, Elliot (Will Harrison) discovers VHS tapes of a forgotten children’s TV show, Mr. Morton’s Monster Alley."
+      },
+      {
+        "source": "youtube",
+        "title": "PLAY HOUSE | Official Trailer",
+        "url": "https://youtu.be/BebPcLANCgg",
+        "context": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.\n\nDirected by: Nicolas Curcio\nWritten by: Nicolas Curcio, Kirby Gladstein\nStarring: Will Harrison, James Urbaniak, Jessica Sula, Jordan Gonzalez\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van"
+      }
+    ],
+    "seen": "2026-12-19T07:01:01+00:00"
   }
 }
