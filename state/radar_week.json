@@ -169,7 +169,7 @@
         "context": "Donuts, baby!\n\nWatch the new #Jumanji: Open World trailer now! The final game lands in theatres in ONE WEEK. 🎄 Get tickets.\n\nFollow Us On Social:\nhttps://www.facebook.com/JumanjiMovie\nhttps://www.twitter.com/JumanjiMovie\nhttps://www.instagram.com/JumanjiMovie\nhttps://www.tiktok.com/@jumanjimovie\n\nTh"
       }
     ],
-    "seen": "2026-12-18T22:52:12+00:00"
+    "seen": "2026-12-19T01:01:56+00:00"
   },
   "golmaal 5 trailer": {
     "topic": "Golmaal 5 trailer",
@@ -188,7 +188,7 @@
         "context": "The OG gang is back with a whole new dose of madness! ❤️\nThe official trailer of #Golmaal5 is out now.\nIn cinemas 8th January 2027.\n.\n.\n.\n#AjayDevgn #AkshayKumar #ArshadWarsi #TussharKapoor #KunalKemmu #ShreyasTalpade #SharmanJoshi\n\nCredits: Rohit Shetty Picturez, Authum Entertainment, Katha Studios"
       }
     ],
-    "seen": "2026-12-18T22:52:12+00:00"
+    "seen": "2026-12-19T01:01:56+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -252,5 +252,285 @@
       }
     ],
     "seen": "2026-12-18T22:52:12+00:00"
+  },
+  "avengers: doomsday opening": {
+    "topic": "Avengers: Doomsday opening",
+    "angle": "Why Avengers: Doomsday just broke the domestic preview record, and what that says about the box office and the return of Robert Downey Jr. Keep it spoiler-free.",
+    "score": 8.09,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Robert Downey Jr.",
+        "url": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "harvest now, decrypt later": {
+    "topic": "Harvest now, decrypt later",
+    "angle": "Hackers may be stealing your encrypted data today to crack it once quantum computers arrive, so what does 'harvest now, decrypt later' mean?",
+    "score": 4.17,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Harvest now, decrypt later",
+        "url": "https://en.wikipedia.org/wiki/Harvest_now,_decrypt_later",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "ah meng the orangutan": {
+    "topic": "Ah Meng the orangutan",
+    "angle": "The Singapore Zoo orangutan who became a global tourist celebrity, and why people are looking her up again.",
+    "score": 3.57,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Ah Meng",
+        "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "dune: part three hits theaters": {
+    "topic": "Dune: Part Three hits theaters",
+    "angle": "Dune: Part Three is in theaters. What to remember before you watch, and why it ends the saga.",
+    "score": 2.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Dune: Part Three",
+        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Dune: Part Three hits theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "chess's first update in 2000 years": {
+    "topic": "Chess's first update in 2000 years",
+    "angle": "Is chess getting its first rules update in 2000 years, and what would change?",
+    "score": 2.58,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "FIRST CHESS UPDATE IN 2000 YEARS",
+        "url": "https://youtu.be/hO22ksNdfmg",
+        "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "shadow libraries: library genesis, anna's archive, z-library": {
+    "topic": "Shadow libraries: Library Genesis, Anna's Archive, Z-Library",
+    "angle": "What are shadow libraries, why do millions of people use them, and why are publishers fighting them?",
+    "score": 2.58,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Library Genesis",
+        "url": "https://en.wikipedia.org/wiki/Library_Genesis",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Anna's Archive",
+        "url": "https://en.wikipedia.org/wiki/Anna's_Archive",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Z-Library",
+        "url": "https://en.wikipedia.org/wiki/Z-Library",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "final life finale": {
+    "topic": "Final Life finale",
+    "angle": "The Minecraft Life Series ends with Final Life Episode 8. Why this series has such a huge community following.",
+    "score": 1.64,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Final Life: Episode 8 - THE FINALE!",
+        "url": "https://youtu.be/Z3qC5jLnVIw",
+        "context": "LAST CHANCE! LIFE SERIES MERCH: https://lifeseries.grian.store/ (support the production costs of the series and all the participating cast members) Orders will stop being taken on the 11th Jan 2027\nFinal Life: Episode 8.\n\nTHE CRANE WIVES: \nInstagram: https://www.instagram.com/thecranewives\nSpotify: "
+      },
+      {
+        "source": "youtube",
+        "title": "FINAL LIFE: End of an era",
+        "url": "https://youtu.be/W_C7UJoYPGU",
+        "context": "In this finale episode of Final Life, Mumbo puts all of his dexterity to good use and kills many people on the server for an epic and unexpected final episode. Who would have expected this?\n\nMERCH: https://lifeseries.grian.store/\n\nTHE CRANE WIVES (animated intro)\nInstagram: https://www.instagram.com"
+      },
+      {
+        "source": "youtube",
+        "title": "Good Game - FINAL LIFE #8",
+        "url": "https://youtu.be/yvyK7NRCRAg",
+        "context": "The finale episode of final life  💕\n\nGet a GeminiTay pin here: https://lifeseries.grian.store/p/15425987051711\n\nThe Crane Waves!\nInstagram: https://www.instagram.com/thecranewives\nSpotify: https://open.spotify.com/artist/5U6leWxYKsuTkd4kXcF1a6?si=B8Do6OXvThi6bSgMbKbh1w\n\n✨Follow me!\nTwitch: https://w"
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "spaceballs 2: the new one teaser": {
+    "topic": "Spaceballs 2: The New One teaser",
+    "angle": "Spaceballs is getting a sequel with Rick Moranis, due in cinemas April 23, 2027. What we know so far.",
+    "score": 1.45,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
+        "url": "https://youtu.be/GBfZabLT1I8",
+        "context": "Official Spaceballs 2: The New One Movie Teaser Trailer 2027 | More ➤ https://KinoCheck.com/App | Rick Moranis Movie Trailer | Cinema: 23 Apr 2027 | Details ➤ https://KinoCheck.com/movie/wde/spaceballs-2-the-new-one-2027?utm_source=youtube&utm_medium=description\nForty years after the events of the f"
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "eff wants an ai off switch in google search": {
+    "topic": "EFF wants an AI off switch in Google Search",
+    "angle": "Why the EFF is asking Google to let everyone turn off AI in Search, and the extension it launched that removes AI results.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPakVkMFJuX2ZncU40OTRMVzJ3Uy04aW1zTmthd21sRXkwUzVPU1RyWUV5OGRIU3B1V05MUXJxaVVVMkg4akh0NldHRW1LWWNDN1pfUFh4SW5rNE5GZ2t0Njd5UGstcHpkSjlzaERrNjh1Nk1SQWFFMEhuZmY4cnhpLWxGVGJ3V3puRnJsTnVSSFpoTTJIN2VQRUdJLUJjMkFLaTB0YWhFbXF1ZW5pY1lvYThqTXhITDl0STZINGxtektGbWNO?oc=5",
+        "context": "Google News top story (TechCrunch)"
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "injustice 3 announcement": {
+    "topic": "Injustice 3 announcement",
+    "angle": "Injustice 3 launches April 27, 2027 on Nintendo Switch 2. What's new, and what it picks up after Lois Lane.",
+    "score": 1.37,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Injustice 3 New Trailer and Characters!",
+        "url": "https://youtu.be/OQEIxfpRIww",
+        "context": "New Trailer for Injustice 3 with New Characters and Stages!\n\n0:00 Intro\n1:33 New Character\n2:43 Guessing\n6:41 Solved\n\n#Injustice3 #DCComics #INJ3 #mortalkombat"
+      },
+      {
+        "source": "youtube",
+        "title": "Injustice 3 – Pre-order Trailer – Nintendo Switch 2",
+        "url": "https://youtu.be/9R32SLUqUyM",
+        "context": "Pre-order Injustice 3 before it releases April 27, 2027 on Nintendo Switch 2: https://ninten.do/6007xwRqN\n\nStill haunted by the loss of Lois Lane and the destruction of Metropolis, Superman seeks to eliminate all threats to peace through absolute control. His former ally and friend, Batman, rallies "
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "megabonk: the secretly made viral game": {
+    "topic": "Megabonk: the secretly made viral game",
+    "angle": "How a solo developer secretly built Megabonk and it went viral.",
+    "score": 1.25,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "I Secretly Made a Viral Game",
+        "url": "https://youtu.be/-sGBeJfB8MU",
+        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "anthropic passes $2 trillion market cap": {
+    "topic": "Anthropic passes $2 trillion market cap",
+    "angle": "Anthropic closed above a $2 trillion market cap for the first time. How did an AI company get this big this fast?",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tWG9oVzVLcnBtT1oyU21QODhCcUZJMHJuek9jQ251ZlBDTDlsbkRRQmVtUGJhV1JRM2dpdW5wRHM2YWlkaU9yb0FzLWNNX3pXeUd2OUwtVmE2d3hXNmk2SmtyY1lTc2hHcXlkaTdqNTAzb2xXVGfSAXtBVV95cUxPbUVteGM0ZWswcXYyWkNmaEVnZENyc2FhT1FaWk85SUZ0QzB6QjhGbjU2SUtFekdGcURVOFoxcWNka0toX2tnZHJaQ2xkRjhCdjhkOWlESWVpUlRWN3ZfOUxlajhXLUJncVdadkFSMlZ2aGVycy1YWms1a1k?oc=5",
+        "context": "Google News top story (CNBC)"
+      }
+    ],
+    "seen": "2026-12-19T01:01:56+00:00"
   }
 }

@@ -1490,5 +1490,227 @@
       "message_id": 142,
       "file_id": "BAACAgEAAxkDAAOOayTaiHWDGHqRbc9p-JQ2S-jLwaoAAvQMAAIH8ClFFS9oCAEJiOA9BA"
     }
+  },
+  "b45d8936": {
+    "created": "2026-12-19T01:03:11+00:00",
+    "day": "2026-12-19",
+    "status": "pending",
+    "format": "catch_up",
+    "trend": {
+      "topic": "Avengers: Doomsday opening",
+      "angle": "Why Avengers: Doomsday just broke the domestic preview record, and what that says about the box office and the return of Robert Downey Jr. Keep it spoiler-free.",
+      "score": 8.09,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "google_news",
+        "wikipedia",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Avengers: Doomsday breaks the domestic preview record",
+      "scenes": [
+        {
+          "text": "Avengers: Doomsday just broke the domestic preview record.",
+          "broll": [
+            "movie theater entrance",
+            "crowd lining up cinema",
+            "ticket booth night"
+          ]
+        },
+        {
+          "text": "Opening night numbers are in, and Boxoffice Pro says it's on pace for a historic opening weekend.",
+          "broll": [
+            "cinema audience seats",
+            "popcorn machine closeup",
+            "full movie theater"
+          ]
+        },
+        {
+          "text": "It's the 39th Marvel movie, the follow-up to Endgame, directed by the Russo brothers.",
+          "broll": [
+            "cinema screen glowing",
+            "film projector beam",
+            "empty theater seats"
+          ]
+        },
+        {
+          "text": "The big draw is Robert Downey Jr. But he's not Tony Stark this time. He plays Victor von Doom.",
+          "broll": [
+            "audience watching screen",
+            "popcorn bucket hands",
+            "dark theater faces"
+          ]
+        },
+        {
+          "text": "His films have grossed over 14.3 billion dollars worldwide. And Doomsday's Wikipedia page just hit nearly 11 times its normal daily views. That's a lot riding on one comeback.",
+          "broll": [
+            "cash register closeup",
+            "people scrolling phones",
+            "city crowd walking"
+          ]
+        },
+        {
+          "text": "No spoilers here. Promise.",
+          "broll": [
+            "finger over lips",
+            "movie theater lobby"
+          ]
+        },
+        {
+          "text": "So, are you seeing it this weekend?",
+          "broll": [
+            "friends walking into cinema",
+            "movie tickets hand",
+            "theater lights dimming"
+          ]
+        }
+      ],
+      "caption": "Avengers: Doomsday just broke the domestic preview record, and the Robert Downey Jr. return is a big part of the story. No spoilers here. Are you seeing it this weekend?",
+      "hashtags": [
+        "AvengersDoomsday",
+        "Marvel",
+        "MCU",
+        "BoxOffice",
+        "RobertDowneyJr",
+        "Movies",
+        "Cinema",
+        "MovieNews"
+      ],
+      "youtube_title": "Avengers: Doomsday Just Broke the Preview Record",
+      "fact_check": [
+        "Avengers: Doomsday broke the domestic preview record (Google News / Boxoffice Pro headline: 'Stays on Pace for Historic Opening Weekend After Setting Domestic Preview Record'). No preview dollar figure is stated in the script because none is in our sources.",
+        "Boxoffice Pro reports it is on pace for a historic opening weekend (same headline; this is a projection, not a final result).",
+        "It is the 39th film in the Marvel Cinematic Universe (Wikipedia).",
+        "It is the sequel to Avengers: Endgame (2019) (Wikipedia).",
+        "It is directed by Anthony and Joe Russo, the Russo brothers (Wikipedia).",
+        "Robert Downey Jr. plays Victor von Doom / Doctor Doom in the film (Wikipedia). The line 'not Tony Stark this time' is inferred from that casting; reviewer to confirm they are comfortable with it.",
+        "Robert Downey Jr.'s films as a leading actor have grossed over $14.3 billion worldwide (Wikipedia).",
+        "The Wikipedia page 'Avengers: Doomsday' had 1,370,914 views in the latest day, 10.9x its normal daily views (radar numbers), rounded to 'nearly 11 times'.",
+        "No release date is stated in the script because none is in the sources. 'This weekend' follows the Boxoffice Pro opening-weekend headline; reviewer to confirm timing before posting.",
+        "No plot details are given beyond the casting, so it stays spoiler-free."
+      ],
+      "narration": "Avengers: Doomsday just broke the domestic preview record. Opening night numbers are in, and Boxoffice Pro says it's on pace for a historic opening weekend. It's the 39th Marvel movie, the follow-up to Endgame, directed by the Russo brothers. The big draw is Robert Downey Jr. But he's not Tony Stark this time. He plays Victor von Doom. His films have grossed over 14.3 billion dollars worldwide. And Doomsday's Wikipedia page just hit nearly 11 times its normal daily views. That's a lot riding on one comeback. No spoilers here. Promise. So, are you seeing it this weekend?"
+    },
+    "telegram": {
+      "message_id": 155,
+      "file_id": "BAACAgEAAxkDAAObayXXz0iMAAHWAAE8MRfELcw1Ack14AACzwoAAvT_KUVySUzunUbF-z0E"
+    }
+  },
+  "bce7da75": {
+    "created": "2026-12-19T01:04:36+00:00",
+    "day": "2026-12-19",
+    "status": "pending",
+    "format": "todays_index",
+    "trend": {
+      "topic": "Today's Index 2026-12-19",
+      "angle": "roundup",
+      "score": "",
+      "stage": "roundup",
+      "sources": [
+        "bluesky",
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Today's Index: HNDL, Ah Meng, Dune: Part Three",
+      "scenes": [
+        {
+          "text": "A data heist, a famous orangutan, and a saga's end.",
+          "broll": [
+            "hacker typing dark room",
+            "orangutan face closeup",
+            "desert dunes sunset"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number one: harvest now, decrypt later. Collect encrypted data nobody can read yet, then wait for tech that cracks it.",
+          "broll": [
+            "server room lights",
+            "padlock on keyboard",
+            "data code screen"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Not new, though. The U.S. began gathering encrypted Soviet messages in 1943. Decryption started in 1946.",
+          "broll": [
+            "old radio operator",
+            "vintage typewriter closeup"
+          ],
+          "image": "Venona project"
+        },
+        {
+          "text": "Number two: Ah Meng, a Sumatran orangutan who became a tourism icon of Singapore.",
+          "broll": [
+            "orangutan climbing tree",
+            "Singapore skyline",
+            "tourists at zoo"
+          ],
+          "image": "Ah Meng"
+        },
+        {
+          "text": "She started out as an illegal pet. A vet recovered her in 1971, when she was eleven. The zoo became her home.",
+          "broll": [
+            "veterinarian with animal",
+            "orangutan eating fruit",
+            "zoo enclosure rainforest"
+          ],
+          "image": "Singapore Zoo"
+        },
+        {
+          "text": "Number three: Dune: Part Three is in theaters. Denis Villeneuve directs, Timothée Chalamet leads as Paul Atreides, and it's the final film in the trilogy.",
+          "broll": [
+            "empty movie theater",
+            "desert sand storm",
+            "cinema popcorn audience"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Three stories, three different clocks. Which one will still matter next month?",
+          "broll": [
+            "clock ticking closeup",
+            "phone scrolling night",
+            "hourglass sand falling"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "Today's Index: 'harvest now, decrypt later' data hoarding, Singapore's icon orangutan Ah Meng, and Dune: Part Three arriving in theaters. Which one do you think will still be talked about next month?",
+      "hashtags": [
+        "TodaysIndex",
+        "Cybersecurity",
+        "Quantum",
+        "AhMeng",
+        "Singapore",
+        "DunePartThree",
+        "Dune",
+        "Trending"
+      ],
+      "youtube_title": "Harvest Now Decrypt Later, Ah Meng, Dune: Part Three",
+      "fact_check": [
+        "Harvest now, decrypt later (HNDL) is a surveillance strategy based on acquiring and long-term storing currently unreadable encrypted data, awaiting future decryption breakthroughs (Wikipedia: Harvest now, decrypt later).",
+        "The Venona project, a U.S. counterintelligence program started during WWII, collected encrypted Soviet messages beginning in 1943; decryption began in 1946 (Wikipedia).",
+        "The script says 'the U.S. began gathering encrypted Soviet messages in 1943' as the cited historical precedent for HNDL (Wikipedia).",
+        "Ah Meng was a female Sumatran orangutan and a tourism icon of Singapore (Wikipedia: Ah Meng).",
+        "She was kept illegally in Singapore as a domestic pet before a veterinarian recovered her in 1971, when she was eleven, and was given a home at the Singapore Zoo (Wikipedia).",
+        "Dune: Part Three is a 2026 American film directed by Denis Villeneuve and is the final installment of a trilogy of films developed by Legendary Pictures (Wikipedia).",
+        "Timothée Chalamet leads the ensemble cast as Paul Atreides (Wikipedia).",
+        "Dune: Part Three is in theaters now (topic brief; Bluesky entertainment trend)."
+      ],
+      "narration": "A data heist, a famous orangutan, and a saga's end. Number one: harvest now, decrypt later. Collect encrypted data nobody can read yet, then wait for tech that cracks it. Not new, though. The U.S. began gathering encrypted Soviet messages in 1943. Decryption started in 1946. Number two: Ah Meng, a Sumatran orangutan who became a tourism icon of Singapore. She started out as an illegal pet. A vet recovered her in 1971, when she was eleven. The zoo became her home. Number three: Dune: Part Three is in theaters. Denis Villeneuve directs, Timothée Chalamet leads as Paul Atreides, and it's the final film in the trilogy. Three stories, three different clocks. Which one will still matter next month?"
+    },
+    "telegram": {
+      "message_id": 156,
+      "file_id": "BAACAgEAAxkDAAOcayXYJGQJEgxMkjOgwZBkl5uPwuwAAtAKAAL0_ylFf-f8GOSdJoo9BA"
+    },
+    "topics": [
+      "Harvest now, decrypt later",
+      "Ah Meng the orangutan",
+      "Dune: Part Three hits theaters"
+    ]
   }
 }

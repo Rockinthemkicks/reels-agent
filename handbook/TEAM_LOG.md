@@ -30,6 +30,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-18 18:04 · Workflow 01
+• Did:
+   – drafted a The 40-Second Catch-Up reel about "Avengers: Doomsday opening" (rising), sent for approval
+   – drafted a Today's Index reel about "Today's Index 2026-12-19" (roundup), sent for approval
+• Key findings: top trends: Avengers: Doomsday opening (rising), Harvest now, decrypt later (early), Ah Meng the orangutan (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-18 15:52 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday (rising), Ah Meng (early), Dune: Part Three (rising)
@@ -361,14 +371,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-13 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Heavyweight boxing names trending (early), Avengers: Doomsday new trailers (early), GTA VI hype: airport and album (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-13 06:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Heavyweight boxing buzz (Joshua, Fury, Usyk, Wilder, Bakole) (early), GTA VI: The Album and the airport (early), The Game Awards 2026 reveals (late)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

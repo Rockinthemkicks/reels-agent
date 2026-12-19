@@ -1,127 +1,149 @@
 {
-  "at": "2026-12-18T22:52:12+00:00",
+  "at": "2026-12-19T01:01:56+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday",
-      "score": 5.55,
+      "topic": "Avengers: Doomsday opening",
+      "score": 8.09,
       "stage": "rising",
       "growth": 11.3,
       "sources": [
         "bluesky",
-        "wikipedia"
+        "google_news",
+        "wikipedia",
+        "youtube"
       ],
-      "why": "Very high search volume, broad appeal, and easy to cover with generic cinema stock footage."
+      "why": "It has the biggest volume in the batch, plus box office numbers and review chatter across several sources. Generic cinema and crowd footage would work."
     },
     {
-      "topic": "Ah Meng",
+      "topic": "Harvest now, decrypt later",
+      "score": 4.17,
+      "stage": "early",
+      "growth": 274.4,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "It is a surprising, easy-to-grasp concept with a big spike in interest. Server room and data stock footage fits. The signals give no context, so the facts need checking."
+    },
+    {
+      "topic": "Ah Meng the orangutan",
       "score": 3.57,
       "stage": "early",
       "growth": 859.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "Huge Wikipedia spike for an animal celebrity, but the signals don't say why she is trending, so the facts need checking."
+      "why": "Growth is huge and animal stories have broad appeal. The signal doesn't say why she is trending, so the trigger must be verified before drafting."
     },
     {
-      "topic": "Dune: Part Three",
-      "score": 3.19,
+      "topic": "Dune: Part Three hits theaters",
+      "score": 2.74,
       "stage": "rising",
       "growth": 3.1,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "Major release with strong Wikipedia and Bluesky interest and broad sci-fi appeal."
+      "why": "It is a major film release trending on Wikipedia and Bluesky, with broad appeal. Desert and sci-fi stock footage would work."
     },
     {
-      "topic": "Megabonk viral game",
-      "score": 3.13,
+      "topic": "Chess's first update in 2000 years",
+      "score": 2.58,
       "stage": "early",
-      "growth": 17.6,
+      "growth": 8.8,
       "sources": [
         "youtube"
       ],
-      "why": "A solo-dev success story with broad gaming appeal, but the signals hold few hard facts."
+      "why": "It is a curiosity hook with 1.1M views and visuals that are easy to find (boards and pieces). The title may be exaggerated, so the facts need checking."
     },
     {
-      "topic": "First chess update in 2000 years",
-      "score": 2.51,
+      "topic": "Shadow libraries: Library Genesis, Anna's Archive, Z-Library",
+      "score": 2.58,
       "stage": "early",
-      "growth": 8.1,
+      "growth": 16.8,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "Three related pages are rising together. The reel must stay neutral and explanatory, with no links or encouragement to pirate, and the signals lack the facts needed to explain it accurately."
+    },
+    {
+      "topic": "Final Life finale",
+      "score": 1.64,
+      "stage": "early",
+      "growth": 3.9,
       "sources": [
         "youtube"
       ],
-      "why": "A curiosity hook with broad appeal, but the specific rule change must be verified before drafting."
+      "why": "Three creators' videos are trending together, so interest is clearly strong. The signals don't have enough facts to explain the series."
     },
     {
-      "topic": "Raft: The Deep expansion",
-      "score": 2.22,
+      "topic": "Spaceballs 2: The New One teaser",
+      "score": 1.45,
       "stage": "early",
-      "growth": 9.8,
+      "growth": 1.7,
       "sources": [
         "youtube"
       ],
-      "why": "A well-known survival game with a clear hook, but a narrower audience and limited facts."
+      "why": "The nostalgia hook is strong. No trailer clips may be used (copyright), so it needs generic space and cinema footage."
     },
     {
-      "topic": "The Star of Bethlehem",
-      "score": 1.63,
+      "topic": "Golmaal 5 trailer",
+      "score": 1.4,
+      "stage": "late",
+      "growth": 27.8,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a big franchise return with a huge view count and a clear date. Generic cinema footage works, but no trailer clips can be used."
+    },
+    {
+      "topic": "EFF wants an AI off switch in Google Search",
+      "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "A seasonal, curiosity-driven science story that works well with night-sky stock footage."
+      "why": "It is a relatable tech story that affects everyone who uses Google. Search and laptop stock footage would work."
     },
     {
-      "topic": "Jumanji: Open World final trailer",
-      "score": 1.5,
-      "stage": "early",
-      "growth": 1.8,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Family-friendly franchise with 1M+ views and an imminent release date."
-    },
-    {
-      "topic": "Golmaal 5 trailer",
-      "score": 1.43,
-      "stage": "late",
-      "growth": 31.2,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Trailer with 9.7M views and strong regional demand, though the audience is narrower."
-    },
-    {
-      "topic": "Spaceballs 2: The New One",
-      "score": 1.35,
+      "topic": "Injustice 3 announcement",
+      "score": 1.37,
       "stage": "early",
       "growth": 1.4,
       "sources": [
         "youtube"
       ],
-      "why": "Nostalgic hook with a confirmed 2027 date and a teaser to explain."
+      "why": "It is a game release with a pre-order trailer, a release date and a platform. Generic gaming footage works, but no trailer clips can be used."
     },
     {
-      "topic": "Why Florida's population growth slowed",
+      "topic": "Megabonk: the secretly made viral game",
+      "score": 1.25,
+      "stage": "late",
+      "growth": 17.5,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is an indie success story with 3.5M views. The signals are thin, so details like numbers must be verified."
+    },
+    {
+      "topic": "Jumanji: Open World final trailer",
+      "score": 1.23,
+      "stage": "early",
+      "growth": 1.8,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a well-known franchise with a release about a week away, and the trailer has 1.1M views. It can be shown with generic jungle and cinema footage."
+    },
+    {
+      "topic": "Anthropic passes $2 trillion market cap",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "A curiosity-driven explainer on a broad topic, but the signals hold few facts and politics must be kept out."
-    },
-    {
-      "topic": "Play House horror trailer",
-      "score": 1.05,
-      "stage": "late",
-      "growth": 9.4,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Two trailer signals with high views and a clear horror hook, shown easily with stock footage."
+      "why": "It is a striking milestone. The reel must report the facts only and give no financial tips."
     }
   ]
 }
