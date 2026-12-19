@@ -30,6 +30,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-18 23:23 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday box office and Secret Wars buzz (rising), Harvest now, decrypt later (early), Dune: Part Three hits theaters (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-18 18:04 · Workflow 01
 • Did:
    – drafted a The 40-Second Catch-Up reel about "Avengers: Doomsday opening" (rising), sent for approval
@@ -363,14 +371,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-13 15:59 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday hype ahead of December 18 (rising), GTA VI hype: the soundtrack album, the airport and Jason & Lucia (rising), Heavyweight boxing names surging on Wikipedia (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-13 12:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Heavyweight boxing names trending (early), Avengers: Doomsday new trailers (early), GTA VI hype: airport and album (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

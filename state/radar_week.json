@@ -173,10 +173,11 @@
   },
   "golmaal 5 trailer": {
     "topic": "Golmaal 5 trailer",
-    "angle": "The Golmaal gang is back. What to know about Golmaal 5 before its Jan 2027 release.",
-    "score": 1.43,
+    "angle": "The Golmaal gang is back. What the trailer shows and the Jan 8, 2027 release date.",
+    "score": 1.67,
     "stage": "late",
     "sources": [
+      "wikipedia",
       "youtube"
     ],
     "kind": "release",
@@ -186,9 +187,15 @@
         "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
         "url": "https://youtu.be/Olfqn9XLvdI",
         "context": "The OG gang is back with a whole new dose of madness! ❤️\nThe official trailer of #Golmaal5 is out now.\nIn cinemas 8th January 2027.\n.\n.\n.\n#AjayDevgn #AkshayKumar #ArshadWarsi #TussharKapoor #KunalKemmu #ShreyasTalpade #SharmanJoshi\n\nCredits: Rohit Shetty Picturez, Authum Entertainment, Katha Studios"
+      },
+      {
+        "source": "wikipedia",
+        "title": "Golmaal 5",
+        "url": "https://en.wikipedia.org/wiki/Golmaal_5",
+        "context": ""
       }
     ],
-    "seen": "2026-12-19T01:01:56+00:00"
+    "seen": "2026-12-19T06:23:52+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -251,7 +258,7 @@
         "context": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.\n\nDirected by: Nicolas Curcio\nWritten by: Nicolas Curcio, Kirby Gladstein\nStarring: Will Harrison, James Urbaniak, Jessica Sula, Jordan Gonzalez\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van"
       }
     ],
-    "seen": "2026-12-18T22:52:12+00:00"
+    "seen": "2026-12-19T06:23:52+00:00"
   },
   "avengers: doomsday opening": {
     "topic": "Avengers: Doomsday opening",
@@ -289,8 +296,8 @@
   },
   "harvest now, decrypt later": {
     "topic": "Harvest now, decrypt later",
-    "angle": "Hackers may be stealing your encrypted data today to crack it once quantum computers arrive, so what does 'harvest now, decrypt later' mean?",
-    "score": 4.17,
+    "angle": "Hackers may be stealing your encrypted data today to unlock it once quantum computers can crack it. Explain the idea in plain terms.",
+    "score": 4.76,
     "stage": "early",
     "sources": [
       "wikipedia"
@@ -304,7 +311,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T01:01:56+00:00"
+    "seen": "2026-12-19T06:23:52+00:00"
   },
   "ah meng the orangutan": {
     "topic": "Ah Meng the orangutan",
@@ -349,7 +356,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-19T01:01:56+00:00"
+    "seen": "2026-12-19T06:23:52+00:00"
   },
   "chess's first update in 2000 years": {
     "topic": "Chess's first update in 2000 years",
@@ -430,7 +437,7 @@
         "context": "The finale episode of final life  💕\n\nGet a GeminiTay pin here: https://lifeseries.grian.store/p/15425987051711\n\nThe Crane Waves!\nInstagram: https://www.instagram.com/thecranewives\nSpotify: https://open.spotify.com/artist/5U6leWxYKsuTkd4kXcF1a6?si=B8Do6OXvThi6bSgMbKbh1w\n\n✨Follow me!\nTwitch: https://w"
       }
     ],
-    "seen": "2026-12-19T01:01:56+00:00"
+    "seen": "2026-12-19T06:23:52+00:00"
   },
   "spaceballs 2: the new one teaser": {
     "topic": "Spaceballs 2: The New One teaser",
@@ -532,5 +539,178 @@
       }
     ],
     "seen": "2026-12-19T01:01:56+00:00"
+  },
+  "avengers: doomsday box office and secret wars buzz": {
+    "topic": "Avengers: Doomsday box office and Secret Wars buzz",
+    "angle": "Doomsday is tracking for a record $360-380M opening after the 'superhero fatigue' debate. What is going on, and how does it set up Secret Wars?",
+    "score": 7.91,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_trends",
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Victor von Doom (Marvel Cinematic Universe)",
+        "url": "https://en.wikipedia.org/wiki/Victor_von_Doom_(Marvel_Cinematic_Universe)",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-19T06:23:52+00:00"
+  },
+  "'first chess update in 2000 years'": {
+    "topic": "'First chess update in 2000 years'",
+    "angle": "A chess rules change is being called the biggest in centuries. What changed, and is the headline true?",
+    "score": 2.06,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "FIRST CHESS UPDATE IN 2000 YEARS",
+        "url": "https://youtu.be/hO22ksNdfmg",
+        "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
+      }
+    ],
+    "seen": "2026-12-19T06:23:52+00:00"
+  },
+  "hamlet, the first feature-length animated shakespeare adaptation": {
+    "topic": "Hamlet, the first feature-length animated Shakespeare adaptation",
+    "angle": "The world's first feature-length animated Hamlet is coming. Why animating Shakespeare is such a big swing.",
+    "score": 1.25,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "HAMLET Teaser Trailer (2026)",
+        "url": "https://youtu.be/Cls-wB8-6rE",
+        "context": "Experience William Shakespeare’s timeless tragedy as you’ve never seen it before in the world’s first feature-length animated adaptation of Shakespeare in HAMLET.\n\nBlending breathtaking traditional animation by the team at Powerhouse Animation Studios, (CASTLEVANIA, BLOOD OF ZEUS, SEIS MANOS, MASTER"
+      }
+    ],
+    "seen": "2026-12-19T06:23:52+00:00"
+  },
+  "megabonk: a viral game made by one dev": {
+    "topic": "Megabonk: a viral game made by one dev",
+    "angle": "How one solo developer's game, Megabonk, went viral, and what its creator says about making it.",
+    "score": 1.22,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "I Secretly Made a Viral Game",
+        "url": "https://youtu.be/-sGBeJfB8MU",
+        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
+      }
+    ],
+    "seen": "2026-12-19T06:23:52+00:00"
+  },
+  "kagurabachi anime": {
+    "topic": "Kagurabachi anime",
+    "angle": "The hit manga Kagurabachi gets an anime on April 3, 2027. What it's about and why fans are hyped.",
+    "score": 1.09,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
+        "url": "https://youtu.be/WKxTx5WL7nA",
+        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
+      },
+      {
+        "source": "youtube",
+        "title": "Kagurabachi | Official Trailer | Crunchyroll",
+        "url": "https://youtu.be/h3oz5l1aq2I",
+        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
+      }
+    ],
+    "seen": "2026-12-19T06:23:52+00:00"
+  },
+  "rogue trooper adaptation": {
+    "topic": "Rogue Trooper adaptation",
+    "angle": "A 45-year-old sci-fi comic classic is getting a new movie adaptation. Meet Rogue Trooper.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "hayley atwell",
+        "url": "",
+        "context": "45 Years Later, a Sci-Fi Action Classic Gets \"Mind-Blowing\" New Movie Adaptation | Rogue Trooper: Exclusive Trailer Debut and Interview With Director Duncan Jones | Hayley Atwell's Sci-Fi War Movie From Warcraft Director Unveils New Trailer & Release Date"
+      }
+    ],
+    "seen": "2026-12-19T06:23:52+00:00"
+  },
+  "skydance's halo movie": {
+    "topic": "Skydance's Halo movie",
+    "angle": "Skydance is developing a Halo movie. What is known about it so far.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Skydance develops Halo movie",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/75c9388762f0",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-19T06:23:52+00:00"
+  },
+  "skibidi toilet episode 83": {
+    "topic": "Skibidi Toilet episode 83",
+    "angle": "Why the strange Skibidi Toilet series is still getting millions of views at episode 83.",
+    "score": 0.95,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "skibidi toilet 83 (full episode)",
+        "url": "https://youtu.be/VPlMOXbyJ5c",
+        "context": "family drama\n\nskibidi dop dop dop yes yes\n\nseries created by DaFuq!?Boom!\n\nskibidi toilet 83 full episode by:\nStrider - @StriderZ47 \nVirlance - @Virlance \nAchi - @y4pch1 \nFluid Script Studios - @FluidScriptStudios \nDamaged - @damagedsfm2468 \n\n\nvoice actors:\nMarki Wilkins - Duchess - ‪@MarkedChaos \n\n"
+      }
+    ],
+    "seen": "2026-12-19T06:23:52+00:00"
   }
 }
