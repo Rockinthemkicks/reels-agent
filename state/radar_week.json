@@ -112,7 +112,7 @@
         "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
       }
     ],
-    "seen": "2026-12-19T13:01:33+00:00"
+    "seen": "2026-12-19T13:20:40+00:00"
   },
   "raft: the deep expansion": {
     "topic": "Raft: The Deep expansion",
@@ -195,7 +195,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T13:01:33+00:00"
+    "seen": "2026-12-19T13:20:40+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -258,7 +258,7 @@
         "context": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.\n\nDirected by: Nicolas Curcio\nWritten by: Nicolas Curcio, Kirby Gladstein\nStarring: Will Harrison, James Urbaniak, Jessica Sula, Jordan Gonzalez\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van"
       }
     ],
-    "seen": "2026-12-19T06:23:52+00:00"
+    "seen": "2026-12-19T13:20:40+00:00"
   },
   "avengers: doomsday opening": {
     "topic": "Avengers: Doomsday opening",
@@ -311,7 +311,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T13:01:33+00:00"
+    "seen": "2026-12-19T13:20:40+00:00"
   },
   "ah meng the orangutan": {
     "topic": "Ah Meng the orangutan",
@@ -822,12 +822,12 @@
         "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-19T13:01:33+00:00"
+    "seen": "2026-12-19T13:20:40+00:00"
   },
   "faa pushes ai for air traffic control": {
     "topic": "FAA pushes AI for air traffic control",
-    "angle": "The FAA wants AI to help run air traffic control. What could change in the sky?",
-    "score": 1.18,
+    "angle": "The FAA wants AI to help run air traffic control. What that could change in the sky.",
+    "score": 1.22,
     "stage": "early",
     "sources": [
       "bluesky"
@@ -841,7 +841,7 @@
         "context": "Bluesky trend (science-tech)"
       }
     ],
-    "seen": "2026-12-19T13:01:33+00:00"
+    "seen": "2026-12-19T13:20:40+00:00"
   },
   "play house horror movie": {
     "topic": "Play House horror movie",
@@ -997,5 +997,115 @@
       }
     ],
     "seen": "2026-12-19T13:01:33+00:00"
+  },
+  "avengers: doomsday reviews and spoiler buzz": {
+    "topic": "Avengers: Doomsday reviews and spoiler buzz",
+    "angle": "Avengers: Doomsday is out and reviews are rolling in. Why fans are arguing over the deleted scenes, Doctor Doom, and the road to Secret Wars.",
+    "score": 6.33,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "New DELETED SCENE In Avengers Doomsday Revealed - Doctor Doom Footage",
+        "url": "https://youtu.be/9Nb3hEiIxv4",
+        "context": "Every Avengers: Doomsday deleted scene and missing trailer moment explained! We break down Letitia Wright's deleted Black Panther fight scenes, Robert Downey Jr.'s missing Doctor Doom speech, the rumored Deadpool vs. Mister Fantastic fight, and the mysterious masked sorcerer Boris. Plus, deleted Ste"
+      }
+    ],
+    "seen": "2026-12-19T13:20:40+00:00"
+  },
+  "dune: part three release and china screening pull": {
+    "topic": "Dune: Part Three release and China screening pull",
+    "angle": "Dune: Part Three hits theaters, but China pulled its first screenings. What we know about the film and the delay.",
+    "score": 3.9,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Dune: Part Three",
+        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+        "context": ""
+      },
+      {
+        "source": "google_news",
+        "title": "China pulls first screenings of ‘Dune: Part Three’",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQUlocE9wVWxaOTZvb0NHRE1LekRESWltbnZETmVQME9MMnVMYjRsc05yM2RRcGVVQ2hHcHplUGs1Q25tT3dMYTVKZzVwZkNhN19lcVBXMVFMVmFQMjBkVkY2Z2FwdU9zUTd1bkRPX05YNUhFQWwxYlNob3A5R0hkOENDTmc?oc=5",
+        "context": "Google News top story (Financial Times)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Dune: Part Three hits theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-19T13:20:40+00:00"
+  },
+  "spaceballs: the new one trailer": {
+    "topic": "Spaceballs: The New One trailer",
+    "angle": "Spaceballs is coming back after decades, with Rick Moranis returning. What the new trailers show and the April 2027 date.",
+    "score": 1.31,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
+        "url": "https://youtu.be/GBfZabLT1I8",
+        "context": "Official Spaceballs 2: The New One Movie Teaser Trailer 2027 | More ➤ https://KinoCheck.com/App | Rick Moranis Movie Trailer | Cinema: 23 Apr 2027 | Details ➤ https://KinoCheck.com/movie/wde/spaceballs-2-the-new-one-2027?utm_source=youtube&utm_medium=description\nForty years after the events of the f"
+      },
+      {
+        "source": "youtube",
+        "title": "Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis",
+        "url": "https://youtu.be/y_B0hPFloM0",
+        "context": "'A new Vision for the future of cinema.' Check out the latest trailer for Spaceballs: The New One, an upcoming film starring Rick Moranis, Josh Gad, Keke Palmer, Lewis Pullman, Anthony Carrigan, George Wyner, Daphne Zuniga, Bill Pullman, and Mel Brooks.\n\nomehow, Dark Helmet has returned! Forty years"
+      }
+    ],
+    "seen": "2026-12-19T13:20:40+00:00"
+  },
+  "megabonk: the viral game made in secret": {
+    "topic": "Megabonk: the viral game made in secret",
+    "angle": "One solo developer secretly built a game that went viral. The story of Megabonk, from nowhere to everywhere.",
+    "score": 1.18,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "I Secretly Made a Viral Game",
+        "url": "https://youtu.be/-sGBeJfB8MU",
+        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
+      }
+    ],
+    "seen": "2026-12-19T13:20:40+00:00"
   }
 }
