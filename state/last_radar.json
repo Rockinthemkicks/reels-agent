@@ -1,18 +1,6 @@
 {
-  "at": "2026-12-19T19:01:36+00:00",
+  "at": "2026-12-19T22:15:33+00:00",
   "ranked": [
-    {
-      "topic": "Avengers: Doomsday opening weekend",
-      "score": 8.55,
-      "stage": "rising",
-      "growth": 19.3,
-      "sources": [
-        "google_news",
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "A huge franchise with several signals across sources, including a box office record and Doom talk, and the facts are available."
-    },
     {
       "topic": "Harvest now, decrypt later",
       "score": 4.76,
@@ -21,97 +9,89 @@
       "sources": [
         "wikipedia"
       ],
-      "why": "A surprising, easy-to-grasp cybersecurity idea with broad appeal and a big spike in interest, and it works with generic tech or server stock footage."
+      "why": "Pageviews are up sharply, the concept is surprising and easy to explain, and generic stock footage of data, servers and locks fits it."
     },
     {
-      "topic": "Ah Meng the orangutan",
-      "score": 3.57,
-      "stage": "early",
-      "growth": 486.8,
+      "topic": "Dune: Part Three release",
+      "score": 3.41,
+      "stage": "rising",
+      "growth": 3.8,
       "sources": [
+        "bluesky",
         "wikipedia"
       ],
-      "why": "A charming animal story with a big search spike and plenty of zoo and ape stock footage, though the reason for the spike isn't in the signals."
+      "why": "It is a major film release with high Wikipedia views and a Bluesky trend, and it has broad appeal."
     },
     {
       "topic": "Kagurabachi anime trailer",
+      "score": 2.05,
+      "stage": "early",
+      "growth": 4.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Two trailer signals agree on the date and premise, and anime fans share this kind of content widely."
+    },
+    {
+      "topic": "Eastern US pre-Christmas storm",
       "score": 1.74,
-      "stage": "early",
-      "growth": 4.6,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A trailer with 1.3M views and a clear release date, with strong anime-fan appeal."
-    },
-    {
-      "topic": "Are TV companies cheating on benchmarks?",
-      "score": 1.39,
-      "stage": "early",
+      "stage": "rising",
       "growth": 1.5,
       "sources": [
-        "google_news"
+        "google_news",
+        "google_trends"
       ],
-      "why": "A relatable consumer-tech curiosity that can be shown with generic TV and electronics footage."
+      "why": "It is timely and broadly relevant, and stock weather footage fits, but the signals have few details."
     },
     {
-      "topic": "AI safety brain drain",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A hot AI topic with a striking quote, but the signal has only a headline, so the facts need care."
-    },
-    {
-      "topic": "Megabonk viral indie game",
-      "score": 1.33,
-      "stage": "late",
-      "growth": 12.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A solo-dev success story with 7M views and broad gaming appeal, though the signal has few hard facts."
-    },
-    {
-      "topic": "Golmaal 5 trailer",
-      "score": 1.25,
-      "stage": "late",
-      "growth": 17.6,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A big trailer with 12M views and a firm release date, though the story is strongest for Indian audiences."
-    },
-    {
-      "topic": "Raft: The Deep expansion",
-      "score": 1.07,
+      "topic": "Spaceballs 2: The New One trailer",
+      "score": 1.29,
       "stage": "early",
       "growth": 1.2,
       "sources": [
         "youtube"
       ],
-      "why": "A popular survival game with an expansion reveal and about 640K views, but a niche audience."
+      "why": "A nostalgia sequel with two trailer signals and a confirmed release date."
     },
     {
-      "topic": "First chess update in 2000 years",
-      "score": 0.92,
+      "topic": "Ohio black vultures bird flu",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "The story is odd and curious, but it comes from a single source and the facts need checking."
+    },
+    {
+      "topic": "Megabonk: the viral game made by one dev",
+      "score": 1.12,
       "stage": "late",
-      "growth": 6.2,
+      "growth": 11.6,
       "sources": [
         "youtube"
       ],
-      "why": "A curiosity hook with broad appeal and a high view count, but the signal doesn't say what the update is, so the facts must be verified."
+      "why": "The video has 7M views, and indie success stories appeal broadly, but the signals give limited detail on the game itself."
     },
     {
-      "topic": "Play House horror trailer",
-      "score": 0.88,
-      "stage": "late",
-      "growth": 9.5,
+      "topic": "Raft: The Deep expansion",
+      "score": 1.05,
+      "stage": "early",
+      "growth": 1.2,
       "sources": [
         "youtube"
       ],
-      "why": "An original horror film with a trailer at 9.7M views, though the signal holds few details."
+      "why": "It has a solid trailer view count, but it appeals mainly to gamers."
+    },
+    {
+      "topic": "Golmaal 5 trailer",
+      "score": 0.96,
+      "stage": "late",
+      "growth": 13.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The trailer has 3M+ views, but the appeal is mostly regional and the signal has little detail."
     }
   ]
 }

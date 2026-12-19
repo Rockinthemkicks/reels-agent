@@ -131,7 +131,7 @@
         "context": "Get ready to dive into the depths of the upcoming Raft expansion ‘The Deep’. Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles and the sunken ruins of a hopeful past. Coming early 2027. \n\nGet Raft here: https://store.steampowered.com/app/648800/Raft/"
       }
     ],
-    "seen": "2026-12-19T19:01:36+00:00"
+    "seen": "2026-12-19T22:15:33+00:00"
   },
   "the star of bethlehem": {
     "topic": "The Star of Bethlehem",
@@ -195,7 +195,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T19:01:36+00:00"
+    "seen": "2026-12-19T22:15:33+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -311,7 +311,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T19:01:36+00:00"
+    "seen": "2026-12-19T22:15:33+00:00"
   },
   "ah meng the orangutan": {
     "topic": "Ah Meng the orangutan",
@@ -952,7 +952,7 @@
         "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
       }
     ],
-    "seen": "2026-12-19T17:42:45+00:00"
+    "seen": "2026-12-19T22:15:33+00:00"
   },
   "hamlet: first feature-length animated shakespeare adaptation": {
     "topic": "Hamlet: first feature-length animated Shakespeare adaptation",
@@ -1265,8 +1265,8 @@
   },
   "kagurabachi anime trailer": {
     "topic": "Kagurabachi anime trailer",
-    "angle": "The manga hit Kagurabachi is coming to Crunchyroll on April 3, 2027. What to know before it airs.",
-    "score": 1.74,
+    "angle": "The hit manga Kagurabachi finally gets an anime. It is coming April 3, 2027, with a swordsmith's-son revenge story.",
+    "score": 2.05,
     "stage": "early",
     "sources": [
       "youtube"
@@ -1278,9 +1278,15 @@
         "title": "Kagurabachi | Official Trailer | Crunchyroll",
         "url": "https://youtu.be/h3oz5l1aq2I",
         "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
+      },
+      {
+        "source": "youtube",
+        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
+        "url": "https://youtu.be/WKxTx5WL7nA",
+        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-19T19:01:36+00:00"
+    "seen": "2026-12-19T22:15:33+00:00"
   },
   "are tv companies cheating on benchmarks?": {
     "topic": "Are TV companies cheating on benchmarks?",
@@ -1338,5 +1344,101 @@
       }
     ],
     "seen": "2026-12-19T19:01:36+00:00"
+  },
+  "dune: part three release": {
+    "topic": "Dune: Part Three release",
+    "angle": "Dune: Part Three is in theaters. What to remember from the first two films before you watch.",
+    "score": 3.41,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Dune: Part Three",
+        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Dune: Part Three hits theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-19T22:15:33+00:00"
+  },
+  "eastern us pre-christmas storm": {
+    "topic": "Eastern US pre-Christmas storm",
+    "angle": "A massive storm threatens Christmas travel across the eastern half of the US. Why this storm is big and what travelers should know.",
+    "score": 1.74,
+    "stage": "rising",
+    "sources": [
+      "google_news",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbFRlelVjNFdJUGUyTlFnYTBfOA?oc=5",
+        "context": "Google News top story (PBS)"
+      },
+      {
+        "source": "google_trends",
+        "title": "winter storm",
+        "url": "",
+        "context": "Heavy rain, snow to hit Pacific Northwest this weekend | Atmospheric river to drench western Oregon this weekend | FIRST ALERT: Strong storm to bring heavy rain and mountain snow Sunday"
+      }
+    ],
+    "seen": "2026-12-19T22:15:33+00:00"
+  },
+  "spaceballs 2: the new one trailer": {
+    "topic": "Spaceballs 2: The New One trailer",
+    "angle": "Spaceballs is back after decades, with Rick Moranis returning and a 23 April 2027 release. What we know so far.",
+    "score": 1.29,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Spaceballs: The New One Official Trailer 2",
+        "url": "https://youtu.be/XHYC7VwbhoE",
+        "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
+      },
+      {
+        "source": "youtube",
+        "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
+        "url": "https://youtu.be/GBfZabLT1I8",
+        "context": "Official Spaceballs 2: The New One Movie Teaser Trailer 2027 | More ➤ https://KinoCheck.com/App | Rick Moranis Movie Trailer | Cinema: 23 Apr 2027 | Details ➤ https://KinoCheck.com/movie/wde/spaceballs-2-the-new-one-2027?utm_source=youtube&utm_medium=description\nForty years after the events of the f"
+      }
+    ],
+    "seen": "2026-12-19T22:15:33+00:00"
+  },
+  "ohio black vultures bird flu": {
+    "topic": "Ohio black vultures bird flu",
+    "angle": "72 dead black vultures were found on Ohio baseball fields and tests confirmed bird flu. Scientists then watched other vultures eat their dead flockmates.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Ohio school staff found 72 dead black vultures on the baseball fields. Tests confirmed bird flu, and scientists studying other die-offs watched black vultures eat their dead flockmates",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fdkkyQy1oU2lVSGNHdm9JazlIWU9mbDZIalJXY2JlQlVhcmN4VVZqZTAzNXVMckFSWDhxZFJiaWxvVXJYdmhjd01WY3VwcTRqeHRYZk1WeFNVOW10MEM5OEZLVmhjQjBDR1Jfa3hpYURYRmlFYWM1aw?oc=5",
+        "context": "Google News top story (A-Z Animals)"
+      }
+    ],
+    "seen": "2026-12-19T22:15:33+00:00"
   }
 }
