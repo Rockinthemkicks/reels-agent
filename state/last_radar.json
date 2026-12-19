@@ -1,17 +1,17 @@
 {
-  "at": "2026-12-19T13:20:40+00:00",
+  "at": "2026-12-19T17:42:45+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday reviews and spoiler buzz",
-      "score": 6.33,
+      "topic": "Avengers: Doomsday opening and Marvel's Doctor Doom",
+      "score": 8.55,
       "stage": "rising",
-      "growth": 10.5,
+      "growth": 19.3,
       "sources": [
-        "bluesky",
+        "google_news",
         "wikipedia",
         "youtube"
       ],
-      "why": "Several sources (Wikipedia, Bluesky, YouTube) are all trending the same film with very high volume and broad appeal."
+      "why": "Several sources point at the same film, with huge Wikipedia volume and a box office story. It has broad fan appeal and can be told with generic cinema footage."
     },
     {
       "topic": "Harvest now, decrypt later",
@@ -21,89 +21,98 @@
       "sources": [
         "wikipedia"
       ],
-      "why": "A Wikipedia page with a big spike (+314) on a surprising, easy-to-explain cybersecurity idea that works with generic tech and data-center stock footage."
+      "why": "It is a surprising and easy-to-grasp security concept with high volume (126k) and strong growth (314x), and it works with generic tech and data stock footage."
     },
     {
-      "topic": "Dune: Part Three release and China screening pull",
-      "score": 3.9,
+      "topic": "Ah Meng, the Singapore Zoo orangutan",
+      "score": 4.17,
+      "stage": "early",
+      "growth": 486.8,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "Wikipedia views are up about 487x, the animal story has broad appeal, and nature footage works as stock. The signal gives no context for the spike, so the facts need checking."
+    },
+    {
+      "topic": "Dune: Part Three in theaters",
+      "score": 3.41,
       "stage": "rising",
       "growth": 3.8,
       "sources": [
         "bluesky",
-        "google_news",
         "wikipedia"
       ],
-      "why": "A big film release with a Financial Times news hook, trending on Wikipedia and Bluesky."
+      "why": "It is a major release with very high Wikipedia volume (294k) and a Bluesky trend, and the story setup can be explained without copyrighted clips."
     },
     {
-      "topic": "First chess update in 2000 years",
-      "score": 1.98,
+      "topic": "Kagurabachi anime announced",
+      "score": 1.71,
       "stage": "early",
-      "growth": 6.7,
+      "growth": 4.3,
       "sources": [
         "youtube"
       ],
-      "why": "A curiosity hook with 2.5M views, but the signal doesn't say what the update is, so the facts need checking."
-    },
-    {
-      "topic": "Kagurabachi anime announcement",
-      "score": 1.9,
-      "stage": "early",
-      "growth": 3.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Two trailer uploads trending, a clear premise, and a strong anime fan audience."
-    },
-    {
-      "topic": "Spaceballs: The New One trailer",
-      "score": 1.31,
-      "stage": "early",
-      "growth": 1.3,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A nostalgic sequel with two trailers trending, a confirmed cast and a release date."
-    },
-    {
-      "topic": "Golmaal 5 trailer",
-      "score": 1.29,
-      "stage": "late",
-      "growth": 20.0,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A huge trailer view count with both hype and criticism, and a confirmed release date of Jan 8, 2027."
+      "why": "Two official trailers confirm the date and the story premise. The audience is a niche, and trailer clips cannot be used."
     },
     {
       "topic": "FAA pushes AI for air traffic control",
       "score": 1.22,
       "stage": "early",
-      "growth": 1.1,
+      "growth": 1.7,
       "sources": [
         "bluesky"
       ],
-      "why": "A broad-appeal tech story that works with generic aviation footage, but the signal has few details."
+      "why": "Aviation footage is easy to find and the topic is curious, but the signal has little detail and low volume (454)."
     },
     {
-      "topic": "Megabonk: the viral game made in secret",
-      "score": 1.18,
+      "topic": "Christmas holiday storm and flight delays",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It has timely, broad appeal and works with generic weather and airport footage, but the facts are thin and the story is routine."
+    },
+    {
+      "topic": "Megabonk: the viral game made by one dev",
+      "score": 1.15,
       "stage": "late",
-      "growth": 13.9,
+      "growth": 12.7,
       "sources": [
         "youtube"
       ],
-      "why": "A 6M-view video on an underdog indie success story with broad appeal, though the signal has few hard facts."
+      "why": "The video has 6.8M views, the underdog story has broad appeal, and the description gives a solid base. Game footage would have to be generic or licensed."
     },
     {
-      "topic": "Play House horror trailer",
-      "score": 0.89,
+      "topic": "Golmaal 5 trailer",
+      "score": 1.05,
       "stage": "late",
-      "growth": 9.9,
+      "growth": 18.0,
       "sources": [
         "youtube"
       ],
-      "why": "Two trailer uploads with high views, but the premise details are limited."
+      "why": "The trailer has 12M views and a confirmed release date. Visuals are limited to generic cinema footage, and the reaction video is mixed."
+    },
+    {
+      "topic": "Hamlet, the first feature-length animated Shakespeare adaptation",
+      "score": 1.05,
+      "stage": "early",
+      "growth": 1.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The 'world's first' claim makes a good hook. The signal has few details and the volume is modest."
+    },
+    {
+      "topic": "Spaceballs 2: The New One teaser",
+      "score": 1.04,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a nostalgic franchise with a teaser at 573k views and a release date of Apr 23, 2027. The signal has few plot facts."
     }
   ]
 }

@@ -195,7 +195,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T13:20:40+00:00"
+    "seen": "2026-12-19T17:42:45+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -311,7 +311,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T13:20:40+00:00"
+    "seen": "2026-12-19T17:42:45+00:00"
   },
   "ah meng the orangutan": {
     "topic": "Ah Meng the orangutan",
@@ -456,7 +456,7 @@
         "context": "Official Spaceballs 2: The New One Movie Teaser Trailer 2027 | More ➤ https://KinoCheck.com/App | Rick Moranis Movie Trailer | Cinema: 23 Apr 2027 | Details ➤ https://KinoCheck.com/movie/wde/spaceballs-2-the-new-one-2027?utm_source=youtube&utm_medium=description\nForty years after the events of the f"
       }
     ],
-    "seen": "2026-12-19T01:01:56+00:00"
+    "seen": "2026-12-19T17:42:45+00:00"
   },
   "eff wants an ai off switch in google search": {
     "topic": "EFF wants an AI off switch in Google Search",
@@ -610,7 +610,7 @@
         "context": "Experience William Shakespeare’s timeless tragedy as you’ve never seen it before in the world’s first feature-length animated adaptation of Shakespeare in HAMLET.\n\nBlending breathtaking traditional animation by the team at Powerhouse Animation Studios, (CASTLEVANIA, BLOOD OF ZEUS, SEIS MANOS, MASTER"
       }
     ],
-    "seen": "2026-12-19T06:23:52+00:00"
+    "seen": "2026-12-19T17:42:45+00:00"
   },
   "megabonk: a viral game made by one dev": {
     "topic": "Megabonk: a viral game made by one dev",
@@ -841,7 +841,7 @@
         "context": "Bluesky trend (science-tech)"
       }
     ],
-    "seen": "2026-12-19T13:20:40+00:00"
+    "seen": "2026-12-19T17:42:45+00:00"
   },
   "play house horror movie": {
     "topic": "Play House horror movie",
@@ -952,7 +952,7 @@
         "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
       }
     ],
-    "seen": "2026-12-19T13:01:33+00:00"
+    "seen": "2026-12-19T17:42:45+00:00"
   },
   "hamlet: first feature-length animated shakespeare adaptation": {
     "topic": "Hamlet: first feature-length animated Shakespeare adaptation",
@@ -1107,5 +1107,127 @@
       }
     ],
     "seen": "2026-12-19T13:20:40+00:00"
+  },
+  "avengers: doomsday opening and marvel's doctor doom": {
+    "topic": "Avengers: Doomsday opening and Marvel's Doctor Doom",
+    "angle": "Doomsday is reportedly headed for a $370M+ all-time opening record. What is going on with Marvel, Doctor Doom and the road to Secret Wars?",
+    "score": 8.55,
+    "stage": "rising",
+    "sources": [
+      "google_news",
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-19T17:42:45+00:00"
+  },
+  "ah meng, the singapore zoo orangutan": {
+    "topic": "Ah Meng, the Singapore Zoo orangutan",
+    "angle": "The orangutan who became a tourism icon: how one ape at Singapore Zoo turned into a national celebrity.",
+    "score": 4.17,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Ah Meng",
+        "url": "https://en.wikipedia.org/wiki/Ah_Meng",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-19T17:42:45+00:00"
+  },
+  "dune: part three in theaters": {
+    "topic": "Dune: Part Three in theaters",
+    "angle": "Dune: Part Three is out. What to remember from the first two films before you go.",
+    "score": 3.41,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Dune: Part Three",
+        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Dune: Part Three hits theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-19T17:42:45+00:00"
+  },
+  "kagurabachi anime announced": {
+    "topic": "Kagurabachi anime announced",
+    "angle": "The hit manga Kagurabachi is becoming an anime on April 3, 2027. What it is about.",
+    "score": 1.71,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Kagurabachi | Official Trailer | Crunchyroll",
+        "url": "https://youtu.be/h3oz5l1aq2I",
+        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
+      },
+      {
+        "source": "youtube",
+        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
+        "url": "https://youtu.be/WKxTx5WL7nA",
+        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
+      }
+    ],
+    "seen": "2026-12-19T17:42:45+00:00"
+  },
+  "christmas holiday storm and flight delays": {
+    "topic": "Christmas holiday storm and flight delays",
+    "angle": "A holiday storm threatens Christmas travel. How weather causes flight delays.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Christmas travel weather: Holiday storm threatens flight delays",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5nOEQwd1RwMlR5aHN1akRHcVQxdkxpcVVtMGJZWkxramxadnhBOWVheUwxNE9DVUx1SWVGYUpOekVkWC1UdVYxMGtiOXBobnBpV25NQ21HdllHWmhNb3N3S1AwYjAwX3pMS0h4UTFYYk5FcXJfZ2xqRQ?oc=5",
+        "context": "Google News top story (The Weather Channel)"
+      }
+    ],
+    "seen": "2026-12-19T17:42:45+00:00"
   }
 }
