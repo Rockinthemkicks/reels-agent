@@ -112,7 +112,7 @@
         "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
       }
     ],
-    "seen": "2026-12-19T13:20:40+00:00"
+    "seen": "2026-12-19T19:01:36+00:00"
   },
   "raft: the deep expansion": {
     "topic": "Raft: The Deep expansion",
@@ -131,7 +131,7 @@
         "context": "Get ready to dive into the depths of the upcoming Raft expansion ‘The Deep’. Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles and the sunken ruins of a hopeful past. Coming early 2027. \n\nGet Raft here: https://store.steampowered.com/app/648800/Raft/"
       }
     ],
-    "seen": "2026-12-18T22:52:12+00:00"
+    "seen": "2026-12-19T19:01:36+00:00"
   },
   "the star of bethlehem": {
     "topic": "The Star of Bethlehem",
@@ -195,7 +195,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T17:42:45+00:00"
+    "seen": "2026-12-19T19:01:36+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -258,7 +258,7 @@
         "context": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.\n\nDirected by: Nicolas Curcio\nWritten by: Nicolas Curcio, Kirby Gladstein\nStarring: Will Harrison, James Urbaniak, Jessica Sula, Jordan Gonzalez\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van"
       }
     ],
-    "seen": "2026-12-19T13:20:40+00:00"
+    "seen": "2026-12-19T19:01:36+00:00"
   },
   "avengers: doomsday opening": {
     "topic": "Avengers: Doomsday opening",
@@ -311,7 +311,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T17:42:45+00:00"
+    "seen": "2026-12-19T19:01:36+00:00"
   },
   "ah meng the orangutan": {
     "topic": "Ah Meng the orangutan",
@@ -330,7 +330,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T13:01:33+00:00"
+    "seen": "2026-12-19T19:01:36+00:00"
   },
   "dune: part three hits theaters": {
     "topic": "Dune: Part Three hits theaters",
@@ -1229,5 +1229,114 @@
       }
     ],
     "seen": "2026-12-19T17:42:45+00:00"
+  },
+  "avengers: doomsday opening weekend": {
+    "topic": "Avengers: Doomsday opening weekend",
+    "angle": "Avengers: Doomsday just broke the opening-day record with $180M. What's behind it, and what does the Doctor Doom footage tell us?",
+    "score": 8.55,
+    "stage": "rising",
+    "sources": [
+      "google_news",
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-19T19:01:36+00:00"
+  },
+  "kagurabachi anime trailer": {
+    "topic": "Kagurabachi anime trailer",
+    "angle": "The manga hit Kagurabachi is coming to Crunchyroll on April 3, 2027. What to know before it airs.",
+    "score": 1.74,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Kagurabachi | Official Trailer | Crunchyroll",
+        "url": "https://youtu.be/h3oz5l1aq2I",
+        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
+      }
+    ],
+    "seen": "2026-12-19T19:01:36+00:00"
+  },
+  "are tv companies cheating on benchmarks?": {
+    "topic": "Are TV companies cheating on benchmarks?",
+    "angle": "Your new TV might be changing its picture just to ace the tests. Here's how.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Are TV companies cheating on benchmarks?",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55dnN1NmQ5U1U2NldpZndSYUpacWZGNGgySmc5blBVOGl4MWNrSFZRTzF4TVo5NlpFaDVTY0V6N1Y5S1g4OVpNUHNLTzZKSVlSYWZuTmFIem1RVDF0ZUViUVQyZG44cUVHU1RybEVOOGo5VEU5YnhSVHplN3ZxUQ?oc=5",
+        "context": "Google News top story (The Verge)"
+      }
+    ],
+    "seen": "2026-12-19T19:01:36+00:00"
+  },
+  "ai safety brain drain": {
+    "topic": "AI safety brain drain",
+    "angle": "Why safety researchers are leaving OpenAI, Anthropic and Google, and what the 'AI Chernobyl' warning means.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5",
+        "context": "Google News top story (Axios)"
+      }
+    ],
+    "seen": "2026-12-19T19:01:36+00:00"
+  },
+  "megabonk viral indie game": {
+    "topic": "Megabonk viral indie game",
+    "angle": "One developer made a game that went viral. Here's how Megabonk took off.",
+    "score": 1.33,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "I Secretly Made a Viral Game",
+        "url": "https://youtu.be/-sGBeJfB8MU",
+        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
+      }
+    ],
+    "seen": "2026-12-19T19:01:36+00:00"
   }
 }

@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-19T17:42:45+00:00",
+  "at": "2026-12-19T19:01:36+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday opening and Marvel's Doctor Doom",
+      "topic": "Avengers: Doomsday opening weekend",
       "score": 8.55,
       "stage": "rising",
       "growth": 19.3,
@@ -11,7 +11,7 @@
         "wikipedia",
         "youtube"
       ],
-      "why": "Several sources point at the same film, with huge Wikipedia volume and a box office story. It has broad fan appeal and can be told with generic cinema footage."
+      "why": "A huge franchise with several signals across sources, including a box office record and Doom talk, and the facts are available."
     },
     {
       "topic": "Harvest now, decrypt later",
@@ -21,98 +21,97 @@
       "sources": [
         "wikipedia"
       ],
-      "why": "It is a surprising and easy-to-grasp security concept with high volume (126k) and strong growth (314x), and it works with generic tech and data stock footage."
+      "why": "A surprising, easy-to-grasp cybersecurity idea with broad appeal and a big spike in interest, and it works with generic tech or server stock footage."
     },
     {
-      "topic": "Ah Meng, the Singapore Zoo orangutan",
-      "score": 4.17,
+      "topic": "Ah Meng the orangutan",
+      "score": 3.57,
       "stage": "early",
       "growth": 486.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "Wikipedia views are up about 487x, the animal story has broad appeal, and nature footage works as stock. The signal gives no context for the spike, so the facts need checking."
+      "why": "A charming animal story with a big search spike and plenty of zoo and ape stock footage, though the reason for the spike isn't in the signals."
     },
     {
-      "topic": "Dune: Part Three in theaters",
-      "score": 3.41,
-      "stage": "rising",
-      "growth": 3.8,
-      "sources": [
-        "bluesky",
-        "wikipedia"
-      ],
-      "why": "It is a major release with very high Wikipedia volume (294k) and a Bluesky trend, and the story setup can be explained without copyrighted clips."
-    },
-    {
-      "topic": "Kagurabachi anime announced",
-      "score": 1.71,
+      "topic": "Kagurabachi anime trailer",
+      "score": 1.74,
       "stage": "early",
-      "growth": 4.3,
+      "growth": 4.6,
       "sources": [
         "youtube"
       ],
-      "why": "Two official trailers confirm the date and the story premise. The audience is a niche, and trailer clips cannot be used."
+      "why": "A trailer with 1.3M views and a clear release date, with strong anime-fan appeal."
     },
     {
-      "topic": "FAA pushes AI for air traffic control",
-      "score": 1.22,
-      "stage": "early",
-      "growth": 1.7,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Aviation footage is easy to find and the topic is curious, but the signal has little detail and low volume (454)."
-    },
-    {
-      "topic": "Christmas holiday storm and flight delays",
-      "score": 1.16,
+      "topic": "Are TV companies cheating on benchmarks?",
+      "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It has timely, broad appeal and works with generic weather and airport footage, but the facts are thin and the story is routine."
+      "why": "A relatable consumer-tech curiosity that can be shown with generic TV and electronics footage."
     },
     {
-      "topic": "Megabonk: the viral game made by one dev",
-      "score": 1.15,
+      "topic": "AI safety brain drain",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A hot AI topic with a striking quote, but the signal has only a headline, so the facts need care."
+    },
+    {
+      "topic": "Megabonk viral indie game",
+      "score": 1.33,
       "stage": "late",
-      "growth": 12.7,
+      "growth": 12.5,
       "sources": [
         "youtube"
       ],
-      "why": "The video has 6.8M views, the underdog story has broad appeal, and the description gives a solid base. Game footage would have to be generic or licensed."
+      "why": "A solo-dev success story with 7M views and broad gaming appeal, though the signal has few hard facts."
     },
     {
       "topic": "Golmaal 5 trailer",
-      "score": 1.05,
+      "score": 1.25,
       "stage": "late",
-      "growth": 18.0,
+      "growth": 17.6,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 12M views and a confirmed release date. Visuals are limited to generic cinema footage, and the reaction video is mixed."
+      "why": "A big trailer with 12M views and a firm release date, though the story is strongest for Indian audiences."
     },
     {
-      "topic": "Hamlet, the first feature-length animated Shakespeare adaptation",
-      "score": 1.05,
+      "topic": "Raft: The Deep expansion",
+      "score": 1.07,
       "stage": "early",
       "growth": 1.2,
       "sources": [
         "youtube"
       ],
-      "why": "The 'world's first' claim makes a good hook. The signal has few details and the volume is modest."
+      "why": "A popular survival game with an expansion reveal and about 640K views, but a niche audience."
     },
     {
-      "topic": "Spaceballs 2: The New One teaser",
-      "score": 1.04,
-      "stage": "early",
-      "growth": 1.1,
+      "topic": "First chess update in 2000 years",
+      "score": 0.92,
+      "stage": "late",
+      "growth": 6.2,
       "sources": [
         "youtube"
       ],
-      "why": "It is a nostalgic franchise with a teaser at 573k views and a release date of Apr 23, 2027. The signal has few plot facts."
+      "why": "A curiosity hook with broad appeal and a high view count, but the signal doesn't say what the update is, so the facts must be verified."
+    },
+    {
+      "topic": "Play House horror trailer",
+      "score": 0.88,
+      "stage": "late",
+      "growth": 9.5,
+      "sources": [
+        "youtube"
+      ],
+      "why": "An original horror film with a trailer at 9.7M views, though the signal holds few details."
     }
   ]
 }

@@ -30,6 +30,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-19 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday opening weekend (rising), Harvest now, decrypt later (early), Ah Meng the orangutan (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-19 10:42 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday opening and Marvel's Doctor Doom (rising), Harvest now, decrypt later (early), Ah Meng, the Singapore Zoo orangutan (early)
@@ -365,13 +373,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: Instagram @theattentionindexmedia: 0 posts this week, 0 followers
 • Next: the weekly manager review turns these into lessons for the next videos
 • Blocked: Facebook insights failed: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pa
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-14 06:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Dick Van Dyke turns 101 (rising), Iron Lung movie explained (early), Avengers: Doomsday / Doctor Doom hype (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 
