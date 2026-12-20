@@ -1,119 +1,99 @@
 {
-  "at": "2026-12-20T01:01:51+00:00",
+  "at": "2026-12-20T06:31:06+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday",
-      "score": 6.33,
+      "topic": "Avengers: Doomsday release and reactions",
+      "score": 7.28,
       "stage": "rising",
-      "growth": 10.5,
+      "growth": 5.2,
       "sources": [
         "bluesky",
+        "google_trends",
         "wikipedia",
         "youtube"
       ],
-      "why": "Huge broad appeal with signals across Wikipedia, YouTube and Bluesky, but stock footage will be generic and spoilers should be avoided."
+      "why": "Big mainstream release with several signals (reviews, Doom/Tony Stark theory, spoiler talk), and it works over generic cinema footage. If a recent draft covered Avengers, only proceed with a clearly new angle."
     },
     {
-      "topic": "Harvest now, decrypt later",
-      "score": 4.76,
-      "stage": "early",
-      "growth": 314.3,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "The Wikipedia page is surging, the concept is surprising and broadly relevant, and it can be shown with generic cyber and data-center stock footage."
-    },
-    {
-      "topic": "Dune: Part Three and China's scrapped premiere",
-      "score": 4.55,
+      "topic": "Dune: Part Three hits theaters",
+      "score": 3.42,
       "stage": "rising",
       "growth": 3.8,
       "sources": [
         "bluesky",
-        "google_news",
         "wikipedia"
       ],
-      "why": "A big film release paired with a surprising, curiosity-driven controversy, and the signals give enough detail for a short explainer."
+      "why": "Broad-appeal film release with high Wikipedia volume and Bluesky chatter, though the signals carry few hard facts, so the script must stick to well-established franchise details."
     },
     {
-      "topic": "Kagurabachi anime",
-      "score": 1.71,
+      "topic": "Christmas week storm threatens holiday travel",
+      "score": 3.24,
       "stage": "early",
-      "growth": 4.3,
+      "growth": 20.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Timely, broad appeal, easy to show with stock weather and travel footage, but the signal has few specifics, so check forecasts before scripting."
+    },
+    {
+      "topic": "Kagurabachi anime trailer",
+      "score": 2.03,
+      "stage": "early",
+      "growth": 4.2,
       "sources": [
         "youtube"
       ],
-      "why": "Strong anime fan interest and a clear release date, but it relies on trailer footage, so visuals will be limited."
+      "why": "Two trailer signals with a clear premise (a boy who wants to be a swordsmith) and a release date, but it needs anime clips and the trailer is not stock footage."
     },
     {
-      "topic": "Roman Space Telescope first images",
+      "topic": "Spaceballs 2: The New One trailer",
       "score": 1.63,
       "stage": "early",
       "growth": 1.5,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "Space stories have broad appeal and work well with generic space stock footage, though the signal itself gives few facts and the script will need careful sourcing."
+      "why": "Nostalgic sequel with two trailers and a stated cinema date, and a sci-fi parody theme suits space stock footage."
     },
     {
-      "topic": "James Bond 007 First Light sequel",
-      "score": 1.39,
+      "topic": "NBA strips Bucks of two picks over cap circumvention",
+      "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Bond is a recognisable franchise with a fresh announcement, but the signals offer only a headline, so facts must be verified."
+      "why": "Fresh sports-business story with a clear hook, but only one headline in the signals, so facts need verifying."
     },
     {
-      "topic": "Black vultures and bird flu in Ohio",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A strange and surprising wildlife story that works with nature stock footage. It involves animals only, with no medical advice, but the script should avoid alarmism."
-    },
-    {
-      "topic": "Gen Z and the physical media comeback",
-      "score": 1.13,
-      "stage": "early",
-      "growth": 1.4,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "A relatable cultural trend that works with generic stock footage, but the signal has little data, so the numbers need sourcing."
-    },
-    {
-      "topic": "Megabonk: the secretly made viral game",
-      "score": 1.11,
+      "topic": "Megabonk: how a viral game was made",
+      "score": 1.08,
       "stage": "late",
-      "growth": 11.2,
+      "growth": 10.4,
       "sources": [
         "youtube"
       ],
-      "why": "A strong underdog hook with high views, but the signal gives limited facts, so the details need checking."
+      "why": "Curious indie success story with huge views, but the signal has limited detail, so the script needs careful sourcing."
     },
     {
-      "topic": "Raft: The Deep expansion",
-      "score": 1.06,
+      "topic": "Raft: The Deep expansion reveal",
+      "score": 1.05,
       "stage": "early",
-      "growth": 1.2,
+      "growth": 1.1,
       "sources": [
         "youtube"
       ],
-      "why": "A popular survival game with a fresh reveal, but the facts in the signal are thin and a niche audience limits reach."
+      "why": "Game expansion reveal with decent views, though niche and without stock-footage-friendly visuals."
     },
     {
       "topic": "Golmaal 5 trailer",
-      "score": 0.93,
+      "score": 0.87,
       "stage": "late",
-      "growth": 11.7,
+      "growth": 9.1,
       "sources": [
         "youtube"
       ],
-      "why": "A big trailer with 3.5M views and a loyal audience, but the signal has few facts and the official footage can't be used."
+      "why": "Very high trailer views and a big franchise, but the audience is regional and there are few facts in the signal."
     }
   ]
 }

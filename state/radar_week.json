@@ -196,7 +196,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-20T01:01:51+00:00"
+    "seen": "2026-12-20T06:31:06+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -335,8 +335,8 @@
   },
   "dune: part three hits theaters": {
     "topic": "Dune: Part Three hits theaters",
-    "angle": "Dune: Part Three is in theaters. What to remember before you watch, and why it ends the saga.",
-    "score": 2.74,
+    "angle": "Dune: Part Three is in theaters. Recap what happened so far and why this one closes the saga.",
+    "score": 3.42,
     "stage": "rising",
     "sources": [
       "bluesky",
@@ -357,7 +357,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-19T07:01:01+00:00"
+    "seen": "2026-12-20T06:31:06+00:00"
   },
   "chess's first update in 2000 years": {
     "topic": "Chess's first update in 2000 years",
@@ -1287,7 +1287,7 @@
         "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-19T22:15:33+00:00"
+    "seen": "2026-12-20T06:31:06+00:00"
   },
   "are tv companies cheating on benchmarks?": {
     "topic": "Are TV companies cheating on benchmarks?",
@@ -1400,8 +1400,8 @@
   },
   "spaceballs 2: the new one trailer": {
     "topic": "Spaceballs 2: The New One trailer",
-    "angle": "Spaceballs is back after decades, with Rick Moranis returning and a 23 April 2027 release. What we know so far.",
-    "score": 1.29,
+    "angle": "Spaceballs is back after decades with Rick Moranis. Here is what the new trailers show and when it opens (23 Apr 2027).",
+    "score": 1.63,
     "stage": "early",
     "sources": [
       "youtube"
@@ -1421,7 +1421,7 @@
         "context": "Official Spaceballs 2: The New One Movie Teaser Trailer 2027 | More ➤ https://KinoCheck.com/App | Rick Moranis Movie Trailer | Cinema: 23 Apr 2027 | Details ➤ https://KinoCheck.com/movie/wde/spaceballs-2-the-new-one-2027?utm_source=youtube&utm_medium=description\nForty years after the events of the f"
       }
     ],
-    "seen": "2026-12-19T22:15:33+00:00"
+    "seen": "2026-12-20T06:31:06+00:00"
   },
   "ohio black vultures bird flu": {
     "topic": "Ohio black vultures bird flu",
@@ -1550,5 +1550,115 @@
       }
     ],
     "seen": "2026-12-20T01:01:51+00:00"
+  },
+  "avengers: doomsday release and reactions": {
+    "topic": "Avengers: Doomsday release and reactions",
+    "angle": "Avengers: Doomsday is out and everyone is arguing about it. Why does Doctor Doom look like Iron Man, and what does it mean for Secret Wars? Keep it spoiler-light.",
+    "score": 7.28,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_trends",
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
+        "url": "https://youtu.be/Hc4TxNAjoQM",
+        "context": "Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique accessories, find your favorites. For 15% off your first order subscribe here! https://screencrushmerch.com/pages/subscribe \n\nConnect with ScreenCrush\nhttps://discord.gg/VSYHqbDwwj\nhttp://scree"
+      }
+    ],
+    "seen": "2026-12-20T06:31:06+00:00"
+  },
+  "christmas week storm threatens holiday travel": {
+    "topic": "Christmas week storm threatens holiday travel",
+    "angle": "A powerful storm with snow, severe weather and flooding is heading for the busiest travel week. What is happening and how to prepare.",
+    "score": 3.24,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "snow storm weather forecast",
+        "url": "",
+        "context": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding | 'Pack your patience,' DOT says, as storms threaten holiday travel | Colder air to expand for much of U.S. Christmas Eve to Christmas Day"
+      }
+    ],
+    "seen": "2026-12-20T06:31:06+00:00"
+  },
+  "nba strips bucks of two picks over cap circumvention": {
+    "topic": "NBA strips Bucks of two picks over cap circumvention",
+    "angle": "The NBA took away two draft picks and voided part of a contract. What counts as cap circumvention and how rare is this punishment?",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "NBA strips Bucks of 2 picks, voids part of Gary Trent Jr. deal for salary cap circumvention - The Athletic",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzF3b25XaWx4VGVQejczUGdRMjd4VmtvS0E0QWk2aUdBenI1RXdCcGh6YmJVTkJjeHpKMzRPdTl4aEl5YThSOVhNTnVPTDVBOGExdFptckQxemNDTUlZTUJLeS15azlYcGZtU3hCdzF4RjVTWkdYQzI1aUxfcUxUSnd2SlJPYkFqQjJUaVprUWt2b3oy?oc=5",
+        "context": "Google News top story (The New York Times)"
+      }
+    ],
+    "seen": "2026-12-20T06:31:06+00:00"
+  },
+  "megabonk: how a viral game was made": {
+    "topic": "Megabonk: how a viral game was made",
+    "angle": "A solo dev secretly built a game that went viral. What is Megabonk and how did it blow up?",
+    "score": 1.08,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "I Secretly Made a Viral Game",
+        "url": "https://youtu.be/-sGBeJfB8MU",
+        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
+      }
+    ],
+    "seen": "2026-12-20T06:31:06+00:00"
+  },
+  "raft: the deep expansion reveal": {
+    "topic": "Raft: The Deep expansion reveal",
+    "angle": "Raft is getting a deep-sea expansion with a diving bell. What is coming.",
+    "score": 1.05,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Raft: The Deep - Expansion Reveal Trailer",
+        "url": "https://youtu.be/v_J1i9PC65k",
+        "context": "Get ready to dive into the depths of the upcoming Raft expansion ‘The Deep’. Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles and the sunken ruins of a hopeful past. Coming early 2027. \n\nGet Raft here: https://store.steampowered.com/app/648800/Raft/"
+      }
+    ],
+    "seen": "2026-12-20T06:31:06+00:00"
   }
 }
