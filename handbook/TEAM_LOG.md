@@ -30,6 +30,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-20 00:02 · Workflow 01
+• Did: Run finished
+• Key findings: top trends: none above the bar
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-19 23:31 · Workflow 01
 • Did: Run finished
 • Key findings:
@@ -349,14 +357,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-14 18:02 · Workflow 01
 • Did: drafted a reel about "Avengers: Doomsday and Doctor Doom" (rising), sent for approval
 • Key findings: top trends: Avengers: Doomsday and Doctor Doom (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), Apple delays AI features for watches that listen to conversations (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-14 12:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: The Hunt for Gollum trailer (rising), Avengers: Doomsday and Doctor Doom Fortnite crossover (early), Iron Lung explained (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
