@@ -196,7 +196,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-20T13:29:13+00:00"
+    "seen": "2026-12-20T19:01:04+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -357,7 +357,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-20T13:01:35+00:00"
+    "seen": "2026-12-20T19:01:04+00:00"
   },
   "chess's first update in 2000 years": {
     "topic": "Chess's first update in 2000 years",
@@ -1287,7 +1287,7 @@
         "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-20T06:31:06+00:00"
+    "seen": "2026-12-20T19:01:04+00:00"
   },
   "are tv companies cheating on benchmarks?": {
     "topic": "Are TV companies cheating on benchmarks?",
@@ -1847,9 +1847,9 @@
     "seen": "2026-12-20T13:29:13+00:00"
   },
   "one piece film: god valley teaser": {
-    "topic": "One Piece Film: God Valley teaser",
-    "angle": "The God Valley teaser premiered on stage at Jump Festa 2027. Cover what God Valley is in One Piece lore, using only what is confirmed.",
-    "score": 1.22,
+    "topic": "ONE PIECE FILM: GOD VALLEY teaser",
+    "angle": "The first teaser dropped at Jump Festa 2027. Explain who the God Valley incident involves and why fans are hyped.",
+    "score": 4.17,
     "stage": "early",
     "sources": [
       "youtube"
@@ -1863,6 +1863,185 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-20T13:29:13+00:00"
+    "seen": "2026-12-20T19:01:04+00:00"
+  },
+  "avengers: doomsday opening weekend record": {
+    "topic": "Avengers: Doomsday opening weekend record",
+    "angle": "Avengers: Doomsday reportedly broke the opening-weekend record with $365M. Explain what the record beat and why the whole internet is talking about the film.",
+    "score": 4.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "wikipedia"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      },
+      {
+        "source": "google_news",
+        "title": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5",
+        "context": "Google News top story (Variety)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday reviews",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-20T19:01:04+00:00"
+  },
+  "mariah carey and the annual christmas-song return": {
+    "topic": "Mariah Carey and the annual Christmas-song return",
+    "angle": "Why does one 1994 song take over the world every December? Cover the surprising numbers behind the Christmas-music machine.",
+    "score": 3.19,
+    "stage": "rising",
+    "sources": [
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Mariah Carey",
+        "url": "https://en.wikipedia.org/wiki/Mariah_Carey",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026",
+        "url": "https://youtu.be/Gn87IQvlQ6Y",
+        "context": "# Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026\n\nCelebrate the magic of Christmas with our **Top 2 Hour Christmas Songs** playlist! 🎄🎅 Enjoy a festive collection of the best Christmas songs, timeless holiday classics and popular Christmas hits, complete with lyrics"
+      },
+      {
+        "source": "youtube",
+        "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
+        "url": "https://youtu.be/fOZqppr_dnY",
+        "context": "🎄🎅 Enjoy Top 50 Christmas Songs of All Time with an amazing collection of the greatest Christmas hits, timeless holiday classics, and beautiful festive melodies!\n\nCelebrate the magic of the holiday season with this wonderful Best Christmas Music Playlist, featuring unforgettable Christmas favorites "
+      }
+    ],
+    "seen": "2026-12-20T19:01:04+00:00"
+  },
+  "spacex starship flight 16 double landing test": {
+    "topic": "SpaceX Starship Flight 16 double landing test",
+    "angle": "SpaceX is trying to land both the booster and the ship on Dec. 20. Explain why a double landing is such a big deal for reusable rockets.",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline)",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5",
+        "context": "Google News top story (Space)"
+      }
+    ],
+    "seen": "2026-12-20T19:01:04+00:00"
+  },
+  "chainsaw man: assassins arc trailer 3": {
+    "topic": "Chainsaw Man: Assassins Arc trailer 3",
+    "angle": "Denji's fame is now global after the Reze fight. Explain what the Assassins Arc is and when it arrives (summer 2027).",
+    "score": 1.43,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+        "url": "https://youtu.be/FN42T38Ok4k",
+        "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
+      }
+    ],
+    "seen": "2026-12-20T19:01:04+00:00"
+  },
+  "apple's $250m iphone settlement": {
+    "topic": "Apple's $250M iPhone settlement",
+    "angle": "Own one of these iPhones? Here is how a $250M payout works and who can claim a share.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Own one of these iPhones? Claim your share of Apple's $250M",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb3RTZzJ6TXlJbWEzX3hta1prYkQ3MWtacFk3dnhrWUlkc1pLdzhDWUFUM3dMLS1LQ2ZiN3RWNmlibXBqUmR3RlVacVpiOVg1ZzY1cG9RTThvSVZQTGxXd25DcTEyTjdTTThTTnAwOWN3UUdIemlrTzhzU2Fhck9abXRhWFpnd3pxeTVXaU9JWFhTdTNWZ0UzRl9xbmpxOEFFYzlOQ0QyNkh0dlpaU1c4VXlrMXRsaEZsREtj?oc=5",
+        "context": "Google News top story (USA Today)"
+      }
+    ],
+    "seen": "2026-12-20T19:01:04+00:00"
+  },
+  "spaceballs: the new one trailer 2": {
+    "topic": "Spaceballs: The New One trailer 2",
+    "angle": "The Schwartz is back. Explain the original 1987 cult comedy and what the sequel is bringing.",
+    "score": 1.28,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Spaceballs: The New One Official Trailer 2",
+        "url": "https://youtu.be/XHYC7VwbhoE",
+        "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
+      }
+    ],
+    "seen": "2026-12-20T19:01:04+00:00"
+  },
+  "honkai: star rail × zenless zone zero collab": {
+    "topic": "Honkai: Star Rail × Zenless Zone Zero collab",
+    "angle": "Two hit HoYoverse games cross over in a 'King of Drama' trailer. Explain what the collab includes.",
+    "score": 1.19,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+        "url": "https://youtu.be/HqH2rtxa1zo",
+        "context": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\"\n\"A-And I think you can stop there...\"\n\nEnglish Voice:\nEllen — Giselle Fernandez\nAstra Yao — Molly Zhang / Song Vocals: 于梓贝\nAeon ★ Aha — Amber Lee Connors\nYao Guang — Ari Thras"
+      }
+    ],
+    "seen": "2026-12-20T19:01:04+00:00"
+  },
+  "avatar legends: the fighting game, tagah reveal": {
+    "topic": "Avatar Legends: The Fighting Game, Tagah reveal",
+    "angle": "Meet Tagah, a fallen disciple of a forgotten Avatar and the new fighter in Avatar Legends: The Fighting Game.",
+    "score": 1.09,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Tagah Reveal Trailer (Avatar Legends: The Fighting Game)",
+        "url": "https://youtu.be/hF62IQPJxJQ",
+        "context": "The fallen disciple of a long-forgotten Avatar, with a war-forged style all his own, Tagah fights like nothing the world has ever seen before.\n\nWatch the full reveal of our newest challenger to join the roster, Tagah, from Avatar Aang: The Last Airbender 🌪️ Claim him for free (and keep him forever) "
+      }
+    ],
+    "seen": "2026-12-20T19:01:04+00:00"
   }
 }

@@ -32,6 +32,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-20 12:02 · Workflow 01
+• Did: Run finished
+• Key findings:
+   – top trends: Avengers: Doomsday opening weekend record (rising), ONE PIECE FILM: GOD VALLEY teaser (early), Dune: Part Three hits theaters (rising)
+   – skipped "Avengers: Doomsday opening weekend record" as a repeat of "Avengers: Doomsday opening / Avengers: Doomsday opening weekend (roundup)"
+   – skipped "Dune: Part Three hits theaters" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-20 06:30 · Workflow 01
 • Did: Run finished
 • Key findings:
@@ -355,17 +366,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: G20 summit in Miami (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), Avengers: Doomsday arrives in Fortnite (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Publisher] NEEDS ATTENTION — 2026-12-15 05:06 · Workflow 06
-• Key findings:
-   – facebook: ✅ Page "The Attention Index"
-   – instagram: ✅ @theattentionindexmedia
-   – tiktok: ✅ "The Attention Index" (display name)
-• Blocked:
-   – youtube: ❌ Google rejected the keys (invalid_grant); sign in again
-   – Run failed (exit 1).
-• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/49536103030
 ```
 

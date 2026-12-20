@@ -1,98 +1,129 @@
 {
-  "at": "2026-12-20T13:29:13+00:00",
+  "at": "2026-12-20T19:01:04+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday reviews and the Secret Wars setup",
-      "score": 5.43,
+      "topic": "Avengers: Doomsday opening weekend record",
+      "score": 4.74,
       "stage": "rising",
-      "growth": 10.5,
+      "growth": 2.9,
       "sources": [
         "bluesky",
+        "google_news",
+        "wikipedia"
+      ],
+      "why": "Huge broad appeal and a concrete headline number from Variety. Works with generic cinema and crowd stock footage."
+    },
+    {
+      "topic": "ONE PIECE FILM: GOD VALLEY teaser",
+      "score": 4.17,
+      "stage": "early",
+      "growth": 125.8,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The teaser has 1.2M views, a huge fanbase and a fresh premiere. Only official trailer clips would be needed, so use stock or text overlays instead."
+    },
+    {
+      "topic": "Dune: Part Three hits theaters",
+      "score": 3.42,
+      "stage": "rising",
+      "growth": 3.8,
+      "sources": [
+        "bluesky",
+        "wikipedia"
+      ],
+      "why": "High Wikipedia volume and a Bluesky trend show broad interest, and the story is easy to explain with desert and space stock footage."
+    },
+    {
+      "topic": "Mariah Carey and the annual Christmas-song return",
+      "score": 3.19,
+      "stage": "rising",
+      "growth": 3.1,
+      "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "Several sources (Wikipedia, YouTube, Bluesky) show broad interest, but the signals have few hard facts, so the script must stay with the confirmed basics."
+      "why": "Seasonal, universal curiosity, and the Wikipedia spike plus Christmas playlist views back it up. Needs only festive stock footage."
     },
     {
-      "topic": "Chainsaw Man: Assassins Arc trailer",
-      "score": 2.94,
-      "stage": "early",
-      "growth": 13.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Third teaser with 2.7M views and a clear premise and date, though stock footage will be generic."
-    },
-    {
-      "topic": "Kagurabachi anime announced for April 3, 2027",
-      "score": 1.98,
-      "stage": "early",
-      "growth": 3.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Two official trailers with solid view counts and a firm date, but it mostly suits an anime audience."
-    },
-    {
-      "topic": "Timothée Chalamet calls for AI guardrails on SNL",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "A celebrity news item with broad appeal, but the signals don't include his exact words, so every claim needs verifying."
-    },
-    {
-      "topic": "Dune: Part Three",
-      "score": 1.63,
+      "topic": "Kagurabachi anime trailer",
+      "score": 1.96,
       "stage": "early",
       "growth": 3.8,
       "sources": [
-        "wikipedia"
-      ],
-      "why": "Big franchise with high Wikipedia interest, but the signal has no context, so the facts would have to come from checked sources."
-    },
-    {
-      "topic": "One Piece Film: God Valley teaser",
-      "score": 1.22,
-      "stage": "early",
-      "growth": 1.7,
-      "sources": [
         "youtube"
       ],
-      "why": "Strong fandom pull, but the signal is small and gives few facts."
+      "why": "Official trailer with about 2.9M views and a clear release date. The premise is easy to explain."
     },
     {
-      "topic": "Spaceballs: The New One trailer",
-      "score": 1.21,
+      "topic": "SpaceX Starship Flight 16 double landing test",
+      "score": 1.63,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "Nostalgic, broadly known franchise with two trailers out and a clear release date in the signals."
+      "why": "Space stories have broad appeal, there is a clear date and goal, and rocket and space stock footage is easy to find."
     },
     {
-      "topic": "Megabonk: the viral game made by one dev",
-      "score": 1.05,
+      "topic": "Chainsaw Man: Assassins Arc trailer 3",
+      "score": 1.43,
       "stage": "late",
-      "growth": 9.4,
+      "growth": 16.4,
       "sources": [
         "youtube"
       ],
-      "why": "A viral indie success story with broad curiosity appeal, though the signals give only a few details."
+      "why": "The trailer has 5M views and a clear release window. The anime fanbase is big."
+    },
+    {
+      "topic": "Apple's $250M iPhone settlement",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Practical, broadly relevant consumer news, easy to show with phone stock footage. It needs careful fact-checking of eligibility."
+    },
+    {
+      "topic": "Spaceballs: The New One trailer 2",
+      "score": 1.28,
+      "stage": "early",
+      "growth": 1.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Nostalgic, widely known and easy to hook, though the signals contain few facts about the sequel itself."
+    },
+    {
+      "topic": "Honkai: Star Rail × Zenless Zone Zero collab",
+      "score": 1.19,
+      "stage": "early",
+      "growth": 1.6,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A large gaming fanbase, but the signals give little detail and the topic is niche for generic stock footage."
+    },
+    {
+      "topic": "Avatar Legends: The Fighting Game, Tagah reveal",
+      "score": 1.09,
+      "stage": "early",
+      "growth": 1.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The Avatar franchise has a loyal following, but views are modest and the signals contain few facts."
     },
     {
       "topic": "Golmaal 5 trailer",
-      "score": 0.84,
+      "score": 0.99,
       "stage": "late",
-      "growth": 8.3,
+      "growth": 7.8,
       "sources": [
         "youtube"
       ],
-      "why": "A 4.5M-view trailer for a big franchise with a large audience in India, but the signal has limited detail."
+      "why": "The trailer has 5M views and the franchise has a big audience in India. The 20-year anniversary gives it a hook."
     }
   ]
 }
