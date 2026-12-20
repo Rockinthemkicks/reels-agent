@@ -196,7 +196,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-20T19:01:04+00:00"
+    "seen": "2026-12-20T22:31:36+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -357,7 +357,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-20T19:01:04+00:00"
+    "seen": "2026-12-20T22:31:36+00:00"
   },
   "chess's first update in 2000 years": {
     "topic": "Chess's first update in 2000 years",
@@ -1262,7 +1262,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T19:01:36+00:00"
+    "seen": "2026-12-20T22:31:36+00:00"
   },
   "kagurabachi anime trailer": {
     "topic": "Kagurabachi anime trailer",
@@ -1678,7 +1678,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-20T13:01:35+00:00"
+    "seen": "2026-12-20T22:31:36+00:00"
   },
   "kagurabachi anime announced for april 2027": {
     "topic": "Kagurabachi anime announced for April 2027",
@@ -1703,7 +1703,7 @@
         "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-20T13:01:35+00:00"
+    "seen": "2026-12-20T22:31:36+00:00"
   },
   "timothée chalamet calls for ai guardrails on snl": {
     "topic": "Timothée Chalamet calls for AI guardrails on SNL",
@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-20T19:01:04+00:00"
+    "seen": "2026-12-20T22:31:36+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -2004,7 +2004,7 @@
         "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
       }
     ],
-    "seen": "2026-12-20T19:01:04+00:00"
+    "seen": "2026-12-20T22:31:36+00:00"
   },
   "honkai: star rail × zenless zone zero collab": {
     "topic": "Honkai: Star Rail × Zenless Zone Zero collab",
@@ -2043,5 +2043,24 @@
       }
     ],
     "seen": "2026-12-20T19:01:04+00:00"
+  },
+  "dougdoug's twitch chat quest to land on the moon in ksp": {
+    "topic": "DougDoug's Twitch Chat quest to land on the Moon in KSP",
+    "angle": "Twitch chat tried to land on the Moon in Kerbal Space Program. What happened",
+    "score": 1.07,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "The Quest to land on the Moon (KSP)",
+        "url": "https://youtu.be/Tg5LAhh91fk",
+        "context": "Where Twitch Chat has never gone before\n\nStreaming live on Twitch! https://www.twitch.tv/dougdoug\nFull stream recording: \n- Pt .1 - https://www.youtube.com/watch?v=nqMulk2aU8g\n- Pt. 2 - https://www.youtube.com/watch?v=DR5IrE2Ra9s\n- Pt. 3 - https://www.youtube.com/watch?v=0_SWnq_7dhg\n- Pt. 4 - https:"
+      }
+    ],
+    "seen": "2026-12-20T22:31:36+00:00"
   }
 }
