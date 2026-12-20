@@ -1,4 +1,98 @@
 {
-  "at": "2026-12-20T07:01:19+00:00",
-  "ranked": []
+  "at": "2026-12-20T13:01:35+00:00",
+  "ranked": [
+    {
+      "topic": "Avengers: Doomsday release and reactions",
+      "score": 5.1,
+      "stage": "rising",
+      "growth": 5.2,
+      "sources": [
+        "bluesky",
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "Huge broad-appeal franchise with high volume across YouTube, Wikipedia and Bluesky, and easy to show with generic cinema stock footage."
+    },
+    {
+      "topic": "Chainsaw Man Assassins Arc trailer",
+      "score": 4.17,
+      "stage": "early",
+      "growth": 466.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The trailer has 2.5M views and a 466x growth rate, and the signal gives the premiere window and story setup. Use the logo and trailer art only if licensed, otherwise generic footage."
+    },
+    {
+      "topic": "Dune: Part Three hits theaters",
+      "score": 3.42,
+      "stage": "rising",
+      "growth": 3.8,
+      "sources": [
+        "bluesky",
+        "wikipedia"
+      ],
+      "why": "Well-known franchise with strong Wikipedia volume and a Bluesky trend, and the recap is easy to explain."
+    },
+    {
+      "topic": "Kagurabachi anime announced for April 2027",
+      "score": 1.99,
+      "stage": "early",
+      "growth": 4.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Two trailer signals with millions of views, a confirmed date and a clear premise."
+    },
+    {
+      "topic": "Timothée Chalamet calls for AI guardrails on SNL",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A celebrity-plus-AI topic with broad curiosity, though only a headline is available, so more facts are needed."
+    },
+    {
+      "topic": "Raft: The Deep expansion",
+      "score": 1.02,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A popular survival game with a 936K-view reveal trailer and an easy visual hook, though the facts are thin."
+    },
+    {
+      "topic": "Wegmans opens just one store in 2026",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A quirky cult-brand story with a surprising number, easy to show with generic supermarket footage."
+    },
+    {
+      "topic": "Megabonk: how one dev made a viral game",
+      "score": 0.88,
+      "stage": "late",
+      "growth": 9.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "An 8.6M-view creator video about an indie success story with broad gaming appeal, though the signal has few hard facts."
+    },
+    {
+      "topic": "Golmaal 5 trailer",
+      "score": 0.85,
+      "stage": "late",
+      "growth": 8.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A 4.4M-view trailer for a beloved franchise with a large audience, but the signal has little detail beyond the cast and the 20-year gap."
+    }
+  ]
 }

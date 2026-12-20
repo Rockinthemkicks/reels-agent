@@ -16,9 +16,11 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#16** (2026-12-14, Manager → Insights): Facebook insights error '(#10) needs pages_read_user_content or Page Public Content Access' means the token lacks that permission. Add it to the System User token and regenerate it. Report that cause instead of the raw error.
 - **#17** (2026-12-15, Publisher → Publisher): Workflow 06 failed with: youtube: ❌ Google rejected the keys (invalid_grant); sign in again. Check this before repeating the step.
 - **#18** (2026-12-18, Claude (engineer)): Each draft now records its series in drafts[id]['format']; roundup drafts also list 'topics'. Keep both when changing the draft record, because the duplicate check and per-series stats read them.
+- **#19** (2026-12-20, Trend Scout + Writer → Trend Scout + Writer): Workflow 01 failed with: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte. Check this before repeating the step.
 
 ## Recent problems
 
+- 2026-12-20 06:03 **Trend Scout + Writer** (workflow 01): couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte; Run failed (exit 1).
 - 2026-12-18 12:43 **Publisher** (workflow 02): Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12
 - 2026-12-15 05:06 **Publisher** (workflow 06): youtube: ❌ Google rejected the keys (invalid_grant); sign in again; Run failed (exit 1).
 - 2026-12-14 06:00 **Publisher** (workflow 02): Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12
@@ -28,6 +30,18 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Trend Scout + Writer] NEEDS ATTENTION — 2026-12-20 06:03 · Workflow 01
+• Key findings:
+   – top trends: Avengers: Doomsday release and reactions (rising), Chainsaw Man Assassins Arc trailer (early), Dune: Part Three hits theaters (rising)
+   – skipped "Avengers: Doomsday release and reactions" as a repeat of "Avengers: Doomsday critics reaction / Avengers: Doomsday reactions and Doctor Doom theories (plus about eight other Doomsday reels)"
+   – skipped "Dune: Part Three hits theaters" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
+• Blocked:
+   – couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
+   – Run failed (exit 1).
+• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/50628359211
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-20 00:02 · Workflow 01
@@ -349,14 +363,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-15 00:01 · Workflow 01
 • Did: drafted a reel about "Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in)" (rising), sent for approval
 • Key findings: top trends: Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in) (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), GTA 6 new March 2027 release date (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-14 18:02 · Workflow 01
-• Did: drafted a reel about "Avengers: Doomsday and Doctor Doom" (rising), sent for approval
-• Key findings: top trends: Avengers: Doomsday and Doctor Doom (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), Apple delays AI features for watches that listen to conversations (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
