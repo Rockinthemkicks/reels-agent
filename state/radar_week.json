@@ -75,7 +75,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-18T22:52:12+00:00"
+    "seen": "2026-12-20T13:29:13+00:00"
   },
   "megabonk viral game": {
     "topic": "Megabonk viral game",
@@ -196,7 +196,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-20T13:01:35+00:00"
+    "seen": "2026-12-20T13:29:13+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -953,7 +953,7 @@
         "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
       }
     ],
-    "seen": "2026-12-19T22:15:33+00:00"
+    "seen": "2026-12-20T13:29:13+00:00"
   },
   "hamlet: first feature-length animated shakespeare adaptation": {
     "topic": "Hamlet: first feature-length animated Shakespeare adaptation",
@@ -1088,7 +1088,7 @@
         "context": "'A new Vision for the future of cinema.' Check out the latest trailer for Spaceballs: The New One, an upcoming film starring Rick Moranis, Josh Gad, Keke Palmer, Lewis Pullman, Anthony Carrigan, George Wyner, Daphne Zuniga, Bill Pullman, and Mel Brooks.\n\nomehow, Dark Helmet has returned! Forty years"
       }
     ],
-    "seen": "2026-12-19T13:20:40+00:00"
+    "seen": "2026-12-20T13:29:13+00:00"
   },
   "megabonk: the viral game made in secret": {
     "topic": "Megabonk: the viral game made in secret",
@@ -1707,10 +1707,11 @@
   },
   "timothée chalamet calls for ai guardrails on snl": {
     "topic": "Timothée Chalamet calls for AI guardrails on SNL",
-    "angle": "Timothée Chalamet used his SNL hosting slot to call for AI guardrails. Explain what he said and why actors care about AI.",
-    "score": 1.16,
-    "stage": "early",
+    "angle": "Chalamet used his SNL hosting slot to call for AI guardrails. Cover what he said and why the entertainment world is debating AI.",
+    "score": 1.74,
+    "stage": "rising",
     "sources": [
+      "bluesky",
       "google_news"
     ],
     "kind": "news",
@@ -1720,9 +1721,15 @@
         "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5",
         "context": "Google News top story (NBC News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Timothée Chalamet urges AI guardrails on SNL",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/65e96c0e9744",
+        "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-20T13:01:35+00:00"
+    "seen": "2026-12-20T13:29:13+00:00"
   },
   "wegmans opens just one store in 2026": {
     "topic": "Wegmans opens just one store in 2026",
@@ -1761,5 +1768,101 @@
       }
     ],
     "seen": "2026-12-20T13:01:35+00:00"
+  },
+  "avengers: doomsday reviews and the secret wars setup": {
+    "topic": "Avengers: Doomsday reviews and the Secret Wars setup",
+    "angle": "Why everyone is talking about Avengers: Doomsday, and how it sets up Secret Wars. Keep it spoiler-free: what the reviews say and what comes next.",
+    "score": 5.43,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-20T13:29:13+00:00"
+  },
+  "chainsaw man: assassins arc trailer": {
+    "topic": "Chainsaw Man: Assassins Arc trailer",
+    "angle": "After the Reze fight is broadcast on TV, the whole world knows Chainsaw Man exists and assassins come for Denji's heart. The anime arrives in summer 2027.",
+    "score": 2.94,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+        "url": "https://youtu.be/FN42T38Ok4k",
+        "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
+      }
+    ],
+    "seen": "2026-12-20T13:29:13+00:00"
+  },
+  "kagurabachi anime announced for april 3, 2027": {
+    "topic": "Kagurabachi anime announced for April 3, 2027",
+    "angle": "The hit sword-smith manga gets its anime on 3 April 2027. Explain who Chihiro Rokuhira is and why fans are hyped.",
+    "score": 1.98,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Kagurabachi | Official Trailer | Crunchyroll",
+        "url": "https://youtu.be/h3oz5l1aq2I",
+        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
+      },
+      {
+        "source": "youtube",
+        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
+        "url": "https://youtu.be/WKxTx5WL7nA",
+        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
+      }
+    ],
+    "seen": "2026-12-20T13:29:13+00:00"
+  },
+  "one piece film: god valley teaser": {
+    "topic": "One Piece Film: God Valley teaser",
+    "angle": "The God Valley teaser premiered on stage at Jump Festa 2027. Cover what God Valley is in One Piece lore, using only what is confirmed.",
+    "score": 1.22,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "ONE PIECE FILM GOD VALLEY Teaser Trailer",
+        "url": "https://youtu.be/civowa4OAF8",
+        "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
+      }
+    ],
+    "seen": "2026-12-20T13:29:13+00:00"
   }
 }

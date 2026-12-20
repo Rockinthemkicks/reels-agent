@@ -32,6 +32,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-20 06:30 · Workflow 01
+• Did: Run finished
+• Key findings:
+   – top trends: Avengers: Doomsday reviews and the Secret Wars setup (rising), Chainsaw Man: Assassins Arc trailer (early), Kagurabachi anime announced for April 3, 2027 (early)
+   – skipped "Avengers: Doomsday reviews and the Secret Wars setup" as a repeat of "Avengers: Doomsday release, premiere and reviews / Avengers: Doomsday critics reaction / Avengers: Doomsday and the road to Secret Wars"
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
+```
+
+```
 [Trend Scout + Writer] NEEDS ATTENTION — 2026-12-20 06:03 · Workflow 01
 • Key findings:
    – top trends: Avengers: Doomsday release and reactions (rising), Chainsaw Man Assassins Arc trailer (early), Dune: Part Three hits theaters (rising)
@@ -357,13 +367,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – youtube: ❌ Google rejected the keys (invalid_grant); sign in again
    – Run failed (exit 1).
 • Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/49536103030
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-15 00:01 · Workflow 01
-• Did: drafted a reel about "Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in)" (rising), sent for approval
-• Key findings: top trends: Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in) (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), GTA 6 new March 2027 release date (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 
