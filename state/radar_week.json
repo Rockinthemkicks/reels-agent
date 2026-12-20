@@ -1,15 +1,22 @@
 {
   "avengers: doomsday": {
     "topic": "Avengers: Doomsday",
-    "angle": "Why everyone is talking about Avengers: Doomsday as reviews land, and how it sets up Secret Wars",
-    "score": 5.55,
+    "angle": "Avengers: Doomsday is out and everyone is arguing about the reviews, the Doctor Doom footage and the deleted scenes. Explain what the buzz is about and what it means for Secret Wars.",
+    "score": 6.33,
     "stage": "rising",
     "sources": [
       "bluesky",
-      "wikipedia"
+      "wikipedia",
+      "youtube"
     ],
     "kind": "release",
     "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
       {
         "source": "wikipedia",
         "title": "Avengers: Doomsday",
@@ -17,19 +24,13 @@
         "context": ""
       },
       {
-        "source": "bluesky",
-        "title": "Avengers: Doomsday reviews",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
-        "context": "Bluesky trend (entertainment)"
-      },
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-        "context": ""
+        "source": "youtube",
+        "title": "New DELETED SCENE In Avengers Doomsday Revealed - Doctor Doom Footage",
+        "url": "https://youtu.be/9Nb3hEiIxv4",
+        "context": "Every Avengers: Doomsday deleted scene and missing trailer moment explained! We break down Letitia Wright's deleted Black Panther fight scenes, Robert Downey Jr.'s missing Doctor Doom speech, the rumored Deadpool vs. Mister Fantastic fight, and the mysterious masked sorcerer Boris. Plus, deleted Ste"
       }
     ],
-    "seen": "2026-12-18T22:52:12+00:00"
+    "seen": "2026-12-20T01:01:51+00:00"
   },
   "ah meng": {
     "topic": "Ah Meng",
@@ -131,7 +132,7 @@
         "context": "Get ready to dive into the depths of the upcoming Raft expansion ‘The Deep’. Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles and the sunken ruins of a hopeful past. Coming early 2027. \n\nGet Raft here: https://store.steampowered.com/app/648800/Raft/"
       }
     ],
-    "seen": "2026-12-19T22:15:33+00:00"
+    "seen": "2026-12-20T01:01:51+00:00"
   },
   "the star of bethlehem": {
     "topic": "The Star of Bethlehem",
@@ -195,7 +196,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T22:15:33+00:00"
+    "seen": "2026-12-20T01:01:51+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -311,7 +312,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-19T22:15:33+00:00"
+    "seen": "2026-12-20T01:01:51+00:00"
   },
   "ah meng the orangutan": {
     "topic": "Ah Meng the orangutan",
@@ -519,7 +520,7 @@
         "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
       }
     ],
-    "seen": "2026-12-19T01:01:56+00:00"
+    "seen": "2026-12-20T01:01:51+00:00"
   },
   "anthropic passes $2 trillion market cap": {
     "topic": "Anthropic passes $2 trillion market cap",
@@ -633,8 +634,8 @@
   },
   "kagurabachi anime": {
     "topic": "Kagurabachi anime",
-    "angle": "The hit manga Kagurabachi gets an anime on April 3, 2027. What it's about and why fans are hyped.",
-    "score": 1.09,
+    "angle": "The hit manga Kagurabachi is becoming an anime on 3 April 2027. Explain the story of a young swordsmith's revenge and why fans are hyped.",
+    "score": 1.71,
     "stage": "early",
     "sources": [
       "youtube"
@@ -643,18 +644,18 @@
     "signals": [
       {
         "source": "youtube",
-        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
-        "url": "https://youtu.be/WKxTx5WL7nA",
-        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
-      },
-      {
-        "source": "youtube",
         "title": "Kagurabachi | Official Trailer | Crunchyroll",
         "url": "https://youtu.be/h3oz5l1aq2I",
         "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
+      },
+      {
+        "source": "youtube",
+        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
+        "url": "https://youtu.be/WKxTx5WL7nA",
+        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-19T06:23:52+00:00"
+    "seen": "2026-12-20T01:01:51+00:00"
   },
   "rogue trooper adaptation": {
     "topic": "Rogue Trooper adaptation",
@@ -1440,5 +1441,114 @@
       }
     ],
     "seen": "2026-12-19T22:15:33+00:00"
+  },
+  "dune: part three and china's scrapped premiere": {
+    "topic": "Dune: Part Three and China's scrapped premiere",
+    "angle": "Dune: Part Three hits theaters, but China scrapped its premiere over a costume said to be inspired by the Dalai Lama. Cover why a sci-fi costume caused a controversy.",
+    "score": 4.55,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Dune: Part Three",
+        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Dune: Part Three hits theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
+        "context": "Bluesky trend (entertainment)"
+      },
+      {
+        "source": "google_news",
+        "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTBkRkZtaFBoS2tqRUp3QWZqVDNpemFiblhYcXlNMFdWVXRsMHdXMDdSQUtjemU4SWhtSGFVOU9yRWFjMnVEZzRvMUlZQlNhRzFfZFROQUJ6NldSSmdJeVJvM3pVRVlXMzJjdDVFMUtCc25QaGxuUTFkRnZ4VlJWNFZibl9HejBMUGtBWVd0amFaVjR4M3U3TUVhUUQ5c1ZxTzRHZUMwNzl5QVM3aVZkVFNqSdIBuAFBVV95cUxNa3NJdGl6N0EtZzVKQzhYS19WZ2NuUHVBc1NwdFBpcWVBelFPSVhsRGdRRDF3MVREdWI4Vkw2U3R5UzJ2MDFqcUZpZjRiWjNOOXNFcnRVMlV6YUt5VXRxNC14N0VKcnNoenBwN2xNMENNUmtZR1M1eEJTQUF3MGNKSXlxSkQ0cE93d0prZUtkU1Q2QmltemFOZ0FqN3gxVDZORDhqVWU4M0NGV21iZ3NmWDQxMFhHSXow?oc=5",
+        "context": "Google News top story (Al Jazeera)"
+      }
+    ],
+    "seen": "2026-12-20T01:01:51+00:00"
+  },
+  "roman space telescope first images": {
+    "topic": "Roman Space Telescope first images",
+    "angle": "NASA's Roman telescope has released its first images. Explain what it can see that Hubble and Webb can't, and why astronomers are excited.",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "First images from Roman telescope foretell bright future",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFeWF4cGRwYUg1a1hoMVo2VzZEOUdFVFc2XzFaZkw1T05RRVlEMThYWFFaaUxJZVhOSE1IdnFheUVzdUR1dVkzUXZLV0JxbGxsZjJyek0tVEE3Sk9Ja0s5eDZMWnFiNEtrQkM1LVNsbnpnaG1rOVEyVGczVQ?oc=5",
+        "context": "Google News top story (Phys.org)"
+      }
+    ],
+    "seen": "2026-12-20T01:01:51+00:00"
+  },
+  "james bond 007 first light sequel": {
+    "topic": "James Bond 007 First Light sequel",
+    "angle": "James Bond will return in a sequel to the 007 First Light game. Explain what's known so far and why gamers are talking about it.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "James Bond Will Return In a ‘007 First Light’ Sequel",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZm95YUZSZXZqWXIyT2l6bFoyTEZyeEVRQkQxZU04R1NTaU1pUXZEaVJTUmpXLXVndEN2eHlNZU9rRDlJd3ZWS0VlaHRpRWNwaWhwSXJUcldlZzZGLTZCcWtMVng1Q1R3RW1NTHFSaEtGQ21zWmR5aWhDSlVQTzZnaXdXZ1lvakdK?oc=5",
+        "context": "Google News top story (Gizmodo)"
+      }
+    ],
+    "seen": "2026-12-20T01:01:51+00:00"
+  },
+  "black vultures and bird flu in ohio": {
+    "topic": "Black vultures and bird flu in Ohio",
+    "angle": "72 dead black vultures were found on Ohio baseball fields, and scientists watched other vultures eat their dead flockmates. Explain why bird flu is hitting these scavengers.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Ohio school staff found 72 dead black vultures on the baseball fields. Tests confirmed bird flu, and scientists studying other die-offs watched black vultures eat their dead flockmates",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fdkkyQy1oU2lVSGNHdm9JazlIWU9mbDZIalJXY2JlQlVhcmN4VVZqZTAzNXVMckFSWDhxZFJiaWxvVXJYdmhjd01WY3VwcTRqeHRYZk1WeFNVOW10MEM5OEZLVmhjQjBDR1Jfa3hpYURYRmlFYWM1aw?oc=5",
+        "context": "Google News top story (A-Z Animals)"
+      }
+    ],
+    "seen": "2026-12-20T01:01:51+00:00"
+  },
+  "gen z and the physical media comeback": {
+    "topic": "Gen Z and the physical media comeback",
+    "angle": "Why are Gen Z fans buying vinyl, Blu-rays and CDs again when streaming exists?",
+    "score": 1.13,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Gen Z drives physical media comeback",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8bc204225c75",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-20T01:01:51+00:00"
   }
 }

@@ -30,6 +30,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-19 18:03 · Workflow 01
+• Did: drafted a The Week's Index reel about "The Week's Index 2026-12-20" (roundup), sent for approval
+• Key findings:
+   – top trends: Avengers: Doomsday (rising), Harvest now, decrypt later (early), Dune: Part Three and China's scrapped premiere (rising)
+   – skipped "Avengers: Doomsday" as a repeat of "Avengers: Doomsday (opening, premiere, reviews and critics reaction drafts)"
+   – skipped "Harvest now, decrypt later" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: couldn't make "Dune: Part Three and China's scrapped premiere" (The 40-Second Catch-Up): No JSON in model reply: **Not drafted: Dune: Part Three and China's scrapped premiere**
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-19 15:15 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Harvest now, decrypt later (early), Dune: Part Three release (rising), Kagurabachi anime trailer (early)
@@ -364,14 +375,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – Publisher: confirm the Dec 14 connection reset didn't leave an approved reel unposted, and re-run Workflow 06 on Monday.
    – Trend Scout: confirm Bluesky counts appear in reports and make failed runs say 'no reel drafted: reason'.
    – No agent filed zero reports this week.
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-14 08:47 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday hype and the 'DunesDay' ticket rush (rising), Iron Lung movie explained (early), Evil Gotham Chess bot vs Mittens, and Jynxzi vs Hikaru (early)
-• Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
 

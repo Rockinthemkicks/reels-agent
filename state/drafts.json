@@ -1712,5 +1712,128 @@
       "Ah Meng the orangutan",
       "Dune: Part Three hits theaters"
     ]
+  },
+  "e40275f3": {
+    "created": "2026-12-20T01:03:48+00:00",
+    "day": "2026-12-20",
+    "status": "pending",
+    "format": "weeks_index",
+    "trend": {
+      "topic": "The Week's Index 2026-12-20",
+      "angle": "roundup",
+      "score": "",
+      "stage": "roundup",
+      "sources": [
+        "bluesky",
+        "google_news",
+        "google_trends",
+        "wikipedia",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "The Week's Index: Doomsday Took Over Everything",
+      "scenes": [
+        {
+          "text": "Five trending stories this week. One movie ate all of them.",
+          "broll": [
+            "crowd phone scrolling",
+            "movie theater entrance",
+            "neon cinema sign"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number five: the cut footage. One YouTube breakdown points to a missing Doctor Doom speech and rumored deleted fights. Rumors, not confirmed.",
+          "broll": [
+            "film editing timeline",
+            "film reel closeup",
+            "dark editing room"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number four: the fatigue debate. People called superheroes tired. Doomsday's reportedly tracking for a $360 to $380 million opening.",
+          "broll": [
+            "cinema ticket booth",
+            "popcorn machine closeup",
+            "audience in theater"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number three: it broke the domestic preview record. Reportedly. And Robert Downey Jr. leads it, as Victor von Doom.",
+          "broll": [
+            "red carpet premiere",
+            "movie theater seats",
+            "camera flashes crowd"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number two: opening day. Reportedly a record $180 million.",
+          "broll": [
+            "money counting machine",
+            "line outside cinema",
+            "bar chart rising"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number one: the road to Secret Wars. It's the 40th Marvel film, and Doomsday sets it up. Reportedly, a $370 million-plus opening record is in reach.",
+          "broll": [
+            "road at sunset",
+            "city skyline night",
+            "film clapperboard"
+          ],
+          "image": ""
+        },
+        {
+          "text": "That's the week. What did we miss?",
+          "broll": [
+            "empty movie theater",
+            "phone screen glow",
+            "question mark neon"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "This week's trends all circled one movie: Avengers: Doomsday. Cut-footage rumors, the superhero fatigue debate, record box office claims and the road to Secret Wars. Which story did you care about most?",
+      "hashtags": [
+        "AvengersDoomsday",
+        "Marvel",
+        "MCU",
+        "DoctorDoom",
+        "SecretWars",
+        "BoxOffice",
+        "MovieNews",
+        "TheAttentionIndex"
+      ],
+      "youtube_title": "Doomsday Took Over This Week: 5 Stories, 1 Movie",
+      "fact_check": [
+        "Avengers: Doomsday is a 2026 film and the 39th MCU film, a sequel to Avengers: Endgame (2019). Source: Wikipedia.",
+        "Robert Downey Jr. leads the ensemble cast as Victor von Doom / Doctor Doom. Source: Wikipedia.",
+        "Avengers: Secret Wars is the intended sequel to Doomsday and the 40th MCU film. Source: Wikipedia.",
+        "A YouTube breakdown mentions a missing Doctor Doom speech and rumored deleted fights. The script frames these as rumors and does not confirm them. Source: YouTube video, 'New DELETED SCENE In Avengers Doomsday Revealed'.",
+        "Doomsday is reportedly tracking for a $360-380M opening. Source: topic brief, not independently verified. Reviewer should check a trade source.",
+        "Doomsday reportedly broke the domestic preview record. Source: topic brief, not independently verified.",
+        "Doomsday reportedly made $180M on opening day, a record. Source: topic brief, not independently verified. Check this against the tracking figures above before approving.",
+        "A $370M+ all-time opening record is reportedly in reach. Source: topic brief, not independently verified.",
+        "The 'superhero fatigue' debate is mentioned in the topic brief as context.",
+        "EDITORIAL FLAG: all five topics are the same film, and the recent-opener list shows several Doomsday drafts in the last 7 days. This draft covers five distinct angles (cut footage, fatigue debate, preview record, opening day, Secret Wars setup), but the owner may prefer to skip it as a near-duplicate."
+      ],
+      "narration": "Five trending stories this week. One movie ate all of them. Number five: the cut footage. One YouTube breakdown points to a missing Doctor Doom speech and rumored deleted fights. Rumors, not confirmed. Number four: the fatigue debate. People called superheroes tired. Doomsday's reportedly tracking for a $360 to $380 million opening. Number three: it broke the domestic preview record. Reportedly. And Robert Downey Jr. leads it, as Victor von Doom. Number two: opening day. Reportedly a record $180 million. Number one: the road to Secret Wars. It's the 40th Marvel film, and Doomsday sets it up. Reportedly, a $370 million-plus opening record is in reach. That's the week. What did we miss?"
+    },
+    "telegram": {
+      "message_id": 173,
+      "file_id": "BAACAgEAAxkDAAOtaycpc1J95QqyJ5_dVFS4YhUZrywAAqIJAAL0_zlFMbsRR-6MxR09BA"
+    },
+    "topics": [
+      "Avengers: Doomsday reactions and Doctor Doom theories",
+      "Avengers: Doomsday box office and Secret Wars buzz",
+      "Avengers: Doomsday opening",
+      "Avengers: Doomsday opening weekend",
+      "Avengers: Doomsday opening and Marvel's Doctor Doom"
+    ]
   }
 }
