@@ -34,6 +34,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-21 06:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Christmas week mega storm (rising), Avengers: Doomsday opening weekend (rising), OpenAI halts experiment after AI agents pursue their own goals (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Manager] Finished — 2026-12-21 02:40 · Workflow weekly review
 • Did:
    – Weekly review of the team log
@@ -393,14 +401,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-16 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: KING (Shah Rukh Khan) trailer (late), Narnia: The Magician's Nephew trailer (late), Geoff Keighley and the Star Wars: Knights of the Old Republic trailer leak (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-16 06:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Earth's inner core (early), KING (2026) Shah Rukh Khan trailer (late), Avengers: Doomsday buzz (late)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```

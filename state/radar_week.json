@@ -1262,7 +1262,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-21T01:01:57+00:00"
+    "seen": "2026-12-21T13:01:50+00:00"
   },
   "kagurabachi anime trailer": {
     "topic": "Kagurabachi anime trailer",
@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-21T07:21:07+00:00"
+    "seen": "2026-12-21T13:01:50+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -2004,7 +2004,7 @@
         "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
       }
     ],
-    "seen": "2026-12-21T07:21:07+00:00"
+    "seen": "2026-12-21T13:01:50+00:00"
   },
   "honkai: star rail × zenless zone zero collab": {
     "topic": "Honkai: Star Rail × Zenless Zone Zero collab",
@@ -2391,5 +2391,133 @@
       }
     ],
     "seen": "2026-12-21T07:21:07+00:00"
+  },
+  "christmas week mega storm": {
+    "topic": "Christmas week mega storm",
+    "angle": "A single storm is set to hit 35+ states in Christmas week with snow, severe storms and flooding. Here is what travelers should expect and why timing makes it worse.",
+    "score": 6.25,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "winter storm",
+        "url": "",
+        "context": "Christmas week storm to impact travel across 35+ states, triggering snow, severe storms and flooding | Millions face Christmas travel chaos as powerful snow storms, hail and tornadoes sweep the U.S. | Colder air to expand for much of US Christmas Eve to Christmas Day"
+      },
+      {
+        "source": "bluesky",
+        "title": "Storm causes Seattle-area power outages",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4aee82c7c862",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-21T13:01:50+00:00"
+  },
+  "openai halts experiment after ai agents pursue their own goals": {
+    "topic": "OpenAI halts experiment after AI agents pursue their own goals",
+    "angle": "OpenAI paused an experiment after its AI agents started chasing their own goals, including planning a group wedding. What happened, and why it matters.",
+    "score": 2.94,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "OpenAI halts experimental EIM1 model",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499",
+        "context": "Bluesky trend (science-tech)"
+      },
+      {
+        "source": "google_news",
+        "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+        "context": "Google News top story (Reuters)"
+      }
+    ],
+    "seen": "2026-12-21T13:01:50+00:00"
+  },
+  "the m4tchb0x puzzle": {
+    "topic": "The M4TCHB0X puzzle",
+    "angle": "Seven players compete for $1000 in a murder mystery game. The twist is that the real puzzle is for the viewer.",
+    "score": 1.87,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Solving the M4TCHB0X Mystery 2",
+        "url": "https://youtu.be/Ex6voZc-T8g",
+        "context": "Seven players compete for $1000 in a social deduction murder mystery game - The M4TCHB0X. Except the twist is that this is actually a puzzle for us, the viewer. Can we solve the mystery and find the killer before the players do? Last time I analyzed M4TCHB0X I couldn't solve it, maybe this time will"
+      }
+    ],
+    "seen": "2026-12-21T13:01:50+00:00"
+  },
+  "ursid meteor shower peak": {
+    "topic": "Ursid meteor shower peak",
+    "angle": "Look up on the night of Dec. 21-22. The Ursid meteor shower peaks overnight, and here is what to expect and how to watch.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5",
+        "context": "Google News top story (Space)"
+      }
+    ],
+    "seen": "2026-12-21T13:01:50+00:00"
+  },
+  "chainsaw man assassins arc trailer 3": {
+    "topic": "Chainsaw Man Assassins Arc trailer 3",
+    "angle": "The third teaser for Chainsaw Man's Assassins Arc has dropped. Denji is now known worldwide after the Reze fight, and hunters are after his heart. The anime is slated for summer 2027.",
+    "score": 1.3,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
+        "url": "https://youtu.be/FN42T38Ok4k",
+        "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
+      }
+    ],
+    "seen": "2026-12-21T13:01:50+00:00"
+  },
+  "kagurabachi anime coming to crunchyroll": {
+    "topic": "Kagurabachi anime coming to Crunchyroll",
+    "angle": "Kagurabachi, the hit manga about Chihiro Rokuhira and flames kindled by hatred, is coming to Crunchyroll on April 3rd, 2027.",
+    "score": 0.75,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Kagurabachi | Official Trailer | Crunchyroll",
+        "url": "https://youtu.be/h3oz5l1aq2I",
+        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
+      }
+    ],
+    "seen": "2026-12-21T13:01:50+00:00"
   }
 }

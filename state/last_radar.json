@@ -1,98 +1,98 @@
 {
-  "at": "2026-12-21T07:21:07+00:00",
+  "at": "2026-12-21T13:01:50+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday",
-      "score": 4.37,
+      "topic": "Christmas week mega storm",
+      "score": 6.25,
+      "stage": "rising",
+      "growth": 100.0,
+      "sources": [
+        "bluesky",
+        "google_trends"
+      ],
+      "why": "Broad appeal and a clear hook, and generic storm and travel stock footage fits. The signals give a solid base of facts."
+    },
+    {
+      "topic": "Avengers: Doomsday opening weekend",
+      "score": 3.82,
       "stage": "rising",
       "growth": 5.2,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "It has broad appeal, high volume across Wikipedia and Bluesky, and can be covered with generic cinema stock footage."
+      "why": "Several Wikipedia and Bluesky signals show high interest in a major film release. I would avoid quoting box office numbers until they are verified."
     },
     {
-      "topic": "OpenAI halts experiment after AI agents pursue own goals",
-      "score": 2.79,
+      "topic": "OpenAI halts experiment after AI agents pursue their own goals",
+      "score": 2.94,
       "stage": "rising",
-      "growth": 1.5,
+      "growth": 1.7,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "The story is surprising and easy to follow, Reuters and Bluesky both cover it, and generic AI and tech footage fits."
+      "why": "A surprising, quirky AI story with wide curiosity appeal. It is reported by Reuters and trending on Bluesky."
     },
     {
       "topic": "One Piece Film: God Valley teaser",
-      "score": 2.64,
+      "score": 2.18,
       "stage": "early",
-      "growth": 5.8,
+      "growth": 5.2,
       "sources": [
         "youtube"
       ],
-      "why": "It has a huge fanbase and 2.6M views, but the signal alone has few facts, so the script needs care."
+      "why": "A big franchise teaser with nearly 3M views, though the signals contain few story details."
     },
     {
-      "topic": "Dune: Part Three",
-      "score": 1.96,
+      "topic": "The M4TCHB0X puzzle",
+      "score": 1.87,
       "stage": "early",
-      "growth": 3.8,
+      "growth": 5.6,
       "sources": [
-        "wikipedia"
+        "youtube"
       ],
-      "why": "It has high Wikipedia interest and broad appeal, but the signal has no new details, so the facts must come from elsewhere."
+      "why": "An unusual internet puzzle format with a curiosity hook. The signals have limited details."
     },
     {
-      "topic": "Christmas travel storm in the US",
-      "score": 1.74,
-      "stage": "rising",
+      "topic": "Ursid meteor shower peak",
+      "score": 1.39,
+      "stage": "early",
       "growth": 1.5,
       "sources": [
-        "bluesky",
         "google_news"
       ],
-      "why": "It is timely and relatable and easy to show with weather and travel stock footage, but it is a short-lived story."
+      "why": "A timely and visual topic with an actionable hook, and night-sky stock footage is easy to find."
+    },
+    {
+      "topic": "Chainsaw Man Assassins Arc trailer 3",
+      "score": 1.3,
+      "stage": "late",
+      "growth": 11.6,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A huge-view trailer from a major anime franchise, with a clear premise in the signal context."
     },
     {
       "topic": "Spaceballs: The New One trailer 2",
-      "score": 1.2,
+      "score": 1.02,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.1,
       "sources": [
         "youtube"
       ],
-      "why": "It is a nostalgic classic with a fresh trailer, but the clips cannot be used, so the visuals must be generic."
+      "why": "A nostalgic sequel with broad appeal, though the signal gives few concrete facts."
     },
     {
-      "topic": "Chainsaw Man: Assassins Arc trailer",
-      "score": 1.15,
+      "topic": "Kagurabachi anime coming to Crunchyroll",
+      "score": 0.75,
       "stage": "late",
-      "growth": 13.0,
+      "growth": 3.3,
       "sources": [
         "youtube"
       ],
-      "why": "It is a popular anime with 7M views, and the trailer description gives a clear story setup and a summer 2027 release window."
-    },
-    {
-      "topic": "X to hide engagement metrics",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "It affects creators and social media users, but the signal has little detail."
-    },
-    {
-      "topic": "Kagurabachi anime trailer",
-      "score": 0.77,
-      "stage": "late",
-      "growth": 3.6,
-      "sources": [
-        "youtube"
-      ],
-      "why": "It has 3.6M trailer views and a clear premise and date, but it is a niche anime audience."
+      "why": "A trailer with 3.7M views and a clear date and premise. It is popular with anime fans."
     }
   ]
 }
