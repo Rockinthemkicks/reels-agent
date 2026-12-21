@@ -22,6 +22,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ## Recent problems
 
+- 2026-12-21 15:40 **Publisher** (workflow 06): youtube: ❌ Google rejected the keys (invalid_grant); sign in again; Run failed (exit 1).
 - 2026-12-20 06:03 **Trend Scout + Writer** (workflow 01): couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte; Run failed (exit 1).
 - 2026-12-18 12:43 **Publisher** (workflow 02): Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12
 - 2026-12-15 05:06 **Publisher** (workflow 06): youtube: ❌ Google rejected the keys (invalid_grant); sign in again; Run failed (exit 1).
@@ -32,6 +33,18 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-21 15:40 · Workflow 06
+• Key findings:
+   – facebook: ✅ Page "The Attention Index"
+   – instagram: ✅ @theattentionindexmedia
+   – tiktok: ✅ "The Attention Index" (display name)
+• Blocked:
+   – youtube: ❌ Google rejected the keys (invalid_grant); sign in again
+   – Run failed (exit 1).
+• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/50916800099
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-21 12:01 · Workflow 01
@@ -393,15 +406,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday / Secret Wars hype (rising), Anna's Archive likely shutdown (rising), GTA VI: rooftops and alleys / The Album (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-16 18:03 · Workflow 01
-• Did:
-   – drafted a reel about "Avengers: Doomsday critics reaction" (rising), sent for approval
-   – drafted a reel about "Shah Rukh Khan's KING trailer" (late), sent for approval
-• Key findings: top trends: Avengers: Doomsday critics reaction (rising), Shah Rukh Khan's KING trailer (late), Google FTC settlement over AI mode (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 
