@@ -75,7 +75,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-20T13:29:13+00:00"
+    "seen": "2026-12-21T01:01:57+00:00"
   },
   "megabonk viral game": {
     "topic": "Megabonk viral game",
@@ -196,7 +196,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-20T22:31:36+00:00"
+    "seen": "2026-12-21T01:01:57+00:00"
   },
   "spaceballs 2: the new one": {
     "topic": "Spaceballs 2: The New One",
@@ -1262,7 +1262,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-20T22:31:36+00:00"
+    "seen": "2026-12-21T01:01:57+00:00"
   },
   "kagurabachi anime trailer": {
     "topic": "Kagurabachi anime trailer",
@@ -1287,7 +1287,7 @@
         "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-20T19:01:04+00:00"
+    "seen": "2026-12-21T01:01:57+00:00"
   },
   "are tv companies cheating on benchmarks?": {
     "topic": "Are TV companies cheating on benchmarks?",
@@ -1678,7 +1678,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-20T22:31:36+00:00"
+    "seen": "2026-12-21T01:01:57+00:00"
   },
   "kagurabachi anime announced for april 2027": {
     "topic": "Kagurabachi anime announced for April 2027",
@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-20T22:31:36+00:00"
+    "seen": "2026-12-21T01:01:57+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -2004,7 +2004,7 @@
         "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
       }
     ],
-    "seen": "2026-12-20T22:31:36+00:00"
+    "seen": "2026-12-21T01:01:57+00:00"
   },
   "honkai: star rail × zenless zone zero collab": {
     "topic": "Honkai: Star Rail × Zenless Zone Zero collab",
@@ -2062,5 +2062,101 @@
       }
     ],
     "seen": "2026-12-20T22:31:36+00:00"
+  },
+  "timothée chalamet's anti-ai snl speech": {
+    "topic": "Timothée Chalamet's anti-AI SNL speech",
+    "angle": "Why a Timothée Chalamet SNL speech about AI guardrails got a reaction from across the aisle.",
+    "score": 2.09,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdDhua3dSczdQWWNFYVk5bzQyVkVla2ZFOVQxcEFYV3VvRTY1djFUNUV4T2RabkVPS2xicFY2bXRKX2pyNUNUR04zOTBFc2pXUVJBbTgtT25lRzA2aFBwT3VYUXJ3Z3Myem9pQVJydjMtWHZCWldrcGM5U1FFUzFjUWl6VXB6QVhqTnNtTXNRb3BXSVNhclJNT3Z0TUJURzdIYkJFcQ?oc=5",
+        "context": "Google News top story (Variety)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Timothée Chalamet urges AI guardrails on SNL",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/65e96c0e9744",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-21T01:01:57+00:00"
+  },
+  "why we decorate christmas trees": {
+    "topic": "Why we decorate Christmas trees",
+    "angle": "Why do we bring a tree indoors and decorate it? The odd origins of the Christmas tree tradition.",
+    "score": 2.02,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Home Christmas tree decorating",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219",
+        "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "youtube",
+        "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
+        "url": "https://youtu.be/BgRCCoRifpc",
+        "context": "Celebrate the most wonderful time of the year with the best Christmas songs of all time! 🎄 Enjoy timeless Christmas classics, unforgettable holiday hits, and heartwarming melodies that bring joy, love, and festive memories to your home.\n\n🎅🏼 Greatest Christmas songs of all time\n🎁 Classic and nostalgi"
+      },
+      {
+        "source": "youtube",
+        "title": "Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026",
+        "url": "https://youtu.be/Gn87IQvlQ6Y",
+        "context": "# Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026\n\nCelebrate the magic of Christmas with our **Top 2 Hour Christmas Songs** playlist! 🎄🎅 Enjoy a festive collection of the best Christmas songs, timeless holiday classics and popular Christmas hits, complete with lyrics"
+      }
+    ],
+    "seen": "2026-12-21T01:01:57+00:00"
+  },
+  "spacex starship flight 16": {
+    "topic": "SpaceX Starship Flight 16",
+    "angle": "Starship's launch was aborted and is now set for Dec. 21. What Flight 16 is trying to prove.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRXl1LTNieGp4Q1NHR1JzZDgyclF4YmJYajcybU1FcVA4bVU5Zkc1S0ZGWVVrdTBLQi1JVXYxMVRIc2F2ckkwZC1kQWdJTl9aaGotQVRiV21LT2ExaWF4ZWRCN2o1MFNUcnZQVmstY1VFajBFbzhOenIzX0QyRDUyNkduRWtIdzR3WFpjTGotVGMzOU1HRkFNdlhsLXk0REFYLVFDNEF2NlNzc3luWGZacDFrd2x6MzQyUEgzVDBrVnVMeXZj?oc=5",
+        "context": "Google News top story (Space)"
+      }
+    ],
+    "seen": "2026-12-21T01:01:57+00:00"
+  },
+  "epic games bans ai training on its products": {
+    "topic": "Epic Games bans AI training on its products",
+    "angle": "Epic Games is set to ban AI training on its products, which is ironic given the AI push across games.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcnRONEpROUwzZ1RpeFZKRTk4MmdjX29JSGRuNW9heVBaZ0pkWnFuRmJRUm10Y0pZUGFSYmRKa2kwSFowcloyRGsyWVdmWkF2d1V1U3U2clBfTjFwbEdhdXd3czlrb0dMNkRnc2FGUGR3Mko4cE9CUVg5TQ?oc=5",
+        "context": "Google News top story (Polygon.com)"
+      }
+    ],
+    "seen": "2026-12-21T01:01:57+00:00"
   }
 }

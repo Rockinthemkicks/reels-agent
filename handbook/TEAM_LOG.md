@@ -32,6 +32,19 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-20 18:08 · Workflow 01
+• Did: Run finished
+• Key findings:
+   – top trends: Avengers: Doomsday opening weekend (rising), Dune: Part Three (rising), One Piece Film: God Valley teaser (early)
+   – skipped "Avengers: Doomsday opening weekend" as a repeat of "Avengers: Doomsday opening / Avengers: Doomsday opening weekend (roundup) and the Avengers: Doomsday opening reel"
+   – skipped "Dune: Part Three" as a repeat of "Dune: Part Three hits theaters (roundup)"
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked:
+   – couldn't make "One Piece Film: God Valley teaser" (Early Signal): ('Connection aborted.', TimeoutError('The write operation timed out'))
+   – couldn't make "Timothée Chalamet's anti-AI SNL speech" (Why Is Everyone Talking About…?): ('Connection aborted.', TimeoutError('The write operation timed out'))
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-20 15:32 · Workflow 01
 • Did: Run finished
 • Key findings:
@@ -363,13 +376,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Narnia: The Magician's Nephew trailer (Greta Gerwig) (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), Asmongold makes a game with AI vibe coding (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-15 07:43 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: The Lord of the Rings: The Hunt for Gollum teaser (late), Avengers: Doomsday hype and Fortnite crossover (early), Shah Rukh Khan's KING trailer (late)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 

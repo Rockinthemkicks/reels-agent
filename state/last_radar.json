@@ -1,87 +1,121 @@
 {
-  "at": "2026-12-20T22:31:36+00:00",
+  "at": "2026-12-21T01:01:57+00:00",
   "ranked": [
     {
       "topic": "Avengers: Doomsday opening weekend",
-      "score": 3.82,
+      "score": 6.37,
       "stage": "rising",
       "growth": 5.2,
       "sources": [
         "bluesky",
+        "google_news",
+        "google_trends",
         "wikipedia"
       ],
-      "why": "Broad appeal, and several signals show interest in both Doomsday and Secret Wars. The signals carry few hard facts, so the script needs careful fact-checking."
+      "why": "Broad appeal and a fresh release across several sources, though the signals have limited hard numbers, so the script must stick to what the headlines state."
     },
     {
-      "topic": "Dune: Part Three hits theaters",
-      "score": 3.42,
+      "topic": "Dune: Part Three",
+      "score": 2.94,
       "stage": "rising",
       "growth": 3.8,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "Big-franchise release with rising Wikipedia and Bluesky interest, and it works well with generic sci-fi desert stock footage."
+      "why": "Major film release with a large audience, but the signals offer few specific facts."
     },
     {
       "topic": "One Piece Film: God Valley teaser",
-      "score": 2.43,
+      "score": 2.38,
       "stage": "early",
-      "growth": 7.3,
+      "growth": 6.8,
       "sources": [
         "youtube"
       ],
-      "why": "Large fandom and a fresh teaser with a clear premiere event. The lore needs careful fact-checking."
+      "why": "A big fandom and 2.2M views, with a clear hook, though the signal has few details."
+    },
+    {
+      "topic": "Timothée Chalamet's anti-AI SNL speech",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "A celebrity and AI story with wide appeal. Keep the focus on the AI message and avoid partisan framing."
+    },
+    {
+      "topic": "Why we decorate Christmas trees",
+      "score": 2.02,
+      "stage": "rising",
+      "growth": 1.4,
+      "sources": [
+        "bluesky",
+        "youtube"
+      ],
+      "why": "Seasonal, universally relatable and easy to illustrate with stock footage. The history facts need checking because the signals don't supply them."
     },
     {
       "topic": "Chainsaw Man Assassins Arc trailer",
-      "score": 1.23,
+      "score": 1.41,
       "stage": "late",
-      "growth": 16.4,
+      "growth": 15.3,
       "sources": [
         "youtube"
       ],
-      "why": "Trailer 3 has 6M+ views and a clear premiere window, and anime fans share it widely."
+      "why": "The trailer has 6.5M views and strong anime fan interest, and the context gives a release window and the premise."
     },
     {
-      "topic": "DougDoug's Twitch Chat quest to land on the Moon in KSP",
-      "score": 1.07,
+      "topic": "SpaceX Starship Flight 16",
+      "score": 1.39,
       "stage": "early",
-      "growth": 1.2,
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "A fun internet curiosity with space visuals, but the signals don't say how it ended."
+      "why": "Rocket footage is easy to cover with stock, but the signal is a single headline, so the facts need checking."
+    },
+    {
+      "topic": "Epic Games bans AI training on its products",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Fresh gaming and AI story with broad interest, but only one headline to work from."
     },
     {
       "topic": "Spaceballs: The New One trailer 2",
-      "score": 1.05,
+      "score": 1.02,
       "stage": "early",
-      "growth": 1.2,
+      "growth": 1.1,
       "sources": [
         "youtube"
       ],
-      "why": "Nostalgic classic-comedy sequel with a fun hook, though the signals contain few details."
+      "why": "A nostalgic comedy sequel with decent appeal, but little detail in the signal and no licensed clips to show."
     },
     {
       "topic": "Golmaal 5 trailer",
-      "score": 0.81,
+      "score": 0.8,
       "stage": "late",
-      "growth": 7.4,
+      "growth": 6.9,
       "sources": [
         "youtube"
       ],
-      "why": "5M+ views and big South Asian appeal, but the signals give limited facts."
+      "why": "5.3M views and a beloved franchise, but the appeal is regional and visuals would have to be generic."
     },
     {
-      "topic": "Kagurabachi anime announced for April 2027",
-      "score": 0.79,
+      "topic": "Kagurabachi anime trailer",
+      "score": 0.65,
       "stage": "late",
-      "growth": 3.9,
+      "growth": 3.8,
       "sources": [
         "youtube"
       ],
-      "why": "Two trailer signals agree on the date and premise, and the manga has a strong buzz."
+      "why": "3.4M views and a hyped manga adaptation with a clear premise in the context, though the audience is niche."
     }
   ]
 }
