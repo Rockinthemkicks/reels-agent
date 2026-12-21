@@ -32,6 +32,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Insights] Finished — 2026-12-20 22:37 · Workflow 07
+• Did: read this week's Instagram/Facebook numbers (since 2026-12-14)
+• Key findings:
+   – Instagram @theattentionindexmedia: 0 posts this week, 0 followers (+0 vs last week)
+   – Facebook The Attention Index: 0 posts this week, 0 followers
+• Next: the weekly manager review turns these into lessons for the next videos
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-20 18:08 · Workflow 01
 • Did: Run finished
 • Key findings:
@@ -368,13 +378,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday release, premiere and reviews (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), First new land mammal found in the US in 88 years (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-15 12:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Narnia: The Magician's Nephew trailer (Greta Gerwig) (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), Asmongold makes a game with AI vibe coding (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 
