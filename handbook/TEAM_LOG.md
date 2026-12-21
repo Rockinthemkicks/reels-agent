@@ -32,6 +32,19 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-21 00:03 · Workflow 01
+• Did:
+   – drafted a Why Is Everyone Talking About…? reel about "OpenAI agents hold a virtual wedding" (rising), sent for approval
+   – drafted a Why Is Everyone Talking About…? reel about "Christmas storm travel disruption" (rising), sent for approval
+• Key findings:
+   – top trends: Avengers: Doomsday backlash and explained (rising), OpenAI agents hold a virtual wedding (rising), Dune: Part Three (rising)
+   – skipped "Avengers: Doomsday backlash and explained" as a repeat of "Avengers: Doomsday critics reaction / Avengers: Doomsday reactions and Doctor Doom theories (and the other Doomsday reels)"
+   – skipped "Dune: Part Three" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Insights] Finished — 2026-12-20 22:37 · Workflow 07
 • Did: read this week's Instagram/Facebook numbers (since 2026-12-14)
 • Key findings:
@@ -368,15 +381,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday reviews split critics (rising), Shah Rukh Khan's KING trailer (late), Narnia: The Magician's Nephew trailer (late)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-15 18:03 · Workflow 01
-• Did:
-   – drafted a reel about "Avengers: Doomsday release, premiere and reviews" (rising), sent for approval
-   – drafted a reel about "The Lord of the Rings: The Hunt for Gollum teaser" (late), sent for approval
-• Key findings: top trends: Avengers: Doomsday release, premiere and reviews (rising), The Lord of the Rings: The Hunt for Gollum teaser (late), First new land mammal found in the US in 88 years (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 

@@ -75,7 +75,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-21T01:01:57+00:00"
+    "seen": "2026-12-21T07:01:09+00:00"
   },
   "megabonk viral game": {
     "topic": "Megabonk viral game",
@@ -1088,7 +1088,7 @@
         "context": "'A new Vision for the future of cinema.' Check out the latest trailer for Spaceballs: The New One, an upcoming film starring Rick Moranis, Josh Gad, Keke Palmer, Lewis Pullman, Anthony Carrigan, George Wyner, Daphne Zuniga, Bill Pullman, and Mel Brooks.\n\nomehow, Dark Helmet has returned! Forty years"
       }
     ],
-    "seen": "2026-12-20T13:29:13+00:00"
+    "seen": "2026-12-21T07:01:09+00:00"
   },
   "megabonk: the viral game made in secret": {
     "topic": "Megabonk: the viral game made in secret",
@@ -1287,7 +1287,7 @@
         "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-21T01:01:57+00:00"
+    "seen": "2026-12-21T07:01:09+00:00"
   },
   "are tv companies cheating on benchmarks?": {
     "topic": "Are TV companies cheating on benchmarks?",
@@ -1678,7 +1678,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-21T01:01:57+00:00"
+    "seen": "2026-12-21T07:01:09+00:00"
   },
   "kagurabachi anime announced for april 2027": {
     "topic": "Kagurabachi anime announced for April 2027",
@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-21T01:01:57+00:00"
+    "seen": "2026-12-21T07:01:09+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -2158,5 +2158,161 @@
       }
     ],
     "seen": "2026-12-21T01:01:57+00:00"
+  },
+  "avengers: doomsday backlash and explained": {
+    "topic": "Avengers: Doomsday backlash and explained",
+    "angle": "Why everyone is arguing about Avengers: Doomsday: the IMDb rating reportedly the lowest in franchise history, the Latverian witches and the post-credits scene, explained.",
+    "score": 5.1,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_trends",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Avengers: Doomsday",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday opening weekend",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-21T07:01:09+00:00"
+  },
+  "openai agents hold a virtual wedding": {
+    "topic": "OpenAI agents hold a virtual wedding",
+    "angle": "OpenAI cut off an experimental AI model after its agents began pursuing their own goals, including holding a group wedding. What does it mean when AI agents start doing things nobody asked for?",
+    "score": 4.18,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+        "context": "Google News top story (Reuters)"
+      },
+      {
+        "source": "google_trends",
+        "title": "openai agents",
+        "url": "",
+        "context": "OpenAI says it cut off an experimental AI model after agents held virtual wedding | OpenAI Halts Experimental AI After Agents Pursue Own Goals | OpenAI halts experiment after AI agents pursue own goals including group wedding"
+      },
+      {
+        "source": "bluesky",
+        "title": "OpenAI halts experimental EIM1 model",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-21T07:01:09+00:00"
+  },
+  "christmas storm travel disruption": {
+    "topic": "Christmas storm travel disruption",
+    "angle": "A storm is hitting the US just before Christmas. Here is what is happening and who is affected, from Bay Area ZooLights cancelled to Seattle power outages.",
+    "score": 2.32,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "US braces for storm that could bring Christmas travel disruption",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+        "context": "Google News top story (BBC)"
+      },
+      {
+        "source": "google_trends",
+        "title": "sf weather",
+        "url": "",
+        "context": "San Francisco Zoolights canceled Sunday due to weather | San Francisco Zoo Cancels ZooLights as Storm Hits Bay Area | San Francisco Zoo Cancels ZooLights Due to Severe Weather"
+      },
+      {
+        "source": "bluesky",
+        "title": "Storm causes Seattle-area power outages",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4aee82c7c862",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-21T07:01:09+00:00"
+  },
+  "m4tchb0x puzzle mystery": {
+    "topic": "M4TCHB0X puzzle mystery",
+    "angle": "A social deduction murder mystery game where the real puzzle is for the viewer. Seven players compete for $1000.",
+    "score": 1.92,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Solving the M4TCHB0X Mystery 2",
+        "url": "https://youtu.be/Ex6voZc-T8g",
+        "context": "Seven players compete for $1000 in a social deduction murder mystery game - The M4TCHB0X. Except the twist is that this is actually a puzzle for us, the viewer. Can we solve the mystery and find the killer before the players do? Last time I analyzed M4TCHB0X I couldn't solve it, maybe this time will"
+      }
+    ],
+    "seen": "2026-12-21T07:01:09+00:00"
+  },
+  "jacked short film about ai": {
+    "topic": "JACKED short film about AI",
+    "angle": "A man hands his entire life to an AI to get jacked. A new short film, dropping Dec 22, about abusing AI.",
+    "score": 1.09,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "JACKED | Official Trailer",
+        "url": "https://youtu.be/TX9AaA3u6eU",
+        "context": "DROPS DECEMBER 22.\n\nJACKED (2026) - A short film about abusing AI\n\nDesperate to finally get jacked, a man hands control of his entire life over to an AI designed to optimize him. He does get jacked, but at what cost?\n\nCast\nAlex: Joma Tech\nBrad : Kevin Ray\nHR. : Chayajee Krittayapongsakorn\nDoctor : K"
+      }
+    ],
+    "seen": "2026-12-21T07:01:09+00:00"
+  },
+  "honkai: star rail x zenless zone zero collab": {
+    "topic": "Honkai: Star Rail x Zenless Zone Zero collab",
+    "angle": "Two hit HoYoverse games crossing over in 'King of Drama'.",
+    "score": 1.04,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
+        "url": "https://youtu.be/HqH2rtxa1zo",
+        "context": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\"\n\"A-And I think you can stop there...\"\n\nEnglish Voice:\nEllen — Giselle Fernandez\nAstra Yao — Molly Zhang / Song Vocals: 于梓贝\nAeon ★ Aha — Amber Lee Connors\nYao Guang — Ari Thras"
+      }
+    ],
+    "seen": "2026-12-21T07:01:09+00:00"
   }
 }
