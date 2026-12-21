@@ -35,3 +35,12 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - APPROVED: Real images: free-licence (public domain, CC0, CC BY, CC BY-SA) Wikimedia Commons photos of the actual subject, credited in the post caption. Never pages about people or fictional characters, never posters, logos or screenshots.
 - APPROVED: Livelier ElevenLabs voice settings (stability 0.32, style 0.35, speed 1.08, in config.yaml).
 - APPROVED: Human scripts: banned stock phrases, hook templates used as direction not wording, no reuse of recent openers or closers.
+
+### 2026-12-21 02:40 — proposed by the Manager (waiting for the owner)
+- PROPOSED: Workflow 01 / make_reels.py: read and write all text files and model output as UTF-8 (replace bad bytes) so The Week's Index stops crashing, and stop retrying an item that failed with the same error in the previous run.
+- PROPOSED: Workflow 01 / make_reels.py: when the daily cap of 2 is already reached, exit before pulling trends and log one line in the team log instead of a full Telegram report. About half of this week's Workflow 01 reports were 'limit reached' with nothing new.
+- PROPOSED: Workflow 01: when 10 or more drafts are waiting for approval, pause new drafting and send the owner one Telegram reminder listing the pending drafts. At least 19 drafts were waiting on Dec 18 with no posts.
+- PROPOSED: Workflow 01 / make_reels.py: retry Pixabay downloads and network timeouts up to 3 times with a short wait, then try another clip, before giving up on a topic.
+- PROPOSED: Workflow 02 / process_approvals.py: add the 3-retry-with-backoff handling for network errors. It was proposed on Dec 14 and the same 'connection reset' failed the run again on Dec 18.
+- PROPOSED: Workflow 07 / social/insights.py: when posts or followers read 0, add a line saying whether the posts were really absent or the read failed (proposed last week; still missing on Dec 20).
+- PROPOSED: OPEN_QUESTIONS.md: the Dec 15 connection check shows TikTok ✅ but the Dec 18 engineer note says TikTok is not connected. The owner should confirm which is right.
