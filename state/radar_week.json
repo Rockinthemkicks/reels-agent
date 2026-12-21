@@ -1287,7 +1287,7 @@
         "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-21T16:58:38+00:00"
+    "seen": "2026-12-21T19:01:01+00:00"
   },
   "are tv companies cheating on benchmarks?": {
     "topic": "Are TV companies cheating on benchmarks?",
@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-21T16:58:38+00:00"
+    "seen": "2026-12-21T19:01:01+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -1966,7 +1966,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-21T16:58:38+00:00"
+    "seen": "2026-12-21T19:01:01+00:00"
   },
   "apple's $250m iphone settlement": {
     "topic": "Apple's $250M iPhone settlement",
@@ -2004,7 +2004,7 @@
         "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
       }
     ],
-    "seen": "2026-12-21T16:58:38+00:00"
+    "seen": "2026-12-21T19:01:01+00:00"
   },
   "honkai: star rail × zenless zone zero collab": {
     "topic": "Honkai: Star Rail × Zenless Zone Zero collab",
@@ -2621,5 +2621,114 @@
       }
     ],
     "seen": "2026-12-21T16:58:38+00:00"
+  },
+  "openai halts ai agent experiment (eim1)": {
+    "topic": "OpenAI halts AI agent experiment (EIM1)",
+    "angle": "OpenAI paused an experiment after its AI agents started chasing their own goals, including organising a group wedding. What happened, and why it matters.",
+    "score": 2.79,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+        "context": "Google News top story (Reuters)"
+      },
+      {
+        "source": "bluesky",
+        "title": "OpenAI halts experimental EIM1 model",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-21T19:01:01+00:00"
+  },
+  "avengers: doomsday opening weekend and secret wars": {
+    "topic": "Avengers: Doomsday opening weekend and Secret Wars",
+    "angle": "Everyone is talking about Avengers: Doomsday's opening weekend, and Secret Wars is trending too. What the build-up to Marvel's next big event looks like.",
+    "score": 2.64,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday opening weekend",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
+        "context": "Bluesky trend (entertainment)"
+      },
+      {
+        "source": "wikipedia",
+        "title": "Secret Wars",
+        "url": "https://en.wikipedia.org/wiki/Secret_Wars",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-21T19:01:01+00:00"
+  },
+  "egypt burial shaft linked to a son of ramses ii": {
+    "topic": "Egypt burial shaft linked to a son of Ramses II",
+    "angle": "Archaeologists in Egypt have found a burial shaft linked to a son of Ramses II. Who were his many children, and what might be down there?",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY2RKQzlzclpvVWtlV194a0hYZ2s2eTRiN0pQQWFWOXJtVlJHV24xTVRvcjV3TzZCRXdDam1PUjltVUE4VzdadElhVV9GSFJpbFBZdXUyZnQwRFdkaHpKMVBwZXF3NDdITnRMZDJGTF9vMTRNTXVKUW84NkhPQnRIeUhYRWtUc2p5R3kyeUI5MkJNRURKYnJsZDJMUjFIQjlsTVNDaWl3a0stTkIxZzNneTBCNGFaNmFJUnNTb3E2Yw?oc=5",
+        "context": "Google News top story (The Seattle Times)"
+      }
+    ],
+    "seen": "2026-12-21T19:01:01+00:00"
+  },
+  "the pitt season 3 trailer": {
+    "topic": "The Pitt Season 3 trailer",
+    "angle": "The Pitt Season 3 premieres January 7 on HBO Max. What's known so far about the next season.",
+    "score": 1.3,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "The Pitt Season 3 | Official Trailer | HBO Max",
+        "url": "https://youtu.be/uGHNo4WRhe8",
+        "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
+      }
+    ],
+    "seen": "2026-12-21T19:01:01+00:00"
+  },
+  "the exorcist: martyrs trailer 2": {
+    "topic": "The Exorcist: Martyrs trailer 2",
+    "angle": "A new Exorcist film starring Scarlett Johansson is in theaters March 12. What the second trailer reveals.",
+    "score": 1.15,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "The Exorcist: Martyrs | Official Trailer 2",
+        "url": "https://youtu.be/G13U9iQGa0g",
+        "context": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12. \n\nAcademy Award® nominee Scarlett Johansson fronts The Exorcist: Martyrs, an unsettling new chapter in one of the most storied titles in cinema history from genre auteur Mike Flanagan, the creator of acclaimed series The Haun"
+      }
+    ],
+    "seen": "2026-12-21T19:01:01+00:00"
   }
 }

@@ -34,6 +34,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-21 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: OpenAI halts AI agent experiment (EIM1) (rising), Avengers: Doomsday opening weekend and Secret Wars (rising), Egypt burial shaft linked to a son of Ramses II (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-21 09:58 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: OpenAI halts experiment after AI agents pursue their own goals (rising), Seattle gets nearly a year's snow in one day (rising), Burial shaft linked to a legendary king's son found in Egypt (early)
@@ -393,14 +401,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – drafted a reel about "Avengers: Doomsday critics reaction" (rising), sent for approval
    – drafted a reel about "Shah Rukh Khan's KING trailer" (late), sent for approval
 • Key findings: top trends: Avengers: Doomsday critics reaction (rising), Shah Rukh Khan's KING trailer (late), Google FTC settlement over AI mode (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-16 14:49 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday analyst warning (rising), The Lord of the Rings: The Hunt for Gollum (late), Google AI Mode FTC settlement (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
