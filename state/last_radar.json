@@ -1,98 +1,117 @@
 {
-  "at": "2026-12-21T13:01:50+00:00",
+  "at": "2026-12-21T16:58:38+00:00",
   "ranked": [
     {
-      "topic": "Christmas week mega storm",
-      "score": 6.25,
-      "stage": "rising",
-      "growth": 100.0,
-      "sources": [
-        "bluesky",
-        "google_trends"
-      ],
-      "why": "Broad appeal and a clear hook, and generic storm and travel stock footage fits. The signals give a solid base of facts."
-    },
-    {
-      "topic": "Avengers: Doomsday opening weekend",
-      "score": 3.82,
-      "stage": "rising",
-      "growth": 5.2,
-      "sources": [
-        "bluesky",
-        "wikipedia"
-      ],
-      "why": "Several Wikipedia and Bluesky signals show high interest in a major film release. I would avoid quoting box office numbers until they are verified."
-    },
-    {
       "topic": "OpenAI halts experiment after AI agents pursue their own goals",
-      "score": 2.94,
+      "score": 2.91,
       "stage": "rising",
       "growth": 1.7,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "A surprising, quirky AI story with wide curiosity appeal. It is reported by Reuters and trending on Bluesky."
+      "why": "A surprising, easy-to-grasp AI story that is trending on both Reuters and Bluesky and works with generic tech stock footage."
     },
     {
-      "topic": "One Piece Film: God Valley teaser",
-      "score": 2.18,
-      "stage": "early",
-      "growth": 5.2,
+      "topic": "Seattle gets nearly a year's snow in one day",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "bluesky",
+        "google_news"
       ],
-      "why": "A big franchise teaser with nearly 3M views, though the signals contain few story details."
+      "why": "A visual, surprising weather story confirmed by two sources (Washington Post and Bluesky), shown with generic snow footage, with power outages as the only consequence mentioned."
     },
     {
-      "topic": "The M4TCHB0X puzzle",
-      "score": 1.87,
+      "topic": "Burial shaft linked to a legendary king's son found in Egypt",
+      "score": 1.63,
       "stage": "early",
-      "growth": 5.6,
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "An unusual internet puzzle format with a curiosity hook. The signals have limited details."
+      "why": "Ancient Egypt discoveries have broad appeal and suit stock footage, but the details (which king, what treasures) must be confirmed from the CBS report before scripting."
     },
     {
-      "topic": "Ursid meteor shower peak",
+      "topic": "Ursid meteor shower peak Dec 21-22",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "A timely and visual topic with an actionable hook, and night-sky stock footage is easy to find."
+      "why": "Timely, simple and easy to illustrate with night-sky stock footage, but it needs checking against the Space.com details."
     },
     {
-      "topic": "Chainsaw Man Assassins Arc trailer 3",
-      "score": 1.3,
+      "topic": "Chainsaw Man: Assassins Arc trailer 3",
+      "score": 1.28,
       "stage": "late",
-      "growth": 11.6,
+      "growth": 10.9,
       "sources": [
         "youtube"
       ],
-      "why": "A huge-view trailer from a major anime franchise, with a clear premise in the signal context."
+      "why": "A huge trailer with 8M views and a clear release date; only trailer stills and licensed footage can be used visually."
     },
     {
       "topic": "Spaceballs: The New One trailer 2",
-      "score": 1.02,
+      "score": 1.23,
       "stage": "early",
       "growth": 1.1,
       "sources": [
         "youtube"
       ],
-      "why": "A nostalgic sequel with broad appeal, though the signal gives few concrete facts."
+      "why": "A nostalgic sequel trailer with broad appeal, though the signal gives few facts beyond the trailer text."
     },
     {
-      "topic": "Kagurabachi anime coming to Crunchyroll",
-      "score": 0.75,
+      "topic": "Home Alone sequel with Macaulay Culkin",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A seasonal, nostalgic topic with wide appeal, but the details should be checked and described as reported, not confirmed."
+    },
+    {
+      "topic": "SpaceX Starship Flight 16",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A popular space story with good stock footage. Skip the stock/finance side of the signals and stick to the flight itself."
+    },
+    {
+      "topic": "One Piece Film: God Valley teaser",
+      "score": 1.01,
       "stage": "late",
-      "growth": 3.3,
+      "growth": 5.0,
       "sources": [
         "youtube"
       ],
-      "why": "A trailer with 3.7M views and a clear date and premise. It is popular with anime fans."
+      "why": "A big fandom and 3M views, with a lore explainer angle; the visuals would have to be generic or licensed."
+    },
+    {
+      "topic": "Elijah Wood returns to Middle-earth for Kith",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A fun crossover with a recognisable franchise, though the signal has limited detail and the visuals would have to be generic."
+    },
+    {
+      "topic": "Kagurabachi anime trailer",
+      "score": 0.61,
+      "stage": "late",
+      "growth": 3.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A confirmed release date and trailer with 3.8M views, but a niche audience."
     }
   ]
 }

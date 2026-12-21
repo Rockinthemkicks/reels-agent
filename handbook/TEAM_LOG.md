@@ -34,6 +34,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-21 09:58 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: OpenAI halts experiment after AI agents pursue their own goals (rising), Seattle gets nearly a year's snow in one day (rising), Burial shaft linked to a legendary king's son found in Egypt (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-21 06:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Christmas week mega storm (rising), Avengers: Doomsday opening weekend (rising), OpenAI halts experiment after AI agents pursue their own goals (rising)
@@ -395,13 +403,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday analyst warning (rising), The Lord of the Rings: The Hunt for Gollum (late), Google AI Mode FTC settlement (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-16 12:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: KING (Shah Rukh Khan) trailer (late), Narnia: The Magician's Nephew trailer (late), Geoff Keighley and the Star Wars: Knights of the Old Republic trailer leak (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 

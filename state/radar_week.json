@@ -1287,7 +1287,7 @@
         "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-21T07:21:07+00:00"
+    "seen": "2026-12-21T16:58:38+00:00"
   },
   "are tv companies cheating on benchmarks?": {
     "topic": "Are TV companies cheating on benchmarks?",
@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-21T13:01:50+00:00"
+    "seen": "2026-12-21T16:58:38+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -1966,7 +1966,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-20T19:01:04+00:00"
+    "seen": "2026-12-21T16:58:38+00:00"
   },
   "apple's $250m iphone settlement": {
     "topic": "Apple's $250M iPhone settlement",
@@ -2004,7 +2004,7 @@
         "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
       }
     ],
-    "seen": "2026-12-21T13:01:50+00:00"
+    "seen": "2026-12-21T16:58:38+00:00"
   },
   "honkai: star rail × zenless zone zero collab": {
     "topic": "Honkai: Star Rail × Zenless Zone Zero collab",
@@ -2138,7 +2138,7 @@
         "context": "Google News top story (Space)"
       }
     ],
-    "seen": "2026-12-21T01:01:57+00:00"
+    "seen": "2026-12-21T16:58:38+00:00"
   },
   "epic games bans ai training on its products": {
     "topic": "Epic Games bans AI training on its products",
@@ -2442,7 +2442,7 @@
         "context": "Google News top story (Reuters)"
       }
     ],
-    "seen": "2026-12-21T13:01:50+00:00"
+    "seen": "2026-12-21T16:58:38+00:00"
   },
   "the m4tchb0x puzzle": {
     "topic": "The M4TCHB0X puzzle",
@@ -2519,5 +2519,107 @@
       }
     ],
     "seen": "2026-12-21T13:01:50+00:00"
+  },
+  "seattle gets nearly a year's snow in one day": {
+    "topic": "Seattle gets nearly a year's snow in one day",
+    "angle": "Seattle got almost a full year's worth of snow in a single day. Why that is so rare for the city and what it did to the region.",
+    "score": 2.09,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Seattle sees nearly a year’s worth of snow in one day",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblFpMjkyQURxMTFyWnAyc3I3Z1p5MUdPWW5CdHFmNU5ENXIzRmt2ZjRncU1HMFBkX0VwTVNnRmxGek00N3pRSV95dGw5dlJydlU3OGp3TDBMdDNnZHM3MjlJUmU4OUFLUzJ2M1hfWDdUd3d0TnVRMWkwMzlrS1AxTmtORXJZbnhvU0JOXzJlTjA2SjZPVVJyQkxkcw?oc=5",
+        "context": "Google News top story (The Washington Post)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Storm causes Seattle-area power outages",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4aee82c7c862",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-21T16:58:38+00:00"
+  },
+  "burial shaft linked to a legendary king's son found in egypt": {
+    "topic": "Burial shaft linked to a legendary king's son found in Egypt",
+    "angle": "Archaeologists found a burial shaft and treasures tied to the son of a legendary king. What was inside and what it tells us.",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Burial shaft and treasures linked to son of legendary king discovered in Egypt",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkxDOXNxVVBtSUpLeDgtXzhTVkpfa0JxWDlCaWkxRlpzTWN3LWhNYnduRjAtcUZmdWtudDNiaWZVQk5jdHl4R1BPZDRpbjhXZmRFbVk5NE1va0tWUzBIS0doSjZSMk1aUDFKWTM3M1RRcjBFU2I4MjU4blZEdF9xbzdhTEpMenVfODk0?oc=5",
+        "context": "Google News top story (CBS News)"
+      }
+    ],
+    "seen": "2026-12-21T16:58:38+00:00"
+  },
+  "ursid meteor shower peak dec 21-22": {
+    "topic": "Ursid meteor shower peak Dec 21-22",
+    "angle": "A meteor shower peaks tonight that most people have never heard of. When and how to watch the Ursids.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5",
+        "context": "Google News top story (Space)"
+      }
+    ],
+    "seen": "2026-12-21T16:58:38+00:00"
+  },
+  "home alone sequel with macaulay culkin": {
+    "topic": "Home Alone sequel with Macaulay Culkin",
+    "angle": "A Home Alone sequel is reportedly in the works with Macaulay Culkin back as an adult Kevin McCallister. What we know and where the original cast is now.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "2026 disney home alone reboot",
+        "url": "",
+        "context": "'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now | Home Alone sequel: Macaulay Culkin returns as adult Kevin McCallister in new Disney film | “One of the Most Boring Movies Ever Created”: Fans Split Over Macaulay Culkin Home Alone Sequel — Will Adult Kevin Work?"
+      }
+    ],
+    "seen": "2026-12-21T16:58:38+00:00"
+  },
+  "elijah wood returns to middle-earth for kith": {
+    "topic": "Elijah Wood returns to Middle-earth for Kith",
+    "angle": "Elijah Wood is back in Lord of the Rings, this time in a fashion collab with Kith. What the collection is.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "kith lord of the rings",
+        "url": "",
+        "context": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection | Elijah Wood Returns to ‘Lord of the Rings’ — for a Fashion Collab With Kith on Milestone Anniversary | How to Buy: Kith’s The Lord of the Rings 25th Anniversary Collection (Dec. 21)"
+      }
+    ],
+    "seen": "2026-12-21T16:58:38+00:00"
   }
 }
