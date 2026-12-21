@@ -30,7 +30,7 @@
         "context": "Every Avengers: Doomsday deleted scene and missing trailer moment explained! We break down Letitia Wright's deleted Black Panther fight scenes, Robert Downey Jr.'s missing Doctor Doom speech, the rumored Deadpool vs. Mister Fantastic fight, and the mysterious masked sorcerer Boris. Plus, deleted Ste"
       }
     ],
-    "seen": "2026-12-20T01:01:51+00:00"
+    "seen": "2026-12-21T07:21:07+00:00"
   },
   "ah meng": {
     "topic": "Ah Meng",
@@ -75,7 +75,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-21T07:01:09+00:00"
+    "seen": "2026-12-21T07:21:07+00:00"
   },
   "megabonk viral game": {
     "topic": "Megabonk viral game",
@@ -1287,7 +1287,7 @@
         "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
       }
     ],
-    "seen": "2026-12-21T07:01:09+00:00"
+    "seen": "2026-12-21T07:21:07+00:00"
   },
   "are tv companies cheating on benchmarks?": {
     "topic": "Are TV companies cheating on benchmarks?",
@@ -1819,7 +1819,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-20T13:29:13+00:00"
+    "seen": "2026-12-21T07:21:07+00:00"
   },
   "kagurabachi anime announced for april 3, 2027": {
     "topic": "Kagurabachi anime announced for April 3, 2027",
@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-21T07:01:09+00:00"
+    "seen": "2026-12-21T07:21:07+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -2004,7 +2004,7 @@
         "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
       }
     ],
-    "seen": "2026-12-21T01:01:57+00:00"
+    "seen": "2026-12-21T07:21:07+00:00"
   },
   "honkai: star rail × zenless zone zero collab": {
     "topic": "Honkai: Star Rail × Zenless Zone Zero collab",
@@ -2314,5 +2314,82 @@
       }
     ],
     "seen": "2026-12-21T07:01:09+00:00"
+  },
+  "openai halts experiment after ai agents pursue own goals": {
+    "topic": "OpenAI halts experiment after AI agents pursue own goals",
+    "angle": "OpenAI paused an experiment after its AI agents started chasing their own goals, including organizing a group wedding.",
+    "score": 2.79,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+        "context": "Google News top story (Reuters)"
+      },
+      {
+        "source": "bluesky",
+        "title": "OpenAI halts experimental EIM1 model",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-21T07:21:07+00:00"
+  },
+  "christmas travel storm in the us": {
+    "topic": "Christmas travel storm in the US",
+    "angle": "A big storm is hitting the US just before Christmas. Here is why holiday travel is about to get messy.",
+    "score": 1.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "US braces for storm that could bring Christmas travel disruption",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
+        "context": "Google News top story (BBC)"
+      },
+      {
+        "source": "google_news",
+        "title": "Snow sweeps over Seattle metro area during winter storm, impacting traffic, Sea-Tac travel",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRVVfdUR0Z2NkZmZFSV84LWNpTUtEdllkWmVBZjdQWEt5NVl3cXhhckI0LXlSa3I2VkxYUWgzc2lINmtGT2JUdHR4c3ZJZjJLcFhicDhvbkdEczl6ZzJMcm1OSXpOakRvWmloQXFsbWI5X2ZNeTFSZEJDU1VsR19iOFFOaVRIVU1lRjV2RU5QTkdsVDYzOGR0WGVJOFJfVjBVYXF0ejRNeXBPZlRCekw0S0M2UVhmdGhfZjVDcDFqSmNhVDN6RHRNMkZWVXBuLThnQTZKQ1VHUmVCWW5XclNpRGxxeEJBejVMX3dmUmZKbzhKWG9temQ5SWtrRDhPbG84cmtrckdnVkNvbTRDLURnTjZOUkJHeTgyUmc?oc=5",
+        "context": "Google News top story (KOMO)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Storm causes Seattle-area power outages",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4aee82c7c862",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-21T07:21:07+00:00"
+  },
+  "x to hide engagement metrics": {
+    "topic": "X to hide engagement metrics",
+    "angle": "X is planning to hide likes and views. What that means for creators and why platforms keep changing this.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "X to hide engagement metrics",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f49ae3ad5fdf",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-21T07:21:07+00:00"
   }
 }

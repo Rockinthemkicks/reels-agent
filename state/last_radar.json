@@ -1,122 +1,98 @@
 {
-  "at": "2026-12-21T07:01:09+00:00",
+  "at": "2026-12-21T07:21:07+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday backlash and explained",
-      "score": 5.1,
+      "topic": "Avengers: Doomsday",
+      "score": 4.37,
       "stage": "rising",
       "growth": 5.2,
       "sources": [
         "bluesky",
-        "google_trends",
         "wikipedia"
       ],
-      "why": "Huge broad-appeal search volume and many explainer angles. The facts must be checked, and there is no film footage to use, only generic cinema stock."
+      "why": "It has broad appeal, high volume across Wikipedia and Bluesky, and can be covered with generic cinema stock footage."
     },
     {
-      "topic": "OpenAI agents hold a virtual wedding",
-      "score": 4.18,
+      "topic": "OpenAI halts experiment after AI agents pursue own goals",
+      "score": 2.79,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
-        "google_news",
-        "google_trends"
+        "google_news"
       ],
-      "why": "A surprising, easy-to-grasp story covered by Reuters and trending on Google and Bluesky, and it works with generic AI and tech stock footage."
-    },
-    {
-      "topic": "Dune: Part Three",
-      "score": 2.94,
-      "stage": "rising",
-      "growth": 3.8,
-      "sources": [
-        "google_trends",
-        "wikipedia"
-      ],
-      "why": "Strong search interest and review coverage, but visuals are limited to generic desert and space stock."
-    },
-    {
-      "topic": "Christmas storm travel disruption",
-      "score": 2.32,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news",
-        "google_trends"
-      ],
-      "why": "Timely and relatable, and weather stock footage is easy to find. The facts are regional and change quickly."
+      "why": "The story is surprising and easy to follow, Reuters and Bluesky both cover it, and generic AI and tech footage fits."
     },
     {
       "topic": "One Piece Film: God Valley teaser",
-      "score": 2.27,
+      "score": 2.64,
       "stage": "early",
-      "growth": 5.9,
+      "growth": 5.8,
       "sources": [
         "youtube"
       ],
-      "why": "2.6M views and a lore hook, though the signal has little detail beyond the teaser itself."
+      "why": "It has a huge fanbase and 2.6M views, but the signal alone has few facts, so the script needs care."
     },
     {
-      "topic": "M4TCHB0X puzzle mystery",
-      "score": 1.92,
+      "topic": "Dune: Part Three",
+      "score": 1.96,
       "stage": "early",
-      "growth": 6.1,
+      "growth": 3.8,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "It has high Wikipedia interest and broad appeal, but the signal has no new details, so the facts must come from elsewhere."
+    },
+    {
+      "topic": "Christmas travel storm in the US",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "It is timely and relatable and easy to show with weather and travel stock footage, but it is a short-lived story."
+    },
+    {
+      "topic": "Spaceballs: The New One trailer 2",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
       "sources": [
         "youtube"
       ],
-      "why": "An intriguing internet curiosity, but the signal has few details and the visuals would rely on the creator's footage."
+      "why": "It is a nostalgic classic with a fresh trailer, but the clips cannot be used, so the visuals must be generic."
     },
     {
-      "topic": "Spaceballs: The New One trailer",
-      "score": 1.26,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Nostalgic broad appeal and a space theme that suits stock footage, though few facts are in the signal."
-    },
-    {
-      "topic": "Chainsaw Man Assassins Arc trailer",
-      "score": 1.16,
+      "topic": "Chainsaw Man: Assassins Arc trailer",
+      "score": 1.15,
       "stage": "late",
-      "growth": 13.1,
+      "growth": 13.0,
       "sources": [
         "youtube"
       ],
-      "why": "7M+ views and a clear release date, but the trailer footage can't be used, so visuals fall back to stock."
+      "why": "It is a popular anime with 7M views, and the trailer description gives a clear story setup and a summer 2027 release window."
     },
     {
-      "topic": "JACKED short film about AI",
-      "score": 1.09,
+      "topic": "X to hide engagement metrics",
+      "score": 1.0,
       "stage": "early",
-      "growth": 1.3,
+      "growth": 1.0,
       "sources": [
-        "youtube"
+        "bluesky"
       ],
-      "why": "Ties into the AI interest trend with a clear drop date, but it is a small project with little information."
-    },
-    {
-      "topic": "Honkai: Star Rail x Zenless Zone Zero collab",
-      "score": 1.04,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Decent view count, but a niche gaming audience and no game footage allowed."
+      "why": "It affects creators and social media users, but the signal has little detail."
     },
     {
       "topic": "Kagurabachi anime trailer",
-      "score": 0.64,
+      "score": 0.77,
       "stage": "late",
       "growth": 3.6,
       "sources": [
         "youtube"
       ],
-      "why": "3.5M views and a firm date, but a narrower audience and thin facts in the signal."
+      "why": "It has 3.6M trailer views and a clear premise and date, but it is a niche anime audience."
     }
   ]
 }

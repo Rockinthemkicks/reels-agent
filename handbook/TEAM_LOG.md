@@ -32,6 +32,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-21 00:21 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Avengers: Doomsday (rising), OpenAI halts experiment after AI agents pursue own goals (rising), One Piece Film: God Valley teaser (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-21 00:03 · Workflow 01
 • Did:
    – drafted a Why Is Everyone Talking About…? reel about "OpenAI agents hold a virtual wedding" (rising), sent for approval
@@ -373,13 +381,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Shah Rukh Khan's KING trailer (late), Avengers: Doomsday reviews and post-credits scene (late), Narnia: The Magician's Nephew trailer and Aslan casting (late)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-16 00:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday reviews split critics (rising), Shah Rukh Khan's KING trailer (late), Narnia: The Magician's Nephew trailer (late)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 
