@@ -2061,5 +2061,238 @@
       "message_id": 198,
       "file_id": "BAACAgEAAxkDAAPGayjPVGsu5DIAAdSNOJVU7PFxqtJIAAIaCQACa15IRZ9Mqzwm8G4bPQQ"
     }
+  },
+  "e54c9bde": {
+    "created": "2026-12-22T01:02:15+00:00",
+    "day": "2026-12-22",
+    "status": "pending",
+    "format": "early_signal",
+    "trend": {
+      "topic": "Ahsoka Season 2 trailers",
+      "angle": "Ahsoka season 2 gets a new trailer and a Disney+ special look. What the footage shows and what we know about the January 2027 premiere.",
+      "score": 3.56,
+      "stage": "early",
+      "sources": [
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Ahsoka Season 2 new trailer and special look",
+      "scenes": [
+        {
+          "text": "Ahsoka just gave us another look at season two.",
+          "broll": [
+            "starry space nebula",
+            "spaceship cockpit view",
+            "hooded figure silhouette"
+          ],
+          "image": ""
+        },
+        {
+          "text": "It's just starting to spike, and breakdown videos are already popping up.",
+          "broll": [
+            "phone scrolling video",
+            "laptop watching video",
+            "rising graph screen"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Disney+ released a special look. Part of a scene, plus a new short trailer.",
+          "broll": [
+            "television streaming screen",
+            "film clapperboard",
+            "dark movie screen glow"
+          ],
+          "image": ""
+        },
+        {
+          "text": "A separate teaser asks one thing: are you a Jedi... or not?",
+          "broll": [
+            "glowing sword light",
+            "person standing in fog",
+            "desert dunes sunset"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Season two streams on Disney+ from January 2027.",
+          "broll": [
+            "calendar page flipping",
+            "couch tv living room",
+            "winter snow city"
+          ],
+          "image": ""
+        },
+        {
+          "text": "That's why it's moving now. A date is set, and fans want every frame dissected.",
+          "broll": [
+            "paused video frame",
+            "magnifying glass closeup",
+            "people watching screen"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Follow, so you hear about the next one first.",
+          "broll": [
+            "phone notification glow",
+            "finger tapping screen",
+            "city lights night"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "Ahsoka season two just got a new short trailer and a Disney+ special look, with the premiere set for January 2027. Which part of the footage are you most curious about?",
+      "hashtags": [
+        "Ahsoka",
+        "StarWars",
+        "DisneyPlus",
+        "Trailer",
+        "Ahsoka2",
+        "EarlySignal",
+        "TVNews"
+      ],
+      "youtube_title": "Ahsoka Season 2: New Trailer and Special Look",
+      "fact_check": [
+        "Disney+ released a special look at Ahsoka season two that includes part of a scene and a new short trailer (source: SW Explained breakdown video description).",
+        "A separate Disney+ NL/BE teaser trailer asks 'Ben je een Jedi... of niet?' (English: 'Are you a Jedi... or not?') (source: Disney+ NL teaser description).",
+        "Ahsoka season two streams on Disney+ from January 2027 (source: Disney+ NL teaser description).",
+        "Breakdown videos of the new trailer are already on YouTube (source: Ahsoka Season Two - New Trailer BREAKDOWN).",
+        "Trend strength: the radar shows only 'confirmed by 1 source (YouTube)'. No view or growth numbers are stated, so the script says it is 'just starting to spike'.",
+        "The line 'a date is set, and fans want every frame dissected' is an interpretation drawn from the January 2027 date and the breakdown videos, not a sourced statistic."
+      ],
+      "narration": "Ahsoka just gave us another look at season two. It's just starting to spike, and breakdown videos are already popping up. Disney+ released a special look. Part of a scene, plus a new short trailer. A separate teaser asks one thing: are you a Jedi... or not? Season two streams on Disney+ from January 2027. That's why it's moving now. A date is set, and fans want every frame dissected. Follow, so you hear about the next one first."
+    },
+    "telegram": {
+      "message_id": 211,
+      "file_id": "BAACAgEAAxkDAAPTaynMFpwasaqwpJHTuIWyNsCsKmUAAqYJAAJuUlBFyF4ZiLni-iU9BA"
+    }
+  },
+  "8962dcd0": {
+    "created": "2026-12-22T01:04:05+00:00",
+    "day": "2026-12-22",
+    "status": "pending",
+    "format": "todays_index",
+    "trend": {
+      "topic": "Today's Index 2026-12-22",
+      "angle": "roundup",
+      "score": "",
+      "stage": "roundup",
+      "sources": [
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Today's Index: Exorcist Martyrs, Narnia Aslan backlash, Mittens vs GothamChess",
+      "scenes": [
+        {
+          "text": "A demon, a lion, and a cat all trended today.",
+          "broll": [
+            "dark hallway night",
+            "lion roaring closeup",
+            "cat staring camera"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number one: The Exorcist: Martyrs just dropped trailer two. The tagline? 'They're all connected.'",
+          "broll": [
+            "candle flickering dark",
+            "old church interior",
+            "cinema screen audience"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Scarlett Johansson fronts a new chapter of one of cinema's most storied titles, from director Mike Flanagan. In theaters March 12.",
+          "broll": [
+            "movie theater seats",
+            "film projector light",
+            "calendar page flipping"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number two: the new Narnia trailer is getting slammed over Aslan's voice.",
+          "broll": [
+            "lion mane closeup",
+            "snowy forest path",
+            "person listening headphones"
+          ],
+          "image": ""
+        },
+        {
+          "text": "The backlash got big enough that Netflix responded. That roar clearly landed wrong for some people.",
+          "broll": [
+            "angry crowd typing",
+            "lion roaring closeup",
+            "streaming tv living room"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number three: Mittens, the famous internet cat, versus GothamChess.",
+          "broll": [
+            "cat sitting table",
+            "chess pieces closeup",
+            "cat paw reaching"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Yes, a cat against a chess YouTuber. Almost 900K views on that matchup.",
+          "broll": [
+            "chess board overhead",
+            "cat playing indoors",
+            "phone screen scrolling"
+          ],
+          "image": "Chess"
+        },
+        {
+          "text": "Demon, lion, cat. Only one of these sticks around. Which one's it going to be?",
+          "broll": [
+            "crossroads sign sunset",
+            "phone scrolling night",
+            "cat staring camera"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "Today's Index: The Exorcist: Martyrs drops trailer two, the new Narnia trailer faces backlash over Aslan's voice, and Mittens the cat takes on GothamChess. Which one sticks around?",
+      "hashtags": [
+        "TheExorcist",
+        "Narnia",
+        "Mittens",
+        "GothamChess",
+        "MovieTrailers",
+        "Netflix",
+        "Trending",
+        "TheAttentionIndex"
+      ],
+      "youtube_title": "Exorcist: Martyrs, Narnia's Aslan Backlash, Mittens vs Chess",
+      "fact_check": [
+        "The Exorcist: Martyrs has an official Trailer 2 (source: YouTube listing 'The Exorcist: Martyrs | Official Trailer 2')",
+        "The trailer's tagline is 'They're all connected.'",
+        "Scarlett Johansson fronts The Exorcist: Martyrs",
+        "The film is described as a new chapter in one of the most storied titles in cinema history",
+        "The film is directed by Mike Flanagan (described as a genre auteur in the source)",
+        "The Exorcist: Martyrs is in theaters March 12",
+        "The new Narnia trailer received backlash over Aslan's voice (source: YouTube video title 'Netflix RESPONDS To Backlash After Narnia Trailer Gets SLAMMED Over Aslan's Voice')",
+        "Netflix responded to the backlash (per the same video title; the content of the response is not stated in the script)",
+        "Mittens is a famous internet cat who played or faced GothamChess, a chess YouTuber (source: video title 'MITTENS vs GOTHAM CHESS BATTLE')",
+        "The Mittens vs GothamChess video has almost 900K views (per the topic summary; check the current count before publishing)"
+      ],
+      "narration": "A demon, a lion, and a cat all trended today. Number one: The Exorcist: Martyrs just dropped trailer two. The tagline? 'They're all connected.' Scarlett Johansson fronts a new chapter of one of cinema's most storied titles, from director Mike Flanagan. In theaters March 12. Number two: the new Narnia trailer is getting slammed over Aslan's voice. The backlash got big enough that Netflix responded. That roar clearly landed wrong for some people. Number three: Mittens, the famous internet cat, versus GothamChess. Yes, a cat against a chess YouTuber. Almost 900K views on that matchup. Demon, lion, cat. Only one of these sticks around. Which one's it going to be?"
+    },
+    "telegram": {
+      "message_id": 212,
+      "file_id": "BAACAgEAAxkDAAPUaynMhYOmEg222i4UGIDbQeFjutkAAqgJAAJuUlBFYrGymIjsWkM9BA"
+    },
+    "topics": [
+      "The Exorcist: Martyrs trailer",
+      "Narnia trailer backlash over Aslan's voice",
+      "Mittens the cat vs GothamChess"
+    ]
   }
 }

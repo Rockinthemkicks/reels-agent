@@ -1,97 +1,125 @@
 {
-  "at": "2026-12-21T19:01:01+00:00",
+  "at": "2026-12-22T01:01:13+00:00",
   "ranked": [
     {
-      "topic": "OpenAI halts AI agent experiment (EIM1)",
-      "score": 2.79,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "A surprising, easy-to-grasp AI story with broad curiosity appeal. It can be shown with generic tech stock footage, but the signals give few details, so the script must stick to the Reuters headline and the EIM1 name."
-    },
-    {
-      "topic": "Avengers: Doomsday opening weekend and Secret Wars",
-      "score": 2.64,
-      "stage": "rising",
-      "growth": 2.8,
-      "sources": [
-        "bluesky",
-        "wikipedia"
-      ],
-      "why": "A broad-appeal franchise with strong social buzz, but the signals give no box-office figures, so any numbers would need verifying."
-    },
-    {
-      "topic": "Egypt burial shaft linked to a son of Ramses II",
-      "score": 1.63,
+      "topic": "Ahsoka Season 2 trailers",
+      "score": 3.56,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 15.9,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "Ancient Egypt has broad appeal and plenty of licensed stock footage. Only the headline is in the signals, so the script needs extra fact-checking on Ramses II's family."
+      "why": "Three separate YouTube signals for the same release, a broad Star Wars audience, and easy to cover with generic space and sci-fi stock footage."
+    },
+    {
+      "topic": "The Exorcist: Martyrs trailer",
+      "score": 3.45,
+      "stage": "early",
+      "growth": 25.8,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The trailer has 2.2M views, horror is a good fit for a short explainer, and a famous franchise and lead give it broad appeal."
+    },
+    {
+      "topic": "Narnia trailer backlash over Aslan's voice",
+      "score": 3.14,
+      "stage": "early",
+      "growth": 17.9,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A trailer controversy with a clear hook and a family-franchise audience. Only a single YouTube signal, so the facts need checking."
+    },
+    {
+      "topic": "Mittens the cat vs GothamChess",
+      "score": 2.57,
+      "stage": "early",
+      "growth": 8.7,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A fun internet curiosity with a pet hook and wide appeal, but the signal has few details."
     },
     {
       "topic": "The Pitt Season 3 trailer",
-      "score": 1.3,
+      "score": 1.9,
       "stage": "early",
-      "growth": 2.0,
+      "growth": 6.0,
       "sources": [
         "youtube"
       ],
-      "why": "A popular series with a confirmed premiere date, but the signals have few story details to build a 30-45 second explainer on."
+      "why": "An official trailer with 730K views for a popular show. The setting is a hospital drama, but the reel would only cover the show and not give medical advice."
     },
     {
-      "topic": "Chainsaw Man: Assassins Arc trailer 3",
-      "score": 1.27,
+      "topic": "Avengers: Doomsday record opening weekend",
+      "score": 1.4,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A fresh box-office headline with broad appeal, but the signal gives no figures, so the writer must verify the numbers."
+    },
+    {
+      "topic": "Star Wars: Knights of the Old Republic remake leak",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A behind-the-scenes gaming story with a Star Wars hook, from several news headlines."
+    },
+    {
+      "topic": "Taika Waititi to direct Dungeon Crawler Carl movie",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A fresh adaptation announcement about a popular book series. Only one thin signal, so the facts need checking."
+    },
+    {
+      "topic": "The Angry Birds Movie 3 trailer",
+      "score": 1.11,
+      "stage": "early",
+      "growth": 1.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A family franchise with a near-term release date, but modest signal volume."
+    },
+    {
+      "topic": "Chainsaw Man Assassins Arc trailer",
+      "score": 1.06,
       "stage": "late",
-      "growth": 10.6,
+      "growth": 9.7,
       "sources": [
         "youtube"
       ],
-      "why": "A huge trailer (8M+ views) with a confirmed premiere window and a clear story hook, popular with a wide anime audience."
-    },
-    {
-      "topic": "Spaceballs: The New One trailer 2",
-      "score": 1.22,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Nostalgia plus a new trailer has wide appeal. The trailer description gives the hook, though visuals must avoid copyrighted clips."
-    },
-    {
-      "topic": "The Exorcist: Martyrs trailer 2",
-      "score": 1.15,
-      "stage": "early",
-      "growth": 1.4,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A recognisable horror franchise with a star and a date. The signals offer little plot detail and the trailer has low view counts."
+      "why": "The trailer has 8.8M views and a big anime fan base, and the context text gives enough story details."
     },
     {
       "topic": "One Piece Film: God Valley teaser",
-      "score": 1.0,
+      "score": 0.84,
       "stage": "late",
-      "growth": 5.0,
+      "growth": 4.6,
       "sources": [
         "youtube"
       ],
-      "why": "A big franchise with a fresh teaser (3.4M views) and a lore-heavy angle. Visuals would have to avoid copyrighted clips and rely on generic imagery."
+      "why": "The teaser has 3.7M views and a huge global fanbase, and the lore gives it a clear hook."
     },
     {
-      "topic": "Kagurabachi anime trailer",
-      "score": 0.73,
-      "stage": "late",
-      "growth": 3.1,
+      "topic": "Rainbow Six Siege x Doom crossover",
+      "score": 0.84,
+      "stage": "early",
+      "growth": 0.6,
       "sources": [
         "youtube"
       ],
-      "why": "A 3.9M-view trailer, a confirmed date and a clear premise give the reel enough to work with."
+      "why": "A surprising gaming crossover with a clear hook, but a smaller audience (61K views)."
     }
   ]
 }

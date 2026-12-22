@@ -35,6 +35,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-21 18:04 · Workflow 01
+• Did:
+   – drafted a Early Signal reel about "Ahsoka Season 2 trailers" (early), sent for approval
+   – drafted a Today's Index reel about "Today's Index 2026-12-22" (roundup), sent for approval
+• Key findings: top trends: Ahsoka Season 2 trailers (early), The Exorcist: Martyrs trailer (early), Narnia trailer backlash over Aslan's voice (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Publisher] NEEDS ATTENTION — 2026-12-21 15:40 · Workflow 06
 • Key findings:
    – facebook: ✅ Page "The Attention Index"
@@ -398,13 +408,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday premiere and cast (rising), Ah Meng the orangutan (early), Anna's Archive likely shutdown (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-17 00:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday / Secret Wars hype (rising), Anna's Archive likely shutdown (rising), GTA VI: rooftops and alleys / The Album (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 

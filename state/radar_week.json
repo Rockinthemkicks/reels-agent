@@ -1678,7 +1678,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-21T07:01:09+00:00"
+    "seen": "2026-12-22T01:01:13+00:00"
   },
   "kagurabachi anime announced for april 2027": {
     "topic": "Kagurabachi anime announced for April 2027",
@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-21T19:01:01+00:00"
+    "seen": "2026-12-22T01:01:13+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -2695,8 +2695,8 @@
   },
   "the pitt season 3 trailer": {
     "topic": "The Pitt Season 3 trailer",
-    "angle": "The Pitt Season 3 premieres January 7 on HBO Max. What's known so far about the next season.",
-    "score": 1.3,
+    "angle": "The Pitt season 3 premieres January 7 on HBO Max. What to remember before the new season.",
+    "score": 1.9,
     "stage": "early",
     "sources": [
       "youtube"
@@ -2710,7 +2710,7 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-21T19:01:01+00:00"
+    "seen": "2026-12-22T01:01:13+00:00"
   },
   "the exorcist: martyrs trailer 2": {
     "topic": "The Exorcist: Martyrs trailer 2",
@@ -2730,5 +2730,188 @@
       }
     ],
     "seen": "2026-12-21T19:01:01+00:00"
+  },
+  "ahsoka season 2 trailers": {
+    "topic": "Ahsoka Season 2 trailers",
+    "angle": "Ahsoka season 2 gets a new trailer and a Disney+ special look. What the footage shows and what we know about the January 2027 premiere.",
+    "score": 3.56,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Ahsoka Seizoen 2 | Teaser Trailer | Disney+",
+        "url": "https://youtu.be/Nou2bKvp56I",
+        "context": "Ben je een Jedi... of niet?\nAhsoka seizoen 2 is vanaf januari 2027 te streamen op Disney+.\n\nVolg Disney+ NL en BE voor het laatste nieuws:\nDisney+: https://www.disneyplus.com \nTikTok: https://www.tiktok.com/@DisneyPlusnl \nInstagram: https://www.instagram.com/disneyplusnl/ / https://www.instagram.com"
+      },
+      {
+        "source": "youtube",
+        "title": "Star Wars Ahsoka Season 2 | Official Full Trailer 2 | Disney+",
+        "url": "https://youtu.be/b7IUfp_O-FQ",
+        "context": "--\n🧢 SWC MERCH HERE: https://swc-2.creator-spring.com/\n🎮 TWITCH: https://www.twitch.tv/starwarscoffeeyt\n🟢 RUMBLE: https://rumble.com/c/c-2552842\n📧 E-Mail: starwarscoffeeyt@gmail.com\n--\nImaginary by Broken Elegance & Nomyn https://soundcloud.com/brokenelegance\nCreative Commons — Attribution 3.0 Unpor"
+      },
+      {
+        "source": "youtube",
+        "title": "Ahsoka Season Two - New Trailer BREAKDOWN",
+        "url": "https://youtu.be/aL8cEpW5v9Q",
+        "context": "Visit our store: https://swexplainedstore.com/\n\nDisney Plus has released a special look at Ahsoka season two that includes part of a scene and a new short trailer. Here is my breakdown of what was shown!\n\nSubscribe for more Star Wars videos every day!\nJoin this channel to get access to perks:\nhttps:"
+      }
+    ],
+    "seen": "2026-12-22T01:01:13+00:00"
+  },
+  "the exorcist: martyrs trailer": {
+    "topic": "The Exorcist: Martyrs trailer",
+    "angle": "The Exorcist: Martyrs trailer 2 says 'They're all connected'. What we know about the film with Scarlett Johansson, in theaters March 12.",
+    "score": 3.45,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "The Exorcist: Martyrs | Official Trailer 2",
+        "url": "https://youtu.be/G13U9iQGa0g",
+        "context": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12. \n\nAcademy Award® nominee Scarlett Johansson fronts The Exorcist: Martyrs, an unsettling new chapter in one of the most storied titles in cinema history from genre auteur Mike Flanagan, the creator of acclaimed series The Haun"
+      }
+    ],
+    "seen": "2026-12-22T01:01:13+00:00"
+  },
+  "narnia trailer backlash over aslan's voice": {
+    "topic": "Narnia trailer backlash over Aslan's voice",
+    "angle": "Why the new Narnia trailer is getting slammed over Aslan's voice, and how Netflix responded.",
+    "score": 3.14,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Netflix RESPONDS To Backlash After Narnia Trailer Gets SLAMMED Over Aslan's Voice",
+        "url": "https://youtu.be/RNNgnpJf1ms",
+        "context": "Get an incredible new custom or prebuilt PC from META PCs, use the code RKOutpost for a discount! https://www.metapcs.com/ref/rkoutpost/\n\nJoin my community on Locals! https://rkoutpost.locals.com/\nJoin Geeks + Gamers on Locals! https://geeksandgamers.locals.com/\n\nSubscribe to Patriot Outpost!\nhttps:"
+      }
+    ],
+    "seen": "2026-12-22T01:01:13+00:00"
+  },
+  "mittens the cat vs gothamchess": {
+    "topic": "Mittens the cat vs GothamChess",
+    "angle": "A famous internet cat takes on a chess YouTuber. Why this matchup has almost 900K views.",
+    "score": 2.57,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "MITTENS vs GOTHAM CHESS BATTLE",
+        "url": "https://youtu.be/5_4WS58JiGI",
+        "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
+      }
+    ],
+    "seen": "2026-12-22T01:01:13+00:00"
+  },
+  "avengers: doomsday record opening weekend": {
+    "topic": "Avengers: Doomsday record opening weekend",
+    "angle": "Avengers: Doomsday reportedly had the biggest opening weekend of all time. What that record means and how it compares with earlier blockbusters.",
+    "score": 1.4,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "robert downey jr",
+        "url": "",
+        "context": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time | Avengers: Doomsday and Dune 3 gave Hollywood a massive box office weekend — and its biggest death toll | Dunesday’s $445 million box office weekend was a gift that malls needed"
+      }
+    ],
+    "seen": "2026-12-22T01:01:13+00:00"
+  },
+  "star wars: knights of the old republic remake leak": {
+    "topic": "Star Wars: Knights of the Old Republic remake leak",
+    "angle": "The KOTOR remake was reportedly nearly pulled from the Game Awards after a leak. What happened.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "knights of the old republic leak",
+        "url": "",
+        "context": "‘Star Wars: Knights of the Old Republic’ Was Nearly Pulled From the Game Awards After Leak | ‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak | Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'"
+      }
+    ],
+    "seen": "2026-12-22T01:01:13+00:00"
+  },
+  "taika waititi to direct dungeon crawler carl movie": {
+    "topic": "Taika Waititi to direct Dungeon Crawler Carl movie",
+    "angle": "Taika Waititi is reportedly set to direct a Dungeon Crawler Carl movie. What the book series is about and why fans are excited.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Taika Waititi to direct Dungeon Crawler Carl movie",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/46f049eb128b",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-22T01:01:13+00:00"
+  },
+  "the angry birds movie 3 trailer": {
+    "topic": "The Angry Birds Movie 3 trailer",
+    "angle": "The Angry Birds Movie 3 trailer features a 'Red Silver First Kiss' moment, and the film opens December 23.",
+    "score": 1.11,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "THE ANGRY BIRDS MOVIE 3 \"Red Silver First Kiss\" Trailer (NEW 2026)",
+        "url": "https://youtu.be/nshzNL_MdFc",
+        "context": "Buy Tickets: https://www.angrybirds.movie\n\nSaving the world is a family affair. Watch the new trailer for The #AngryBirdsMovie3 - only in theatres December 23.\n \nFeaturing the new song “Sun Showers” by @Jisoo. Pre-save now: https://JISOO.lnk.to/SunShowers\n\nThis holiday season, one angry bird will fa"
+      }
+    ],
+    "seen": "2026-12-22T01:01:13+00:00"
+  },
+  "rainbow six siege x doom crossover": {
+    "topic": "Rainbow Six Siege x Doom crossover",
+    "angle": "Tachanka becomes the Doom Slayer in a Rainbow Six Siege x Doom crossover. What is in the Elite set.",
+    "score": 0.84,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Rainbow Six Siege x Doom: Official Teaser Trailer",
+        "url": "https://youtu.be/1DIk-AHV9As",
+        "context": "The Slayer in Rainbow Six Siege?! Sort of. Get your first look at Tachanka's Doom Slayer Elite outfit, along with his themed gadget and weapon, in this Rainbow Six Siege x Doom crossover.\n\n#IGN #Gaming"
+      }
+    ],
+    "seen": "2026-12-22T01:01:13+00:00"
   }
 }
