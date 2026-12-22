@@ -1678,7 +1678,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-22T07:01:28+00:00"
+    "seen": "2026-12-22T13:01:22+00:00"
   },
   "kagurabachi anime announced for april 2027": {
     "topic": "Kagurabachi anime announced for April 2027",
@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-22T01:34:23+00:00"
+    "seen": "2026-12-22T13:01:22+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -2779,7 +2779,7 @@
         "context": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12. \n\nAcademy Award® nominee Scarlett Johansson fronts The Exorcist: Martyrs, an unsettling new chapter in one of the most storied titles in cinema history from genre auteur Mike Flanagan, the creator of acclaimed series The Haun"
       }
     ],
-    "seen": "2026-12-22T07:01:28+00:00"
+    "seen": "2026-12-22T13:01:22+00:00"
   },
   "narnia trailer backlash over aslan's voice": {
     "topic": "Narnia trailer backlash over Aslan's voice",
@@ -2999,8 +2999,8 @@
   },
   "the pitt season 3": {
     "topic": "The Pitt Season 3",
-    "angle": "The Pitt returns January 7 on HBO Max: what to remember before Season 3",
-    "score": 1.59,
+    "angle": "The Pitt returns January 7 on HBO Max. What to know before Season 3.",
+    "score": 1.79,
     "stage": "early",
     "sources": [
       "youtube"
@@ -3014,7 +3014,7 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-22T07:01:28+00:00"
+    "seen": "2026-12-22T13:01:22+00:00"
   },
   "ahsoka season 2": {
     "topic": "Ahsoka Season 2",
@@ -3058,7 +3058,7 @@
         "context": "Get an incredible new custom or prebuilt PC from META PCs, use the code RKOutpost for a discount! https://www.metapcs.com/ref/rkoutpost/\n\nJoin my community on Locals! https://rkoutpost.locals.com/\nJoin Geeks + Gamers on Locals! https://geeksandgamers.locals.com/\n\nSubscribe to Patriot Outpost!\nhttps:"
       }
     ],
-    "seen": "2026-12-22T07:01:28+00:00"
+    "seen": "2026-12-22T13:01:22+00:00"
   },
   "brad bird's ray gunn": {
     "topic": "Brad Bird's Ray Gunn",
@@ -3135,5 +3135,113 @@
       }
     ],
     "seen": "2026-12-22T07:01:28+00:00"
+  },
+  "winter solstice": {
+    "topic": "Winter solstice",
+    "angle": "Why the shortest day of the year happens, and why the sun seems to stand still. It's the Earth's tilt, not its distance from the sun.",
+    "score": 3.55,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Winter solstice",
+        "url": "https://en.wikipedia.org/wiki/Winter_solstice",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-22T13:01:22+00:00"
+  },
+  "christmas week winter storms": {
+    "topic": "Christmas week winter storms",
+    "angle": "A strong winter storm threatens Christmas travel for millions. What to expect day by day.",
+    "score": 1.94,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "weather",
+        "url": "",
+        "context": "Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans | Strong winter storm threatens Christmas travel for millions | Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week"
+      },
+      {
+        "source": "bluesky",
+        "title": "Winter storms threaten holiday travel",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
+        "context": "Bluesky trend (other)"
+      },
+      {
+        "source": "google_trends",
+        "title": "clima",
+        "url": "",
+        "context": "Triple impacto meteorológico: Tormenta traerá lluvia, mareas vivas y nieve en las montañas | Clima en Los Ángeles hoy: Condiciones invernales durante la semana de Navidad | Guillermo Quiroz y el Tiempo"
+      }
+    ],
+    "seen": "2026-12-22T13:01:22+00:00"
+  },
+  "godzilla: destroy all monsters melee remastered": {
+    "topic": "Godzilla: Destroy All Monsters Melee Remastered",
+    "angle": "A cult-classic Godzilla fighting game is back remastered, and critics are weighing in.",
+    "score": 1.17,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Godzilla: Destroy All Monsters Melee Remastered - Official Accolade Trailer",
+        "url": "https://youtu.be/rCrxsnYVApM",
+        "context": "Get another look at Godzilla: Destroy All Monsters Melee Remastered in this latest trailer, and see what some critics are saying about the action fighting game. Godzilla: Destroy All Monsters Melee Remastered is available now on PC, Xbox Series X/S, PlayStation 5 (PS5), Nintendo Switch, and Nintendo"
+      }
+    ],
+    "seen": "2026-12-22T13:01:22+00:00"
+  },
+  "bahama breeze closures": {
+    "topic": "Bahama Breeze closures",
+    "angle": "Olive Garden's sister chain is winding down Bahama Breeze restaurants in 2027 to make room for BJ's. Why chains are doing this.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "bahama breeze",
+        "url": "",
+        "context": "Why the Bahama Breeze Wind-Down Matters for Darden Restaurants (NYSE:DRI) | Olive Garden sister chain closing multiple restaurants in 2027 to make way for BJ’s rival - see exact dates | Bahama Breeze Closed for Good in 2026 After 30 Years. Here’s What Happened"
+      }
+    ],
+    "seen": "2026-12-22T13:01:22+00:00"
+  },
+  "newsweek sues openai": {
+    "topic": "Newsweek sues OpenAI",
+    "angle": "Newsweek has filed a class action against OpenAI over AI training. Why news publishers keep suing AI companies.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "newsweek",
+        "url": "",
+        "context": "Newsweek files class action against OpenAI over AI training | OpenAI and Microsoft are unleashing a doom-loop for news media | Newsweek sues OpenAI, alleging copyright violations in training its models"
+      }
+    ],
+    "seen": "2026-12-22T13:01:22+00:00"
   }
 }
