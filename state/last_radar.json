@@ -1,85 +1,66 @@
 {
-  "at": "2026-12-22T01:01:13+00:00",
+  "at": "2026-12-22T01:34:23+00:00",
   "ranked": [
     {
-      "topic": "Ahsoka Season 2 trailers",
-      "score": 3.56,
+      "topic": "The Exorcist: Martyrs trailer 2",
+      "score": 2.87,
       "stage": "early",
-      "growth": 15.9,
+      "growth": 12.7,
       "sources": [
         "youtube"
       ],
-      "why": "Three separate YouTube signals for the same release, a broad Star Wars audience, and easy to cover with generic space and sci-fi stock footage."
+      "why": "A famous franchise and a star name, with 2.4M trailer views, and it works with moody stock footage."
     },
     {
-      "topic": "The Exorcist: Martyrs trailer",
-      "score": 3.45,
+      "topic": "OpenAI experiment: AIs plan a wedding and write poetry",
+      "score": 1.86,
       "stage": "early",
-      "growth": 25.8,
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "The trailer has 2.2M views, horror is a good fit for a short explainer, and a famous franchise and lead give it broad appeal."
+      "why": "A strange, shareable AI story with broad curiosity appeal that works over generic tech and abstract footage, though the signal gives only the headline so the script must stay with what's reported."
     },
     {
-      "topic": "Narnia trailer backlash over Aslan's voice",
-      "score": 3.14,
-      "stage": "early",
-      "growth": 17.9,
+      "topic": "Christmas travel chaos from US winter storms",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "bluesky",
+        "google_news"
       ],
-      "why": "A trailer controversy with a clear hook and a family-franchise audience. Only a single YouTube signal, so the facts need checking."
-    },
-    {
-      "topic": "Mittens the cat vs GothamChess",
-      "score": 2.57,
-      "stage": "early",
-      "growth": 8.7,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A fun internet curiosity with a pet hook and wide appeal, but the signal has few details."
+      "why": "A timely, broad-appeal story that works with weather and travel stock footage, but it must avoid casualty reports."
     },
     {
       "topic": "The Pitt Season 3 trailer",
-      "score": 1.9,
+      "score": 1.66,
       "stage": "early",
-      "growth": 6.0,
+      "growth": 4.0,
       "sources": [
         "youtube"
       ],
-      "why": "An official trailer with 730K views for a popular show. The setting is a hospital drama, but the reel would only cover the show and not give medical advice."
+      "why": "A popular show with a confirmed premiere date, but the signal has little plot detail and no stock footage of the show, so it is only an average fit."
     },
     {
-      "topic": "Avengers: Doomsday record opening weekend",
-      "score": 1.4,
-      "stage": "early",
-      "growth": 1.0,
+      "topic": "Chainsaw Man Assassins Arc trailer 3",
+      "score": 1.23,
+      "stage": "late",
+      "growth": 9.6,
       "sources": [
-        "google_trends"
+        "youtube"
       ],
-      "why": "A fresh box-office headline with broad appeal, but the signal gives no figures, so the writer must verify the numbers."
+      "why": "The trailer has 8.8M views and a huge anime fanbase, and the signal gives the premiere window and the setup."
     },
     {
-      "topic": "Star Wars: Knights of the Old Republic remake leak",
-      "score": 1.2,
+      "topic": "Narnia trailer backlash over Aslan's voice",
+      "score": 1.22,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.1,
       "sources": [
-        "google_trends"
+        "youtube"
       ],
-      "why": "A behind-the-scenes gaming story with a Star Wars hook, from several news headlines."
-    },
-    {
-      "topic": "Taika Waititi to direct Dungeon Crawler Carl movie",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "A fresh adaptation announcement about a popular book series. Only one thin signal, so the facts need checking."
+      "why": "A trailer controversy around a beloved franchise with a clear hook, though the signal has little detail on the response, so the script must stay cautious."
     },
     {
       "topic": "The Angry Birds Movie 3 trailer",
@@ -89,37 +70,37 @@
       "sources": [
         "youtube"
       ],
-      "why": "A family franchise with a near-term release date, but modest signal volume."
+      "why": "A familiar family franchise with a clear date, but trailer views are low at 219K."
     },
     {
-      "topic": "Chainsaw Man Assassins Arc trailer",
-      "score": 1.06,
-      "stage": "late",
-      "growth": 9.7,
+      "topic": "Rainbow Six Siege x Doom crossover",
+      "score": 1.03,
+      "stage": "early",
+      "growth": 1.1,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 8.8M views and a big anime fan base, and the context text gives enough story details."
+      "why": "A fun, gaming-focused crossover with clear facts in the signal, but it appeals to a narrower audience."
     },
     {
       "topic": "One Piece Film: God Valley teaser",
-      "score": 0.84,
+      "score": 0.98,
       "stage": "late",
       "growth": 4.6,
       "sources": [
         "youtube"
       ],
-      "why": "The teaser has 3.7M views and a huge global fanbase, and the lore gives it a clear hook."
+      "why": "A big franchise teaser with 3.7M views and rising interest. The script should stick to what's confirmed, since the signal has few story details."
     },
     {
-      "topic": "Rainbow Six Siege x Doom crossover",
-      "score": 0.84,
-      "stage": "early",
-      "growth": 0.6,
+      "topic": "Goodachari 2 (G2) Thunder teaser",
+      "score": 0.96,
+      "stage": "late",
+      "growth": 13.0,
       "sources": [
         "youtube"
       ],
-      "why": "A surprising gaming crossover with a clear hook, but a smaller audience (61K views)."
+      "why": "The teaser has about 4.9M views, but the signal has few story facts and generic stock footage may not fit well."
     }
   ]
 }

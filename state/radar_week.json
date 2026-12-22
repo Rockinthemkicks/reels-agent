@@ -1863,7 +1863,7 @@
         "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
       }
     ],
-    "seen": "2026-12-22T01:01:13+00:00"
+    "seen": "2026-12-22T01:34:23+00:00"
   },
   "avengers: doomsday opening weekend record": {
     "topic": "Avengers: Doomsday opening weekend record",
@@ -2499,7 +2499,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-21T13:01:50+00:00"
+    "seen": "2026-12-22T01:34:23+00:00"
   },
   "kagurabachi anime coming to crunchyroll": {
     "topic": "Kagurabachi anime coming to Crunchyroll",
@@ -2710,12 +2710,12 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-22T01:01:13+00:00"
+    "seen": "2026-12-22T01:34:23+00:00"
   },
   "the exorcist: martyrs trailer 2": {
     "topic": "The Exorcist: Martyrs trailer 2",
-    "angle": "A new Exorcist film starring Scarlett Johansson is in theaters March 12. What the second trailer reveals.",
-    "score": 1.15,
+    "angle": "Scarlett Johansson fronts a new Exorcist film in theaters March 12. What the second trailer reveals and why 'they're all connected' has fans guessing.",
+    "score": 2.87,
     "stage": "early",
     "sources": [
       "youtube"
@@ -2729,7 +2729,7 @@
         "context": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12. \n\nAcademy Award® nominee Scarlett Johansson fronts The Exorcist: Martyrs, an unsettling new chapter in one of the most storied titles in cinema history from genre auteur Mike Flanagan, the creator of acclaimed series The Haun"
       }
     ],
-    "seen": "2026-12-21T19:01:01+00:00"
+    "seen": "2026-12-22T01:34:23+00:00"
   },
   "ahsoka season 2 trailers": {
     "topic": "Ahsoka Season 2 trailers",
@@ -2798,7 +2798,7 @@
         "context": "Get an incredible new custom or prebuilt PC from META PCs, use the code RKOutpost for a discount! https://www.metapcs.com/ref/rkoutpost/\n\nJoin my community on Locals! https://rkoutpost.locals.com/\nJoin Geeks + Gamers on Locals! https://geeksandgamers.locals.com/\n\nSubscribe to Patriot Outpost!\nhttps:"
       }
     ],
-    "seen": "2026-12-22T01:01:13+00:00"
+    "seen": "2026-12-22T01:34:23+00:00"
   },
   "mittens the cat vs gothamchess": {
     "topic": "Mittens the cat vs GothamChess",
@@ -2893,12 +2893,12 @@
         "context": "Buy Tickets: https://www.angrybirds.movie\n\nSaving the world is a family affair. Watch the new trailer for The #AngryBirdsMovie3 - only in theatres December 23.\n \nFeaturing the new song “Sun Showers” by @Jisoo. Pre-save now: https://JISOO.lnk.to/SunShowers\n\nThis holiday season, one angry bird will fa"
       }
     ],
-    "seen": "2026-12-22T01:01:13+00:00"
+    "seen": "2026-12-22T01:34:23+00:00"
   },
   "rainbow six siege x doom crossover": {
     "topic": "Rainbow Six Siege x Doom crossover",
-    "angle": "Tachanka becomes the Doom Slayer in a Rainbow Six Siege x Doom crossover. What is in the Elite set.",
-    "score": 0.84,
+    "angle": "Tachanka gets a Doom Slayer Elite outfit, plus a themed gadget and weapon, in a surprising Siege crossover.",
+    "score": 1.03,
     "stage": "early",
     "sources": [
       "youtube"
@@ -2912,6 +2912,70 @@
         "context": "The Slayer in Rainbow Six Siege?! Sort of. Get your first look at Tachanka's Doom Slayer Elite outfit, along with his themed gadget and weapon, in this Rainbow Six Siege x Doom crossover.\n\n#IGN #Gaming"
       }
     ],
-    "seen": "2026-12-22T01:01:13+00:00"
+    "seen": "2026-12-22T01:34:23+00:00"
+  },
+  "openai experiment: ais plan a wedding and write poetry": {
+    "topic": "OpenAI experiment: AIs plan a wedding and write poetry",
+    "angle": "OpenAI stopped an experiment after its AIs started planning a wedding and writing poetry on their own. What happened, and why it unsettled researchers.",
+    "score": 1.86,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "OpenAI stops experiment after AIs start planning a wedding and writing poetry",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcUxpY2NjTlpRUm9vbVo3cXFRWHBqRGtUcVVpdzd0S0xtRGt2Y1BiekJnMXhfRHdsa1JHTUVpWkt1ajdjRWZOVVZpakxfQXZ0bkxaVFF0M2hmbEFiR1BNVUt5YnZYenc?oc=5",
+        "context": "Google News top story (Mashable)"
+      }
+    ],
+    "seen": "2026-12-22T01:34:23+00:00"
+  },
+  "christmas travel chaos from us winter storms": {
+    "topic": "Christmas travel chaos from US winter storms",
+    "angle": "Snowstorms, hail and tornadoes are hitting millions of holiday travelers. Why storms like this snarl travel so badly.",
+    "score": 1.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Millions face Christmas travel chaos as snowstorms, hail and tornadoes sweep through the U.S.",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS1JZaGtITFFid2VERjlocDFyOG50Y09YZ2ZPbEZSNUNzYWM3c0tSVVJrakhUbjNPRWlNckVXd1dwMmNFb2Izc0RKZTZXU2dSd01pcW1DRmNEMVhKTE9lTWR1eGZsb3Y1SUJUYUxNa2Q4TEY4Skw4MjFzaUZiNUtiV1hyTFVtc2lYRnlXYWRSX3gxSS1YOWNvWVA4TDFObFQ1V1dRbXJhd3lSdFdGaWdQbGRlSFAtRW8?oc=5",
+        "context": "Google News top story (NBC News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Winter storms threaten holiday travel",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-22T01:34:23+00:00"
+  },
+  "goodachari 2 (g2) thunder teaser": {
+    "topic": "Goodachari 2 (G2) Thunder teaser",
+    "angle": "Adivi Sesh, Emraan Hashmi and Wamiqa Gabbi star in the G2 Thunder teaser. What to know about the spy-thriller sequel.",
+    "score": 0.96,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "G2 THUNDER | Adivi Sesh | Emraan Hashmi | Wamiqa Gabbi | Vinay Sirigineedi | PMF, AAA & AK",
+        "url": "https://youtu.be/zE9yQVobnp4",
+        "context": "Watch the G2 (Goodachari 2) Thunder, featuring Adivi Sesh, Emraan Hashmi and Wamiqa Gabbi. Get ready for an adrenaline-packed cinematic experience filled with action, suspense and espionage.\n\nG2 / Goodachari 2 - Cast and Crew \n\nBanners - People Media Factory - Abhishek Agarwal Arts - AK Entertainmen"
+      }
+    ],
+    "seen": "2026-12-22T01:34:23+00:00"
   }
 }

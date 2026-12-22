@@ -35,6 +35,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-21 18:34 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: The Exorcist: Martyrs trailer 2 (early), OpenAI experiment: AIs plan a wedding and write poetry (early), Christmas travel chaos from US winter storms (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-21 18:04 · Workflow 01
 • Did:
    – drafted a Early Signal reel about "Ahsoka Season 2 trailers" (early), sent for approval
@@ -398,14 +406,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-17 06:02 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday / Doctor Doom / Robert Downey Jr. (rising), Ah Meng (early), Anna's Archive likely shutdown (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-17 00:22 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday premiere and cast (rising), Ah Meng the orangutan (early), Anna's Archive likely shutdown (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
