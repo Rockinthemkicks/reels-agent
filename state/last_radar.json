@@ -1,106 +1,135 @@
 {
-  "at": "2026-12-22T01:34:23+00:00",
+  "at": "2026-12-22T07:01:28+00:00",
   "ranked": [
     {
-      "topic": "The Exorcist: Martyrs trailer 2",
-      "score": 2.87,
+      "topic": "Mittens vs GothamChess",
+      "score": 2.03,
       "stage": "early",
-      "growth": 12.7,
+      "growth": 7.3,
       "sources": [
         "youtube"
       ],
-      "why": "A famous franchise and a star name, with 2.4M trailer views, and it works with moody stock footage."
+      "why": "A quirky chess curiosity with 1.6M views, but the signal gives few facts to build from."
     },
     {
-      "topic": "OpenAI experiment: AIs plan a wedding and write poetry",
-      "score": 1.86,
+      "topic": "The M4TCHB0X puzzle",
+      "score": 1.7,
       "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A strange, shareable AI story with broad curiosity appeal that works over generic tech and abstract footage, though the signal gives only the headline so the script must stay with what's reported."
-    },
-    {
-      "topic": "Christmas travel chaos from US winter storms",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "A timely, broad-appeal story that works with weather and travel stock footage, but it must avoid casualty reports."
-    },
-    {
-      "topic": "The Pitt Season 3 trailer",
-      "score": 1.66,
-      "stage": "early",
-      "growth": 4.0,
+      "growth": 4.3,
       "sources": [
         "youtube"
       ],
-      "why": "A popular show with a confirmed premiere date, but the signal has little plot detail and no stock footage of the show, so it is only an average fit."
+      "why": "An internet curiosity with a clear twist and 2.5M views, but the facts come from one signal."
     },
     {
-      "topic": "Chainsaw Man Assassins Arc trailer 3",
-      "score": 1.23,
-      "stage": "late",
-      "growth": 9.6,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The trailer has 8.8M views and a huge anime fanbase, and the signal gives the premiere window and the setup."
-    },
-    {
-      "topic": "Narnia trailer backlash over Aslan's voice",
-      "score": 1.22,
+      "topic": "The Pitt Season 3",
+      "score": 1.59,
       "stage": "early",
-      "growth": 1.1,
+      "growth": 3.6,
       "sources": [
         "youtube"
       ],
-      "why": "A trailer controversy around a beloved franchise with a clear hook, though the signal has little detail on the response, so the script must stay cautious."
+      "why": "A popular HBO Max drama with a fixed premiere date, but the signals give limited plot detail."
     },
     {
-      "topic": "The Angry Birds Movie 3 trailer",
-      "score": 1.11,
+      "topic": "Ahsoka Season 2",
+      "score": 1.5,
       "stage": "early",
-      "growth": 1.3,
+      "growth": 1.8,
       "sources": [
         "youtube"
       ],
-      "why": "A familiar family franchise with a clear date, but trailer views are low at 219K."
+      "why": "Star Wars has broad appeal, and two separate trailer signals confirm a fresh release."
     },
     {
-      "topic": "Rainbow Six Siege x Doom crossover",
-      "score": 1.03,
+      "topic": "Narnia trailer Aslan voice backlash",
+      "score": 1.34,
+      "stage": "early",
+      "growth": 1.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A broad-appeal franchise with a clear controversy hook, though the signal has few details on the voice itself."
+    },
+    {
+      "topic": "Taika Waititi to direct Dungeon Crawler Carl movie",
+      "score": 1.24,
       "stage": "early",
       "growth": 1.1,
       "sources": [
-        "youtube"
+        "bluesky"
       ],
-      "why": "A fun, gaming-focused crossover with clear facts in the signal, but it appeals to a narrower audience."
+      "why": "A popular book series, a fan-favourite director and a fresh announcement."
     },
     {
-      "topic": "One Piece Film: God Valley teaser",
-      "score": 0.98,
-      "stage": "late",
-      "growth": 4.6,
+      "topic": "Brad Bird's Ray Gunn",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Brad Bird is a well-loved director, there is a record-score hook, and the film stars Scarlett Johansson."
+    },
+    {
+      "topic": "The Angry Birds Movie 3",
+      "score": 1.15,
+      "stage": "early",
+      "growth": 1.5,
       "sources": [
         "youtube"
       ],
-      "why": "A big franchise teaser with 3.7M views and rising interest. The script should stick to what's confirmed, since the signal has few story details."
+      "why": "Family-friendly appeal and a date just days away, but low surprise."
     },
     {
-      "topic": "Goodachari 2 (G2) Thunder teaser",
-      "score": 0.96,
+      "topic": "The Exorcist: Martyrs trailer",
+      "score": 1.13,
       "stage": "late",
-      "growth": 13.0,
+      "growth": 12.1,
       "sources": [
         "youtube"
       ],
-      "why": "The teaser has about 4.9M views, but the signal has few story facts and generic stock footage may not fit well."
+      "why": "Well-known horror franchise, a big star, a fixed release date and a trailer with 3.6M views."
+    },
+    {
+      "topic": "Chainsaw Man Assassins Arc trailer",
+      "score": 1.04,
+      "stage": "late",
+      "growth": 9.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Big anime fanbase and a clear trailer premise (summer 2027 broadcast), but stock footage will be generic."
+    },
+    {
+      "topic": "Elijah Wood returns to Middle-earth for Kith",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Nostalgic hook with broad appeal, but the story is a fashion collab, so it is lighter on facts."
+    },
+    {
+      "topic": "Dune and the 1984 film debate",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Sci-fi interest and a debate hook comparing the 1984 version with the new films."
+    },
+    {
+      "topic": "One Piece Film: God Valley",
+      "score": 0.81,
+      "stage": "late",
+      "growth": 4.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "One Piece has a huge global fanbase, and God Valley is a mysterious chapter of the lore that fans have wanted to see."
     }
   ]
 }

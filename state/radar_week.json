@@ -1678,7 +1678,7 @@
         "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
       }
     ],
-    "seen": "2026-12-22T01:01:13+00:00"
+    "seen": "2026-12-22T07:01:28+00:00"
   },
   "kagurabachi anime announced for april 2027": {
     "topic": "Kagurabachi anime announced for April 2027",
@@ -2461,7 +2461,7 @@
         "context": "Seven players compete for $1000 in a social deduction murder mystery game - The M4TCHB0X. Except the twist is that this is actually a puzzle for us, the viewer. Can we solve the mystery and find the killer before the players do? Last time I analyzed M4TCHB0X I couldn't solve it, maybe this time will"
       }
     ],
-    "seen": "2026-12-21T13:01:50+00:00"
+    "seen": "2026-12-22T07:01:28+00:00"
   },
   "ursid meteor shower peak": {
     "topic": "Ursid meteor shower peak",
@@ -2620,7 +2620,7 @@
         "context": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection | Elijah Wood Returns to ‘Lord of the Rings’ — for a Fashion Collab With Kith on Milestone Anniversary | How to Buy: Kith’s The Lord of the Rings 25th Anniversary Collection (Dec. 21)"
       }
     ],
-    "seen": "2026-12-21T16:58:38+00:00"
+    "seen": "2026-12-22T07:01:28+00:00"
   },
   "openai halts ai agent experiment (eim1)": {
     "topic": "OpenAI halts AI agent experiment (EIM1)",
@@ -2779,7 +2779,7 @@
         "context": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12. \n\nAcademy Award® nominee Scarlett Johansson fronts The Exorcist: Martyrs, an unsettling new chapter in one of the most storied titles in cinema history from genre auteur Mike Flanagan, the creator of acclaimed series The Haun"
       }
     ],
-    "seen": "2026-12-22T01:01:13+00:00"
+    "seen": "2026-12-22T07:01:28+00:00"
   },
   "narnia trailer backlash over aslan's voice": {
     "topic": "Narnia trailer backlash over Aslan's voice",
@@ -2859,8 +2859,8 @@
   },
   "taika waititi to direct dungeon crawler carl movie": {
     "topic": "Taika Waititi to direct Dungeon Crawler Carl movie",
-    "angle": "Taika Waititi is reportedly set to direct a Dungeon Crawler Carl movie. What the book series is about and why fans are excited.",
-    "score": 1.2,
+    "angle": "Taika Waititi is directing a film of the hit Dungeon Crawler Carl book series: what the story is about",
+    "score": 1.24,
     "stage": "early",
     "sources": [
       "bluesky"
@@ -2874,7 +2874,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-22T01:01:13+00:00"
+    "seen": "2026-12-22T07:01:28+00:00"
   },
   "the angry birds movie 3 trailer": {
     "topic": "The Angry Birds Movie 3 trailer",
@@ -2977,5 +2977,163 @@
       }
     ],
     "seen": "2026-12-22T01:34:23+00:00"
+  },
+  "mittens vs gothamchess": {
+    "topic": "Mittens vs GothamChess",
+    "angle": "A chess battle between Mittens and GothamChess: who is Mittens and why is it so hard to beat?",
+    "score": 2.03,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "MITTENS vs GOTHAM CHESS INSANE BATTLE",
+        "url": "https://youtu.be/5_4WS58JiGI",
+        "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
+      }
+    ],
+    "seen": "2026-12-22T07:01:28+00:00"
+  },
+  "the pitt season 3": {
+    "topic": "The Pitt Season 3",
+    "angle": "The Pitt returns January 7 on HBO Max: what to remember before Season 3",
+    "score": 1.59,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "The Pitt Season 3 | Official Trailer | HBO Max",
+        "url": "https://youtu.be/uGHNo4WRhe8",
+        "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
+      }
+    ],
+    "seen": "2026-12-22T07:01:28+00:00"
+  },
+  "ahsoka season 2": {
+    "topic": "Ahsoka Season 2",
+    "angle": "Ahsoka Season 2 lands on Disney+ in January 2027, and the full trailer 2 asks whether you're a Jedi or not",
+    "score": 1.5,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Ahsoka Seizoen 2 | Teaser Trailer | Disney+",
+        "url": "https://youtu.be/Nou2bKvp56I",
+        "context": "Ben je een Jedi... of niet?\nAhsoka seizoen 2 is vanaf januari 2027 te streamen op Disney+.\n\nVolg Disney+ NL en BE voor het laatste nieuws:\nDisney+: https://www.disneyplus.com \nTikTok: https://www.tiktok.com/@DisneyPlusnl \nInstagram: https://www.instagram.com/disneyplusnl/ / https://www.instagram.com"
+      },
+      {
+        "source": "youtube",
+        "title": "Star Wars Ahsoka Season 2 | Official Full Trailer 2 | Disney+",
+        "url": "https://youtu.be/b7IUfp_O-FQ",
+        "context": "--\n🧢 SWC MERCH HERE: https://swc-2.creator-spring.com/\n🎮 TWITCH: https://www.twitch.tv/starwarscoffeeyt\n🟢 RUMBLE: https://rumble.com/c/c-2552842\n📧 E-Mail: starwarscoffeeyt@gmail.com\n--\nImaginary by Broken Elegance & Nomyn https://soundcloud.com/brokenelegance\nCreative Commons — Attribution 3.0 Unpor"
+      }
+    ],
+    "seen": "2026-12-22T07:01:28+00:00"
+  },
+  "narnia trailer aslan voice backlash": {
+    "topic": "Narnia trailer Aslan voice backlash",
+    "angle": "Why the new Narnia trailer got slammed over Aslan's voice, and how Netflix responded",
+    "score": 1.34,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Netflix RESPONDS To Backlash After Narnia Trailer Gets SLAMMED Over Aslan's Voice",
+        "url": "https://youtu.be/RNNgnpJf1ms",
+        "context": "Get an incredible new custom or prebuilt PC from META PCs, use the code RKOutpost for a discount! https://www.metapcs.com/ref/rkoutpost/\n\nJoin my community on Locals! https://rkoutpost.locals.com/\nJoin Geeks + Gamers on Locals! https://geeksandgamers.locals.com/\n\nSubscribe to Patriot Outpost!\nhttps:"
+      }
+    ],
+    "seen": "2026-12-22T07:01:28+00:00"
+  },
+  "brad bird's ray gunn": {
+    "topic": "Brad Bird's Ray Gunn",
+    "angle": "Brad Bird's Ray Gunn has set a Rotten Tomatoes audience score record, so what is this 119-minute sci-fi film?",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "brad bird",
+        "url": "",
+        "context": "‘Ray Gunn’ Review: Welcome to the Future | ‘Ray Gunn’ Sets New Rotten Tomatoes Audience Score Record For Brad Bird | Scarlett Johansson's New 119-Minute Sci-Fi Action Epic Is Already a Global Hit on Netflix"
+      }
+    ],
+    "seen": "2026-12-22T07:01:28+00:00"
+  },
+  "the angry birds movie 3": {
+    "topic": "The Angry Birds Movie 3",
+    "angle": "Angry Birds Movie 3 hits theatres December 23, and the new trailer has a Red and Silver moment",
+    "score": 1.15,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "THE ANGRY BIRDS MOVIE 3 \"Red Silver First Kiss\" Trailer (NEW 2026)",
+        "url": "https://youtu.be/nshzNL_MdFc",
+        "context": "Buy Tickets: https://www.angrybirds.movie\n\nSaving the world is a family affair. Watch the new trailer for The #AngryBirdsMovie3 - only in theatres December 23.\n \nFeaturing the new song “Sun Showers” by @Jisoo. Pre-save now: https://JISOO.lnk.to/SunShowers\n\nThis holiday season, one angry bird will fa"
+      }
+    ],
+    "seen": "2026-12-22T07:01:28+00:00"
+  },
+  "dune and the 1984 film debate": {
+    "topic": "Dune and the 1984 film debate",
+    "angle": "Dune Part III is called a trilogy for the ages, so why are people saying you're watching the wrong Dune?",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "dune 1984",
+        "url": "",
+        "context": "Guest Column | You’re all watching the wrong ‘Dune’ | Review: With Dune Part III , we have a sci-fi trilogy for the ages | The Major Differences Between Dune: Part Three and Its Book, Dune Messiah"
+      }
+    ],
+    "seen": "2026-12-22T07:01:28+00:00"
+  },
+  "one piece film: god valley": {
+    "topic": "One Piece Film: God Valley",
+    "angle": "The God Valley incident gets its own One Piece film, with the teaser premiering at Jump Festa 2027",
+    "score": 0.81,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "ONE PIECE FILM GOD VALLEY Teaser Trailer",
+        "url": "https://youtu.be/civowa4OAF8",
+        "context": "The official teaser trailer for ONE PIECE FILM GOD VALLEY premiered on stage at Jump Festa 2027 in Japan!\n\n👉 SUBSCRIBE to our channel for MORE:  @OnePieceOfficialENG ​"
+      }
+    ],
+    "seen": "2026-12-22T07:01:28+00:00"
   }
 }
