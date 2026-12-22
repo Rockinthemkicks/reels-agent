@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T13:01:22+00:00",
+  "at": "2026-12-22T15:04:56+00:00",
   "ranked": [
     {
       "topic": "Winter solstice",
@@ -9,98 +9,98 @@
       "sources": [
         "wikipedia"
       ],
-      "why": "Seasonal, broadly appealing, an easy astronomy explainer, and it works with generic sky and winter stock footage."
+      "why": "It's a timely, evergreen science fact with broad appeal that generic sky, snow and sunrise stock footage covers easily."
     },
     {
-      "topic": "Christmas week winter storms",
-      "score": 1.94,
+      "topic": "Mittens vs GothamChess",
+      "score": 1.91,
+      "stage": "early",
+      "growth": 6.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A fun internet curiosity with wide appeal, but the signal has few facts and needs research."
+    },
+    {
+      "topic": "Winter storms and holiday travel",
+      "score": 1.74,
       "stage": "rising",
-      "growth": 2.0,
+      "growth": 1.5,
       "sources": [
         "bluesky",
-        "google_trends"
+        "google_news"
       ],
-      "why": "A timely topic with wide appeal that works with generic weather footage, though the specifics are thin and regional."
+      "why": "A timely story with broad appeal and easy stock footage, but the signals only give headlines and the facts need checking."
     },
     {
       "topic": "The Pitt Season 3",
-      "score": 1.79,
+      "score": 1.46,
       "stage": "early",
-      "growth": 3.0,
+      "growth": 2.8,
       "sources": [
         "youtube"
       ],
-      "why": "A popular prestige series with a confirmed premiere date, though the signal has few plot details."
+      "why": "A popular show with a confirmed premiere date, but the signal has few facts beyond that."
     },
     {
-      "topic": "Narnia trailer Aslan voice backlash",
-      "score": 1.27,
+      "topic": "Ahsoka Season 2",
+      "score": 1.22,
       "stage": "early",
-      "growth": 1.2,
+      "growth": 1.1,
       "sources": [
         "youtube"
       ],
-      "why": "A familiar franchise and a clear controversy, which gives a natural hook for a short explainer."
-    },
-    {
-      "topic": "Godzilla: Destroy All Monsters Melee Remastered",
-      "score": 1.17,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Godzilla nostalgia is a good hook, but viewership is modest and the signal is thin."
+      "why": "Star Wars has broad appeal, and two trailer signals confirm the date."
     },
     {
       "topic": "The Exorcist: Martyrs trailer",
-      "score": 1.1,
+      "score": 1.09,
       "stage": "late",
-      "growth": 11.1,
+      "growth": 10.8,
       "sources": [
         "youtube"
       ],
-      "why": "A big horror franchise, a famous lead and a confirmed release date, with 4.6M views on the trailer."
+      "why": "Horror franchise and a big-name star, but the signals give limited plot detail and no film clips can be used."
+    },
+    {
+      "topic": "Godzilla: Destroy All Monsters Melee Remastered",
+      "score": 1.03,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A recognisable franchise and a game release, but the signal gives few details."
     },
     {
       "topic": "Chainsaw Man Assassins Arc trailer",
-      "score": 1.02,
+      "score": 1.01,
       "stage": "late",
-      "growth": 8.5,
+      "growth": 8.3,
       "sources": [
         "youtube"
       ],
-      "why": "A big anime fanbase and 9.7M trailer views, with the premise and season given in the description."
+      "why": "A huge anime fanbase and the signal gives the release window and premise, though only generic visuals can be used."
     },
     {
-      "topic": "Bahama Breeze closures",
-      "score": 1.0,
+      "topic": "Narnia trailer backlash over Aslan's voice",
+      "score": 1.01,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "youtube"
       ],
-      "why": "A familiar restaurant brand and a surprising rebrand story that works with generic restaurant footage."
-    },
-    {
-      "topic": "Newsweek sues OpenAI",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "A hot AI-and-copyright issue that is easy to explain, though the signal has few details."
+      "why": "A familiar franchise and a clear controversy, but the signal is one reaction video, so the facts need verifying."
     },
     {
       "topic": "One Piece Film: God Valley teaser",
-      "score": 0.79,
+      "score": 0.78,
       "stage": "late",
-      "growth": 3.9,
+      "growth": 3.8,
       "sources": [
         "youtube"
       ],
-      "why": "A huge franchise and a fresh teaser with 4M views, though the signal gives few plot facts."
+      "why": "Strong fan interest and a clear hook, but only generic visuals are available."
     }
   ]
 }

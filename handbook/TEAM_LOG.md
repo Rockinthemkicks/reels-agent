@@ -36,6 +36,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-22 08:04 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Winter solstice (early), Mittens vs GothamChess (early), Winter storms and holiday travel (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-22 06:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Winter solstice (early), Christmas week winter storms (rising), The Pitt Season 3 (early)
@@ -397,14 +405,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-17 18:02 · Workflow 01
 • Did: drafted a reel about "NYC Amazon delivery law" (rising), sent for approval
 • Key findings: top trends: NYC Amazon delivery law (rising), TikTok record EU fine (early), US Chinese car ban vote (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-17 15:52 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday and Secret Wars (rising), Ah Meng the orangutan (early), Anna Anderson, the Anastasia claimant (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
