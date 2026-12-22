@@ -36,6 +36,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-22 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: The Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early), Ahsoka Season 2 teaser and trailer (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-22 08:04 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Winter solstice (early), Mittens vs GothamChess (early), Winter storms and holiday travel (rising)
@@ -399,13 +407,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday (rising), Harvest now, decrypt later (early), Shadow libraries: Library Genesis and Anna's Archive (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: couldn't make "Avengers: Doomsday": 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2021/01/25/62825-505080344_large.mp4
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-17 18:02 · Workflow 01
-• Did: drafted a reel about "NYC Amazon delivery law" (rising), sent for approval
-• Key findings: top trends: NYC Amazon delivery law (rising), TikTok record EU fine (early), US Chinese car ban vote (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 

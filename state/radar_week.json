@@ -2710,7 +2710,7 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-22T01:34:23+00:00"
+    "seen": "2026-12-22T19:01:32+00:00"
   },
   "the exorcist: martyrs trailer 2": {
     "topic": "The Exorcist: Martyrs trailer 2",
@@ -2729,7 +2729,7 @@
         "context": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12. \n\nAcademy Award® nominee Scarlett Johansson fronts The Exorcist: Martyrs, an unsettling new chapter in one of the most storied titles in cinema history from genre auteur Mike Flanagan, the creator of acclaimed series The Haun"
       }
     ],
-    "seen": "2026-12-22T01:34:23+00:00"
+    "seen": "2026-12-22T19:01:32+00:00"
   },
   "ahsoka season 2 trailers": {
     "topic": "Ahsoka Season 2 trailers",
@@ -3269,5 +3269,81 @@
       }
     ],
     "seen": "2026-12-22T15:04:56+00:00"
+  },
+  "the legend of zelda live-action movie trailer": {
+    "topic": "The Legend of Zelda live-action movie trailer",
+    "angle": "Nintendo's first Zelda movie trailer is out. Here's what it shows: Link, Zelda and Ganondorf, director Wes Ball, a Nintendo and Sony team-up, and an April 30, 2027 release.",
+    "score": 2.86,
+    "stage": "late",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "The Legend of Zelda – Official Trailer",
+        "url": "https://youtu.be/nij2SeF120M",
+        "context": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. Learn more: https://ninten.do/6009xj51W\n\n#TheLegendofZeldaMovie\n\nVisit Nintendo.com for more info: https://ninten.do/6008Spp2s\n\nSubscribe for more Nintendo fun: https://goo.gl/HYYsot\n\nFollow Nintendo of America"
+      },
+      {
+        "source": "youtube",
+        "title": "The Legend of Zelda (Movie) Direct – 22/12/2026",
+        "url": "https://youtu.be/HCQiOvuzJ7M",
+        "context": "00:00:00 Tune-in\n00:29:50 Show Start\n00:30:33 Official trailer\n\nWatch this Nintendo Direct featuring a first look at the world of The Legend of Zelda brought to life in a live-action film. No game information will be included in this presentation.\n\nFacebook Nintendo: https://facebook.com/NintendoUK\n"
+      },
+      {
+        "source": "youtube",
+        "title": "The Legend of Zelda (Movie) Direct is HERE!",
+        "url": "https://youtu.be/dWJGawK0LpY",
+        "context": "ZELDA ZELDA ZELDA ZELDA ZELDA | Join me on Tuesday, Dec 22, at 6am PT for the Nintendo Direct featuring a first look at the world of The Legend of Zelda brought to life in a live-action film!\n\n#Zelda #NintendoDirect\n\nMy Twitch ➤ https://www.twitch.tv/beatemups\r\n\r\n3D Graphics by - https://twitter.com"
+      }
+    ],
+    "seen": "2026-12-22T19:01:32+00:00"
+  },
+  "ahsoka season 2 teaser and trailer": {
+    "topic": "Ahsoka Season 2 teaser and trailer",
+    "angle": "Ahsoka is back on Disney+ in January 2027. Here's what the new teaser and full trailer show and what to remember before season 2.",
+    "score": 1.26,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Ahsoka Seizoen 2 | Teaser Trailer | Disney+",
+        "url": "https://youtu.be/Nou2bKvp56I",
+        "context": "Ben je een Jedi... of niet?\nAhsoka seizoen 2 is vanaf januari 2027 te streamen op Disney+.\n\nVolg Disney+ NL en BE voor het laatste nieuws:\nDisney+: https://www.disneyplus.com \nTikTok: https://www.tiktok.com/@DisneyPlusnl \nInstagram: https://www.instagram.com/disneyplusnl/ / https://www.instagram.com"
+      },
+      {
+        "source": "youtube",
+        "title": "Star Wars Ahsoka Season 2 | Official Full Trailer 2 | Disney+",
+        "url": "https://youtu.be/b7IUfp_O-FQ",
+        "context": "--\n🧢 SWC MERCH HERE: https://swc-2.creator-spring.com/\n🎮 TWITCH: https://www.twitch.tv/starwarscoffeeyt\n🟢 RUMBLE: https://rumble.com/c/c-2552842\n📧 E-Mail: starwarscoffeeyt@gmail.com\n--\nImaginary by Broken Elegance & Nomyn https://soundcloud.com/brokenelegance\nCreative Commons — Attribution 3.0 Unpor"
+      }
+    ],
+    "seen": "2026-12-22T19:01:32+00:00"
+  },
+  "billionaire lucy guo grants strangers' christmas wishes": {
+    "topic": "Billionaire Lucy Guo grants strangers' Christmas wishes",
+    "angle": "A Scale AI co-founder is paying for strangers' Christmas wishes, from rent money to Botox. Here's how it works and why people are talking about it.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "lucy guo",
+        "url": "",
+        "context": "Billionaire Lucy Guo is paying for strangers' Christmas wishes, from rent money to Botox | Scale AI co-founder Lucy Guo grants strangers' Christmas wishes of up to US$10,000 | Lucy Guo Teams Up With Fellow Billionaires to Make Christmas Wishes Come True"
+      }
+    ],
+    "seen": "2026-12-22T19:01:32+00:00"
   }
 }

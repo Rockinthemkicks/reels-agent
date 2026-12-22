@@ -1,106 +1,56 @@
 {
-  "at": "2026-12-22T15:04:56+00:00",
+  "at": "2026-12-22T19:01:32+00:00",
   "ranked": [
     {
-      "topic": "Winter solstice",
-      "score": 3.55,
-      "stage": "early",
-      "growth": 15.8,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "It's a timely, evergreen science fact with broad appeal that generic sky, snow and sunrise stock footage covers easily."
-    },
-    {
-      "topic": "Mittens vs GothamChess",
-      "score": 1.91,
-      "stage": "early",
-      "growth": 6.0,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A fun internet curiosity with wide appeal, but the signal has few facts and needs research."
-    },
-    {
-      "topic": "Winter storms and holiday travel",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
+      "topic": "The Legend of Zelda live-action movie trailer",
+      "score": 2.86,
+      "stage": "late",
+      "growth": 43.4,
       "sources": [
         "bluesky",
-        "google_news"
+        "youtube"
       ],
-      "why": "A timely story with broad appeal and easy stock footage, but the signals only give headlines and the facts need checking."
+      "why": "The official trailer has 4M+ views, a Nintendo Direct and a Bluesky trend about new cast, so broad appeal is high, and the facts in the signals are enough to explain it accurately."
     },
     {
-      "topic": "The Pitt Season 3",
-      "score": 1.46,
+      "topic": "The Pitt Season 3 trailer",
+      "score": 1.45,
       "stage": "early",
-      "growth": 2.8,
+      "growth": 2.7,
       "sources": [
         "youtube"
       ],
-      "why": "A popular show with a confirmed premiere date, but the signal has few facts beyond that."
+      "why": "The trailer has 1.4M views and a firm premiere date, but the signals show little plot detail, and the setting is a medical drama (no medical advice)."
     },
     {
-      "topic": "Ahsoka Season 2",
-      "score": 1.22,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Star Wars has broad appeal, and two trailer signals confirm the date."
-    },
-    {
-      "topic": "The Exorcist: Martyrs trailer",
-      "score": 1.09,
-      "stage": "late",
-      "growth": 10.8,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Horror franchise and a big-name star, but the signals give limited plot detail and no film clips can be used."
-    },
-    {
-      "topic": "Godzilla: Destroy All Monsters Melee Remastered",
-      "score": 1.03,
+      "topic": "Ahsoka Season 2 teaser and trailer",
+      "score": 1.26,
       "stage": "early",
       "growth": 1.1,
       "sources": [
         "youtube"
       ],
-      "why": "A recognisable franchise and a game release, but the signal gives few details."
+      "why": "Star Wars has a big fanbase and two trailers are circulating, but the signals give few plot details, so the script must stick to the release window and trailer content."
     },
     {
-      "topic": "Chainsaw Man Assassins Arc trailer",
-      "score": 1.01,
-      "stage": "late",
-      "growth": 8.3,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A huge anime fanbase and the signal gives the release window and premise, though only generic visuals can be used."
-    },
-    {
-      "topic": "Narnia trailer backlash over Aslan's voice",
-      "score": 1.01,
+      "topic": "Billionaire Lucy Guo grants strangers' Christmas wishes",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "youtube"
+        "google_trends"
       ],
-      "why": "A familiar franchise and a clear controversy, but the signal is one reaction video, so the facts need verifying."
+      "why": "It is a feel-good, seasonal story with a clear hook, but the signals are headlines only, so the facts need checking before scripting."
     },
     {
-      "topic": "One Piece Film: God Valley teaser",
-      "score": 0.78,
+      "topic": "The Exorcist: Martyrs trailer 2",
+      "score": 1.1,
       "stage": "late",
-      "growth": 3.8,
+      "growth": 11.1,
       "sources": [
         "youtube"
       ],
-      "why": "Strong fan interest and a clear hook, but only generic visuals are available."
+      "why": "The trailer has 6M views and a famous horror franchise and star, but the signals give limited plot detail."
     }
   ]
 }
