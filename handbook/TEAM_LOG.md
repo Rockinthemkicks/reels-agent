@@ -22,6 +22,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 
 ## Recent problems
 
+- 2026-12-22 04:00 **Publisher** (workflow 02): Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12
 - 2026-12-21 15:40 **Publisher** (workflow 06): youtube: ❌ Google rejected the keys (invalid_grant); sign in again; Run failed (exit 1).
 - 2026-12-20 06:03 **Trend Scout + Writer** (workflow 01): couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte; Run failed (exit 1).
 - 2026-12-18 12:43 **Publisher** (workflow 02): Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12
@@ -33,6 +34,12 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Publisher] NEEDS ATTENTION — 2026-12-22 04:00 · Workflow 02
+• Blocked: Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 711, in send |     raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/51040372863
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-22 00:01 · Workflow 01
@@ -398,14 +405,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-17 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday and Secret Wars hype (rising), Ah Meng, the Singapore Zoo orangutan (early), Anna's Archive likely shutdown (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-17 07:29 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday and Secret Wars hype (rising), Ah Meng, the famous Singapore Zoo orangutan (early), Anna's Archive announces likely shutdown (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
