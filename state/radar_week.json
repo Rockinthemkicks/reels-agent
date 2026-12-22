@@ -2710,7 +2710,7 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-22T19:01:32+00:00"
+    "seen": "2026-12-22T23:53:16+00:00"
   },
   "the exorcist: martyrs trailer 2": {
     "topic": "The Exorcist: Martyrs trailer 2",
@@ -2779,7 +2779,7 @@
         "context": "They’re all connected. The Exorcist: Martyrs is only in theaters March 12. \n\nAcademy Award® nominee Scarlett Johansson fronts The Exorcist: Martyrs, an unsettling new chapter in one of the most storied titles in cinema history from genre auteur Mike Flanagan, the creator of acclaimed series The Haun"
       }
     ],
-    "seen": "2026-12-22T15:04:56+00:00"
+    "seen": "2026-12-22T23:53:16+00:00"
   },
   "narnia trailer backlash over aslan's voice": {
     "topic": "Narnia trailer backlash over Aslan's voice",
@@ -3345,5 +3345,95 @@
       }
     ],
     "seen": "2026-12-22T19:01:32+00:00"
+  },
+  "legend of zelda live-action movie trailer": {
+    "topic": "Legend of Zelda live-action movie trailer",
+    "angle": "Nintendo's first look at the live-action Zelda movie is out, with a release date of April 30, 2027. Cover what the trailer shows, the new cast, and why fans are reacting so strongly.",
+    "score": 3.81,
+    "stage": "late",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "The Legend of Zelda – Official Trailer",
+        "url": "https://youtu.be/nij2SeF120M",
+        "context": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. Learn more: https://ninten.do/6009xj51W\n\n#TheLegendofZeldaMovie\n\nVisit Nintendo.com for more info: https://ninten.do/6008Spp2s\n\nSubscribe for more Nintendo fun: https://goo.gl/HYYsot\n\nFollow Nintendo of America"
+      },
+      {
+        "source": "youtube",
+        "title": "The Legend of Zelda – Official Trailer - Reaction!",
+        "url": "https://youtu.be/rFT9IWDeFP0",
+        "context": "Watch Tyrone Magnus's REACTION to The Legend of Zelda – Official Trailer!\n#thelegendofzelda #trailer #reaction \nhttps://www.youtube.com/watch?v=nij2SeF120M"
+      },
+      {
+        "source": "youtube",
+        "title": "Tim Gettys Legend of Zelda Movie Trailer Reaction",
+        "url": "https://youtu.be/bqH7v3EgTag",
+        "context": "The Kinda Funny Membership gets you Ad-Free and Exclusive Shows: https://www.youtube.com/KindaFunnyGames/join\nhttp://www.patreon.com/KindaFunny \n\nSubscribe And Ring The Notification Bell: \nKinda Funny Games: http://www.youtube.com/kindafunnygames?sub_confirmation=1\n\nFollow Us:\nTwitter: http://www.tw"
+      }
+    ],
+    "seen": "2026-12-22T23:53:16+00:00"
+  },
+  "spacex catches starship spacecraft at launch tower": {
+    "topic": "SpaceX catches Starship spacecraft at launch tower",
+    "angle": "SpaceX caught a Starship spacecraft at the launch tower. Explain why catching it is called the 'holy grail of rocketry' and how reusability could change spaceflight.",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Live updates: SpaceX catches Starship spacecraft safely at launch tower in major step toward ‘holy grail of rocketry’",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjkySEV2VWszbTJ4cDVBT1FYTXd0WGc5WlcxaDRBLUNydUNvSUd3aDBURGhUZE5VQ0tWRjVfUExZVWJGSU1tQVpWYTdoWksxQk9OT1FQOHN3WHNvVDdiV3NyUTJLM2M1YVJmQ09fa0RuNUFpNWpSZkRHcU44XzBuZW5IMEExT290RGRscE9TdENhYS1BVkh6WUJfdw?oc=5",
+        "context": "Google News top story (CNN)"
+      }
+    ],
+    "seen": "2026-12-22T23:53:16+00:00"
+  },
+  "roblox jupiter 2011 incident": {
+    "topic": "Roblox Jupiter 2011 incident",
+    "angle": "A mysterious 2011 event on a Roblox planet called Jupiter. Explain what players say happened and why it became internet lore.",
+    "score": 1.53,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "ROBLOX JUPITER 2011 INCIDENT..",
+        "url": "https://youtu.be/fSxCev-NC-s",
+        "context": "Today I went to Jupiter in Roblox to find out what happened in the Jupiter Incident. Make sure you watch the whole video to find out what happens.\n\nMerch: https://foltyn.shop/\n\nMini Figures: https://www.target.com/p/caylus-vs-foltyn-mystery-figures/-/A-95041893\n\n6\" Plush: https://www.target.com/p/ca"
+      }
+    ],
+    "seen": "2026-12-22T23:53:16+00:00"
+  },
+  "pangram's list of ai words": {
+    "topic": "Pangram's list of AI words",
+    "angle": "Which words make writing sound AI-generated? Cover the tell-tale vocabulary that detectors and readers now spot.",
+    "score": 1.09,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Pangram's list of AI words",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1411090ab5d9",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-22T23:53:16+00:00"
   }
 }

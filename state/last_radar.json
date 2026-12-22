@@ -1,56 +1,67 @@
 {
-  "at": "2026-12-22T19:01:32+00:00",
+  "at": "2026-12-22T23:53:16+00:00",
   "ranked": [
     {
-      "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 2.86,
+      "topic": "Legend of Zelda live-action movie trailer",
+      "score": 3.81,
       "stage": "late",
-      "growth": 43.4,
+      "growth": 43.6,
       "sources": [
         "bluesky",
+        "google_news",
         "youtube"
       ],
-      "why": "The official trailer has 4M+ views, a Nintendo Direct and a Bluesky trend about new cast, so broad appeal is high, and the facts in the signals are enough to explain it accurately."
+      "why": "It has huge cross-platform volume, broad appeal and a clear release date, and the trailer and cast news can be shown with generic gaming or fantasy stock footage."
     },
     {
       "topic": "The Pitt Season 3 trailer",
-      "score": 1.45,
+      "score": 1.73,
       "stage": "early",
       "growth": 2.7,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 1.4M views and a firm premiere date, but the signals show little plot detail, and the setting is a medical drama (no medical advice)."
+      "why": "It's a popular show with a firm premiere date and a trailer with strong views, but the signals give few plot facts."
     },
     {
-      "topic": "Ahsoka Season 2 teaser and trailer",
-      "score": 1.26,
+      "topic": "SpaceX catches Starship spacecraft at launch tower",
+      "score": 1.63,
       "stage": "early",
-      "growth": 1.1,
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It's a visually striking, fresh milestone with broad appeal, and rocket and space stock footage is easy to find."
+    },
+    {
+      "topic": "Roblox Jupiter 2011 incident",
+      "score": 1.53,
+      "stage": "early",
+      "growth": 3.2,
       "sources": [
         "youtube"
       ],
-      "why": "Star Wars has a big fanbase and two trailers are circulating, but the signals give few plot details, so the script must stick to the release window and trailer content."
+      "why": "It's an internet-curiosity story with good hook potential, but the signals give almost no verifiable facts."
     },
     {
-      "topic": "Billionaire Lucy Guo grants strangers' Christmas wishes",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It is a feel-good, seasonal story with a clear hook, but the signals are headlines only, so the facts need checking before scripting."
-    },
-    {
-      "topic": "The Exorcist: Martyrs trailer 2",
-      "score": 1.1,
+      "topic": "The Exorcist: Martyrs trailer",
+      "score": 1.12,
       "stage": "late",
-      "growth": 11.1,
+      "growth": 11.5,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 6M views and a famous horror franchise and star, but the signals give limited plot detail."
+      "why": "It's a well-known horror franchise with a big star and a trailer with very high views, though the signals give limited plot detail."
+    },
+    {
+      "topic": "Pangram's list of AI words",
+      "score": 1.09,
+      "stage": "early",
+      "growth": 1.3,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "It's a relatable curiosity hook, but the signals give no specific words, so the writer would need to confirm details before drafting."
     }
   ]
 }

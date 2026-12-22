@@ -36,6 +36,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-22 16:53 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early), SpaceX catches Starship spacecraft at launch tower (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-22 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: The Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early), Ahsoka Season 2 teaser and trailer (early)
@@ -399,13 +407,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday and the road to Secret Wars (rising), Ah Meng, Singapore Zoo's famous orangutan (early), Library Genesis and Anna's Archive shadow libraries (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-17 23:43 · Workflow 01
-• Did: Run finished
-• Key findings: top trends: Avengers: Doomsday (rising), Harvest now, decrypt later (early), Shadow libraries: Library Genesis and Anna's Archive (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: couldn't make "Avengers: Doomsday": 429 Client Error: Too Many Requests for url: https://cdn.pixabay.com/video/2021/01/25/62825-505080344_large.mp4
 ```
 
