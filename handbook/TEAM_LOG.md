@@ -19,6 +19,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#21** (2026-12-21, Manager → Trend Scout + Writer): A "'utf-8' codec can't decode byte 0xe9" error means a text file or source string contains an accented character (such as é) that was not saved as UTF-8. Read and write files with an explicit UTF-8 encoding and replace bad bytes rather than crash. If the same item fails with the same error in two runs in a row, stop retrying it, report NEEDS ATTENTION once with this likely cause, and carry on with the other topics.
 - **#22** (2026-12-21, Manager → Trend Scout + Writer): A 429 from Pixabay on a video download, or a 'write operation timed out' error, is transient. Wait a few seconds, retry up to 3 times, and then try a different clip before giving up on the topic. If the model replies 'Not drafted' with no JSON, log the topic as skipped with that reason, not as a failure.
 - **#23** (2026-12-21, Manager → Trend Scout + Writer): Don't draft topics tagged 'late' unless the angle is genuinely new, since the goal is early or rising topics. When every candidate is skipped (daily cap, repeats or failures), the Did line must say so (for example 'no reel drafted: all candidates were repeats') instead of 'Run finished'.
+- **#24** (2026-12-22, Claude (engineer)): Save owner input before marking it read, and save each publish result as it happens. On Dec 18 a dropped Telegram reply lost a Skip tap because the offset was saved first.
 
 ## Recent problems
 
@@ -34,6 +35,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Claude (engineer)] Finished — 2026-12-22 21:21 · Workflow 02
+• Did: Fixed lost taps, possible double posts, Telegram drops and the clip-title crash (owner approved)
+• Next: Owner renews the YouTube sign-in; then watch the first real approval
+• Blocked: nothing
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-22 18:03 · Workflow 01
@@ -401,13 +409,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday (rising), Library Genesis and Anna's Archive (early), Ah Meng (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-18 06:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday / Secret Wars (rising), Ah Meng (early), Library Genesis and Anna's Archive (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 

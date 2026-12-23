@@ -4,6 +4,7 @@ Use a NEW bot from @BotFather (not your trading bot) — two programs polling
 the same bot steal each other's messages.
 """
 import json
+import time
 from pathlib import Path
 
 import requests
@@ -11,12 +12,48 @@ import requests
 from .config import secret
 
 
+TRIES = 5          # waits 2, 4, 8, 16 s between tries
+RETRY_STATUS = {429, 500, 502, 503, 504}
+
+
+class TelegramError(RuntimeError):
+    pass
+
+
+def _request(verb: str, url: str, label: str, tries: int = TRIES, **kw):
+    """HTTP with exponential backoff for network drops, 429 and 5xx. Error text never includes the
+    URL, because it contains the bot token. A resend can at worst show a message twice."""
+    for attempt in range(1, tries + 1):
+        for f in (kw.get("files") or {}).values():
+            f.seek(0)  # resend an upload from the start
+        wait = 2 ** attempt
+        try:
+            r = requests.request(verb, url, **kw)
+            if r.status_code not in RETRY_STATUS:
+                return r
+            why = f"HTTP {r.status_code}"
+            if r.status_code == 429:
+                try:
+                    wait = max(wait, min(int(r.json()["parameters"]["retry_after"]), 60))
+                except (ValueError, KeyError, TypeError):
+                    pass
+        except (requests.ConnectionError, requests.Timeout) as e:
+            why = e.__class__.__name__
+        if attempt < tries:
+            print(f"[telegram] {label}: {why}; retry {attempt}/{tries - 1} in {wait}s")
+            time.sleep(wait)
+    raise TelegramError(f"Telegram {label} failed after {tries} tries ({why})")
+
+
 def _api(method: str, **kw):
     token = secret("TELEGRAM_BOT_TOKEN", required=True)
-    r = requests.post(f"https://api.telegram.org/bot{token}/{method}", timeout=120, **kw)
-    data = r.json()
+    r = _request("POST", f"https://api.telegram.org/bot{token}/{method}", method, timeout=120, **kw)
+    try:
+        data = r.json()
+    except ValueError:
+        raise TelegramError(f"Telegram {method} failed: HTTP {r.status_code}, not JSON") from None
     if not data.get("ok"):
-        raise RuntimeError(f"Telegram {method} failed: {data}")
+        raise TelegramError(f"Telegram {method} failed: {data}")
     return data["result"]
 
 
@@ -28,6 +65,16 @@ def send_text(text: str) -> None:
     for i in range(0, len(text), 4000):
         _api("sendMessage", data={"chat_id": chat_id(), "text": text[i:i + 4000],
                                   "disable_web_page_preview": "true"})
+
+
+def notify(text: str) -> bool:
+    """send_text for status messages: a Telegram outage is logged, never fatal."""
+    try:
+        send_text(text)
+        return True
+    except Exception as e:
+        print(f"[telegram] message not sent: {e.__class__.__name__}")
+        return False
 
 
 def send_draft(draft_id: str, video: Path, summary: str) -> dict:
@@ -60,14 +107,15 @@ def get_decisions(offset: int) -> tuple[list[dict], int]:
 def ack(callback_id: str, text: str) -> None:
     try:
         _api("answerCallbackQuery", data={"callback_query_id": callback_id, "text": text})
-    except RuntimeError:
-        pass  # callbacks expire after a while; harmless
+    except Exception as e:  # callbacks expire, networks drop: the button toast is only cosmetic
+        print(f"[telegram] tap not acknowledged: {e.__class__.__name__}")
 
 
 def download(file_id: str, dest: Path) -> Path:
     token = secret("TELEGRAM_BOT_TOKEN", required=True)
     info = _api("getFile", data={"file_id": file_id})
-    r = requests.get(f"https://api.telegram.org/file/bot{token}/{info['file_path']}", timeout=300)
-    r.raise_for_status()
+    r = _request("GET", f"https://api.telegram.org/file/bot{token}/{info['file_path']}", "file download", timeout=300)
+    if not r.ok:
+        raise TelegramError(f"Telegram file download failed: HTTP {r.status_code}")
     dest.write_bytes(r.content)
     return dest

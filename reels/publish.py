@@ -133,14 +133,29 @@ def tiktok(video: Path, d: dict, cfg: dict) -> str:
 PLATFORMS = {"youtube": youtube, "facebook": facebook, "instagram": instagram, "tiktok": tiktok}
 
 
-def publish_all(video: Path, draft: dict, cfg: dict) -> dict:
-    results = {}
+def publish_all(video: Path, draft: dict, cfg: dict, results: dict | None = None, save=lambda: None) -> dict:
+    """Post to each enabled platform. `results` holds what earlier attempts did and is updated in place;
+    `save` runs before and after each platform, so an interrupted run can never post twice. A platform
+    left as "started" may or may not have posted, so it is reported for a manual check, not retried."""
+    results = {} if results is None else results
     for name, fn in PLATFORMS.items():
         if not cfg["publish"].get(name):
             continue
+        if results.get(name, {}).get("ok"):
+            continue
+        if results.get(name, {}).get("started"):
+            results[name] = {"ok": False, "unsure": True,
+                             "error": "an earlier run stopped mid-post; check the account before reposting"}
+            save()
+            continue
+        if results.get(name, {}).get("unsure"):
+            continue
+        results[name] = {"ok": False, "started": True}
+        save()
         try:
             results[name] = {"ok": True, "result": fn(video, draft, cfg)}
         except Exception as e:
             detail = getattr(getattr(e, "response", None), "text", "")[:300]
             results[name] = {"ok": False, "error": f"{e} {detail}".strip()}
+        save()
     return results

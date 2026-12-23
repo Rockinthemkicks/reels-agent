@@ -158,7 +158,7 @@ def main():
     state.save("last_radar", {"at": state.now_iso(), "ranked": [
         {k: t[k] for k in ("topic", "score", "stage", "growth", "sources", "why")} for t in ranked]})
 
-    review.send_text(radar_message(ranked, errors))
+    review.notify(radar_message(ranked, errors))
     top = ", ".join(f"{t['topic']} ({t['stage']})" for t in ranked[:3])
     print(f"[report] finding: top trends: {top or 'none above the bar'}")
     for err in errors[:3]:
@@ -187,7 +187,7 @@ def main():
         except Exception as e:
             print(f"[reel] failed: {e}")
             print(f"[report] blocked: couldn't make \"{trend['topic']}\" ({series}): {str(e)[:200]}")
-            review.send_text(f"⚠️ Couldn't make a reel about “{trend['topic']}”: {str(e)[:500]}")
+            review.notify(f"⚠️ Couldn't make a reel about “{trend['topic']}”: {str(e)[:500]}")
         state.save("drafts", drafts)  # save after each so nothing is lost
     state.save("drafts", drafts)
     print("[report] next: waiting for your ✅ / ❌ in Telegram")

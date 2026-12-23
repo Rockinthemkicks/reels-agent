@@ -24,3 +24,4 @@ At least one 'early' or 'rising' draft per day; owner approves more than she ski
 - 2026-12-07: Workflow doc created with the Agent Handbook.
 - 2026-12-09: Every report names the drafted topic and stage, or says why nothing was drafted. Reddit counts as 'source down' (one finding line, not a blocker) until REDDIT_CLIENT_ID/SECRET are added. (Owner-approved.)
 - 2026-12-18: Five series formats and a 7-day duplicate check added. (Owner-approved.)
+- 2026-12-22: Non-UTF-8 text from stock clips no longer stops a render; a failed Telegram status message no longer ends the run. (owner approved 2026-12-22)

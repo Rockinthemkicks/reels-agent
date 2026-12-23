@@ -44,3 +44,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - PROPOSED: Workflow 02 / process_approvals.py: add the 3-retry-with-backoff handling for network errors. It was proposed on Dec 14 and the same 'connection reset' failed the run again on Dec 18.
 - PROPOSED: Workflow 07 / social/insights.py: when posts or followers read 0, add a line saying whether the posts were really absent or the read failed (proposed last week; still missing on Dec 20).
 - PROPOSED: OPEN_QUESTIONS.md: the Dec 15 connection check shows TikTok ✅ but the Dec 18 engineer note says TikTok is not connected. The owner should confirm which is right.
+
+### 2026-12-22 — approved by the owner (health audit)
+- APPROVED: Telegram retries with exponential backoff in Workflows 01 and 02 (covers the Dec 14 and Dec 21 proposals for Workflow 02).
+- APPROVED: Read ffmpeg output as UTF-8 and replace bad bytes (covers the crash part of the Dec 21 proposal; the "stop retrying a repeated error" part is still open).
+- APPROVED: Save taps before marking them read, and save results per platform so a reel can't post twice.
+- APPROVED: Secret redaction is back in handbook/kit.py: keys are stripped from reports, lessons and Telegram messages. It had been dropped by accident in the Dec 9 kit update. Keep it when syncing the kit between repos.
