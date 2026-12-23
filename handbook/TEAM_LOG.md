@@ -37,6 +37,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Claude (engineer)] Finished — 2026-12-22 23:55 · Workflow 01
+• Did: Drafting pauses while 10 or more drafts wait, with one reminder (owner approved)
+• Next: Owner clears old drafts
+• Blocked: nothing
+```
+
+```
 [Claude (engineer)] Finished — 2026-12-22 21:21 · Workflow 02
 • Did: Fixed lost taps, possible double posts, Telegram drops and the clip-title crash (owner approved)
 • Next: Owner renews the YouTube sign-in; then watch the first real approval
@@ -401,13 +408,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday / Doctor Doom / Marvel's next phase (rising), Harvest now, decrypt later (early), Shadow libraries (Library Genesis, Anna's Archive, Z-Library) (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-18 06:59 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday (rising), Library Genesis and Anna's Archive (early), Ah Meng (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 

@@ -50,3 +50,6 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 - APPROVED: Read ffmpeg output as UTF-8 and replace bad bytes (covers the crash part of the Dec 21 proposal; the "stop retrying a repeated error" part is still open).
 - APPROVED: Save taps before marking them read, and save results per platform so a reel can't post twice.
 - APPROVED: Secret redaction is back in handbook/kit.py: keys are stripped from reports, lessons and Telegram messages. It had been dropped by accident in the Dec 9 kit update. Keep it when syncing the kit between repos.
+
+### 2026-12-22 — approved by the owner (draft pause)
+- APPROVED: Pause new drafts while 10 or more are waiting, with one Telegram reminder (the Dec 21 Workflow 01 proposal).
