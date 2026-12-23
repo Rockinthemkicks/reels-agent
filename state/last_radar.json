@@ -1,88 +1,69 @@
 {
-  "at": "2026-12-23T01:01:01+00:00",
+  "at": "2026-12-23T07:01:12+00:00",
   "ranked": [
     {
-      "topic": "Live-action Legend of Zelda movie first trailer",
+      "topic": "The Legend of Zelda live-action movie trailer",
       "score": 4.29,
       "stage": "late",
-      "growth": 41.6,
+      "growth": 48.9,
       "sources": [
         "bluesky",
-        "google_news",
+        "wikipedia",
         "youtube"
       ],
-      "why": "It is the biggest signal cluster (about 9M views on the official trailer), it has broad appeal, and the cast, release date and trailer details are all in the signals."
+      "why": "The official trailer has 11M views and many reaction videos, the cast is named in the signals (Benjamin Evan Ainsworth, Bo Bragason, Uli Latukefu), and Zelda has broad appeal."
     },
     {
-      "topic": "SpaceX first double catch of Starship",
-      "score": 2.79,
+      "topic": "Hollow Knight: Silksong Steelslayer expansion",
+      "score": 3.48,
       "stage": "rising",
-      "growth": 1.5,
+      "growth": 6.3,
       "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "It is a visual, fresh milestone with broad curiosity appeal, and it can be shown with generic rocket and space stock footage."
-    },
-    {
-      "topic": "Jumanji: Open World reviews",
-      "score": 2.23,
-      "stage": "early",
-      "growth": 10.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "A recognisable franchise with fresh reviews, but the signals hold little detail beyond the review headlines."
-    },
-    {
-      "topic": "Roblox Jupiter 2011 Incident",
-      "score": 1.51,
-      "stage": "early",
-      "growth": 3.1,
-      "sources": [
+        "google_trends",
         "youtube"
       ],
-      "why": "A curious gaming-lore piece with a 1M-view signal, but the signal has no explanatory facts, so it needs separate sourcing."
+      "why": "It is a fresh teaser with a clear hook and a passionate fanbase, but the signals give only a few facts."
+    },
+    {
+      "topic": "Avengers: Doomsday and Namor's X-Men connection",
+      "score": 2.29,
+      "stage": "rising",
+      "growth": 3.2,
+      "sources": [
+        "google_trends",
+        "youtube"
+      ],
+      "why": "Marvel has broad appeal, but the signals are thin and partly fan-made, so only the quoted interview points are usable."
     },
     {
       "topic": "The Pitt Season 3 trailer",
-      "score": 1.43,
+      "score": 1.66,
       "stage": "early",
-      "growth": 2.6,
+      "growth": 2.4,
       "sources": [
         "youtube"
       ],
-      "why": "A popular show with a firm premiere date (about 1.7M trailer views), but the signals give limited detail beyond the date."
+      "why": "The trailer has 1.9M views and a firm premiere date, but stock footage is hard to match and the signals have little plot detail."
     },
     {
-      "topic": "NASA emergency spacewalks for space station thermal issue",
+      "topic": "NBA expansion team awarded to Las Vegas",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Spacewalks are broadly interesting and easy to show with stock footage, but the signal has only a headline, so details need checking before drafting."
+      "why": "It is a fresh AP-reported announcement with broad sports appeal and easy generic footage. The script must avoid any betting angle."
     },
     {
-      "topic": "The Exorcist: Martyrs trailer",
-      "score": 1.12,
-      "stage": "late",
-      "growth": 11.7,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A known franchise with a big trailer (7.7M views) and a clear date, but the signal has few plot facts."
-    },
-    {
-      "topic": "Pangram's list of AI words",
-      "score": 1.01,
+      "topic": "Apple patches iPhone zero-day exploited in targeted attack",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_trends"
       ],
-      "why": "A relatable, curiosity-driven tech topic, but the signal is only a title, so the actual list must be verified."
+      "why": "Many people use iPhones and generic phone footage works, but the signals give limited technical detail, so the script must stay with what Apple said."
     }
   ]
 }

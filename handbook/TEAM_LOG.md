@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-23 00:01 · Workflow 01
+• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Hollow Knight: Silksong Steelslayer expansion (rising), Avengers: Doomsday and Namor's X-Men connection (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Claude (engineer)] Finished — 2026-12-22 23:55 · Workflow 01
 • Did: Drafting pauses while 10 or more drafts wait, with one reminder (owner approved)
 • Next: Owner clears old drafts
@@ -400,13 +408,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Did: Added five owner-approved series formats (beat sheets, pick rules, roundups, title card) and the 7-day duplicate check
 • Next: Watch the next Workflow 01 run and the first draft's title card; compare series after 20 posts
 • Blocked: No reel has posted yet: 19 drafts await approval, YouTube needs a fresh sign-in, TikTok not connected
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-18 12:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday / Doctor Doom / Marvel's next phase (rising), Harvest now, decrypt later (early), Shadow libraries (Library Genesis, Anna's Archive, Z-Library) (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 

@@ -2710,7 +2710,7 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-23T01:01:01+00:00"
+    "seen": "2026-12-23T07:01:12+00:00"
   },
   "the exorcist: martyrs trailer 2": {
     "topic": "The Exorcist: Martyrs trailer 2",
@@ -3272,15 +3272,22 @@
   },
   "the legend of zelda live-action movie trailer": {
     "topic": "The Legend of Zelda live-action movie trailer",
-    "angle": "Nintendo's first Zelda movie trailer is out. Here's what it shows: Link, Zelda and Ganondorf, director Wes Ball, a Nintendo and Sony team-up, and an April 30, 2027 release.",
-    "score": 2.86,
+    "angle": "The first live-action Zelda trailer is out (in theatres April 30, 2027). Here is who plays Link, Zelda and Ganondorf, and what fans spotted in it.",
+    "score": 4.29,
     "stage": "late",
     "sources": [
       "bluesky",
+      "wikipedia",
       "youtube"
     ],
     "kind": "release",
     "signals": [
+      {
+        "source": "wikipedia",
+        "title": "The Legend of Zelda (film)",
+        "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+        "context": ""
+      },
       {
         "source": "youtube",
         "title": "The Legend of Zelda – Official Trailer",
@@ -3289,18 +3296,12 @@
       },
       {
         "source": "youtube",
-        "title": "The Legend of Zelda (Movie) Direct – 22/12/2026",
-        "url": "https://youtu.be/HCQiOvuzJ7M",
-        "context": "00:00:00 Tune-in\n00:29:50 Show Start\n00:30:33 Official trailer\n\nWatch this Nintendo Direct featuring a first look at the world of The Legend of Zelda brought to life in a live-action film. No game information will be included in this presentation.\n\nFacebook Nintendo: https://facebook.com/NintendoUK\n"
-      },
-      {
-        "source": "youtube",
-        "title": "The Legend of Zelda (Movie) Direct is HERE!",
-        "url": "https://youtu.be/dWJGawK0LpY",
-        "context": "ZELDA ZELDA ZELDA ZELDA ZELDA | Join me on Tuesday, Dec 22, at 6am PT for the Nintendo Direct featuring a first look at the world of The Legend of Zelda brought to life in a live-action film!\n\n#Zelda #NintendoDirect\n\nMy Twitch ➤ https://www.twitch.tv/beatemups\r\n\r\n3D Graphics by - https://twitter.com"
+        "title": "References, Easter Eggs, & Things You MISSED in the Zelda Movie Trailer",
+        "url": "https://youtu.be/SBMsE7QQzaU",
+        "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-22T19:01:32+00:00"
+    "seen": "2026-12-23T07:01:12+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -3532,5 +3533,95 @@
       }
     ],
     "seen": "2026-12-23T01:01:01+00:00"
+  },
+  "hollow knight: silksong steelslayer expansion": {
+    "topic": "Hollow Knight: Silksong Steelslayer expansion",
+    "angle": "Silksong's second free expansion, Steelslayer, is coming in 2027. You fight a trio of lethal assassins.",
+    "score": 3.48,
+    "stage": "rising",
+    "sources": [
+      "google_trends",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+        "url": "https://youtu.be/CEJm5_Rj8VY",
+        "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
+      },
+      {
+        "source": "google_trends",
+        "title": "silksong steelslayer",
+        "url": "",
+        "context": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027 | Hollow Knight: Silksong free expansion ‘Steelslayer’ announced | How to Unlock the Seaswimmer in Silksong: Sea of Sorrow DLC"
+      }
+    ],
+    "seen": "2026-12-23T07:01:12+00:00"
+  },
+  "avengers: doomsday and namor's x-men connection": {
+    "topic": "Avengers: Doomsday and Namor's X-Men connection",
+    "angle": "Tenoch Huerta addresses Namor's X-Men link in Avengers: Doomsday, and what he says separates Namor from Doctor Doom.",
+    "score": 2.29,
+    "stage": "rising",
+    "sources": [
+      "google_trends",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+        "url": "https://youtu.be/7nvgbJi1cqE",
+        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
+      },
+      {
+        "source": "google_trends",
+        "title": "namor",
+        "url": "",
+        "context": "'Avengers: Doomsday' Star Tenoch Huerta Addresses Namor's Connection to the X-Men | MCU Namor Reveals What Separates His Character From Doctor Doom, And It’s a Major Difference [EXCLUSIVE] | One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars"
+      }
+    ],
+    "seen": "2026-12-23T07:01:12+00:00"
+  },
+  "nba expansion team awarded to las vegas": {
+    "topic": "NBA expansion team awarded to Las Vegas",
+    "angle": "The NBA is adding a Las Vegas team that joins in 2029-30. What it means for the league.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+        "context": "Google News top story (AP News)"
+      }
+    ],
+    "seen": "2026-12-23T07:01:12+00:00"
+  },
+  "apple patches iphone zero-day exploited in targeted attack": {
+    "topic": "Apple patches iPhone zero-day exploited in targeted attack",
+    "angle": "Apple says a flaw was used in an 'extremely sophisticated attack'. Why you should update your iPhone.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "apple security flaw",
+        "url": "",
+        "context": "Apple says security flaw exploited in 'extremely sophisticated attack' | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks | Apple issues security update to stop \"extremely sophistacted attack\": update now!"
+      }
+    ],
+    "seen": "2026-12-23T07:01:12+00:00"
   }
 }
