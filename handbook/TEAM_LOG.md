@@ -36,6 +36,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-22 18:03 · Workflow 01
+• Did:
+   – drafted a The 40-Second Catch-Up reel about "Live-action Legend of Zelda movie first trailer" (late), sent for approval
+   – drafted a Why Is Everyone Talking About…? reel about "SpaceX first double catch of Starship" (rising), sent for approval
+• Key findings: top trends: Live-action Legend of Zelda movie first trailer (late), SpaceX first double catch of Starship (rising), Jumanji: Open World reviews (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-22 16:53 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early), SpaceX catches Starship spacecraft at launch tower (early)
@@ -399,13 +409,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday / Secret Wars (rising), Ah Meng (early), Library Genesis and Anna's Archive (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-18 00:02 · Workflow 01
-• Did: drafted a reel about "Avengers: Doomsday and the road to Secret Wars" (rising), sent for approval
-• Key findings: top trends: Avengers: Doomsday and the road to Secret Wars (rising), Ah Meng, Singapore Zoo's famous orangutan (early), Library Genesis and Anna's Archive shadow libraries (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 

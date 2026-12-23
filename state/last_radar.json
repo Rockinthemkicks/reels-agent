@@ -1,67 +1,88 @@
 {
-  "at": "2026-12-22T23:53:16+00:00",
+  "at": "2026-12-23T01:01:01+00:00",
   "ranked": [
     {
-      "topic": "Legend of Zelda live-action movie trailer",
-      "score": 3.81,
+      "topic": "Live-action Legend of Zelda movie first trailer",
+      "score": 4.29,
       "stage": "late",
-      "growth": 43.6,
+      "growth": 41.6,
       "sources": [
         "bluesky",
         "google_news",
         "youtube"
       ],
-      "why": "It has huge cross-platform volume, broad appeal and a clear release date, and the trailer and cast news can be shown with generic gaming or fantasy stock footage."
+      "why": "It is the biggest signal cluster (about 9M views on the official trailer), it has broad appeal, and the cast, release date and trailer details are all in the signals."
     },
     {
-      "topic": "The Pitt Season 3 trailer",
-      "score": 1.73,
+      "topic": "SpaceX first double catch of Starship",
+      "score": 2.79,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "It is a visual, fresh milestone with broad curiosity appeal, and it can be shown with generic rocket and space stock footage."
+    },
+    {
+      "topic": "Jumanji: Open World reviews",
+      "score": 2.23,
       "stage": "early",
-      "growth": 2.7,
+      "growth": 10.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A recognisable franchise with fresh reviews, but the signals hold little detail beyond the review headlines."
+    },
+    {
+      "topic": "Roblox Jupiter 2011 Incident",
+      "score": 1.51,
+      "stage": "early",
+      "growth": 3.1,
       "sources": [
         "youtube"
       ],
-      "why": "It's a popular show with a firm premiere date and a trailer with strong views, but the signals give few plot facts."
+      "why": "A curious gaming-lore piece with a 1M-view signal, but the signal has no explanatory facts, so it needs separate sourcing."
     },
     {
-      "topic": "SpaceX catches Starship spacecraft at launch tower",
-      "score": 1.63,
+      "topic": "The Pitt Season 3 trailer",
+      "score": 1.43,
+      "stage": "early",
+      "growth": 2.6,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A popular show with a firm premiere date (about 1.7M trailer views), but the signals give limited detail beyond the date."
+    },
+    {
+      "topic": "NASA emergency spacewalks for space station thermal issue",
+      "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It's a visually striking, fresh milestone with broad appeal, and rocket and space stock footage is easy to find."
-    },
-    {
-      "topic": "Roblox Jupiter 2011 incident",
-      "score": 1.53,
-      "stage": "early",
-      "growth": 3.2,
-      "sources": [
-        "youtube"
-      ],
-      "why": "It's an internet-curiosity story with good hook potential, but the signals give almost no verifiable facts."
+      "why": "Spacewalks are broadly interesting and easy to show with stock footage, but the signal has only a headline, so details need checking before drafting."
     },
     {
       "topic": "The Exorcist: Martyrs trailer",
       "score": 1.12,
       "stage": "late",
-      "growth": 11.5,
+      "growth": 11.7,
       "sources": [
         "youtube"
       ],
-      "why": "It's a well-known horror franchise with a big star and a trailer with very high views, though the signals give limited plot detail."
+      "why": "A known franchise with a big trailer (7.7M views) and a clear date, but the signal has few plot facts."
     },
     {
       "topic": "Pangram's list of AI words",
-      "score": 1.09,
+      "score": 1.01,
       "stage": "early",
-      "growth": 1.3,
+      "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "It's a relatable curiosity hook, but the signals give no specific words, so the writer would need to confirm details before drafting."
+      "why": "A relatable, curiosity-driven tech topic, but the signal is only a title, so the actual list must be verified."
     }
   ]
 }

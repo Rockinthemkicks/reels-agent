@@ -2294,5 +2294,227 @@
       "Narnia trailer backlash over Aslan's voice",
       "Mittens the cat vs GothamChess"
     ]
+  },
+  "233c3a25": {
+    "created": "2026-12-23T01:02:21+00:00",
+    "day": "2026-12-23",
+    "status": "pending",
+    "format": "catch_up",
+    "trend": {
+      "topic": "Live-action Legend of Zelda movie first trailer",
+      "angle": "Nintendo's first live-action Zelda trailer just dropped. Here's what it shows, who's playing Link, Zelda and Ganondorf, and the easter eggs fans are already spotting before the April 30, 2027 release.",
+      "score": 4.29,
+      "stage": "late",
+      "sources": [
+        "bluesky",
+        "google_news",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Live-action Zelda first trailer catch-up",
+      "scenes": [
+        {
+          "text": "Seeing that Zelda trailer everywhere this week? Quick catch-up.",
+          "broll": [
+            "phone scrolling night",
+            "person watching laptop",
+            "cinema screen glow"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Nintendo just put out the first official trailer for its live-action Legend of Zelda movie. It's in theaters April 30, 2027.",
+          "broll": [
+            "movie theater seats",
+            "cinema marquee lights",
+            "film projector beam"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Reportedly, Benjamin Evan Ainsworth is Link. Bo Bragason is Zelda. Uli Latukefu is Ganondorf.",
+          "broll": [
+            "audience watching screen",
+            "theater curtain opening",
+            "popcorn closeup"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Dichen Lachman is reportedly playing Impa, too.",
+          "broll": [
+            "dark cinema audience",
+            "movie ticket hand",
+            "big screen lights"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Fans are already combing the trailer for easter eggs and game references. Breakdown videos are piling up. It's a rewatch-it-twice kind of trailer.",
+          "broll": [
+            "person pausing video",
+            "laptop screen closeup",
+            "friends watching tv"
+          ],
+          "image": ""
+        },
+        {
+          "text": "No spoilers here. Just a heads-up so you're not lost when everyone's talking about it.",
+          "broll": [
+            "friends chatting couch",
+            "popcorn bowl sharing",
+            "cinema lobby crowd"
+          ],
+          "image": ""
+        },
+        {
+          "text": "So, are you buying a ticket for this one?",
+          "broll": [
+            "buying movie tickets",
+            "audience taking seats",
+            "empty cinema screen"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "Nintendo's first live-action Zelda trailer is out, and the movie lands April 30, 2027. Are you buying a ticket?",
+      "hashtags": [
+        "Zelda",
+        "LegendOfZelda",
+        "ZeldaMovie",
+        "Nintendo",
+        "MovieTrailer",
+        "TheAttentionIndex",
+        "40SecondCatchUp"
+      ],
+      "youtube_title": "Live-Action Zelda Trailer: 40-Second Catch-Up",
+      "fact_check": [
+        "Nintendo of America posted an official trailer for The Legend of Zelda movie (YouTube source).",
+        "The movie is in theatres April 30, 2027 (official trailer description).",
+        "Ars Technica via Google News reports the live-action Zelda movie got its first trailer.",
+        "Reportedly: Benjamin Evan Ainsworth as Link, Bo Bragason as Princess Zelda, Uli Latukefu as Ganondorf (cast listed in a fan YouTube channel's trailer upload; not confirmed in the official Nintendo description, so the script says 'reportedly').",
+        "Reportedly: Dichen Lachman as Impa (same fan-channel source).",
+        "Fans have posted easter egg and reference breakdown videos of the trailer (YouTube: 'References, Easter Eggs, & Things You MISSED').",
+        "Trend radar: confirmed by 3 sources (bluesky, google_news, youtube); no other numbers used.",
+        "Sam Neill / King of Hyrule left out on purpose: the source spells the name 'Sam Niell' and it's unconfirmed."
+      ],
+      "narration": "Seeing that Zelda trailer everywhere this week? Quick catch-up. Nintendo just put out the first official trailer for its live-action Legend of Zelda movie. It's in theaters April 30, 2027. Reportedly, Benjamin Evan Ainsworth is Link. Bo Bragason is Zelda. Uli Latukefu is Ganondorf. Dichen Lachman is reportedly playing Impa, too. Fans are already combing the trailer for easter eggs and game references. Breakdown videos are piling up. It's a rewatch-it-twice kind of trailer. No spoilers here. Just a heads-up so you're not lost when everyone's talking about it. So, are you buying a ticket for this one?"
+    },
+    "telegram": {
+      "message_id": 228,
+      "file_id": "BAACAgEAAxkDAAPkaysdnT-CyZJufp1NnbJjN48N5pAAAhIJAAJuUlhFk1DdOyhFCHQ9BA"
+    }
+  },
+  "9e439c13": {
+    "created": "2026-12-23T01:03:48+00:00",
+    "day": "2026-12-23",
+    "status": "pending",
+    "format": "why_everyone",
+    "trend": {
+      "topic": "SpaceX first double catch of Starship",
+      "angle": "SpaceX caught both Starship stages for the first time. Why catching a rocket matters for full reusability, and what it means for the cost of reaching space.",
+      "score": 2.79,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "google_news"
+      ]
+    },
+    "script": {
+      "title": "SpaceX first double catch of Starship",
+      "scenes": [
+        {
+          "text": "SpaceX just caught both halves of Starship.",
+          "broll": [
+            "rocket launch night",
+            "rocket engines fire",
+            "launch tower closeup"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Caught. For the first time ever, both stages.",
+          "broll": [
+            "rocket descending sky",
+            "crowd cheering control room",
+            "rocket smoke plume"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Starship is SpaceX's rocket, built in two stages. Catch them both, and you can fly them again.",
+          "broll": [
+            "giant rocket standing",
+            "rocket stage separation",
+            "rocket assembly factory"
+          ],
+          "image": "SpaceX Starship"
+        },
+        {
+          "text": "Why now? AP reports it's SpaceX's first double catch, part of Elon Musk's drive for full reusability.",
+          "broll": [
+            "news headline screen",
+            "rocket liftoff slow motion",
+            "engineers watching monitors"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Two details keep getting shared. One: it's the first double catch. Two: the phrase \"full reusability.\" It means throwing nothing away.",
+          "broll": [
+            "phone scrolling social media",
+            "rocket landing closeup",
+            "recycling symbol metal"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Airlines don't scrap a plane after every flight. Reuse a rocket the same way, and getting to space should cost less.",
+          "broll": [
+            "airplane taking off",
+            "airport runway aerial",
+            "earth from space"
+          ],
+          "image": ""
+        },
+        {
+          "text": "So does a caught rocket finally make space affordable, or is it too early to say?",
+          "broll": [
+            "astronaut looking at earth",
+            "rocket launch distance",
+            "starry sky timelapse"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "SpaceX reportedly just pulled off its first double catch of Starship, a big step in the push for full reusability. Does catching rockets make space affordable, or is it too soon to tell?",
+      "hashtags": [
+        "SpaceX",
+        "Starship",
+        "space",
+        "rockets",
+        "science",
+        "technology",
+        "ElonMusk",
+        "reusability"
+      ],
+      "youtube_title": "SpaceX Just Caught Both Halves of Starship",
+      "fact_check": [
+        "SpaceX caught both Starship stages (Bluesky trend, science-tech; Google News/AP headline)",
+        "This is SpaceX's first double catch of Starship (AP News headline via Google News)",
+        "The double catch is part of Elon Musk's drive for full rocket reusability (AP News headline)",
+        "Starship is SpaceX's rocket and has two stages (implied by 'both Starship stages' in the sources)",
+        "Catching the stages is meant to let them be flown again (reusability goal, as stated in the AP headline)",
+        "Airlines don't scrap a plane after every flight (general knowledge, used as an analogy)",
+        "Reusing rockets should lower the cost of reaching space (general reasoning on the reusability angle, no figures claimed)",
+        "Radar: confirmed by 2 sources, Bluesky and Google News (no other trend numbers used)"
+      ],
+      "narration": "SpaceX just caught both halves of Starship. Caught. For the first time ever, both stages. Starship is SpaceX's rocket, built in two stages. Catch them both, and you can fly them again. Why now? AP reports it's SpaceX's first double catch, part of Elon Musk's drive for full reusability. Two details keep getting shared. One: it's the first double catch. Two: the phrase \"full reusability.\" It means throwing nothing away. Airlines don't scrap a plane after every flight. Reuse a rocket the same way, and getting to space should cost less. So does a caught rocket finally make space affordable, or is it too early to say?"
+    },
+    "telegram": {
+      "message_id": 229,
+      "file_id": "BAACAgEAAxkDAAPlaysd9N2eG_65PoikjpTUaosRUpwAAhMJAAJuUlhFn3gQUlFPc3I9BA"
+    }
   }
 }
