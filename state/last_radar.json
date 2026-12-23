@@ -1,77 +1,107 @@
 {
-  "at": "2026-12-23T14:59:08+00:00",
+  "at": "2026-12-23T19:01:26+00:00",
   "ranked": [
     {
-      "topic": "Hollow Knight: Silksong - Steelslayer",
-      "score": 3.41,
-      "stage": "early",
-      "growth": 13.6,
+      "topic": "Russo brothers and Avengers: Doomsday",
+      "score": 3.01,
+      "stage": "rising",
+      "growth": 7.1,
       "sources": [
+        "bluesky",
         "youtube"
       ],
-      "why": "A teaser with 2.6M views and a passionate fanbase. The signal is thin on facts, so the script must stick to what the teaser describes."
+      "why": "A big franchise with trending chatter, but the signals are thin and the deleted-scenes video may be speculation, so verify before drafting."
     },
     {
       "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 3.22,
+      "score": 2.86,
       "stage": "late",
       "growth": 48.9,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "The trailer has 12M+ views, a large wave of reaction videos and broad appeal. Fans have already catalogued the details, so there are plenty of facts to explain it accurately."
+      "why": "The official trailer has 13M+ views and several reaction and analysis videos, and the cast details are in the signals. Check the last 7 days of drafts for an earlier Zelda reel and say what is new."
     },
     {
-      "topic": "Avengers: Doomsday deleted scenes and Russo brothers",
-      "score": 2.46,
-      "stage": "rising",
-      "growth": 2.3,
+      "topic": "Anything But Ghosts trailer",
+      "score": 2.67,
+      "stage": "early",
+      "growth": 19.2,
       "sources": [
-        "bluesky",
         "youtube"
       ],
-      "why": "A big franchise with a YouTube breakdown at 800K+ views plus a Bluesky trend, but the signals are light on confirmed facts. The script needs careful fact-checking."
+      "why": "The trailer has 2M+ views, but the signals give a thin plot summary."
+    },
+    {
+      "topic": "Voyager 1 sending science data again",
+      "score": 1.63,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Broad curiosity, easy to show with generic space footage, but the signals give only the headline, so details must be fact-checked."
     },
     {
       "topic": "The Pitt Season 3 trailer",
-      "score": 1.32,
+      "score": 1.29,
       "stage": "early",
-      "growth": 2.1,
+      "growth": 2.0,
       "sources": [
         "youtube"
       ],
-      "why": "A trailer with 2M views and a confirmed premiere date, but the context is limited. Keep it to the show and avoid any medical advice."
+      "why": "A popular show and a 2M-view trailer, but the signals contain few details."
     },
     {
-      "topic": "AI chatbots enter their voice era",
+      "topic": "Airline offers $8,000 to give up a seat",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A surprising number with broad appeal that has a clear explainer angle, though search volume is low."
+    },
+    {
+      "topic": "The last supermoon of the year",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "A broad-appeal tech story that stock footage can illustrate. The only signal is a headline, so the script needs extra sourcing."
+      "why": "Visual, seasonal and easy to cover with stock night-sky footage, but the facts will need checking."
     },
     {
-      "topic": "Halo 3 development story",
-      "score": 1.07,
+      "topic": "California king tides",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A clear science explainer that works with generic ocean footage. Keep it to the tides and leave out any casualties."
+    },
+    {
+      "topic": "Hollow Knight: Silksong - Steelslayer",
+      "score": 1.14,
+      "stage": "late",
+      "growth": 12.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The teaser has 3.4M views and a passionate fanbase, but the signals contain few facts beyond the teaser."
+    },
+    {
+      "topic": "Danganronpa 2x2 character trailer",
+      "score": 1.06,
       "stage": "early",
       "growth": 1.2,
       "sources": [
         "youtube"
       ],
-      "why": "A nostalgic behind-the-scenes story that works with generic gaming footage. The signal has few details, so extra fact-checking is needed."
-    },
-    {
-      "topic": "Danganronpa 2x2 character trailer",
-      "score": 1.04,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A cult game franchise with a confirmed release date. The murder-mystery premise needs gentle framing, and the signal is thin."
+      "why": "The trailer has 318K views and a dedicated fanbase, but little else is known and the premise is a murder mystery, so keep the tone light."
     }
   ]
 }

@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-23 12:01 · Workflow 01
+• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Russo brothers and Avengers: Doomsday (rising), The Legend of Zelda live-action movie trailer (late), Anything But Ghosts trailer (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-23 07:59 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Hollow Knight: Silksong - Steelslayer (early), The Legend of Zelda live-action movie trailer (late), Avengers: Doomsday deleted scenes and Russo brothers (rising)
@@ -402,14 +410,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – drafted a The 40-Second Catch-Up reel about "Avengers: Doomsday opening" (rising), sent for approval
    – drafted a Today's Index reel about "Today's Index 2026-12-19" (roundup), sent for approval
 • Key findings: top trends: Avengers: Doomsday opening (rising), Harvest now, decrypt later (early), Ah Meng the orangutan (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-18 15:52 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday (rising), Ah Meng (early), Dune: Part Three (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
