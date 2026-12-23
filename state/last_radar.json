@@ -1,48 +1,77 @@
 {
-  "at": "2026-12-23T13:00:55+00:00",
+  "at": "2026-12-23T14:59:08+00:00",
   "ranked": [
     {
-      "topic": "Hollow Knight: Silksong - Steelslayer teaser",
-      "score": 5.14,
-      "stage": "rising",
-      "growth": 13.8,
+      "topic": "Hollow Knight: Silksong - Steelslayer",
+      "score": 3.41,
+      "stage": "early",
+      "growth": 13.6,
       "sources": [
-        "bluesky",
         "youtube"
       ],
-      "why": "The teaser has 2M+ views and Bluesky chatter, and the title, the 2027 date and the 'three assassins' hook are in the signals. Gameplay can be described without copying the clip."
+      "why": "A teaser with 2.6M views and a passionate fanbase. The signal is thin on facts, so the script must stick to what the teaser describes."
     },
     {
       "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 4.29,
+      "score": 3.22,
       "stage": "late",
       "growth": 48.9,
       "sources": [
-        "bluesky",
         "wikipedia",
         "youtube"
       ],
-      "why": "The trailer has 12M+ YouTube views, a Wikipedia spike and a Bluesky trend, and the cast and release date are in the signals, so it has broad appeal and a clear hook."
+      "why": "The trailer has 12M+ views, a large wave of reaction videos and broad appeal. Fans have already catalogued the details, so there are plenty of facts to explain it accurately."
+    },
+    {
+      "topic": "Avengers: Doomsday deleted scenes and Russo brothers",
+      "score": 2.46,
+      "stage": "rising",
+      "growth": 2.3,
+      "sources": [
+        "bluesky",
+        "youtube"
+      ],
+      "why": "A big franchise with a YouTube breakdown at 800K+ views plus a Bluesky trend, but the signals are light on confirmed facts. The script needs careful fact-checking."
     },
     {
       "topic": "The Pitt Season 3 trailer",
-      "score": 1.33,
+      "score": 1.32,
       "stage": "early",
-      "growth": 2.2,
+      "growth": 2.1,
       "sources": [
         "youtube"
       ],
-      "why": "Close premiere date and a trailer with ~2M views. It is fiction, so it is safe, but the signals only give the date, so the script needs fact-checked background."
+      "why": "A trailer with 2M views and a confirmed premiere date, but the context is limited. Keep it to the show and avoid any medical advice."
     },
     {
-      "topic": "Danganronpa 2x2 release",
-      "score": 1.21,
+      "topic": "AI chatbots enter their voice era",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.7,
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A broad-appeal tech story that stock footage can illustrate. The only signal is a headline, so the script needs extra sourcing."
+    },
+    {
+      "topic": "Halo 3 development story",
+      "score": 1.07,
+      "stage": "early",
+      "growth": 1.2,
       "sources": [
         "youtube"
       ],
-      "why": "Fixed release date and a dedicated fan base. It is a fictional game, but the signals are thin and need extra fact-checking."
+      "why": "A nostalgic behind-the-scenes story that works with generic gaming footage. The signal has few details, so extra fact-checking is needed."
+    },
+    {
+      "topic": "Danganronpa 2x2 character trailer",
+      "score": 1.04,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A cult game franchise with a confirmed release date. The murder-mystery premise needs gentle framing, and the signal is thin."
     }
   ]
 }

@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-23 07:59 · Workflow 01
+• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Hollow Knight: Silksong - Steelslayer (early), The Legend of Zelda live-action movie trailer (late), Avengers: Doomsday deleted scenes and Russo brothers (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-23 06:00 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Hollow Knight: Silksong - Steelslayer teaser (rising), The Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early)
@@ -404,12 +412,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday (rising), Ah Meng (early), Dune: Part Three (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Claude (engineer)] Finished — 2026-12-18 12:49 · Workflow 01
-• Did: Owner-approved new reel style: fast cuts with motion, Wikimedia Commons photos, whooshes, pop captions, progress bar, music support, livelier voice, banned stock phrases
-• Next: Check the first real draft's look; owner to add royalty-free tracks to assets/music
-• Blocked: None for the code; posting still needs approvals and a YouTube re-sign-in
 ```
 

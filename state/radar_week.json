@@ -2710,7 +2710,7 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-23T13:00:55+00:00"
+    "seen": "2026-12-23T14:59:08+00:00"
   },
   "the exorcist: martyrs trailer 2": {
     "topic": "The Exorcist: Martyrs trailer 2",
@@ -3301,7 +3301,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-23T13:00:55+00:00"
+    "seen": "2026-12-23T14:59:08+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -3725,5 +3725,107 @@
       }
     ],
     "seen": "2026-12-23T13:00:55+00:00"
+  },
+  "hollow knight: silksong - steelslayer": {
+    "topic": "Hollow Knight: Silksong - Steelslayer",
+    "angle": "Silksong is getting a new Steelslayer expansion in 2027, where you fight a trio of lethal assassins. Here is what we know.",
+    "score": 3.41,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+        "url": "https://youtu.be/CEJm5_Rj8VY",
+        "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
+      }
+    ],
+    "seen": "2026-12-23T14:59:08+00:00"
+  },
+  "avengers: doomsday deleted scenes and russo brothers": {
+    "topic": "Avengers: Doomsday deleted scenes and Russo brothers",
+    "angle": "What was cut from Avengers: Doomsday, and what the Russo brothers are saying about it.",
+    "score": 2.46,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+        "url": "https://youtu.be/7nvgbJi1cqE",
+        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
+      },
+      {
+        "source": "bluesky",
+        "title": "Russo brothers on Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c1737bbacc1a",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-23T14:59:08+00:00"
+  },
+  "ai chatbots enter their voice era": {
+    "topic": "AI chatbots enter their voice era",
+    "angle": "OpenAI, Anthropic and Meta are all racing to win users with voice. Here is why talking to AI is the next big battleground.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
+        "context": "Google News top story (CNBC)"
+      }
+    ],
+    "seen": "2026-12-23T14:59:08+00:00"
+  },
+  "halo 3 development story": {
+    "topic": "Halo 3 development story",
+    "angle": "Halo 2 was a huge hit, but making it nearly tore Bungie apart. Then Halo 3 had to follow it.",
+    "score": 1.07,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "The Halo 3 Retrospective",
+        "url": "https://youtu.be/beLHBXd5sTA",
+        "context": "Halo 2 may have been a juggernaut success, but its development nearly tore Bungie apart. Co-founder Jason Jones would take a years-long sabbatical to recuperate, and others would follow suit, leaving gaping holes in the studio's creative leadership when they were needed the most. Halo 3 was inevitab"
+      }
+    ],
+    "seen": "2026-12-23T14:59:08+00:00"
+  },
+  "danganronpa 2x2 character trailer": {
+    "topic": "Danganronpa 2x2 character trailer",
+    "angle": "Danganronpa 2x2 lands January 14, 2027. Meet the students in the new character trailer.",
+    "score": 1.04,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Danganronpa 2x2 - Character Trailer",
+        "url": "https://youtu.be/VPWkBnkBF2w",
+        "context": "Danganronpa 2x2 is coming January 14, 2027 👉 https://www.danganronpa.com/pages/2x2/en/products/#download \n\nA body has been discovered! Meet the students and faculty at Hope's Peak Academy.\n\nMonokuma, Headmaster of Hope's Peak Academy (VA: Brian Beacock)\nMonomi, Teacher at Hope's Peak Academy (VA: Re"
+      }
+    ],
+    "seen": "2026-12-23T14:59:08+00:00"
   }
 }
