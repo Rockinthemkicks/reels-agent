@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-23 00:20 · Workflow 01
+• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Hollow Knight: Silksong Steelslayer expansion (rising), NBA expansion franchise awarded to Las Vegas (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-23 00:01 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Hollow Knight: Silksong Steelslayer expansion (rising), Avengers: Doomsday and Namor's X-Men connection (rising)
@@ -401,12 +409,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Publisher] NEEDS ATTENTION — 2026-12-18 12:43 · Workflow 02
 • Blocked: Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 711, in send |     raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
 • Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/50374273034
-```
-
-```
-[Claude (engineer)] Finished — 2026-12-18 12:29 · Workflow 01
-• Did: Added five owner-approved series formats (beat sheets, pick rules, roundups, title card) and the 7-day duplicate check
-• Next: Watch the next Workflow 01 run and the first draft's title card; compare series after 20 posts
-• Blocked: No reel has posted yet: 19 drafts await approval, YouTube needs a fresh sign-in, TikTok not connected
 ```
 

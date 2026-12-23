@@ -2710,7 +2710,7 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-23T07:01:12+00:00"
+    "seen": "2026-12-23T07:20:28+00:00"
   },
   "the exorcist: martyrs trailer 2": {
     "topic": "The Exorcist: Martyrs trailer 2",
@@ -3301,7 +3301,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-23T07:01:12+00:00"
+    "seen": "2026-12-23T07:20:28+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -3558,7 +3558,7 @@
         "context": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027 | Hollow Knight: Silksong free expansion ‘Steelslayer’ announced | How to Unlock the Seaswimmer in Silksong: Sea of Sorrow DLC"
       }
     ],
-    "seen": "2026-12-23T07:01:12+00:00"
+    "seen": "2026-12-23T07:20:28+00:00"
   },
   "avengers: doomsday and namor's x-men connection": {
     "topic": "Avengers: Doomsday and Namor's X-Men connection",
@@ -3623,5 +3623,81 @@
       }
     ],
     "seen": "2026-12-23T07:01:12+00:00"
+  },
+  "nba expansion franchise awarded to las vegas": {
+    "topic": "NBA expansion franchise awarded to Las Vegas",
+    "angle": "The NBA has awarded an expansion franchise to Las Vegas, which will join for the 2029-30 season. What it means for the league and the city.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+        "context": "Google News top story (AP News)"
+      }
+    ],
+    "seen": "2026-12-23T07:20:28+00:00"
+  },
+  "apple zero-day security flaw": {
+    "topic": "Apple zero-day security flaw",
+    "angle": "Apple says a flaw was exploited in an 'extremely sophisticated attack'. What a zero-day is, why Apple patched it quickly, and why updating your iPhone matters.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "apple security flaw",
+        "url": "",
+        "context": "Apple says security flaw exploited in 'extremely sophisticated attack' | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks | Apple issues security update to stop \"extremely sophistacted attack\": update now!"
+      }
+    ],
+    "seen": "2026-12-23T07:20:28+00:00"
+  },
+  "danganronpa 2x2 release": {
+    "topic": "Danganronpa 2x2 release",
+    "angle": "Danganronpa 2x2 launches January 14, 2027. The character trailer opens with 'A body has been discovered!', the franchise's classic murder-mystery premise.",
+    "score": 1.07,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Danganronpa 2x2 - Character Trailer",
+        "url": "https://youtu.be/VPWkBnkBF2w",
+        "context": "Danganronpa 2x2 is coming January 14, 2027 👉 https://www.danganronpa.com/pages/2x2/en/products/#download \n\nA body has been discovered! Meet the students and faculty at Hope's Peak Academy.\n\nMonokuma, Headmaster of Hope's Peak Academy (VA: Brian Beacock)\nMonomi, Teacher at Hope's Peak Academy (VA: Re"
+      }
+    ],
+    "seen": "2026-12-23T07:20:28+00:00"
+  },
+  "evangelion crossover in sonic racing: crossworlds": {
+    "topic": "Evangelion crossover in Sonic Racing: CrossWorlds",
+    "angle": "Evangelion is crashing into Sonic Racing: CrossWorlds as DLC, with a trailer narrated by Misato's voice actor, Kotono Mitsuishi.",
+    "score": 1.02,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "EVANGELION Crossover Trailer | Sonic Racing: CrossWorlds",
+        "url": "https://youtu.be/ylgT-iiYd34",
+        "context": "The EVANGELION CrossOver trailer is here!\n\nNarrated by Misato Katsuragi (VA: Kotono Mitsuishi), check it out for a look at the DLC.\n\nLaunch down the track as Rei Ayanami and Asuka Shikinami Langley, drift through Tokyo-III, and pilot new EVA Machines.\n\nThe worlds of Sonic and EVANGELION unite for th"
+      }
+    ],
+    "seen": "2026-12-23T07:20:28+00:00"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T07:01:12+00:00",
+  "at": "2026-12-23T07:20:28+00:00",
   "ranked": [
     {
       "topic": "The Legend of Zelda live-action movie trailer",
@@ -11,59 +11,68 @@
         "wikipedia",
         "youtube"
       ],
-      "why": "The official trailer has 11M views and many reaction videos, the cast is named in the signals (Benjamin Evan Ainsworth, Bo Bragason, Uli Latukefu), and Zelda has broad appeal."
+      "why": "The trailer has 11M+ YouTube views, broad appeal, and a confirmed cast and release date, so there are enough facts to explain it accurately over generic footage."
     },
     {
       "topic": "Hollow Knight: Silksong Steelslayer expansion",
-      "score": 3.48,
+      "score": 3.47,
       "stage": "rising",
-      "growth": 6.3,
+      "growth": 6.2,
       "sources": [
         "google_trends",
         "youtube"
       ],
-      "why": "It is a fresh teaser with a clear hook and a passionate fanbase, but the signals give only a few facts."
+      "why": "It is a fresh teaser for a hugely popular indie game, but the signals give only a few details."
     },
     {
-      "topic": "Avengers: Doomsday and Namor's X-Men connection",
-      "score": 2.29,
-      "stage": "rising",
-      "growth": 3.2,
-      "sources": [
-        "google_trends",
-        "youtube"
-      ],
-      "why": "Marvel has broad appeal, but the signals are thin and partly fan-made, so only the quoted interview points are usable."
-    },
-    {
-      "topic": "The Pitt Season 3 trailer",
-      "score": 1.66,
-      "stage": "early",
-      "growth": 2.4,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The trailer has 1.9M views and a firm premiere date, but stock footage is hard to match and the signals have little plot detail."
-    },
-    {
-      "topic": "NBA expansion team awarded to Las Vegas",
+      "topic": "NBA expansion franchise awarded to Las Vegas",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It is a fresh AP-reported announcement with broad sports appeal and easy generic footage. The script must avoid any betting angle."
+      "why": "It is a major sports announcement with broad appeal, but the signals are thin, so the script should stick to the confirmed facts."
     },
     {
-      "topic": "Apple patches iPhone zero-day exploited in targeted attack",
-      "score": 1.0,
+      "topic": "The Pitt Season 3 trailer",
+      "score": 1.38,
+      "stage": "early",
+      "growth": 2.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The trailer has about 1.9M views and a confirmed premiere date, but there is limited plot detail to build on."
+    },
+    {
+      "topic": "Apple zero-day security flaw",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Many people use iPhones and generic phone footage works, but the signals give limited technical detail, so the script must stay with what Apple said."
+      "why": "It affects millions of iPhone users and is easy to explain, though the signals have few specifics, so the script should stay general."
+    },
+    {
+      "topic": "Danganronpa 2x2 release",
+      "score": 1.07,
+      "stage": "early",
+      "growth": 1.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a fan-favourite franchise with a confirmed date, but the audience is niche and the murder-mystery premise needs careful, non-graphic treatment."
+    },
+    {
+      "topic": "Evangelion crossover in Sonic Racing: CrossWorlds",
+      "score": 1.02,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a surprising crossover that draws on two fanbases, though the signals have few details."
     }
   ]
 }
