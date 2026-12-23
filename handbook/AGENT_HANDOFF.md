@@ -23,3 +23,6 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 - `reels/review.py`: 5 tries with 2/4/8/16 s waits; `notify()` is for status messages that must not end a run. Error text never contains the bot token. An outage only fails the run on the third missed check in a row.
 - Tests: `PYTHONPATH=. python -m pytest tests -q` (no network, nothing is posted).
 - Not yet seen on a live run. Next: after the owner renews the YouTube sign-in, watch the first real approval end to end.
+
+## 2026-12-23 — Claude (draft pause)
+- `make_reels.backlog_pause` runs before any paid step and remembers the reminder in `state/backlog.json`. The trend radar still runs and still uses a little Claude credit to rank trends.

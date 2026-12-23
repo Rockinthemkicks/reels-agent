@@ -129,3 +129,33 @@ def test_real_clip_with_latin1_title(tmp_path):
     clip.write_bytes(clip.read_bytes().replace(b"CafQ", b"Caf\xe9"))
     cfg = {"reel": {"width": 180, "height": 320, "fps": 30}}
     assert render.make_shot({"kind": "video", "path": clip, "dur": 1}, tmp_path / "o.mp4", 0, cfg).stat().st_size
+
+
+def test_pause_and_single_reminder(env):
+    import make_reels as mr
+    cfg = {"pause_drafting_at": 2}
+    sent = []
+    env.setattr(review, "notify", lambda t: sent.append(t) or True)
+    one = {"a": {**copy.deepcopy(DRAFT), "created": "2026-12-01T00:00"}}
+    two = {**one, "b": {**copy.deepcopy(DRAFT), "created": "2026-12-02T00:00"}}
+    assert mr.backlog_pause(one, cfg) == 0 and not sent
+    assert mr.backlog_pause(two, cfg) == 2 and mr.backlog_pause(two, cfg) == 2
+    assert len(sent) == 1
+    assert mr.backlog_pause(one, cfg) == 0  # caught up: resumes
+    assert mr.backlog_pause(two, cfg) == 2 and len(sent) == 2
+    assert mr.backlog_pause(two, {"pause_drafting_at": 0}) == 0
+
+
+def test_paused_run_makes_no_paid_calls(env):
+    import make_reels as mr
+    drafts = {str(i): {**copy.deepcopy(DRAFT), "created": f"2026-12-{i:02d}", "day": "2026-12-01"} for i in range(1, 12)}
+    state.save("drafts", drafts)
+    env.setattr(mr, "load_config", lambda: {"max_reels_per_day": 2, "min_trend_score": 2, "pause_drafting_at": 10})
+    env.setattr(mr.trends, "collect", lambda c: ([], []))
+    env.setattr(mr.trends, "update_history", lambda s: None)
+    env.setattr(mr.trends, "rank", lambda *a: [{"topic": "New", "score": 9, "stage": "early", "growth": 2, "sources": ["x"], "why": "y"}])
+    env.setattr(mr.learn, "refresh_stats", lambda d: None)
+    env.setattr(mr.formats, "drop_duplicates", lambda *a: pytest.fail("paid check ran"))
+    env.setattr(mr, "make_one", lambda *a: pytest.fail("drafted while paused"))
+    telegram(env, [])
+    mr.main()

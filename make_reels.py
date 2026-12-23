@@ -140,6 +140,29 @@ def plan_drafts(ranked: list[dict], room: int, made_today: int, cfg: dict) -> li
     return plan
 
 
+def waiting_drafts(drafts: dict) -> list[dict]:
+    return sorted((d for d in drafts.values() if d["status"] == "pending"), key=lambda d: d["created"])
+
+
+def backlog_pause(drafts: dict, cfg: dict) -> int:
+    """How many drafts are waiting if that's enough to pause drafting, else 0. Sends one Telegram
+    reminder per pause; the next one only comes after drafting has resumed and paused again."""
+    limit = cfg.get("pause_drafting_at", 0)
+    waiting = waiting_drafts(drafts)
+    paused = bool(limit) and len(waiting) >= limit
+    memo = state.load("backlog", {"reminded": False})
+    if paused and not memo["reminded"]:
+        lines = "\n".join(f"• {d['created'][:10]} {d['trend']['topic'][:70]}" for d in waiting[:30])
+        more = f"\n…and {len(waiting) - 30} more" if len(waiting) > 30 else ""
+        memo["reminded"] = review.notify(
+            f"⏸ {len(waiting)} drafts are waiting for you, so I've paused making new ones. Tap ✅ or ❌ on "
+            f"the older videos above; I start again when fewer than {limit} are waiting.\n\n{lines}{more}")
+    elif not paused:
+        memo["reminded"] = False
+    state.save("backlog", memo)
+    return len(waiting) if paused else 0
+
+
 def publish_caption(script: dict) -> str:
     return script["caption"] + "\n" + " ".join("#" + t.lstrip("#") for t in script["hashtags"])
 
@@ -166,6 +189,9 @@ def main():
 
     made_today = sum(1 for d in drafts.values() if d["day"] == state.today())
     room = cfg["max_reels_per_day"] - made_today
+    waiting = backlog_pause(drafts, cfg)
+    if waiting:
+        room = 0  # checked before any paid call
     plan = []
     if room > 0:
         # 7-day duplicate check (approved 2026-12-18): drop repeats unless there's a clear new development
@@ -175,7 +201,8 @@ def main():
             print(f"[report] finding: {n}")
         plan = plan_drafts(kept, room, made_today, cfg)
     if not plan:  # every report must say what was drafted, or why nothing was (approved 2026-12-09)
-        why = (f"today's limit of {cfg['max_reels_per_day']} is already reached" if room <= 0
+        why = (f"paused, {waiting} drafts are waiting for the owner (limit {cfg['pause_drafting_at']})" if waiting
+               else f"today's limit of {cfg['max_reels_per_day']} is already reached" if room <= 0
                else f"no new (non-repeat) trend scored {cfg['min_trend_score']} or more")
         print(f"[report] did: no reel drafted this run: {why}")
     for trend, fmt_key, roundup in plan:
