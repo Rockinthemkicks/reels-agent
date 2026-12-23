@@ -139,28 +139,6 @@
       }
     ]
   },
-  "bluesky:nsa weighs limits on ai cryptography": {
-    "title": "NSA weighs limits on AI cryptography",
-    "first_seen": "2026-12-10T19:00:50+00:00",
-    "obs": [
-      {
-        "t": "2026-12-10T19:00:50+00:00",
-        "volume": 598.0
-      },
-      {
-        "t": "2026-12-12T07:00:40+00:00",
-        "volume": 729.0
-      },
-      {
-        "t": "2026-12-12T10:10:34+00:00",
-        "volume": 744.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 884.0
-      }
-    ]
-  },
   "bluesky:documents missing from epstein files": {
     "title": "Documents missing from Epstein files",
     "first_seen": "2026-12-10T19:00:50+00:00",
@@ -307,24 +285,6 @@
       }
     ]
   },
-  "bluesky:gta vi s jason and lucia": {
-    "title": "GTA VI's Jason and Lucia",
-    "first_seen": "2026-12-10T19:00:50+00:00",
-    "obs": [
-      {
-        "t": "2026-12-10T19:00:50+00:00",
-        "volume": 6990.0
-      },
-      {
-        "t": "2026-12-11T16:39:32+00:00",
-        "volume": 7117.0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 7352.0
-      }
-    ]
-  },
   "bluesky:ice detention and family deportations": {
     "title": "ICE detention and family deportations",
     "first_seen": "2026-12-11T00:18:22+00:00",
@@ -435,52 +395,6 @@
       }
     ]
   },
-  "bluesky:israel s treatment of palestinians": {
-    "title": "Israel's treatment of Palestinians",
-    "first_seen": "2026-12-11T01:01:12+00:00",
-    "obs": [
-      {
-        "t": "2026-12-11T01:01:12+00:00",
-        "volume": 1149.0
-      },
-      {
-        "t": "2026-12-12T01:01:10+00:00",
-        "volume": 1412.0
-      },
-      {
-        "t": "2026-12-12T10:10:34+00:00",
-        "volume": 1538.0
-      },
-      {
-        "t": "2026-12-12T13:01:23+00:00",
-        "volume": 1578.0
-      },
-      {
-        "t": "2026-12-12T19:00:51+00:00",
-        "volume": 1744.0
-      },
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 1915.0
-      },
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 1941.0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 2052.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 2287.0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 2458.0
-      }
-    ]
-  },
   "bluesky:federal hemp ban takes effect": {
     "title": "Federal hemp ban takes effect",
     "first_seen": "2026-12-11T01:01:12+00:00",
@@ -520,32 +434,6 @@
       {
         "t": "2026-12-14T01:01:10+00:00",
         "volume": 845.0
-      }
-    ]
-  },
-  "bluesky:democrats outline next congress agenda": {
-    "title": "Democrats outline next Congress agenda",
-    "first_seen": "2026-12-11T01:01:12+00:00",
-    "obs": [
-      {
-        "t": "2026-12-11T01:01:12+00:00",
-        "volume": 172.0
-      },
-      {
-        "t": "2026-12-11T13:01:30+00:00",
-        "volume": 248.0
-      },
-      {
-        "t": "2026-12-11T16:39:32+00:00",
-        "volume": 339.0
-      },
-      {
-        "t": "2026-12-11T19:00:52+00:00",
-        "volume": 436.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 860.0
       }
     ]
   },
@@ -718,40 +606,6 @@
       {
         "t": "2026-12-15T14:43:34+00:00",
         "volume": 500.0
-      }
-    ]
-  },
-  "bluesky:cyberattacks hit australia": {
-    "title": "Cyberattacks hit Australia",
-    "first_seen": "2026-12-11T07:00:42+00:00",
-    "obs": [
-      {
-        "t": "2026-12-11T07:00:42+00:00",
-        "volume": 195.0
-      },
-      {
-        "t": "2026-12-12T01:01:10+00:00",
-        "volume": 494.0
-      },
-      {
-        "t": "2026-12-12T07:00:40+00:00",
-        "volume": 570.0
-      },
-      {
-        "t": "2026-12-12T10:10:34+00:00",
-        "volume": 610.0
-      },
-      {
-        "t": "2026-12-12T13:01:23+00:00",
-        "volume": 637.0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 797.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 818.0
       }
     ]
   },
@@ -1299,48 +1153,6 @@
       }
     ]
   },
-  "youtube:10 000 minecraft player war end vs nether": {
-    "title": "10,000 Minecraft Player War: END vs NETHER",
-    "first_seen": "2026-12-12T07:00:40+00:00",
-    "obs": [
-      {
-        "t": "2026-12-12T07:00:40+00:00",
-        "volume": 2609909.0
-      },
-      {
-        "t": "2026-12-12T10:10:34+00:00",
-        "volume": 3183964.0
-      },
-      {
-        "t": "2026-12-12T13:01:23+00:00",
-        "volume": 3736710.0
-      },
-      {
-        "t": "2026-12-12T19:00:51+00:00",
-        "volume": 4650795.0
-      },
-      {
-        "t": "2026-12-13T01:01:13+00:00",
-        "volume": 5254519.0
-      },
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 5532085.0
-      },
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 5641529.0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 6088406.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 6519072.0
-      }
-    ]
-  },
   "youtube:the best game awards 2026 trailers": {
     "title": "The Best Game Awards 2026 Trailers",
     "first_seen": "2026-12-12T07:00:40+00:00",
@@ -1499,48 +1311,6 @@
       }
     ]
   },
-  "youtube:juice wrld k like a russian official visualizer": {
-    "title": "Juice WRLD - K Like A Russian (Official Visualizer)",
-    "first_seen": "2026-12-12T07:00:40+00:00",
-    "obs": [
-      {
-        "t": "2026-12-12T07:00:40+00:00",
-        "volume": 323356.0
-      },
-      {
-        "t": "2026-12-12T10:10:34+00:00",
-        "volume": 368224.0
-      },
-      {
-        "t": "2026-12-12T13:01:23+00:00",
-        "volume": 400105.0
-      },
-      {
-        "t": "2026-12-12T19:00:51+00:00",
-        "volume": 476152.0
-      },
-      {
-        "t": "2026-12-13T01:01:13+00:00",
-        "volume": 567807.0
-      },
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 603079.0
-      },
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 613714.0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 642768.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 672720.0
-      }
-    ]
-  },
   "youtube:god of war laufey story trailer ps5 games": {
     "title": "God of War Laufey - Story Trailer | PS5 Games",
     "first_seen": "2026-12-12T07:00:40+00:00",
@@ -1638,90 +1408,6 @@
       {
         "t": "2026-12-14T01:01:10+00:00",
         "volume": 1049455.0
-      }
-    ]
-  },
-  "youtube:a knight of the seven kingdoms season 2 official teaser hbo max": {
-    "title": "A Knight of the Seven Kingdoms Season 2 | Official Teaser | HBO Max",
-    "first_seen": "2026-12-12T07:00:40+00:00",
-    "obs": [
-      {
-        "t": "2026-12-12T07:00:40+00:00",
-        "volume": 7047669.0
-      },
-      {
-        "t": "2026-12-12T10:10:34+00:00",
-        "volume": 7173296.0
-      },
-      {
-        "t": "2026-12-12T13:01:23+00:00",
-        "volume": 7293385.0
-      },
-      {
-        "t": "2026-12-12T19:00:51+00:00",
-        "volume": 7579875.0
-      },
-      {
-        "t": "2026-12-13T01:01:13+00:00",
-        "volume": 7814391.0
-      },
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 7904516.0
-      },
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 7936037.0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 8022559.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 8158758.0
-      }
-    ]
-  },
-  "youtube:resident evil requiem echoes of spencer reveal trailer": {
-    "title": "Resident Evil Requiem - Echoes of Spencer - Reveal Trailer",
-    "first_seen": "2026-12-12T07:00:40+00:00",
-    "obs": [
-      {
-        "t": "2026-12-12T07:00:40+00:00",
-        "volume": 964256.0
-      },
-      {
-        "t": "2026-12-12T10:10:34+00:00",
-        "volume": 1030150.0
-      },
-      {
-        "t": "2026-12-12T13:01:23+00:00",
-        "volume": 1093239.0
-      },
-      {
-        "t": "2026-12-12T19:00:51+00:00",
-        "volume": 1216671.0
-      },
-      {
-        "t": "2026-12-13T01:01:13+00:00",
-        "volume": 1315500.0
-      },
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 1361665.0
-      },
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 1378720.0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 1439282.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 1513180.0
       }
     ]
   },
@@ -2485,32 +2171,6 @@
       }
     ]
   },
-  "youtube:i hosted the ultimate pokemon tournament": {
-    "title": "I Hosted the Ultimate Pokemon Tournament",
-    "first_seen": "2026-12-13T01:01:13+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T01:01:13+00:00",
-        "volume": 315425.0
-      },
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 407688.0
-      },
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 438259.0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 533718.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 615263.0
-      }
-    ]
-  },
   "youtube:avengers vs x men fight scene avengers doomsday 2026 movie clip 4k": {
     "title": "Avengers Vs X-Men - Fight Scene | AVENGERS DOOMSDAY (2026) Movie CLIP 4K",
     "first_seen": "2026-12-13T01:01:13+00:00",
@@ -2576,72 +2236,6 @@
       {
         "t": "2026-12-15T13:00:57+00:00",
         "volume": 1399.0
-      }
-    ]
-  },
-  "bluesky:humanitarian crisis in gaza": {
-    "title": "Humanitarian crisis in Gaza",
-    "first_seen": "2026-12-13T01:01:13+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T01:01:13+00:00",
-        "volume": 148.0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 261.0
-      }
-    ]
-  },
-  "bluesky:advent calendar day 12": {
-    "title": "Advent calendar day 12",
-    "first_seen": "2026-12-13T01:01:13+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T01:01:13+00:00",
-        "volume": 6653.0
-      },
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 6680.0
-      },
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 6696.0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 6828.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 6935.0
-      }
-    ]
-  },
-  "google_news:one of the biggest meteor showers of the year peaks sunday here s how to see it": {
-    "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
-    "first_seen": "2026-12-13T01:01:13+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T01:01:13+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
       }
     ]
   },
@@ -2867,28 +2461,6 @@
       }
     ]
   },
-  "youtube:jos feliciano feliz navidad letra lyrics": {
-    "title": "José Feliciano - Feliz Navidad (Letra/Lyrics)",
-    "first_seen": "2026-12-13T05:16:28+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 51858.0
-      },
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 59512.0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 77820.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 106930.0
-      }
-    ]
-  },
   "bluesky:male characters who aren t toxic": {
     "title": "Male characters who aren't toxic",
     "first_seen": "2026-12-13T05:16:28+00:00",
@@ -2960,24 +2532,6 @@
       {
         "t": "2026-12-14T01:01:10+00:00",
         "volume": 454.0
-      }
-    ]
-  },
-  "bluesky:eric trump s crypto fortune collapses": {
-    "title": "Eric Trump's crypto fortune collapses",
-    "first_seen": "2026-12-13T05:16:28+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T05:16:28+00:00",
-        "volume": 111.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 198.0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 221.0
       }
     ]
   },
@@ -3315,42 +2869,6 @@
       }
     ]
   },
-  "bluesky:heisman trophy ceremony": {
-    "title": "Heisman Trophy ceremony",
-    "first_seen": "2026-12-13T07:00:52+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 244.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 299.0
-      }
-    ]
-  },
-  "google_news:nasa s roman space telescope reveals the stunning aftermath of a galactic collision": {
-    "title": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-    "first_seen": "2026-12-13T07:00:52+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T07:00:52+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
   "youtube:live classic party games night dawson oaks hutch x john x habibi x gingy x more bungulate": {
     "title": "🔴LIVE | CLASSIC Party Games Night! | DAWSON OAKS | Hutch x John x Habibi x Gingy x MORE | #BUNGULATE",
     "first_seen": "2026-12-13T13:00:44+00:00",
@@ -3451,72 +2969,6 @@
       }
     ]
   },
-  "youtube:rebuilding until we go undefeated": {
-    "title": "Rebuilding Until We Go Undefeated...",
-    "first_seen": "2026-12-13T13:00:44+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 210292.0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 249791.0
-      }
-    ]
-  },
-  "google_news:trump says putin will zoom into g20 sidelining zelenskyy": {
-    "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelining Zelenskyy",
-    "first_seen": "2026-12-13T13:00:44+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:we know how to stop ebola why can t we stop it in eastern congo": {
-    "title": "We Know How to Stop Ebola. Why Can’t We Stop It in Eastern Congo?",
-    "first_seen": "2026-12-13T13:00:44+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T13:00:44+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_trends:posiciones de hoffenheim contra bayern": {
-    "title": "posiciones de hoffenheim contra bayern",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 1000.0
-      }
-    ]
-  },
-  "google_trends:pat bryant": {
-    "title": "pat bryant",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 1000.0
-      }
-    ]
-  },
   "google_trends:cbs": {
     "title": "cbs",
     "first_seen": "2026-12-13T19:01:21+00:00",
@@ -3531,26 +2983,6 @@
       }
     ]
   },
-  "google_trends:chase brown": {
-    "title": "chase brown",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 500.0
-      }
-    ]
-  },
-  "google_trends:beats": {
-    "title": "beats",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 1000.0
-      }
-    ]
-  },
   "google_trends:steve spagnuolo": {
     "title": "steve spagnuolo",
     "first_seen": "2026-12-13T19:01:21+00:00",
@@ -3562,46 +2994,6 @@
       {
         "t": "2026-12-22T01:34:03+00:00",
         "volume": 200.0
-      }
-    ]
-  },
-  "google_trends:kyle mccord": {
-    "title": "kyle mccord",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 5000.0
-      }
-    ]
-  },
-  "google_trends:jared goff": {
-    "title": "jared goff",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 500.0
-      }
-    ]
-  },
-  "google_trends:dallas cowboys game today": {
-    "title": "dallas cowboys game today",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 1000.0
-      }
-    ]
-  },
-  "google_trends:lamar jackson": {
-    "title": "lamar jackson",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 1000.0
       }
     ]
   },
@@ -3658,26 +3050,6 @@
       {
         "t": "2026-12-14T01:01:10+00:00",
         "volume": 1266270.0
-      }
-    ]
-  },
-  "youtube:never kiss beneath the mistletoe the movie": {
-    "title": "Never Kiss Beneath the MISTLETOE... : The MOVIE!",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 397977.0
-      }
-    ]
-  },
-  "youtube:how long can sandworm get": {
-    "title": "How Long Can Sandworm Get?",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 776266.0
       }
     ]
   },
@@ -3891,16 +3263,6 @@
       }
     ]
   },
-  "bluesky:trump s dc golf course lawsuit": {
-    "title": "Trump's DC golf course lawsuit",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 285.0
-      }
-    ]
-  },
   "bluesky:rfk jr s measles outbreak response": {
     "title": "RFK Jr.'s measles outbreak response",
     "first_seen": "2026-12-13T19:01:21+00:00",
@@ -3919,196 +3281,6 @@
       }
     ]
   },
-  "google_news:to influence diplomacy in the trump era nothing beats a trip to florida": {
-    "title": "To influence diplomacy in the Trump era, nothing beats a trip to Florida",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:netanyahu says we ve only just begun after protest ends in violence": {
-    "title": "Netanyahu says 'We've only just begun' after protest ends in violence",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:us mosque gunman inspired by rupert lowe report on grooming gangs": {
-    "title": "US mosque gunman ‘inspired by Rupert Lowe report on grooming gangs’",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:nyc mayor says there s been no evidence to suggest subway attack on chef was a hate crime": {
-    "title": "NYC mayor says there’s been ‘no evidence’ to suggest subway attack on chef was a hate crime",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:a monstrous el ni o is peaking soon and steering winter s forecast": {
-    "title": "A monstrous El Niño is peaking soon and steering winter's forecast",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:read the docs fbi s failed hunt for trump russia collusion included alleged honey pot operation": {
-    "title": "READ THE DOCS: FBI’s failed hunt for Trump-Russia collusion included alleged ‘honey pot’ operation",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:in setback for trump judge orders east potomac golf course to remain operational": {
-    "title": "In setback for Trump, judge orders East Potomac golf course to remain operational",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:sen john kennedy says more trump administration officials may be asked to testify about nvidia scandal": {
-    "title": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:the first major clip election democrats race to build out digital operations for 2028": {
-    "title": "‘The first major clip election’: Democrats race to build out digital operations for 2028",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:the deadly blast in serbia follows fires and other incidents at european defense sites": {
-    "title": "The deadly blast in Serbia follows fires and other incidents at European defense sites",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:man eater tiger captured in india after 8 day search": {
-    "title": "\"Man-eater\" tiger captured in India after 8-day search",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:iran says five tankers hit naval mines in strait of hormuz": {
-    "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:pope leo xiv makes new york s archbishop a cardinal in first major appointments": {
-    "title": "Pope Leo XIV makes New York’s archbishop a cardinal in first major appointments",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:banks scramble to block a credit card rate cap as washington eyes a crackdown": {
-    "title": "Banks scramble to block a credit card rate cap as Washington eyes a crackdown",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:ai is changing how shoppers find gifts this holiday season": {
-    "title": "AI is changing how shoppers find gifts this holiday season",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:dutch bros ceo says gen z and alpha staffers don t want to be micromanaged by 1 000 little rules": {
-    "title": "Dutch Bros CEO says Gen Z and Alpha staffers don’t want to be ‘micromanaged by 1,000 little rules’",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:fed s rate hike just made your holiday shopping more expensive": {
-    "title": "Fed's rate hike just made your holiday shopping more expensive",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
   "google_news:boox s picco takes the tiny e reader crown": {
     "title": "Boox’s Picco takes the tiny e-reader crown",
     "first_seen": "2026-12-13T19:01:21+00:00",
@@ -4119,162 +3291,6 @@
       },
       {
         "t": "2026-12-14T07:00:42+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:apple plans its biggest product frenzy ever for the iphone s 20th birthday": {
-    "title": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone’s 20th Birthday",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:why i m returning the hottest cameras of the year": {
-    "title": "Why I’m returning the hottest cameras of the year",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:i tried google s nano banana 3 and ai s editing era is officially here": {
-    "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:lee majors star of the six million dollar man and the fall guy dies at 87": {
-    "title": "Lee Majors, star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ dies at 87",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:deen castronovo longtime journey drummer dead at 62": {
-    "title": "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:wife of the killers dave keuning jumps out of window with baby to escape burglars": {
-    "title": "Wife of The Killers’ Dave Keuning Jumps Out of Window With Baby to Escape Burglars",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:after a 1 billion gamble in the gulf the guggenheim is struggling at home": {
-    "title": "After a $1 Billion Gamble in the Gulf, the Guggenheim Is Struggling at Home",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:ohio state players coaches react on social media to jeremiah smith winning the heisman trophy": {
-    "title": "Ohio State players, coaches react on social media to Jeremiah Smith winning the Heisman Trophy",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:alex pereira dismisses josh hokit fight reveals heavyweight title talks with ufc brass after ufc 335": {
-    "title": "Alex Pereira dismisses Josh Hokit fight, reveals heavyweight title talks with UFC brass after UFC 335",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:chiefs bengals score predictions why our experts like kansas city by a field goal the athletic": {
-    "title": "Chiefs-Bengals score predictions: Why our experts like Kansas City by a field goal - The Athletic",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:nfl week 14 inactives players ruled out for sunday s 13 games": {
-    "title": "NFL Week 14 inactives: Players ruled out for Sunday's 13 games",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:voyager 1 resumes talking to engineers after a computer reset": {
-    "title": "Voyager 1 resumes talking to engineers after a computer reset",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      },
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:moon joy what captivated the artemis ii astronauts": {
-    "title": "Moon Joy: What Captivated the Artemis II Astronauts",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:popular weight loss drugs may have a hidden health risk that users don t even notice": {
-    "title": "Popular weight-loss drugs may have a hidden health risk that users don’t even notice",
-    "first_seen": "2026-12-13T19:01:21+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T19:01:21+00:00",
         "volume": 0
       }
     ]
@@ -4305,36 +3321,6 @@
       }
     ]
   },
-  "google_trends:isaiah likely": {
-    "title": "isaiah likely",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 1000.0
-      }
-    ]
-  },
-  "google_trends:club de f tbol cruz azul": {
-    "title": "club de fútbol cruz azul",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 1000.0
-      }
-    ]
-  },
-  "google_trends:pascal siakam": {
-    "title": "pascal siakam",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 500.0
-      }
-    ]
-  },
   "google_trends:clavicular": {
     "title": "clavicular",
     "first_seen": "2026-12-13T22:59:30+00:00",
@@ -4346,66 +3332,6 @@
       {
         "t": "2026-12-21T19:00:43+00:00",
         "volume": 500.0
-      }
-    ]
-  },
-  "google_trends:skattebo": {
-    "title": "skattebo",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 1000.0
-      }
-    ]
-  },
-  "google_trends:natalie portman": {
-    "title": "natalie portman",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 1000.0
-      }
-    ]
-  },
-  "google_trends:uh basketball": {
-    "title": "uh basketball",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 200.0
-      }
-    ]
-  },
-  "google_trends:meghan markle harry surprise outing": {
-    "title": "meghan markle harry surprise outing",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 200.0
-      }
-    ]
-  },
-  "google_trends:mercy miller": {
-    "title": "mercy miller",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 500.0
-      }
-    ]
-  },
-  "google_trends:mike evans": {
-    "title": "mike evans",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 5000.0
       }
     ]
   },
@@ -4575,16 +3501,6 @@
       }
     ]
   },
-  "bluesky:advent calendar days 13 and 14": {
-    "title": "Advent calendar days 13 and 14",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 6969.0
-      }
-    ]
-  },
   "bluesky:paul martin dies at 88": {
     "title": "Paul Martin dies at 88",
     "first_seen": "2026-12-13T22:59:30+00:00",
@@ -4635,16 +3551,6 @@
       }
     ]
   },
-  "bluesky:netanyahu vows to oppose eisenkot": {
-    "title": "Netanyahu vows to oppose Eisenkot",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 6261.0
-      }
-    ]
-  },
   "bluesky:howe oklahoma police department resigns": {
     "title": "Howe, Oklahoma police department resigns",
     "first_seen": "2026-12-13T22:59:30+00:00",
@@ -4670,46 +3576,6 @@
       {
         "t": "2026-12-14T01:01:10+00:00",
         "volume": 115.0
-      }
-    ]
-  },
-  "google_news:trump to meet israel s eisenkot at mar a lago as he weighs iran strikes": {
-    "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:a new mayor and new promises for l a with the same thorny challenges": {
-    "title": "A New Mayor and New Promises for L.A., With the Same Thorny Challenges",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:destruction of serbian explosives plant leaves us and european military supply chains vulnerable": {
-    "title": "Destruction of Serbian explosives plant leaves US and European military supply chains vulnerable",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:mamdani says milwaukee mosque shooting has prompted silence among republicans": {
-    "title": "Mamdani says Milwaukee mosque shooting has prompted ‘silence’ among Republicans",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
       }
     ]
   },
@@ -4741,36 +3607,6 @@
       }
     ]
   },
-  "google_news:putin will join g 20 on zoom trump says": {
-    "title": "Putin will join G-20 on Zoom, Trump says",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:burnham says he will try to confront putin over video call at g20": {
-    "title": "Burnham says he will try to confront Putin over video call at G20",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:canada and india reach trade deal to eliminate almost all tariffs": {
-    "title": "Canada and India reach trade deal to eliminate almost all tariffs",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
   "google_news:credit card bills might go up for millions unwelcome news": {
     "title": "Credit card bills might go up for millions: ‘Unwelcome news’",
     "first_seen": "2026-12-13T22:59:30+00:00",
@@ -4781,126 +3617,6 @@
       },
       {
         "t": "2026-12-14T07:00:42+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:nvidia investors may be walking into a dangerous trap": {
-    "title": "Nvidia investors may be walking into a dangerous trap",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:wall street fears deeper washout is needed for stocks rebound": {
-    "title": "Wall Street Fears Deeper ‘Washout’ Is Needed for Stocks Rebound",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:astrazeneca nears rhythm deal that could top 10 5 billion": {
-    "title": "AstraZeneca Nears Rhythm Deal That Could Top $10.5 Billion",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:sunday preview astartes ii is nearly here": {
-    "title": "Sunday Preview – Astartes II is nearly here!",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:nemesiis hackers use artex ai to hunt for asp net keys that could preserve post patch access": {
-    "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:journey drummer deen castronovo dies aged 62": {
-    "title": "Journey drummer Deen Castronovo dies aged 62",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:video killers guitarist home burglarized with family inside": {
-    "title": "Video Killers guitarist home burglarized with family inside",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:zero a d the birth of christ delivers 14m for angel s first box office no 1": {
-    "title": "‘Zero A. D.: The Birth of Christ’ Delivers $14M for Angel’s First Box Office No. 1",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:maryland makes history holds mount st mary s scoreless in 1st half": {
-    "title": "Maryland makes history, holds Mount St. Mary's scoreless in 1st half",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:bengals outlast chiefs in the rain capitalizing on patrick mahomes 3 turnovers": {
-    "title": "Bengals outlast Chiefs in the rain, capitalizing on Patrick Mahomes’ 3 turnovers",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:game highlights browns vs falcons": {
-    "title": "Game Highlights: Browns vs. Falcons",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:geminid meteor shower peaks tonight under moonless skies how to see up to 120 shooting stars per hour": {
-    "title": "Geminid meteor shower peaks tonight under moonless skies: How to see up to 120 shooting stars per hour",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
         "volume": 0
       }
     ]
@@ -4919,16 +3635,6 @@
       },
       {
         "t": "2026-12-14T13:01:04+00:00",
-        "volume": 0
-      }
-    ]
-  },
-  "google_news:long term red cell exchange in high risk adults with sickle cell disease": {
-    "title": "Long-Term Red-Cell Exchange in High-Risk Adults with Sickle Cell Disease",
-    "first_seen": "2026-12-13T22:59:30+00:00",
-    "obs": [
-      {
-        "t": "2026-12-13T22:59:30+00:00",
         "volume": 0
       }
     ]
@@ -8174,6 +6880,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 32985.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 46864.0
       }
     ]
   },
@@ -22264,10 +20974,6 @@
     "first_seen": "2026-12-17T22:52:31+00:00",
     "obs": [
       {
-        "t": "2026-12-21T01:01:36+00:00",
-        "volume": 1631.0
-      },
-      {
         "t": "2026-12-21T07:00:49+00:00",
         "volume": 1745.0
       },
@@ -22310,6 +21016,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 836.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 996.0
       }
     ]
   },
@@ -23544,6 +22254,10 @@
       {
         "t": "2026-12-18T07:00:57+00:00",
         "volume": 200.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 500.0
       }
     ]
   },
@@ -26098,10 +24812,6 @@
     "first_seen": "2026-12-18T19:01:11+00:00",
     "obs": [
       {
-        "t": "2026-12-19T13:01:13+00:00",
-        "volume": 76535.0
-      },
-      {
         "t": "2026-12-19T13:20:21+00:00",
         "volume": 76861.0
       },
@@ -26144,6 +24854,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 40811.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 60934.0
       }
     ]
   },
@@ -34324,6 +33038,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 116496.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 409257.0
       }
     ]
   },
@@ -35362,10 +34080,6 @@
     "first_seen": "2026-12-20T13:01:16+00:00",
     "obs": [
       {
-        "t": "2026-12-22T01:34:03+00:00",
-        "volume": 16301.0
-      },
-      {
         "t": "2026-12-22T07:01:10+00:00",
         "volume": 18319.0
       },
@@ -35408,6 +34122,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 27054.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 27579.0
       }
     ]
   },
@@ -40756,10 +39474,6 @@
     "first_seen": "2026-12-21T19:00:43+00:00",
     "obs": [
       {
-        "t": "2026-12-22T01:34:03+00:00",
-        "volume": 767612.0
-      },
-      {
         "t": "2026-12-22T07:01:10+00:00",
         "volume": 1068210.0
       },
@@ -40802,6 +39516,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 2039130.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 2088687.0
       }
     ]
   },
@@ -42386,6 +41104,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 3430.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 3758.0
       }
     ]
   },
@@ -43202,6 +41924,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 186284
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 186284
       }
     ]
   },
@@ -43428,6 +42154,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 910246.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1071325.0
       }
     ]
   },
@@ -43478,6 +42208,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 443302.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 557271.0
       }
     ]
   },
@@ -44056,6 +42790,10 @@
       {
         "t": "2026-12-23T14:58:54+00:00",
         "volume": 2366.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 2613.0
       }
     ]
   },
@@ -44432,6 +43170,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 1646.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1815.0
       }
     ]
   },
@@ -44800,6 +43542,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
       }
     ]
   },
@@ -44978,6 +43724,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 13158994.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 13907127.0
       }
     ]
   },
@@ -45016,6 +43766,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 1720400.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1806395.0
       }
     ]
   },
@@ -45080,6 +43834,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 4369803.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 4722675.0
       }
     ]
   },
@@ -45662,6 +44420,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 920410.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1003546.0
       }
     ]
   },
@@ -45730,6 +44492,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 182739.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 196607.0
       }
     ]
   },
@@ -45764,6 +44530,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 189554.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 227994.0
       }
     ]
   },
@@ -46000,6 +44770,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 46524.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 61088.0
       }
     ]
   },
@@ -46248,6 +45022,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 470.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 530.0
       }
     ]
   },
@@ -46288,6 +45066,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 2035.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 2270.0
       }
     ]
   },
@@ -46862,6 +45644,10 @@
       {
         "t": "2026-12-23T01:00:46+00:00",
         "volume": 200.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1000.0
       }
     ]
   },
@@ -46912,6 +45698,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 950.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1093.0
       }
     ]
   },
@@ -46942,6 +45732,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 8944.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 9327.0
       }
     ]
   },
@@ -47184,6 +45978,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 241253
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 241253
       }
     ]
   },
@@ -47209,6 +46007,10 @@
       },
       {
         "t": "2026-12-23T19:01:09+00:00",
+        "volume": 183252
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
         "volume": 183252
       }
     ]
@@ -47236,6 +46038,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 158334
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 158334
       }
     ]
   },
@@ -47261,6 +46067,10 @@
       },
       {
         "t": "2026-12-23T19:01:09+00:00",
+        "volume": 138081
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
         "volume": 138081
       }
     ]
@@ -47410,6 +46220,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 3391179.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 3851862.0
       }
     ]
   },
@@ -47436,6 +46250,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 678451.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 794381.0
       }
     ]
   },
@@ -47488,6 +46306,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 371832.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 432881.0
       }
     ]
   },
@@ -47584,6 +46406,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 136771.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 181641.0
       }
     ]
   },
@@ -47632,6 +46458,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 498145.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 688472.0
       }
     ]
   },
@@ -48164,6 +46994,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
       }
     ]
   },
@@ -48228,6 +47062,10 @@
       {
         "t": "2026-12-23T07:20:12+00:00",
         "volume": 37004
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 36887
       }
     ]
   },
@@ -48420,6 +47258,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 1220410.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1260461.0
       }
     ]
   },
@@ -48438,6 +47280,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 1800679.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 2421014.0
       }
     ]
   },
@@ -48552,6 +47398,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 1283.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 2492.0
       }
     ]
   },
@@ -49010,6 +47860,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 2399.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 2509.0
       }
     ]
   },
@@ -49314,6 +48168,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 589876.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 732867.0
       }
     ]
   },
@@ -49324,6 +48182,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 2152449.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 4149841.0
       }
     ]
   },
@@ -49334,6 +48196,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 265274.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 605647.0
       }
     ]
   },
@@ -49344,6 +48210,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 200492.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 420264.0
       }
     ]
   },
@@ -49354,6 +48224,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 308612.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 923618.0
       }
     ]
   },
@@ -49364,6 +48238,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 58676.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 82242.0
       }
     ]
   },
@@ -49374,6 +48252,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 718162.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 953901.0
       }
     ]
   },
@@ -49394,6 +48276,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 168529.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 191356.0
       }
     ]
   },
@@ -49414,6 +48300,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 205220.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 240462.0
       }
     ]
   },
@@ -49434,6 +48324,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 431.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 764.0
       }
     ]
   },
@@ -49444,6 +48338,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 9401.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 10278.0
       }
     ]
   },
@@ -49454,6 +48352,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 1616.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1970.0
       }
     ]
   },
@@ -49474,6 +48376,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 428.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 508.0
       }
     ]
   },
@@ -49484,6 +48390,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 201.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 235.0
       }
     ]
   },
@@ -49514,6 +48424,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 175.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 262.0
       }
     ]
   },
@@ -49534,6 +48448,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 1041.0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1241.0
       }
     ]
   },
@@ -49704,6 +48622,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
       }
     ]
   },
@@ -49733,6 +48655,10 @@
     "obs": [
       {
         "t": "2026-12-23T19:01:09+00:00",
+        "volume": 0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
         "volume": 0
       }
     ]
@@ -49824,6 +48750,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
       }
     ]
   },
@@ -49834,6 +48764,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
       }
     ]
   },
@@ -49843,6 +48777,10 @@
     "obs": [
       {
         "t": "2026-12-23T19:01:09+00:00",
+        "volume": 0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
         "volume": 0
       }
     ]
@@ -49864,6 +48802,10 @@
       {
         "t": "2026-12-23T19:01:09+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
       }
     ]
   },
@@ -49873,6 +48815,636 @@
     "obs": [
       {
         "t": "2026-12-23T19:01:09+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "wikipedia:wes ball": {
+    "title": "Wes Ball",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 39476
+      }
+    ]
+  },
+  "wikipedia:diego maradona": {
+    "title": "Diego Maradona",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 38343
+      }
+    ]
+  },
+  "wikipedia:national payments corporation of india": {
+    "title": "National Payments Corporation of India",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 37903
+      }
+    ]
+  },
+  "google_trends:spurs vs nets": {
+    "title": "spurs vs nets",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1000.0
+      }
+    ]
+  },
+  "google_trends:rockets vs 76ers": {
+    "title": "rockets vs 76ers",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 1000.0
+      }
+    ]
+  },
+  "google_trends:jazz vs knicks": {
+    "title": "jazz vs knicks",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:jade chan blind one eye": {
+    "title": "jade chan blind one eye",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:judge": {
+    "title": "judge",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 5000.0
+      }
+    ]
+  },
+  "google_trends:is anthony davis playing tonight": {
+    "title": "is anthony davis playing tonight",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 500.0
+      }
+    ]
+  },
+  "google_trends:high potential season 3": {
+    "title": "high potential - season 3",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 5000.0
+      }
+    ]
+  },
+  "google_trends:christmas movies on netflix": {
+    "title": "christmas movies on netflix",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "youtube:travis scott burn this shit down from gtavi the album": {
+    "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 744042.0
+      }
+    ]
+  },
+  "youtube:chasing my monkey friends around as a monkey": {
+    "title": "Chasing My Monkey Friends Around as a Monkey",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 406683.0
+      }
+    ]
+  },
+  "youtube:ruining a youtuber smp with an ai data center": {
+    "title": "Ruining a youtuber SMP with an AI Data Center",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 520725.0
+      }
+    ]
+  },
+  "youtube:stockfish has fallen chess is finished": {
+    "title": "Stockfish Has Fallen. Chess is Finished.",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 410323.0
+      }
+    ]
+  },
+  "youtube:gilla tiktoks have gone too far": {
+    "title": "Gilla TikToks Have Gone TOO FAR...",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 171824.0
+      }
+    ]
+  },
+  "youtube:visa trailer vintara saradaga ashok galla sri gouri priya rahul vijay shivathmika udbhav": {
+    "title": "VISA Trailer | Vintara Saradaga | Ashok Galla, Sri Gouri Priya, Rahul Vijay, Shivathmika | Udbhav",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 3661013.0
+      }
+    ]
+  },
+  "youtube:gta 6 is a failure review": {
+    "title": "GTA 6 is a FAILURE (review)",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 389624.0
+      }
+    ]
+  },
+  "youtube:catching all 1 026 pok mon in cobblemon": {
+    "title": "Catching ALL 1,026* Pokémon in Cobblemon",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 176164.0
+      }
+    ]
+  },
+  "youtube:plaqueboymax baby osamaa pop it for me official music video": {
+    "title": "PlaqueBoyMax & Baby Osamaa - Pop It For Me (Official Music Video)",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 25783.0
+      }
+    ]
+  },
+  "youtube:modern audience crashes out after biological woman casted for princess zelda in live action trailer": {
+    "title": "Modern Audience CRASHES OUT After Biological Woman Casted For Princess Zelda In Live Action Trailer",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 53592.0
+      }
+    ]
+  },
+  "youtube:roblox realistic ragdoll but i feel pain in real life": {
+    "title": "Roblox Realistic Ragdoll, but I FEEL PAIN IN REAL LIFE!",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 381665.0
+      }
+    ]
+  },
+  "youtube:everything you missed in the steelslayer teaser silksong": {
+    "title": "Everything You Missed in the Steelslayer Teaser | SILKSONG!",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 101219.0
+      }
+    ]
+  },
+  "youtube:how ragdolls act when you leave": {
+    "title": "How Ragdolls Act When You Leave..",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 343976.0
+      }
+    ]
+  },
+  "youtube:man en el muelle de san blas letra": {
+    "title": "Maná - En El Muelle de San Blas (Letra)",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 467795.0
+      }
+    ]
+  },
+  "bluesky:farm bill and snap cuts": {
+    "title": "Farm bill and SNAP cuts",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 197.0
+      }
+    ]
+  },
+  "bluesky:joke pan tool announcements": {
+    "title": "Joke \"Pan\" tool announcements",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 461.0
+      }
+    ]
+  },
+  "bluesky:hegseth leads troops in christian prayer": {
+    "title": "Hegseth leads troops in Christian prayer",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 615.0
+      }
+    ]
+  },
+  "bluesky:spacex restricted starlink in ukraine": {
+    "title": "SpaceX restricted Starlink in Ukraine",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 697.0
+      }
+    ]
+  },
+  "bluesky:mlb claims losses in letter to congress": {
+    "title": "MLB claims losses in letter to Congress",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 205.0
+      }
+    ]
+  },
+  "bluesky:somali refugee removal court case": {
+    "title": "Somali refugee removal court case",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 754.0
+      }
+    ]
+  },
+  "bluesky:cdc unveils measles elimination plan": {
+    "title": "CDC unveils measles elimination plan",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 485.0
+      }
+    ]
+  },
+  "bluesky:us weighs strikes on cuba": {
+    "title": "US weighs strikes on Cuba",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 3662.0
+      }
+    ]
+  },
+  "google_news:new jersey declares state of emergency ahead of holiday storm": {
+    "title": "New Jersey declares state of emergency ahead of holiday storm",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:spacex says it slowed starlink in ukraine over unauthorised drone use": {
+    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:u s china extend trade truce by six months as trump weighs ai chip export bill": {
+    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:three dead two injured in texas warehouse collapse": {
+    "title": "Three dead, two injured in Texas warehouse collapse",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:rep rick larsen on whether democrats can stop trump s plan to sell red cross hq": {
+    "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:us judge temporarily blocks trump effort to deport somali refugees": {
+    "title": "US judge temporarily blocks Trump effort to deport Somali refugees",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:former oakland mayor sheng thao convicted of corruption": {
+    "title": "Former Oakland Mayor Sheng Thao convicted of corruption",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:a 5 year farm bill to expand ethanol in gasoline and delay snap changes becomes law": {
+    "title": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:georgia democrat files emergency appeal after judge declares house district 161 midterm win invalid": {
+    "title": "Georgia Democrat files emergency appeal after judge declares House District 161 midterm win invalid",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:how a small mar a lago gathering erupted into a clash between trump officials i will destroy you": {
+    "title": "How a small Mar-a-Lago gathering erupted into a clash between Trump officials: ‘I will destroy you’",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:russian missile attacks on ukraine kill at least 20 people hours before christmas ceasefire": {
+    "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:after great meeting with eisenkot trump tells axios iran strikes not urgent": {
+    "title": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:prosecutors drop charges against author whose vampire novel they say inspired a murder": {
+    "title": "Prosecutors Drop Charges Against Author Whose Vampire Novel They Say Inspired a Murder",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:beirut s christmas tree goes up in flames during protests": {
+    "title": "Beirut’s Christmas tree goes up in flames during protests",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:gasoline tempers monthly us pce inflation but price pressures remain elevated": {
+    "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:uae investors are pulling stake in trump family linked crypto firm": {
+    "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:a trump account could make your kid a millionaire but financial experts warn of a catch": {
+    "title": "A Trump Account could make your kid a millionaire—but financial experts warn of a catch",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:stock market today nasdaq slips after hot inflation reading as trump casts uncertainty over chip bill": {
+    "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:leaks reveal new iphone duo 2 and iphone 20 pro changes": {
+    "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:friend s ai pendant is now 999 per month": {
+    "title": "Friend’s AI pendant is now $999 per month",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:clint eastwood s daughter says she ll always remember her father for his tender heart": {
+    "title": "Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:avengers doomsday directors push back people forget these are kids movies": {
+    "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:i m a tv critic who watches nearly every show but i refuse to watch hbo s harry potter": {
+    "title": "I'm a TV critic who watches nearly every show. But I refuse to watch HBO's 'Harry Potter'",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:prince harry officially changes country of residence to england": {
+    "title": "Prince Harry officially changes country of residence to England",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:portland thorns mvp leaves the team where will sophia wilson go next": {
+    "title": "Portland Thorns MVP leaves the team. Where will Sophia Wilson go next?",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:sean strickland says he can t muster the f s to give ahead of ufc 337 title defense": {
+    "title": "Sean Strickland says he ‘can’t muster the f***s to give’ ahead of UFC 337 title defense",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:cal qb jaron keawe sagapolutele to enter transfer portal indiana a favorite for top available player": {
+    "title": "Cal QB Jaron-Keawe Sagapolutele to enter transfer portal: Indiana a favorite for top available player",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:mlb says it has lost money 7 straight seasons in letter to congress defending salary cap push": {
+    "title": "MLB says it has lost money 7 straight seasons in letter to Congress defending salary cap push",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:doctors say no cause for major concern after cdc issues mpox health advisory": {
+    "title": "Doctors say no cause for major concern after CDC issues mpox health advisory",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:wisconsin child dies from rsv": {
+    "title": "Wisconsin child dies from RSV",
+    "first_seen": "2026-12-23T23:45:04+00:00",
+    "obs": [
+      {
+        "t": "2026-12-23T23:45:04+00:00",
         "volume": 0
       }
     ]

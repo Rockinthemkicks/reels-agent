@@ -1,107 +1,68 @@
 {
-  "at": "2026-12-23T19:01:26+00:00",
+  "at": "2026-12-23T23:45:18+00:00",
   "ranked": [
     {
-      "topic": "Russo brothers and Avengers: Doomsday",
-      "score": 3.01,
-      "stage": "rising",
-      "growth": 7.1,
-      "sources": [
-        "bluesky",
-        "youtube"
-      ],
-      "why": "A big franchise with trending chatter, but the signals are thin and the deleted-scenes video may be speculation, so verify before drafting."
-    },
-    {
-      "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 2.86,
+      "topic": "The Legend of Zelda movie trailer",
+      "score": 3.22,
       "stage": "late",
-      "growth": 48.9,
+      "growth": 74.8,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "The official trailer has 13M+ views and several reaction and analysis videos, and the cast details are in the signals. Check the last 7 days of drafts for an earlier Zelda reel and say what is new."
+      "why": "It is the biggest signal across YouTube and Wikipedia, it has broad appeal, and the trailer details and release date are in the signals."
     },
     {
-      "topic": "Anything But Ghosts trailer",
-      "score": 2.67,
-      "stage": "early",
-      "growth": 19.2,
+      "topic": "Avengers: Doomsday directors say 'these are kids' movies'",
+      "score": 3.07,
+      "stage": "rising",
+      "growth": 1.9,
       "sources": [
+        "bluesky",
+        "google_news",
         "youtube"
       ],
-      "why": "The trailer has 2M+ views, but the signals give a thin plot summary."
+      "why": "A fresh quote from a big franchise appears on Google News, Bluesky and YouTube, but the signals give few hard facts."
     },
     {
-      "topic": "Voyager 1 sending science data again",
-      "score": 1.63,
+      "topic": "Home Alone is Disney+'s No. 1 holiday movie",
+      "score": 2.15,
       "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Broad curiosity, easy to show with generic space footage, but the signals give only the headline, so details must be fact-checked."
-    },
-    {
-      "topic": "The Pitt Season 3 trailer",
-      "score": 1.29,
-      "stage": "early",
-      "growth": 2.0,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A popular show and a 2M-view trailer, but the signals contain few details."
-    },
-    {
-      "topic": "Airline offers $8,000 to give up a seat",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
+      "growth": 5.0,
       "sources": [
         "google_trends"
       ],
-      "why": "A surprising number with broad appeal that has a clear explainer angle, though search volume is low."
+      "why": "It is timely for Christmas and has broad nostalgic appeal, and it can be shown with generic holiday footage."
     },
     {
-      "topic": "The last supermoon of the year",
-      "score": 1.16,
+      "topic": "Stockfish and the end of chess",
+      "score": 1.96,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 6.6,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "Visual, seasonal and easy to cover with stock night-sky footage, but the facts will need checking."
+      "why": "It is a curiosity angle with broad appeal, but the signals give very little context, so more facts would need to be sourced."
     },
     {
-      "topic": "California king tides",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
+      "topic": "Anything But Ghosts trailer",
+      "score": 1.29,
+      "stage": "late",
+      "growth": 20.0,
       "sources": [
-        "google_news"
+        "youtube"
       ],
-      "why": "A clear science explainer that works with generic ocean footage. Keep it to the tides and leave out any casualties."
+      "why": "The trailer has 4M+ views and a clear hook, but the signals give limited detail on the plot."
     },
     {
       "topic": "Hollow Knight: Silksong - Steelslayer",
-      "score": 1.14,
+      "score": 1.08,
       "stage": "late",
-      "growth": 12.3,
+      "growth": 10.4,
       "sources": [
         "youtube"
       ],
-      "why": "The teaser has 3.4M views and a passionate fanbase, but the signals contain few facts beyond the teaser."
-    },
-    {
-      "topic": "Danganronpa 2x2 character trailer",
-      "score": 1.06,
-      "stage": "early",
-      "growth": 1.2,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The trailer has 318K views and a dedicated fanbase, but little else is known and the premise is a murder mystery, so keep the tone light."
+      "why": "It has 3.8M views and a passionate fan base, and the teaser details are in the signals. It could be shown with a few generic gaming visuals."
     }
   ]
 }

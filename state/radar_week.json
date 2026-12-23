@@ -3743,7 +3743,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-23T19:01:26+00:00"
+    "seen": "2026-12-23T23:45:18+00:00"
   },
   "avengers: doomsday deleted scenes and russo brothers": {
     "topic": "Avengers: Doomsday deleted scenes and Russo brothers",
@@ -3877,7 +3877,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-23T19:01:26+00:00"
+    "seen": "2026-12-23T23:45:18+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -3954,5 +3954,108 @@
       }
     ],
     "seen": "2026-12-23T19:01:26+00:00"
+  },
+  "the legend of zelda movie trailer": {
+    "topic": "The Legend of Zelda movie trailer",
+    "angle": "The first Zelda movie trailer has 13M+ views. What it shows, what it hints at, and why director Wes Ball is suddenly trending, with an April 30, 2027 release date.",
+    "score": 3.22,
+    "stage": "late",
+    "sources": [
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Wes Ball",
+        "url": "https://en.wikipedia.org/wiki/Wes_Ball",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "The Legend of Zelda (film)",
+        "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "The Legend of Zelda – Official Trailer",
+        "url": "https://youtu.be/nij2SeF120M",
+        "context": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. Learn more: https://ninten.do/6009xj51W\n\n#TheLegendofZeldaMovie\n\nVisit Nintendo.com for more info: https://ninten.do/6008Spp2s\n\nSubscribe for more Nintendo fun: https://goo.gl/HYYsot\n\nFollow Nintendo of America"
+      }
+    ],
+    "seen": "2026-12-23T23:45:18+00:00"
+  },
+  "avengers: doomsday directors say 'these are kids' movies'": {
+    "topic": "Avengers: Doomsday directors say 'these are kids' movies'",
+    "angle": "The Russo brothers push back on criticism of Avengers: Doomsday and say 'people forget these are kids' movies'. What was the criticism, and what is the 'RussoCut' deleted-scenes talk about?",
+    "score": 3.07,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Russo brothers on Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c1737bbacc1a",
+        "context": "Bluesky trend (entertainment)"
+      },
+      {
+        "source": "youtube",
+        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+        "url": "https://youtu.be/7nvgbJi1cqE",
+        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
+      },
+      {
+        "source": "google_news",
+        "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWN4bWotX1c4SWVDZ3RMS2Vla1R4RUdOZVBhNEwwbmJLRUhRSXlvRHppcTVHQXRJYWFES1J1WTVsRTIwdlVKdmxVb3BhYUdyOUhKbnJ0bWdQQXhlTzRTazMzdHZYWm5Ec3NNOG1Md3p6dnkxR0M4aHpNaEhKVzVFQ0NJRUpxRlRSSHlzUkR6TEhkSGI0V0xrbDNieVl3NDd6TkdPcTJOYzdWb1hKS2NxY3dSUjcwS3dCdmc?oc=5",
+        "context": "Google News top story (The Hollywood Reporter)"
+      }
+    ],
+    "seen": "2026-12-23T23:45:18+00:00"
+  },
+  "home alone is disney+'s no. 1 holiday movie": {
+    "topic": "Home Alone is Disney+'s No. 1 holiday movie",
+    "angle": "Why a 1990 Christmas movie still tops streaming charts every December, beating Die Hard and other holiday favourites.",
+    "score": 2.15,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "home alone streaming",
+        "url": "",
+        "context": "Home Alone is the No. 1 holiday movie ever on Disney+, Disney says | From 'Home Alone' to 'Die Hard': The Holiday Movies Fans Are Streaming on Disney+ and Hulu | Macaulay Culkin's 'Home Alone' Is a Christmas Classic, but These 15 Netflix Movies Deserve a Spot on Your"
+      }
+    ],
+    "seen": "2026-12-23T23:45:18+00:00"
+  },
+  "stockfish and the end of chess": {
+    "topic": "Stockfish and the end of chess",
+    "angle": "Is chess finished? The chess engine Stockfish is so strong that a 'Stockfish has fallen' video is getting 400K views.",
+    "score": 1.96,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Stockfish Has Fallen. Chess is Finished.",
+        "url": "https://youtu.be/4pew7ex0GGE",
+        "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
+      }
+    ],
+    "seen": "2026-12-23T23:45:18+00:00"
   }
 }

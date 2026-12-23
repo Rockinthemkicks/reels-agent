@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-23 16:45 · Workflow 01
+• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: The Legend of Zelda movie trailer (late), Avengers: Doomsday directors say 'these are kids' movies' (rising), Home Alone is Disney+'s No. 1 holiday movie (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-23 12:01 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Russo brothers and Avengers: Doomsday (rising), The Legend of Zelda live-action movie trailer (late), Anything But Ghosts trailer (early)
@@ -402,15 +410,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday box office and Secret Wars buzz (rising), Harvest now, decrypt later (early), Dune: Part Three hits theaters (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-18 18:04 · Workflow 01
-• Did:
-   – drafted a The 40-Second Catch-Up reel about "Avengers: Doomsday opening" (rising), sent for approval
-   – drafted a Today's Index reel about "Today's Index 2026-12-19" (roundup), sent for approval
-• Key findings: top trends: Avengers: Doomsday opening (rising), Harvest now, decrypt later (early), Ah Meng the orangutan (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 
