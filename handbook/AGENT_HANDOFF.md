@@ -17,3 +17,9 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 ## 2026-12-07 — Claude (setup)
 - Added the Agent Handbook, workflow docs, team log and I'm finished reports.
 - Next: read CURRENT_STATE.md and TASK_BACKLOG.md, then continue the top open task.
+
+## 2026-12-22 — Claude (audit fixes)
+- `process_approvals.py`: taps are saved to drafts.json (new status `approved`) before the Telegram offset moves; then each approved draft is posted. `publish_all` saves each platform's result as it happens. A platform left as `started` by a killed run becomes `unsure`: it is reported for a manual check and never retried.
+- `reels/review.py`: 5 tries with 2/4/8/16 s waits; `notify()` is for status messages that must not end a run. Error text never contains the bot token. An outage only fails the run on the third missed check in a row.
+- Tests: `PYTHONPATH=. python -m pytest tests -q` (no network, nothing is posted).
+- Not yet seen on a live run. Next: after the owner renews the YouTube sign-in, watch the first real approval end to end.

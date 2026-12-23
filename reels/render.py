@@ -8,7 +8,8 @@ MOTIONS = ("zoom_in", "pan_right", "zoom_out", "pan_left", "pan_up")
 
 
 def run(cmd: list[str], cwd: Path | None = None) -> None:
-    p = subprocess.run(cmd, capture_output=True, text=True, cwd=cwd)
+    # ffmpeg echoes the clip's own title/author tags, which aren't always UTF-8: never fail a reel over them
+    p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=cwd)
     if p.returncode != 0:
         raise RuntimeError(f"ffmpeg failed: {' '.join(cmd[:6])}...\n{p.stderr[-1500:]}")
 
@@ -19,7 +20,8 @@ def run_in(cwd: Path, cmd: list[str]) -> None:
 
 def audio_length(path: Path) -> float:
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
-                          "-of", "default=nw=1:nk=1", str(path)], capture_output=True, text=True)
+                          "-of", "default=nw=1:nk=1", str(path)], capture_output=True, text=True,
+                         encoding="utf-8", errors="replace")
     return float(out.stdout.strip())
 
 

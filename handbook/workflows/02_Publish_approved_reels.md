@@ -19,3 +19,4 @@ No approved reel waits more than 2 hours; platform errors are logged as mistakes
 
 ## Improvement notes
 - 2026-12-07: Workflow doc created with the Agent Handbook.
+- 2026-12-22: Taps are saved before they are marked read; results are saved per platform (no double posts); Telegram retries with backoff. (owner approved 2026-12-22)

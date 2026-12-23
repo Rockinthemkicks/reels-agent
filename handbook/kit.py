@@ -102,6 +102,26 @@ def _as_list(x):
     return [str(i) for i in x if str(i).strip()]
 
 
+_SECRET_NAME = re.compile(r"(KEY|TOKEN|SECRET|PASSWORD|CHAT_ID)", re.I)
+_SECRET_SHAPES = [re.compile(p) for p in (
+    r"bot\d{6,}:[A-Za-z0-9_-]{20,}",          # Telegram bot token inside a URL
+    r"sk-ant-[A-Za-z0-9_-]{10,}", r"shp(at|ss|ca)_[0-9a-fA-F]{10,}", r"AIza[A-Za-z0-9_-]{30,}",
+    r"CJ\d+@api@[0-9a-fA-F]{10,}")]
+
+
+def _redact(text):
+    """Remove secret values (from the environment, or by shape) before anything is logged or sent.
+    GitHub hides secrets in its own logs, but not in the team-log files committed to the repo."""
+    if not isinstance(text, str) or not text:
+        return text
+    for name, value in os.environ.items():
+        if _SECRET_NAME.search(name) and value and len(value) >= 6:
+            text = text.replace(value, "[redacted]")
+    for pat in _SECRET_SHAPES:
+        text = pat.sub("[redacted]", text)
+    return text
+
+
 def _core_rules():
     """The part of the handbook between the agent-context markers (or the whole file if none)."""
     if not HANDBOOK.exists():
@@ -146,7 +166,7 @@ def active_learnings(agent=None):
 
 def learn(agent, lesson, source="", applies_to="all", kind="lesson"):
     """Add a lesson to the team log. Returns False if it was already there."""
-    lesson = (lesson or "").strip()
+    lesson = _redact((lesson or "").strip())
     if not lesson:
         return False
     rows = _read_jsonl(LEARNINGS)
@@ -175,6 +195,8 @@ def report(agent, workflow="", did=None, findings=None, next=None, blocked=None,
     row = {"date": _stamp(), "agent": agent, "workflow": workflow, "status": status,
            "did": _as_list(did), "findings": _as_list(findings), "next": _as_list(next),
            "blocked": _as_list(blocked), "links": _as_list(links)}
+    for k in ("did", "findings", "next", "blocked", "links"):
+        row[k] = [_redact(x) for x in row[k]]
     try:
         _append_jsonl(REPORTS, row)
         rows = _read_jsonl(REPORTS)
@@ -216,6 +238,7 @@ def telegram(text):
     chat = os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat or os.environ.get("HANDBOOK_TELEGRAM", "1") == "0":
         return False
+    text = _redact(text)
     prefix = os.environ.get("HANDBOOK_PROJECT", "")
     if prefix:
         text = f"{prefix}\n{text}"
