@@ -2710,7 +2710,7 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-23T07:20:28+00:00"
+    "seen": "2026-12-23T13:00:55+00:00"
   },
   "the exorcist: martyrs trailer 2": {
     "topic": "The Exorcist: Martyrs trailer 2",
@@ -3301,7 +3301,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-23T07:20:28+00:00"
+    "seen": "2026-12-23T13:00:55+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -3664,8 +3664,8 @@
   },
   "danganronpa 2x2 release": {
     "topic": "Danganronpa 2x2 release",
-    "angle": "Danganronpa 2x2 launches January 14, 2027. The character trailer opens with 'A body has been discovered!', the franchise's classic murder-mystery premise.",
-    "score": 1.07,
+    "angle": "Danganronpa 2x2 is coming January 14, 2027. A quick intro to the murder-mystery series for newcomers, and what the character trailer shows.",
+    "score": 1.21,
     "stage": "early",
     "sources": [
       "youtube"
@@ -3679,7 +3679,7 @@
         "context": "Danganronpa 2x2 is coming January 14, 2027 👉 https://www.danganronpa.com/pages/2x2/en/products/#download \n\nA body has been discovered! Meet the students and faculty at Hope's Peak Academy.\n\nMonokuma, Headmaster of Hope's Peak Academy (VA: Brian Beacock)\nMonomi, Teacher at Hope's Peak Academy (VA: Re"
       }
     ],
-    "seen": "2026-12-23T07:20:28+00:00"
+    "seen": "2026-12-23T13:00:55+00:00"
   },
   "evangelion crossover in sonic racing: crossworlds": {
     "topic": "Evangelion crossover in Sonic Racing: CrossWorlds",
@@ -3699,5 +3699,31 @@
       }
     ],
     "seen": "2026-12-23T07:20:28+00:00"
+  },
+  "hollow knight: silksong - steelslayer teaser": {
+    "topic": "Hollow Knight: Silksong - Steelslayer teaser",
+    "angle": "Team Cherry just revealed Steelslayer, a Silksong expansion arriving in 2027 where you fight a trio of lethal assassins. What we know so far.",
+    "score": 5.14,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
+        "url": "https://youtu.be/CEJm5_Rj8VY",
+        "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
+      },
+      {
+        "source": "bluesky",
+        "title": "Team Cherry reveals Silksong Steelslayer",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/441995c54b9b",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-23T13:00:55+00:00"
   }
 }

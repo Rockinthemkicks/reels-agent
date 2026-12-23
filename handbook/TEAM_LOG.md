@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-23 06:00 · Workflow 01
+• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Hollow Knight: Silksong - Steelslayer teaser (rising), The Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-23 00:20 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Hollow Knight: Silksong Steelslayer expansion (rising), NBA expansion franchise awarded to Las Vegas (early)
@@ -403,11 +411,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Did: Owner-approved new reel style: fast cuts with motion, Wikimedia Commons photos, whooshes, pop captions, progress bar, music support, livelier voice, banned stock phrases
 • Next: Check the first real draft's look; owner to add royalty-free tracks to assets/music
 • Blocked: None for the code; posting still needs approvals and a YouTube re-sign-in
-```
-
-```
-[Publisher] NEEDS ATTENTION — 2026-12-18 12:43 · Workflow 02
-• Blocked: Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/adapters.py", line 711, in send |     raise ConnectionError(err, request=request) | requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/50374273034
 ```
 

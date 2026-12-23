@@ -1,6 +1,17 @@
 {
-  "at": "2026-12-23T07:20:28+00:00",
+  "at": "2026-12-23T13:00:55+00:00",
   "ranked": [
+    {
+      "topic": "Hollow Knight: Silksong - Steelslayer teaser",
+      "score": 5.14,
+      "stage": "rising",
+      "growth": 13.8,
+      "sources": [
+        "bluesky",
+        "youtube"
+      ],
+      "why": "The teaser has 2M+ views and Bluesky chatter, and the title, the 2027 date and the 'three assassins' hook are in the signals. Gameplay can be described without copying the clip."
+    },
     {
       "topic": "The Legend of Zelda live-action movie trailer",
       "score": 4.29,
@@ -11,68 +22,27 @@
         "wikipedia",
         "youtube"
       ],
-      "why": "The trailer has 11M+ YouTube views, broad appeal, and a confirmed cast and release date, so there are enough facts to explain it accurately over generic footage."
-    },
-    {
-      "topic": "Hollow Knight: Silksong Steelslayer expansion",
-      "score": 3.47,
-      "stage": "rising",
-      "growth": 6.2,
-      "sources": [
-        "google_trends",
-        "youtube"
-      ],
-      "why": "It is a fresh teaser for a hugely popular indie game, but the signals give only a few details."
-    },
-    {
-      "topic": "NBA expansion franchise awarded to Las Vegas",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It is a major sports announcement with broad appeal, but the signals are thin, so the script should stick to the confirmed facts."
+      "why": "The trailer has 12M+ YouTube views, a Wikipedia spike and a Bluesky trend, and the cast and release date are in the signals, so it has broad appeal and a clear hook."
     },
     {
       "topic": "The Pitt Season 3 trailer",
-      "score": 1.38,
+      "score": 1.33,
       "stage": "early",
-      "growth": 2.4,
+      "growth": 2.2,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has about 1.9M views and a confirmed premiere date, but there is limited plot detail to build on."
-    },
-    {
-      "topic": "Apple zero-day security flaw",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It affects millions of iPhone users and is easy to explain, though the signals have few specifics, so the script should stay general."
+      "why": "Close premiere date and a trailer with ~2M views. It is fiction, so it is safe, but the signals only give the date, so the script needs fact-checked background."
     },
     {
       "topic": "Danganronpa 2x2 release",
-      "score": 1.07,
+      "score": 1.21,
       "stage": "early",
-      "growth": 1.2,
+      "growth": 1.7,
       "sources": [
         "youtube"
       ],
-      "why": "It is a fan-favourite franchise with a confirmed date, but the audience is niche and the murder-mystery premise needs careful, non-graphic treatment."
-    },
-    {
-      "topic": "Evangelion crossover in Sonic Racing: CrossWorlds",
-      "score": 1.02,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "youtube"
-      ],
-      "why": "It is a surprising crossover that draws on two fanbases, though the signals have few details."
+      "why": "Fixed release date and a dedicated fan base. It is a fictional game, but the signals are thin and need extra fact-checking."
     }
   ]
 }
