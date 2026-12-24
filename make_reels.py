@@ -155,7 +155,7 @@ def backlog_pause(drafts: dict, cfg: dict) -> int:
         lines = "\n".join(f"• {d['created'][:10]} {d['trend']['topic'][:70]}" for d in waiting[:30])
         more = f"\n…and {len(waiting) - 30} more" if len(waiting) > 30 else ""
         memo["reminded"] = review.notify(
-            f"⏸ {len(waiting)} drafts are waiting for you, so I've paused making new ones. Tap ✅ or ❌ on "
+            f"⏸ {len(waiting)} drafts are waiting for you, so I've paused making new ones. Tap ✅, 🕒 or ❌ on "
             f"the older videos above; I start again when fewer than {limit} are waiting.\n\n{lines}{more}")
     elif not paused:
         memo["reminded"] = False
@@ -217,7 +217,7 @@ def main():
             review.notify(f"⚠️ Couldn't make a reel about “{trend['topic']}”: {str(e)[:500]}")
         state.save("drafts", drafts)  # save after each so nothing is lost
     state.save("drafts", drafts)
-    print("[report] next: waiting for your ✅ / ❌ in Telegram")
+    print("[report] next: waiting for your ✅ / 🕒 / ❌ in Telegram")
 
 
 if __name__ == "__main__":

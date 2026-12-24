@@ -1,4 +1,4 @@
-"""Telegram review loop: sends drafts with ✅/❌ buttons and reads your taps.
+"""Telegram review loop: sends drafts with ✅/🕒/❌ buttons and reads your taps.
 
 Use a NEW bot from @BotFather (not your trading bot) — two programs polling
 the same bot steal each other's messages.
@@ -18,6 +18,10 @@ RETRY_STATUS = {429, 500, 502, 503, 504}
 
 class TelegramError(RuntimeError):
     pass
+
+
+class TelegramUnreachable(TelegramError):
+    """Every try failed (network, 429 or 5xx), so the same call may work later."""
 
 
 def _request(verb: str, url: str, label: str, tries: int = TRIES, **kw):
@@ -42,7 +46,7 @@ def _request(verb: str, url: str, label: str, tries: int = TRIES, **kw):
         if attempt < tries:
             print(f"[telegram] {label}: {why}; retry {attempt}/{tries - 1} in {wait}s")
             time.sleep(wait)
-    raise TelegramError(f"Telegram {label} failed after {tries} tries ({why})")
+    raise TelegramUnreachable(f"Telegram {label} failed after {tries} tries ({why})")
 
 
 def _api(method: str, **kw):
@@ -77,16 +81,45 @@ def notify(text: str) -> bool:
         return False
 
 
+BUTTONS = 2  # version of the button set; raise it to refresh the buttons on waiting drafts
+
+
+def keyboard(draft_id: str) -> str:
+    return json.dumps({"inline_keyboard": [
+        [{"text": "✅ Post everywhere", "callback_data": f"approve:{draft_id}"}],
+        [{"text": "🕒 Outdated", "callback_data": f"outdated:{draft_id}"},
+         {"text": "❌ Not for me", "callback_data": f"reject:{draft_id}"}],
+    ]})
+
+
+def refresh_buttons(drafts: dict) -> int:
+    """Puts the current buttons on waiting drafts that were sent with an older set. Each draft is
+    done once; after a dropped connection the rest wait for the next run."""
+    done = 0
+    for draft_id, d in drafts.items():
+        tg = d.get("telegram") or {}
+        if d.get("status") != "pending" or not tg.get("message_id") or tg.get("buttons", 1) >= BUTTONS:
+            continue
+        try:
+            _api("editMessageReplyMarkup", data={
+                "chat_id": chat_id(), "message_id": tg["message_id"], "reply_markup": keyboard(draft_id)})
+            done += 1
+        except TelegramUnreachable as e:
+            print(f"[telegram] buttons not refreshed this time: {e}")
+            break
+        except TelegramError as e:  # already up to date, or the message was deleted: don't try again
+            print(f"[telegram] buttons left as they are on {draft_id}: {e}")
+        tg["buttons"] = BUTTONS
+    return done
+
+
 def send_draft(draft_id: str, video: Path, summary: str) -> dict:
-    buttons = {"inline_keyboard": [[
-        {"text": "✅ Post everywhere", "callback_data": f"approve:{draft_id}"},
-        {"text": "❌ Skip", "callback_data": f"reject:{draft_id}"},
-    ]]}
     with open(video, "rb") as f:
         msg = _api("sendVideo", data={
             "chat_id": chat_id(), "caption": summary[:1024], "supports_streaming": "true",
-            "reply_markup": json.dumps(buttons)}, files={"video": f})
-    return {"message_id": msg["message_id"], "file_id": msg["video"]["file_id"]}
+            "reply_markup": keyboard(draft_id)}, files={"video": f})
+    return {"message_id": msg["message_id"], "file_id": msg["video"]["file_id"],
+            "buttons": BUTTONS}
 
 
 def get_decisions(offset: int) -> tuple[list[dict], int]:

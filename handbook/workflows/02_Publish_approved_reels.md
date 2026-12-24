@@ -7,7 +7,7 @@
 **Schedule:** Hourly.
 
 ## Steps
-1. Read ✅/❌ taps.
+1. Read ✅/🕒/❌ taps. 🕒 clears an old draft without teaching the writer anything; ❌ means "avoid topics like this".
 2. Post approved; record links.
 3. Report only failures (posts are already confirmed in Telegram).
 
@@ -20,3 +20,4 @@ No approved reel waits more than 2 hours; platform errors are logged as mistakes
 ## Improvement notes
 - 2026-12-07: Workflow doc created with the Agent Handbook.
 - 2026-12-22: Taps are saved before they are marked read; results are saved per platform (no double posts); Telegram retries with backoff. (owner approved 2026-12-22)
+- 2026-12-24: 🕒 Outdated button added; drafts already waiting get it on the first hourly run. (owner approved 2026-12-24)

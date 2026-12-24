@@ -10,7 +10,7 @@ language: en
 max_reels_per_day: 2
 min_trend_score: 2.0
 
-# Stop drafting while this many drafts are waiting for your ✅ / ❌ (0 = never pause).
+# Stop drafting while this many drafts are waiting for your ✅ / 🕒 / ❌ (0 = never pause).
 # Voices cost credits, so nothing new is made until the pile is smaller.
 pause_drafting_at: 10
 

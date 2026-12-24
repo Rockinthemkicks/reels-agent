@@ -1,4 +1,4 @@
-"""Reads your ✅/❌ taps in Telegram and publishes approved reels.
+"""Reads your ✅/🕒/❌ taps in Telegram and publishes approved reels.
 
 Order matters: every tap is written to the drafts file before the Telegram offset moves on, so a crash
 can't lose a tap, and each platform's result is saved as it happens, so a crash can't post twice.
@@ -18,6 +18,10 @@ def record_taps(drafts: dict, tg_state: dict) -> None:
             d["status"] = "rejected"
             acks.append((dec["callback_id"], "Skipped — I'll avoid topics like this"))
             print(f"[report] did: owner skipped \"{d['trend']['topic']}\"")
+        elif dec["action"] == "outdated":  # cleared, but never counted as a dislike (reels/learn.py)
+            d["status"] = "outdated"
+            acks.append((dec["callback_id"], "Cleared as outdated — the topic still counts as fine"))
+            print(f"[report] did: owner cleared \"{d['trend']['topic']}\" as outdated")
         elif dec["action"] == "approve":
             d["status"] = "approved"
             acks.append((dec["callback_id"], "Posting…"))
@@ -66,6 +70,9 @@ def main():
     except review.TelegramError as e:  # nothing lost: the taps wait in Telegram for the next hourly run
         failed = e
         print(f"[telegram] couldn't read taps this time: {e}")
+    else:
+        review.refresh_buttons(drafts)
+        state.save("drafts", drafts)
     for draft_id, d in drafts.items():
         if d["status"] == "approved":
             post(draft_id, d, drafts, cfg)
