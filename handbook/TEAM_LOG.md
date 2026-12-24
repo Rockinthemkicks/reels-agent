@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-24 12:01 · Workflow 01
+• Did: no reel drafted this run: no new (non-repeat) trend scored 2.0 or more
+• Key findings: top trends: Sekiro: No Defeat anime (early), The Legend of Zelda movie first trailer (late), 3 Body Problem Season 2 (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-24 06:01 · Workflow 01
 • Did: no reel drafted this run: no new (non-repeat) trend scored 2.0 or more
 • Key findings:
@@ -405,13 +413,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – skipped "Harvest now, decrypt later" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: couldn't make "Dune: Part Three and China's scrapped premiere" (The 40-Second Catch-Up): No JSON in model reply: **Not drafted: Dune: Part Three and China's scrapped premiere**
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-19 15:15 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Harvest now, decrypt later (early), Dune: Part Three release (rising), Kagurabachi anime trailer (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 

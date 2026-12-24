@@ -3014,7 +3014,7 @@
         "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
       }
     ],
-    "seen": "2026-12-22T15:04:56+00:00"
+    "seen": "2026-12-24T19:01:26+00:00"
   },
   "ahsoka season 2": {
     "topic": "Ahsoka Season 2",
@@ -3877,7 +3877,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-24T13:01:12+00:00"
+    "seen": "2026-12-24T19:01:26+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -4374,12 +4374,12 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-24T13:01:12+00:00"
+    "seen": "2026-12-24T19:01:26+00:00"
   },
   "ancient demon head found at heathrow": {
     "topic": "Ancient demon head found at Heathrow",
-    "angle": "An ancient demon head turned up at Heathrow. What is it and where did it come from?",
-    "score": 1.01,
+    "angle": "An ancient demon head turned up at Heathrow Airport. What is it and where did it come from?",
+    "score": 1.03,
     "stage": "early",
     "sources": [
       "bluesky"
@@ -4393,7 +4393,7 @@
         "context": "Bluesky trend (other)"
       }
     ],
-    "seen": "2026-12-24T07:29:51+00:00"
+    "seen": "2026-12-24T19:01:26+00:00"
   },
   "joe russo says avengers: doomsday is a kids' movie": {
     "topic": "Joe Russo says Avengers: Doomsday is a kids' movie",
@@ -4553,5 +4553,112 @@
       }
     ],
     "seen": "2026-12-24T13:01:12+00:00"
+  },
+  "sekiro: no defeat anime": {
+    "topic": "Sekiro: No Defeat anime",
+    "angle": "Sekiro is becoming an anime. Sekiro: No Defeat arrives on Crunchyroll on January 6, so here's what to expect.",
+    "score": 1.71,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Sekiro: No Defeat | Official Trailer 3 | Crunchyroll",
+        "url": "https://youtu.be/9uAqB6fFYIk",
+        "context": "Sekiro: No Defeat is coming to Crunchyroll January 6th! ❄️ Check out our full Winter line-up! https://got.cr/cc-2027winter \n\nABOUT SEKIRO: NO DEFEAT\nThe time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth an"
+      }
+    ],
+    "seen": "2026-12-24T19:01:26+00:00"
+  },
+  "the legend of zelda movie first trailer": {
+    "topic": "The Legend of Zelda movie first trailer",
+    "angle": "The first Legend of Zelda movie trailer is out, with a release date of April 30, 2027. Here's what fans are noticing and why everyone is talking about it.",
+    "score": 1.58,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "The Legend of Zelda – Official Trailer",
+        "url": "https://youtu.be/nij2SeF120M",
+        "context": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. Learn more: https://ninten.do/6009xj51W\n\n#TheLegendofZeldaMovie\n\nVisit Nintendo.com for more info: https://ninten.do/6008Spp2s\n\nSubscribe for more Nintendo fun: https://goo.gl/HYYsot\n\nFollow Nintendo of America"
+      },
+      {
+        "source": "youtube",
+        "title": "Vinny reacts to the Legend of Zelda Movie Trailer",
+        "url": "https://youtu.be/UI0STXeVnwo",
+        "context": "December 22nd, 2026 Stream:\nVinny reacts to the Legend of Zelda Movie Trailer ► https://youtu.be/UI0STXeVnwo\n[Cut] Christmas VRChat Exploration Technical Difficulties ► https://youtu.be/H9VLUmb7bWY\nChristmas VRChat Exploration ► https://youtu.be/vpkvK0agTz8\nMaking of Bad Bad World (Red Vox) ► https:"
+      },
+      {
+        "source": "youtube",
+        "title": "My Reaction to the Zelda Movie's First Trailer",
+        "url": "https://youtu.be/1_r2-BX2Gzo",
+        "context": "The \"The Legend of Zelda\" Movie: The Trailer\n\nIf you like what I do, please consider supporting me on Patreon or becoming a YouTube member! Membership comes with access to the official ArloStuff Discord server, behind-the-scenes updates on unannounced projects, exclusive content, and early access to"
+      }
+    ],
+    "seen": "2026-12-24T19:01:26+00:00"
+  },
+  "3 body problem season 2": {
+    "topic": "3 Body Problem Season 2",
+    "angle": "3 Body Problem is back on January 14. Here's a recap of the science behind the show and what season 2 promises.",
+    "score": 1.55,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
+        "url": "https://youtu.be/_7NcHgMewJk",
+        "context": "We’ll keep fighting ’til the end.\r\n\r\nThe Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix.\r\n\r\nWatch on Netflix: https://www.netflix.com/title/81609456\r\n\r\nAbout Netflix:\r\nNetflix is one of the world’s leading entertainment services offering TV ser"
+      }
+    ],
+    "seen": "2026-12-24T19:01:26+00:00"
+  },
+  "norad's reply to peta about santa's reindeer": {
+    "topic": "NORAD's reply to PETA about Santa's reindeer",
+    "angle": "PETA asked NORAD to retire Santa's reindeer, and NORAD's one-line reply is being called a marketing masterclass. Here's the story behind the Santa tracker.",
+    "score": 1.4,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "norad response to peta",
+        "url": "",
+        "context": "PETA Asked NORAD to Retire Santa's Reindeer. Its One-Line Response Is a Marketing Masterclass in Protecting Your Founding Story | PETA asks NORAD to give Santa's sleigh an electric upgrade and retire Rudolph | Santa Claus dings PETA's push to replace his reindeer with electric sleigh"
+      }
+    ],
+    "seen": "2026-12-24T19:01:26+00:00"
+  },
+  "xo, kitty canceled at netflix": {
+    "topic": "XO, Kitty canceled at Netflix",
+    "angle": "Netflix quietly ended XO, Kitty after three seasons, with no season 4 or movie. Why do hit shows get cancelled?",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "xo kitty season 4",
+        "url": "",
+        "context": "Netflix quietly cancels hugely popular show after 3 seasons | ‘XO, Kitty’ Canceled at Netflix After Three Seasons; Won’t Return for Season 4 or Movie | Winnie the Pooh turns 101, say CoveredGeekly and PopBase"
+      }
+    ],
+    "seen": "2026-12-24T19:01:26+00:00"
   }
 }
