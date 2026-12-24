@@ -2,7 +2,7 @@
   "8a7ee34f": {
     "created": "2026-12-07T18:10:36+00:00",
     "day": "2026-12-07",
-    "status": "pending",
+    "status": "approved",
     "trend": {
       "topic": "Saint Nicholas Day: the real man behind Santa Claus",
       "angle": "Santa was a real 4th-century bishop. How a generous man from Myra became Santa Claus, and why December 6 is still celebrated in parts of Europe.",
@@ -159,7 +159,7 @@
   "b77081cf": {
     "created": "2026-12-09T12:55:58+00:00",
     "day": "2026-12-09",
-    "status": "pending",
+    "status": "rejected",
     "trend": {
       "topic": "Primitive accumulation",
       "angle": "A 19th-century economic idea is suddenly getting huge attention online. What does 'primitive accumulation' mean, and why do people keep coming back to it?",
@@ -237,7 +237,7 @@
   "2073a1eb": {
     "created": "2026-12-10T04:18:07+00:00",
     "day": "2026-12-10",
-    "status": "pending",
+    "status": "rejected",
     "trend": {
       "topic": "Primitive accumulation (Wikipedia spike)",
       "angle": "What 'primitive accumulation' means and why a 19th-century economic idea is suddenly being looked up everywhere.",
@@ -309,7 +309,7 @@
   "137d2bbb": {
     "created": "2026-12-10T19:01:58+00:00",
     "day": "2026-12-10",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "GTA VI at the Game Awards",
       "angle": "Why GTA 6 is expected to break records, and why people are calling it the 'Titanic' of gaming.",
@@ -387,7 +387,7 @@
   "44a62a9e": {
     "created": "2026-12-12T01:02:28+00:00",
     "day": "2026-12-12",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "Fury, Usyk and Joshua boxing talk",
       "angle": "Usyk says he's open to a Fury trilogy but has only two options for his next fight. What's on the table?",
@@ -535,7 +535,7 @@
   "7551d5e2": {
     "created": "2026-12-13T01:02:29+00:00",
     "day": "2026-12-13",
-    "status": "pending",
+    "status": "rejected",
     "trend": {
       "topic": "Punch the monkey",
       "angle": "Why is everyone suddenly talking about Punch, the monkey that went viral?",
@@ -693,7 +693,7 @@
   "61b72a50": {
     "created": "2026-12-14T01:02:35+00:00",
     "day": "2026-12-14",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "Avengers: Doomsday hype",
       "angle": "Avengers: Doomsday hits theaters December 18. What the new trailers and TV spots show about Doctor Doom and the Avengers vs X-Men tease.",
@@ -772,7 +772,7 @@
   "c023233d": {
     "created": "2026-12-14T01:03:46+00:00",
     "day": "2026-12-14",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "Heavyweight boxing names surging",
       "angle": "Why Bakole, Wilder, Joshua, Fury and Usyk are all trending at once: a quick guide to the heavyweight division.",
@@ -851,7 +851,7 @@
   "f8b17af7": {
     "created": "2026-12-15T01:02:11+00:00",
     "day": "2026-12-15",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "Avengers: Doomsday and Doctor Doom",
       "angle": "Why everyone is talking about Avengers: Doomsday. Doctor Doom is the villain, he has already arrived in Fortnite Reload, and the new footage and TV spots keep stirring up fan theories.",
@@ -933,7 +933,7 @@
   "5f4d2311": {
     "created": "2026-12-15T07:01:56+00:00",
     "day": "2026-12-15",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "Avengers: Doomsday hype (premiere, trailer, Fortnite tie-in)",
       "angle": "Why Avengers: Doomsday has everyone talking. The cast reunion at the premiere, Doctor Doom as the villain, and a Fortnite Reload island that lets you play as either side.",
@@ -1013,7 +1013,7 @@
   "7ab32533": {
     "created": "2026-12-16T01:02:13+00:00",
     "day": "2026-12-16",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "Avengers: Doomsday release, premiere and reviews",
       "angle": "Avengers: Doomsday has had its world premiere, one review calls it the worst film in Marvel history, and a Fortnite Doomsday Island tie-in is live. What's the buzz?",
@@ -1169,7 +1169,7 @@
   "83534f68": {
     "created": "2026-12-17T01:02:16+00:00",
     "day": "2026-12-17",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "Avengers: Doomsday critics reaction",
       "angle": "Marvel's biggest crossover is out, and some critics are panning it. Why this film matters so much to Marvel's future.",
@@ -1251,7 +1251,7 @@
   "1bea4fc2": {
     "created": "2026-12-17T01:03:27+00:00",
     "day": "2026-12-17",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "Shah Rukh Khan's KING trailer",
       "angle": "Why the Hindi trailer for Shah Rukh Khan's KING hit 88M views, and what we know about the Dec 24, 2026 release.",
@@ -1332,7 +1332,7 @@
   "cd0ef689": {
     "created": "2026-12-18T01:02:15+00:00",
     "day": "2026-12-18",
-    "status": "pending",
+    "status": "rejected",
     "trend": {
       "topic": "NYC Amazon delivery law",
       "angle": "New York City just passed a law that changes how Amazon delivers your packages. Here is what could be different at your door.",
@@ -1410,7 +1410,7 @@
   "f776a139": {
     "created": "2026-12-18T07:02:33+00:00",
     "day": "2026-12-18",
-    "status": "pending",
+    "status": "outdated",
     "trend": {
       "topic": "Avengers: Doomsday and the road to Secret Wars",
       "angle": "Why Avengers: Doomsday is dominating the internet. Chris Evans' return pitch, the post-credit scene (spoiler-free), and what it sets up for Secret Wars.",
@@ -1494,7 +1494,7 @@
   "b45d8936": {
     "created": "2026-12-19T01:03:11+00:00",
     "day": "2026-12-19",
-    "status": "pending",
+    "status": "outdated",
     "format": "catch_up",
     "trend": {
       "topic": "Avengers: Doomsday opening",
@@ -1601,7 +1601,7 @@
   "bce7da75": {
     "created": "2026-12-19T01:04:36+00:00",
     "day": "2026-12-19",
-    "status": "pending",
+    "status": "outdated",
     "format": "todays_index",
     "trend": {
       "topic": "Today's Index 2026-12-19",
@@ -1716,7 +1716,7 @@
   "e40275f3": {
     "created": "2026-12-20T01:03:48+00:00",
     "day": "2026-12-20",
-    "status": "pending",
+    "status": "outdated",
     "format": "weeks_index",
     "trend": {
       "topic": "The Week's Index 2026-12-20",
@@ -1952,7 +1952,7 @@
   "c8b97cd1": {
     "created": "2026-12-21T07:03:48+00:00",
     "day": "2026-12-21",
-    "status": "pending",
+    "status": "outdated",
     "format": "why_everyone",
     "trend": {
       "topic": "Christmas storm travel disruption",
@@ -2172,7 +2172,7 @@
   "8962dcd0": {
     "created": "2026-12-22T01:04:05+00:00",
     "day": "2026-12-22",
-    "status": "pending",
+    "status": "outdated",
     "format": "todays_index",
     "trend": {
       "topic": "Today's Index 2026-12-22",
