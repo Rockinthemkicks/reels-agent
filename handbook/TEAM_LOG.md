@@ -37,6 +37,12 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-24 02:01 · Workflow 02
+• Did: posted "Santa Was a Real Man: The True Story of Saint Nicholas" to youtube, facebook, instagram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-24 00:29 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Travis Scott GTA VI album track (early), Stockfish chess engine milestone (early), The Legend of Zelda live-action movie trailer (late)
@@ -403,14 +409,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-19 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday opening weekend (rising), Harvest now, decrypt later (early), Ah Meng the orangutan (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-19 10:42 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday opening and Marvel's Doctor Doom (rising), Harvest now, decrypt later (early), Ah Meng, the Singapore Zoo orangutan (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

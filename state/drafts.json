@@ -2,7 +2,7 @@
   "8a7ee34f": {
     "created": "2026-12-07T18:10:36+00:00",
     "day": "2026-12-07",
-    "status": "approved",
+    "status": "published",
     "trend": {
       "topic": "Saint Nicholas Day: the real man behind Santa Claus",
       "angle": "Santa was a real 4th-century bishop. How a generous man from Myra became Santa Claus, and why December 6 is still celebrated in parts of Europe.",
@@ -75,7 +75,22 @@
     "telegram": {
       "message_id": 5,
       "file_id": "BAACAgEAAxkDAAMFaxb2m6fI63UW-WzMVAJ2uoofZwYAAiEHAAIRobhEmsAIYOmWLeo9BA"
-    }
+    },
+    "published": {
+      "youtube": {
+        "ok": true,
+        "result": "https://youtube.com/shorts/Gs8PEC3l_Ws"
+      },
+      "facebook": {
+        "ok": true,
+        "result": "https://facebook.com/reel/1652152892674477"
+      },
+      "instagram": {
+        "ok": true,
+        "result": "instagram media 18140822083677384"
+      }
+    },
+    "published_at": "2026-12-24T09:01:23+00:00"
   },
   "d2019f30": {
     "created": "2026-12-08T11:56:21+00:00",
@@ -153,7 +168,8 @@
     },
     "telegram": {
       "message_id": 8,
-      "file_id": "BAACAgEAAxkDAAMIaxfwZdYJtdV9ovXUZjDdGJhuu4UAArwKAAKrMMFEAQt12tRjgZ09BA"
+      "file_id": "BAACAgEAAxkDAAMIaxfwZdYJtdV9ovXUZjDdGJhuu4UAArwKAAKrMMFEAQt12tRjgZ09BA",
+      "buttons": 2
     }
   },
   "b77081cf": {
@@ -529,7 +545,8 @@
     },
     "telegram": {
       "message_id": 54,
-      "file_id": "BAACAgEAAxkDAAM2axydYXUOOJFQac6pXrDAKiG1-dAAAkYIAAL5WeFEb2K5nHK4Hg09BA"
+      "file_id": "BAACAgEAAxkDAAM2axydYXUOOJFQac6pXrDAKiG1-dAAAkYIAAL5WeFEb2K5nHK4Hg09BA",
+      "buttons": 2
     }
   },
   "7551d5e2": {
@@ -687,7 +704,8 @@
     },
     "telegram": {
       "message_id": 66,
-      "file_id": "BAACAgEAAxkDAANCax3u4PeR6zrRTY_ZAAHh5qOmUHuzAAIDCwACmEXoRKtaVbZHcjs7PQQ"
+      "file_id": "BAACAgEAAxkDAANCax3u4PeR6zrRTY_ZAAHh5qOmUHuzAAIDCwACmEXoRKtaVbZHcjs7PQQ",
+      "buttons": 2
     }
   },
   "61b72a50": {
@@ -1163,7 +1181,8 @@
     },
     "telegram": {
       "message_id": 107,
-      "file_id": "BAACAgEAAxkDAANrayHjU8UvTA_kOwx0-9foe-8JJ0YAAh8KAAJ3LRBFOD8_83IoUOQ9BA"
+      "file_id": "BAACAgEAAxkDAANrayHjU8UvTA_kOwx0-9foe-8JJ0YAAh8KAAJ3LRBFOD8_83IoUOQ9BA",
+      "buttons": 2
     }
   },
   "83534f68": {
@@ -1946,7 +1965,8 @@
     },
     "telegram": {
       "message_id": 197,
-      "file_id": "BAACAgEAAxkDAAPFayjPB9hj7bRyL6iW3CRlvksRq4AAAhkJAAJrXkhFjPP1nknMWhc9BA"
+      "file_id": "BAACAgEAAxkDAAPFayjPB9hj7bRyL6iW3CRlvksRq4AAAhkJAAJrXkhFjPP1nknMWhc9BA",
+      "buttons": 2
     }
   },
   "c8b97cd1": {
@@ -2166,7 +2186,8 @@
     },
     "telegram": {
       "message_id": 211,
-      "file_id": "BAACAgEAAxkDAAPTaynMFpwasaqwpJHTuIWyNsCsKmUAAqYJAAJuUlBFyF4ZiLni-iU9BA"
+      "file_id": "BAACAgEAAxkDAAPTaynMFpwasaqwpJHTuIWyNsCsKmUAAqYJAAJuUlBFyF4ZiLni-iU9BA",
+      "buttons": 2
     }
   },
   "8962dcd0": {
@@ -2403,7 +2424,8 @@
     },
     "telegram": {
       "message_id": 228,
-      "file_id": "BAACAgEAAxkDAAPkaysdnT-CyZJufp1NnbJjN48N5pAAAhIJAAJuUlhFk1DdOyhFCHQ9BA"
+      "file_id": "BAACAgEAAxkDAAPkaysdnT-CyZJufp1NnbJjN48N5pAAAhIJAAJuUlhFk1DdOyhFCHQ9BA",
+      "buttons": 2
     }
   },
   "9e439c13": {
@@ -2514,7 +2536,8 @@
     },
     "telegram": {
       "message_id": 229,
-      "file_id": "BAACAgEAAxkDAAPlaysd9N2eG_65PoikjpTUaosRUpwAAhMJAAJuUlhFn3gQUlFPc3I9BA"
+      "file_id": "BAACAgEAAxkDAAPlaysd9N2eG_65PoikjpTUaosRUpwAAhMJAAJuUlhFn3gQUlFPc3I9BA",
+      "buttons": 2
     }
   }
 }
