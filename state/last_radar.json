@@ -1,95 +1,77 @@
 {
-  "at": "2026-12-24T19:01:26+00:00",
+  "at": "2026-12-24T19:34:28+00:00",
   "ranked": [
     {
-      "topic": "Sekiro: No Defeat anime",
-      "score": 1.71,
-      "stage": "early",
-      "growth": 2.6,
+      "topic": "Dutch court bans Meta glasses sales",
+      "score": 2.44,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "bluesky",
+        "google_news"
       ],
-      "why": "It combines a popular game IP with a dated release. Footage would be generic gaming and anime-style B-roll, not the trailer itself."
+      "why": "It is a fresh, non-partisan tech story with a clear hook and can be shown with generic tech and city footage."
     },
     {
-      "topic": "The Legend of Zelda movie first trailer",
+      "topic": "Avengers: Doomsday deleted scenes",
+      "score": 1.61,
+      "stage": "rising",
+      "growth": 1.2,
+      "sources": [
+        "bluesky",
+        "youtube"
+      ],
+      "why": "There is strong fan interest (1.1M views plus a Bluesky trend), but the signals are thin and some content may be speculation, so claims need careful checking."
+    },
+    {
+      "topic": "The Legend of Zelda movie trailer",
       "score": 1.58,
       "stage": "late",
-      "growth": 14.4,
+      "growth": 14.3,
       "sources": [
         "youtube"
       ],
-      "why": "Huge view count (15M) and broad appeal, with several reaction and analysis videos to draw facts from. It works with generic gaming and cinema stock footage. Check that no earlier draft of the trailer exists."
+      "why": "The official trailer has 15M views and several reaction and analysis videos, so interest is broad and there is plenty to explain."
     },
     {
-      "topic": "3 Body Problem Season 2",
-      "score": 1.55,
+      "topic": "Winter 2027 premieres: The Pitt S3, 3 Body Problem S2 and Sekiro: No Defeat",
+      "score": 1.54,
       "stage": "early",
-      "growth": 3.3,
+      "growth": 3.2,
       "sources": [
         "youtube"
       ],
-      "why": "It has a known premise and a firm date, and science visuals work as stock footage. Season 2 plot details are thin in the signal."
+      "why": "The dates are concrete and the trailers are popular, but they are three separate stories combined into one roundup."
     },
     {
-      "topic": "NORAD's reply to PETA about Santa's reindeer",
-      "score": 1.4,
+      "topic": "Ray Gunn on Netflix",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "It's a timely, light Christmas story with broad appeal and an easy visual (night sky, snow, reindeer). The signal only has the headline, so the exact quote must be verified before scripting."
-    },
-    {
-      "topic": "The Pitt Season 3",
-      "score": 1.15,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "It's a popular show with a firm date and 2.2M trailer views. The medical-drama setting is fiction, so it isn't a medical-advice risk, but the signal has few plot facts."
+      "why": "A star name and a concrete viewing figure give a clear hook, though the signal has limited detail on the plot."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 1.06,
+      "score": 1.05,
       "stage": "late",
-      "growth": 9.7,
+      "growth": 9.5,
       "sources": [
         "youtube"
       ],
-      "why": "Two trailer uploads with 5.7M and 2.2M views, plus a named cast, give enough facts. A trailer-based reel needs care with footage licensing."
+      "why": "The trailer has two uploads with 5.7M and 2.2M views, a named cast and a firm release date."
     },
     {
-      "topic": "Ancient demon head found at Heathrow",
-      "score": 1.03,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "It has strong curiosity appeal, but the signal is a title only, so the facts must be researched and confirmed before drafting."
-    },
-    {
-      "topic": "XO, Kitty canceled at Netflix",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It's a fresh announcement about a popular show, and the Netflix cancellation angle has broad appeal. Facts are limited to the headlines."
-    },
-    {
-      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
+      "topic": "Hollow Knight: Silksong - Steelslayer",
       "score": 0.93,
       "stage": "late",
-      "growth": 6.4,
+      "growth": 6.3,
       "sources": [
         "youtube"
       ],
-      "why": "It has a passionate fanbase and 4.8M teaser views, but the signal has few details beyond the year and the boss trio."
+      "why": "The teaser has 4.8M views and a passionate fanbase, but the signal only gives a few facts, so the script has to stay close to the teaser."
     }
   ]
 }

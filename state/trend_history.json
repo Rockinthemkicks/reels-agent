@@ -16598,10 +16598,6 @@
     "first_seen": "2026-12-17T22:52:31+00:00",
     "obs": [
       {
-        "t": "2026-12-23T01:00:46+00:00",
-        "volume": 414.0
-      },
-      {
         "t": "2026-12-23T07:00:57+00:00",
         "volume": 575.0
       },
@@ -16644,6 +16640,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1330.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1343.0
       }
     ]
   },
@@ -20436,10 +20436,6 @@
     "first_seen": "2026-12-18T19:01:11+00:00",
     "obs": [
       {
-        "t": "2026-12-20T06:30:48+00:00",
-        "volume": 130061.0
-      },
-      {
         "t": "2026-12-20T07:01:01+00:00",
         "volume": 131571.0
       },
@@ -20482,6 +20478,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 99840.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 101293.0
       }
     ]
   },
@@ -29728,10 +29728,6 @@
     "first_seen": "2026-12-20T13:01:16+00:00",
     "obs": [
       {
-        "t": "2026-12-23T01:00:46+00:00",
-        "volume": 22164.0
-      },
-      {
         "t": "2026-12-23T07:00:57+00:00",
         "volume": 23950.0
       },
@@ -29774,6 +29770,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 35124.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 35220.0
       }
     ]
   },
@@ -35130,10 +35130,6 @@
     "first_seen": "2026-12-21T19:00:43+00:00",
     "obs": [
       {
-        "t": "2026-12-23T01:00:46+00:00",
-        "volume": 1740201.0
-      },
-      {
         "t": "2026-12-23T07:00:57+00:00",
         "volume": 1877368.0
       },
@@ -35176,6 +35172,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2207393.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2210934.0
       }
     ]
   },
@@ -36726,10 +36726,6 @@
     "first_seen": "2026-12-22T01:00:54+00:00",
     "obs": [
       {
-        "t": "2026-12-22T13:01:02+00:00",
-        "volume": 2801.0
-      },
-      {
         "t": "2026-12-22T15:04:36+00:00",
         "volume": 2927.0
       },
@@ -36772,6 +36768,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 4050.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 4072.0
       }
     ]
   },
@@ -39382,10 +39382,6 @@
     "first_seen": "2026-12-22T19:01:18+00:00",
     "obs": [
       {
-        "t": "2026-12-23T01:00:46+00:00",
-        "volume": 9048732.0
-      },
-      {
         "t": "2026-12-23T07:00:57+00:00",
         "volume": 10992603.0
       },
@@ -39428,6 +39424,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 15259184.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 15292497.0
       }
     ]
   },
@@ -39435,10 +39435,6 @@
     "title": "Lee Know \"KNOW\" Trailer",
     "first_seen": "2026-12-22T19:01:18+00:00",
     "obs": [
-      {
-        "t": "2026-12-23T01:00:46+00:00",
-        "volume": 1159206.0
-      },
       {
         "t": "2026-12-23T07:00:57+00:00",
         "volume": 1384019.0
@@ -39482,6 +39478,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1984303.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1989772.0
       }
     ]
   },
@@ -40122,10 +40122,6 @@
     "first_seen": "2026-12-22T23:53:01+00:00",
     "obs": [
       {
-        "t": "2026-12-23T01:00:46+00:00",
-        "volume": 229671.0
-      },
-      {
         "t": "2026-12-23T07:00:57+00:00",
         "volume": 609999.0
       },
@@ -40168,6 +40164,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1114800.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1118635.0
       }
     ]
   },
@@ -40812,10 +40812,6 @@
     "first_seen": "2026-12-22T23:53:01+00:00",
     "obs": [
       {
-        "t": "2026-12-22T23:53:01+00:00",
-        "volume": 1357.0
-      },
-      {
         "t": "2026-12-23T01:00:46+00:00",
         "volume": 1382.0
       },
@@ -40858,6 +40854,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2809.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2839.0
       }
     ]
   },
@@ -42048,6 +42048,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 4809192.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 4830584.0
       }
     ]
   },
@@ -42158,6 +42162,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 556207.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 559363.0
       }
     ]
   },
@@ -42330,6 +42338,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1129156.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1135073.0
       }
     ]
   },
@@ -44092,6 +44104,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2750668.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2843093.0
       }
     ]
   },
@@ -44126,6 +44142,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 5716841.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 5740649.0
       }
     ]
   },
@@ -44208,6 +44228,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1828037.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1850048.0
       }
     ]
   },
@@ -44340,6 +44364,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2040.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2089.0
       }
     ]
   },
@@ -44516,6 +44544,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1638.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1672.0
       }
     ]
   },
@@ -45056,6 +45088,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 4069573.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 4192451.0
       }
     ]
   },
@@ -45086,6 +45122,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1836017.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1863309.0
       }
     ]
   },
@@ -45116,6 +45156,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2137617.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2174023.0
       }
     ]
   },
@@ -45146,6 +45190,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2630955.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2676441.0
       }
     ]
   },
@@ -45198,6 +45246,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 4679083.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 4690603.0
       }
     ]
   },
@@ -45242,6 +45294,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 676220.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 685313.0
       }
     ]
   },
@@ -45272,6 +45328,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 237713.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 242722.0
       }
     ]
   },
@@ -45394,6 +45454,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 838.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 839.0
       }
     ]
   },
@@ -45450,6 +45514,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1575.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1582.0
       }
     ]
   },
@@ -45534,6 +45602,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 4079.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 4097.0
       }
     ]
   },
@@ -45852,6 +45924,10 @@
       {
         "t": "2026-12-24T13:00:51+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
       }
     ]
   },
@@ -45992,6 +46068,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2051934.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2089962.0
       }
     ]
   },
@@ -46018,6 +46098,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1297579.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1326058.0
       }
     ]
   },
@@ -46128,6 +46212,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 9831.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 9846.0
       }
     ]
   },
@@ -46172,6 +46260,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 4144898
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 4144898
       }
     ]
   },
@@ -46193,6 +46285,10 @@
       },
       {
         "t": "2026-12-24T19:01:08+00:00",
+        "volume": 643320
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
         "volume": 643320
       }
     ]
@@ -46216,6 +46312,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 350912
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 350912
       }
     ]
   },
@@ -46237,6 +46337,10 @@
       },
       {
         "t": "2026-12-24T19:01:08+00:00",
+        "volume": 349810
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
         "volume": 349810
       }
     ]
@@ -46260,6 +46364,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 286401
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 286401
       }
     ]
   },
@@ -46281,6 +46389,10 @@
       },
       {
         "t": "2026-12-24T19:01:08+00:00",
+        "volume": 228492
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
         "volume": 228492
       }
     ]
@@ -46304,6 +46416,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 225857
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 225857
       }
     ]
   },
@@ -46325,6 +46441,10 @@
       },
       {
         "t": "2026-12-24T19:01:08+00:00",
+        "volume": 203809
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
         "volume": 203809
       }
     ]
@@ -46458,6 +46578,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 914768.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 916973.0
       }
     ]
   },
@@ -46480,6 +46604,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2163715.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2197812.0
       }
     ]
   },
@@ -46502,6 +46630,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 68458.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 70593.0
       }
     ]
   },
@@ -46524,6 +46656,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 733085.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 750959.0
       }
     ]
   },
@@ -46546,6 +46682,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 185594.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 189028.0
       }
     ]
   },
@@ -46568,6 +46708,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 112232.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 114948.0
       }
     ]
   },
@@ -46640,6 +46784,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 92961.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 95913.0
       }
     ]
   },
@@ -46661,6 +46809,10 @@
       },
       {
         "t": "2026-12-24T19:01:08+00:00",
+        "volume": 657.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
         "volume": 657.0
       }
     ]
@@ -46684,6 +46836,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 11425.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 11445.0
       }
     ]
   },
@@ -46705,6 +46861,10 @@
       },
       {
         "t": "2026-12-24T19:01:08+00:00",
+        "volume": 667.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
         "volume": 667.0
       }
     ]
@@ -46792,6 +46952,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 523.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 568.0
       }
     ]
   },
@@ -47182,6 +47346,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1338154.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1344597.0
       }
     ]
   },
@@ -47196,6 +47364,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 6716440.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 6923262.0
       }
     ]
   },
@@ -47210,6 +47382,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 767.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 799.0
       }
     ]
   },
@@ -47224,6 +47400,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 776.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 817.0
       }
     ]
   },
@@ -47238,6 +47418,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 260.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 261.0
       }
     ]
   },
@@ -47458,6 +47642,10 @@
       {
         "t": "2026-12-24T13:00:51+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
       }
     ]
   },
@@ -47477,6 +47665,10 @@
     "obs": [
       {
         "t": "2026-12-24T13:00:51+00:00",
+        "volume": 0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
         "volume": 0
       }
     ]
@@ -47538,6 +47730,10 @@
       {
         "t": "2026-12-24T13:00:51+00:00",
         "volume": 0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
       }
     ]
   },
@@ -47578,6 +47774,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 200.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 500.0
       }
     ]
   },
@@ -47588,6 +47788,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 200.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 500.0
       }
     ]
   },
@@ -47598,6 +47802,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 1000.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 5000.0
       }
     ]
   },
@@ -47607,6 +47815,10 @@
     "obs": [
       {
         "t": "2026-12-24T19:01:08+00:00",
+        "volume": 2000.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
         "volume": 2000.0
       }
     ]
@@ -47678,6 +47890,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 418124.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 450056.0
       }
     ]
   },
@@ -47688,6 +47904,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 372284.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 422826.0
       }
     ]
   },
@@ -47698,6 +47918,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 47613.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 57452.0
       }
     ]
   },
@@ -47708,6 +47932,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 182163.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 209808.0
       }
     ]
   },
@@ -47718,6 +47946,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 25178.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 29328.0
       }
     ]
   },
@@ -47728,6 +47960,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 238074.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 268962.0
       }
     ]
   },
@@ -47738,6 +47974,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 237444.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 252141.0
       }
     ]
   },
@@ -47748,6 +47988,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 720059.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 822335.0
       }
     ]
   },
@@ -47758,6 +48002,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 262018.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 277545.0
       }
     ]
   },
@@ -47768,6 +48016,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 150644.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 161936.0
       }
     ]
   },
@@ -47778,6 +48030,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 49918.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 62671.0
       }
     ]
   },
@@ -47788,6 +48044,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 538.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 571.0
       }
     ]
   },
@@ -47798,6 +48058,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 553.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 600.0
       }
     ]
   },
@@ -47808,6 +48072,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 309.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 340.0
       }
     ]
   },
@@ -47818,6 +48086,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 267.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 292.0
       }
     ]
   },
@@ -47828,6 +48100,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2720.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2747.0
       }
     ]
   },
@@ -47838,6 +48114,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 2620.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2628.0
       }
     ]
   },
@@ -47848,6 +48128,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 244.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 254.0
       }
     ]
   },
@@ -47858,6 +48142,10 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 410.0
+      },
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 443.0
       }
     ]
   },
@@ -47868,6 +48156,426 @@
       {
         "t": "2026-12-24T19:01:08+00:00",
         "volume": 570.0
+      }
+    ]
+  },
+  "wikipedia:the good the bad and the ugly": {
+    "title": "The Good, the Bad and the Ugly",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 81255
+      }
+    ]
+  },
+  "google_trends:ford suv toxic fumes recall": {
+    "title": "ford suv toxic fumes recall",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1000.0
+      }
+    ]
+  },
+  "google_trends:scarlett johansson netflix sci fi movie": {
+    "title": "scarlett johansson netflix sci-fi movie",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 1000.0
+      }
+    ]
+  },
+  "google_trends:national grid power outage": {
+    "title": "national grid power outage",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:bears injury report": {
+    "title": "bears injury report",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 2000.0
+      }
+    ]
+  },
+  "google_trends:msp airport": {
+    "title": "msp airport",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "google_trends:nfl today games": {
+    "title": "nfl today games",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 200.0
+      }
+    ]
+  },
+  "bluesky:rubio s christmas email to staff": {
+    "title": "Rubio's Christmas email to staff",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 148.0
+      }
+    ]
+  },
+  "google_news:the weather outside is frightful christmas eve travelers face delayed flights and flooded roads": {
+    "title": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:panetta on idea of cuba strikes it doesn t make a hell of a lot of sense": {
+    "title": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:house dems show their hand tap lawyer with history battling trump from impeachment to sanctuary cities": {
+    "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:how much snow storm reports from minnesota and neighboring states": {
+    "title": "How much snow? Storm reports from Minnesota and neighboring states",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:ukraine and russia accuse each other of violating u s brokered christmas ceasefire": {
+    "title": "Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:gop aides predict republicans will back democrats in blocking trump s red cross deal": {
+    "title": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:judge dismisses challenge to planned trump library in miami": {
+    "title": "Judge dismisses challenge to planned Trump library in Miami",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:police say man was fatally attacked on subway in late november": {
+    "title": "Police Say Man Was Fatally Attacked on Subway in Late November",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:how scott colom s victory spotlighted voting difficulties in mississippi": {
+    "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:poll americans are all over the place on who should run in 2028": {
+    "title": "Poll: Americans are all over the place on who should run in 2028",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:trump gives eisenkot the reins on hamas checks him on syria and leaves iran in a holding pattern": {
+    "title": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:bomb kills at least 27 people at funeral ceremony in northwestern pakistan": {
+    "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:pope at audience let us be filled with wonder at child jesus": {
+    "title": "Pope at Audience: Let us be filled with wonder at Child Jesus",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:afghanistan says it struck a pakistani intelligence facility pakistan denies it": {
+    "title": "Afghanistan says it struck a Pakistani intelligence facility. Pakistan denies it",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:trump will sign ai chip export control bill despite misgivings": {
+    "title": "Trump will sign AI chip export control bill despite misgivings",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:dutch court bans sales of meta glasses in the netherlands over privacy concerns": {
+    "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:stocks close higher in shortened session fueling hopes for santa claus rally into year end": {
+    "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:openai s altman warns ai has reached a turning point urges stronger federal oversight": {
+    "title": "OpenAI’s Altman warns AI has reached a turning point, urges stronger federal oversight",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:the best tech of 2026 wasn t the stuff companies wanted me to buy": {
+    "title": "The best tech of 2026 wasn’t the stuff companies wanted me to buy",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:lg is updating the webos home screen for 2027": {
+    "title": "LG Is Updating The webOS Home Screen For 2027",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:40 video games you may have missed in 2026": {
+    "title": "40 video games you may have missed in 2026",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:samsung galaxy s23 fe gets the one ui 9 0 beta update": {
+    "title": "Samsung Galaxy S23 FE gets the One UI 9.0 beta update",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:jk rowling thrashed over gender views by liberal media ahead of harry potter series release": {
+    "title": "JK Rowling thrashed over gender views by liberal media ahead of Harry Potter series release",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:popular rock band s founding member dies at 74 legendary is not used lightly here": {
+    "title": "Popular rock band’s founding member dies at 74: ‘Legendary is not used lightly here’",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:2026 nba christmas day games ranked lebron vs lakers spurs knicks finals rematch and renewed rivalries": {
+    "title": "2026 NBA Christmas Day games, ranked: LeBron vs. Lakers, Spurs-Knicks Finals rematch and renewed rivalries",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:bleacher report s expert week 16 2026 nfl picks": {
+    "title": "Bleacher Report's Expert Week 16 2026 NFL Picks",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:bucky irving deletes retirement post says things are improving": {
+    "title": "Bucky Irving deletes retirement post, says things are improving",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:patriots tommy devito has remarkable monday night football coincidence": {
+    "title": "Patriots’ Tommy DeVito Has Remarkable Monday Night Football Coincidence",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:christmas eve spacewalk disrupted by jammed connector in space station coolant system": {
+    "title": "Christmas Eve spacewalk disrupted by jammed connector in space station coolant system",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:biggest supermoon of 2026 dazzles skywatchers as december s full cold moon lights up the night photos": {
+    "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos)",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:the voyager 1 spacecraft returns science data again": {
+    "title": "The Voyager 1 Spacecraft Returns Science Data Again",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:public health officials warn rfk jr could undermine cdc s measles plan": {
+    "title": "Public health officials warn RFK Jr. could undermine CDC’s measles plan",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:stanford scientists discover a surprising way to reverse memory loss through the gut": {
+    "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
+      }
+    ]
+  },
+  "google_news:vdh investigating possible measles exposure at vcu medical center in richmond": {
+    "title": "VDH investigating possible measles exposure at VCU Medical Center in Richmond",
+    "first_seen": "2026-12-24T19:34:11+00:00",
+    "obs": [
+      {
+        "t": "2026-12-24T19:34:11+00:00",
+        "volume": 0
       }
     ]
   }

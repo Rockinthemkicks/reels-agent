@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-24 12:35 · Workflow 01
+• Did: drafted a Why Is Everyone Talking About…? reel about "Dutch court bans Meta glasses sales" (rising), sent for approval
+• Key findings: top trends: Dutch court bans Meta glasses sales (rising), Avengers: Doomsday deleted scenes (rising), The Legend of Zelda movie trailer (late)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-24 12:01 · Workflow 01
 • Did: no reel drafted this run: no new (non-repeat) trend scored 2.0 or more
 • Key findings: top trends: Sekiro: No Defeat anime (early), The Legend of Zelda movie first trailer (late), 3 Body Problem Season 2 (early)
@@ -402,16 +410,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – skipped "Dune: Part Three hits theaters" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-19 18:03 · Workflow 01
-• Did: drafted a The Week's Index reel about "The Week's Index 2026-12-20" (roundup), sent for approval
-• Key findings:
-   – top trends: Avengers: Doomsday (rising), Harvest now, decrypt later (early), Dune: Part Three and China's scrapped premiere (rising)
-   – skipped "Avengers: Doomsday" as a repeat of "Avengers: Doomsday (opening, premiere, reviews and critics reaction drafts)"
-   – skipped "Harvest now, decrypt later" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: couldn't make "Dune: Part Three and China's scrapped premiere" (The 40-Second Catch-Up): No JSON in model reply: **Not drafted: Dune: Part Three and China's scrapped premiere**
 ```
 

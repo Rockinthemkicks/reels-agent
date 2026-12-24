@@ -3743,7 +3743,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-23T23:45:18+00:00"
+    "seen": "2026-12-24T19:34:28+00:00"
   },
   "avengers: doomsday deleted scenes and russo brothers": {
     "topic": "Avengers: Doomsday deleted scenes and Russo brothers",
@@ -3877,7 +3877,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-24T19:01:26+00:00"
+    "seen": "2026-12-24T19:34:28+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -3985,7 +3985,7 @@
         "context": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. Learn more: https://ninten.do/6009xj51W\n\n#TheLegendofZeldaMovie\n\nVisit Nintendo.com for more info: https://ninten.do/6008Spp2s\n\nSubscribe for more Nintendo fun: https://goo.gl/HYYsot\n\nFollow Nintendo of America"
       }
     ],
-    "seen": "2026-12-23T23:45:18+00:00"
+    "seen": "2026-12-24T19:34:28+00:00"
   },
   "avengers: doomsday directors say 'these are kids' movies'": {
     "topic": "Avengers: Doomsday directors say 'these are kids' movies'",
@@ -4660,5 +4660,107 @@
       }
     ],
     "seen": "2026-12-24T19:01:26+00:00"
+  },
+  "dutch court bans meta glasses sales": {
+    "topic": "Dutch court bans Meta glasses sales",
+    "angle": "A Dutch court has banned sales of Meta's smart glasses in the Netherlands over privacy concerns. Why are cameras you wear on your face so contentious?",
+    "score": 2.44,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
+        "context": "Google News top story (AP News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Meta glasses Dutch court case",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/13a8a53c4548",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-24T19:34:28+00:00"
+  },
+  "avengers: doomsday deleted scenes": {
+    "topic": "Avengers: Doomsday deleted scenes",
+    "angle": "What was cut from Avengers: Doomsday? A breakdown of the original version and the Russo cut.",
+    "score": 1.61,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+        "url": "https://youtu.be/7nvgbJi1cqE",
+        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-24T19:34:28+00:00"
+  },
+  "winter 2027 premieres: the pitt s3, 3 body problem s2 and sekiro: no defeat": {
+    "topic": "Winter 2027 premieres: The Pitt S3, 3 Body Problem S2 and Sekiro: No Defeat",
+    "angle": "Three big January premieres: Sekiro: No Defeat on Jan 6, The Pitt S3 on Jan 7 and 3 Body Problem S2 on Jan 14. Here is what to watch first.",
+    "score": 1.54,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
+        "url": "https://youtu.be/_7NcHgMewJk",
+        "context": "We’ll keep fighting ’til the end.\r\n\r\nThe Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix.\r\n\r\nWatch on Netflix: https://www.netflix.com/title/81609456\r\n\r\nAbout Netflix:\r\nNetflix is one of the world’s leading entertainment services offering TV ser"
+      },
+      {
+        "source": "youtube",
+        "title": "Sekiro: No Defeat | Official Trailer 3 | Crunchyroll",
+        "url": "https://youtu.be/9uAqB6fFYIk",
+        "context": "Sekiro: No Defeat is coming to Crunchyroll January 6th! ❄️ Check out our full Winter line-up! https://got.cr/cc-2027winter \n\nABOUT SEKIRO: NO DEFEAT\nThe time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth an"
+      },
+      {
+        "source": "youtube",
+        "title": "The Pitt Season 3 | Official Trailer | HBO Max",
+        "url": "https://youtu.be/uGHNo4WRhe8",
+        "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
+      }
+    ],
+    "seen": "2026-12-24T19:34:28+00:00"
+  },
+  "ray gunn on netflix": {
+    "topic": "Ray Gunn on Netflix",
+    "angle": "Scarlett Johansson's new Netflix sci-fi action movie Ray Gunn racked up 10 million hours viewed in its first week. What is it, and why is it landing?",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "scarlett johansson netflix sci-fi movie",
+        "url": "",
+        "context": "‘Ray Gunn’ Hits Netflix Top Movies List in First Week | Scarlett Johansson's New Netflix Sci-Fi Action Movie Scores 10 Million Hours Viewed in 1 Week | Ray Gunn And Wildwood Prove That One Golden Rule Of Animation Still Matters"
+      }
+    ],
+    "seen": "2026-12-24T19:34:28+00:00"
   }
 }

@@ -92,7 +92,7 @@
     },
     "published_at": "2026-12-24T09:01:23+00:00",
     "stats": {
-      "views": 24,
+      "views": 30,
       "likes": 1,
       "comments": 0
     }
@@ -2542,6 +2542,116 @@
     "telegram": {
       "message_id": 229,
       "file_id": "BAACAgEAAxkDAAPlaysd9N2eG_65PoikjpTUaosRUpwAAhMJAAJuUlhFn3gQUlFPc3I9BA",
+      "buttons": 2
+    }
+  },
+  "e9b068d7": {
+    "created": "2026-12-24T19:35:44+00:00",
+    "day": "2026-12-24",
+    "status": "pending",
+    "format": "why_everyone",
+    "trend": {
+      "topic": "Dutch court bans Meta glasses sales",
+      "angle": "A Dutch court has banned sales of Meta's smart glasses in the Netherlands over privacy concerns. Why are cameras you wear on your face so contentious?",
+      "score": 2.44,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "google_news"
+      ]
+    },
+    "script": {
+      "title": "Dutch court bans Meta glasses sales",
+      "scenes": [
+        {
+          "text": "A Dutch court just banned Meta's smart glasses.",
+          "broll": [
+            "courthouse exterior",
+            "gavel closeup",
+            "smart glasses wearing"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Why's everyone talking about it? Because these glasses have a camera built in. Right on your face.",
+          "broll": [
+            "man wearing glasses",
+            "camera lens closeup",
+            "face closeup street"
+          ],
+          "image": ""
+        },
+        {
+          "text": "A court in the Netherlands has now banned their sales there, over privacy concerns.",
+          "broll": [
+            "Amsterdam canal",
+            "dutch flag",
+            "judge courtroom"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Why now? The ruling is fresh, and it's showing up on Bluesky and in top news stories at once.",
+          "broll": [
+            "phone scrolling news",
+            "social media feed",
+            "newspaper headlines"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Two details keep getting shared. First, it's a ban on sales in the Netherlands. Second, the reason is privacy.",
+          "broll": [
+            "store shelf empty",
+            "padlock closeup",
+            "person using phone"
+          ],
+          "image": ""
+        },
+        {
+          "text": "The question's simple. How would you know if someone nearby was filming?",
+          "broll": [
+            "crowded street walking",
+            "cafe people talking",
+            "camera recording red light"
+          ],
+          "image": ""
+        },
+        {
+          "text": "So would you be okay with a stranger wearing these next to you on the train?",
+          "broll": [
+            "train passengers sitting",
+            "subway commuters",
+            "person looking sideways"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "A Dutch court has banned sales of Meta's smart glasses in the Netherlands over privacy concerns. Would you be fine with a stranger wearing a camera next to you?",
+      "hashtags": [
+        "meta",
+        "smartglasses",
+        "privacy",
+        "netherlands",
+        "tech",
+        "technews",
+        "wearables",
+        "wheresthecamera"
+      ],
+      "youtube_title": "Dutch Court Bans Meta Smart Glasses Sales",
+      "fact_check": [
+        "A Dutch court has banned sales of Meta's smart glasses in the Netherlands (Google News top story, AP News)",
+        "The ban is over privacy concerns (Google News top story, AP News)",
+        "Meta's smart glasses have a built-in camera (general product knowledge, verify before posting)",
+        "The story is trending on Bluesky (science-tech) and appears in Google News, confirmed by 2 sources per the radar",
+        "The 'how would you know if someone's filming' line is a framing question, not a claim from the court ruling",
+        "No details about the court, date, ruling length or specific glasses model are stated, as none are in the source material"
+      ],
+      "narration": "A Dutch court just banned Meta's smart glasses. Why's everyone talking about it? Because these glasses have a camera built in. Right on your face. A court in the Netherlands has now banned their sales there, over privacy concerns. Why now? The ruling is fresh, and it's showing up on Bluesky and in top news stories at once. Two details keep getting shared. First, it's a ban on sales in the Netherlands. Second, the reason is privacy. The question's simple. How would you know if someone nearby was filming? So would you be okay with a stranger wearing these next to you on the train?"
+    },
+    "telegram": {
+      "message_id": 257,
+      "file_id": "BAACAgEAAxkDAAIBAWstdBCOk4PXcm2e9M59yuSmQ0bkAAKKCwACDXJwRYIFLfcodwS8PQQ",
       "buttons": 2
     }
   }
