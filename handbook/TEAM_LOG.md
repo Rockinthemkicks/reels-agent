@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-23 18:01 · Workflow 01
+• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Travis Scott track from the GTA VI album (early), Avengers: Doomsday and the Russo brothers (rising)
+• Next: waiting for your ✅ / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-23 16:45 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: The Legend of Zelda movie trailer (late), Avengers: Doomsday directors say 'these are kids' movies' (rising), Home Alone is Disney+'s No. 1 holiday movie (early)
@@ -402,13 +410,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday reactions and Doctor Doom theories (rising), Harvest now, decrypt later (early), Dune: Part Three hits theaters (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-18 23:23 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday box office and Secret Wars buzz (rising), Harvest now, decrypt later (early), Dune: Part Three hits theaters (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 503 Server Error: Service Unavailable for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 
