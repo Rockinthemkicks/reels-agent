@@ -37,6 +37,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-23 21:37 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ The Attention Index (@theattentionindex)
+   – facebook: ✅ Page "The Attention Index"
+   – instagram: ✅ @theattentionindexmedia
+   – tiktok: ✅ "The Attention Index" (display name)
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-23 18:01 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Travis Scott track from the GTA VI album (early), Avengers: Doomsday and the Russo brothers (rising)
@@ -400,14 +411,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-19 06:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday reviews and reactions (rising), Harvest now, decrypt later (early), Dune: Part Three release and China pulling screenings (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-19 00:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday reactions and Doctor Doom theories (rising), Harvest now, decrypt later (early), Dune: Part Three hits theaters (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
