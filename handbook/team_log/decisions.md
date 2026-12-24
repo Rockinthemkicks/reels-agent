@@ -53,3 +53,6 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 
 ### 2026-12-22 — approved by the owner (draft pause)
 - APPROVED: Pause new drafts while 10 or more are waiting, with one Telegram reminder (the Dec 21 Workflow 01 proposal).
+
+### 2026-12-24 — approved by the owner (outdated button)
+- APPROVED: A 🕒 Outdated button clears an old draft without counting as a dislike, in the topics to avoid or in the approval rate by series. ❌ still means "avoid topics like this".

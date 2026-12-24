@@ -159,3 +159,44 @@ def test_paused_run_makes_no_paid_calls(env):
     env.setattr(mr, "make_one", lambda *a: pytest.fail("drafted while paused"))
     telegram(env, [])
     mr.main()
+
+
+def test_outdated_clears_without_a_lesson(env):
+    from reels import learn
+    drafts = {f"d{i}": {**copy.deepcopy(DRAFT), "format": "todays_index", "trend": {"topic": f"T{i}"}} for i in range(1, 5)}
+    state.save("drafts", drafts)
+    telegram(env, [{**tap("outdated"), "update_id": 5}])
+    env.setattr(publish, "publish_all", lambda *a: pytest.fail("posted an outdated draft"))
+    pa.main()
+    saved = state.load("drafts", {})
+    assert saved["d1"]["status"] == "outdated"
+    for d in saved.values():
+        d["status"] = "outdated"
+    assert learn.learnings(saved) == ""
+    for d in saved.values():
+        d["status"] = "rejected"
+    assert "T1" in learn.learnings(saved) and "0/4 approved" in learn.learnings(saved)
+
+
+def test_waiting_drafts_get_new_buttons_once(env):
+    drafts = {f"d{i}": {**copy.deepcopy(DRAFT), "telegram": {"file_id": "f", "message_id": i}} for i in range(1, 5)}
+    drafts["d4"]["status"] = "rejected"
+    state.save("drafts", drafts)
+    edits, mode = [], {"drop": True}
+
+    def fake(verb, url, **kw):
+        if url.endswith("getUpdates"):
+            return Resp()
+        mid = kw["data"]["message_id"]
+        if mid == 2 and mode["drop"]:
+            raise requests.ConnectionError("reset")
+        edits.append(mid)
+        assert f"outdated:d{mid}" in kw["data"]["reply_markup"]
+        return Resp(400, {"ok": False, "description": "message to edit not found"}) if mid == 3 else Resp()
+    env.setattr(review.requests, "request", fake)
+    pa.main()                     # connection drops at the second draft: the run still succeeds
+    assert edits == [1]
+    mode["drop"] = False
+    pa.main()
+    pa.main()
+    assert edits == [1, 2, 3]     # each once, a deleted message isn't retried, decided drafts untouched

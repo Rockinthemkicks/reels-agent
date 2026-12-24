@@ -28,6 +28,7 @@ def refresh_stats(drafts: dict) -> None:
 
 
 def learnings(drafts: dict) -> str:
+    # "outdated" drafts are left out on purpose: they were cleared for age, not disliked.
     out = ""
     rejected = [d["trend"]["topic"] for d in drafts.values() if d.get("status") == "rejected"][-5:]
     if rejected:

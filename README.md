@@ -3,8 +3,8 @@
 An AI agent that watches the internet for trends **while they're still small**, writes a short
 faceless explainer reel about the best one, voices it, cuts it to stock footage with animated
 captions, and sends it to you on Telegram. Tap **✅ Post everywhere** and it goes to
-YouTube Shorts, Facebook Reels, Instagram Reels and TikTok. Tap **❌ Skip** and it learns to
-avoid topics like that.
+YouTube Shorts, Facebook Reels, Instagram Reels and TikTok. Tap **❌ Not for me** and it
+learns to avoid topics like that; tap **🕒 Outdated** to clear a good topic that simply got old.
 
 ```
 every 6h ─► Trend radar ─► score "how early" ─► Claude writes script ─► ElevenLabs voice
@@ -86,7 +86,7 @@ switch to `direct`. (TikTok refresh tokens last a year; rerun the script when it
 
 ## Daily use
 - 📡 Radar arrives every 6 hours; drafts arrive with it (max 2/day — change in `config.yaml`).
-- Read the **fact-check list** under each draft, then tap ✅ or ❌.
+- Read the **fact-check list** under each draft, then tap ✅, 🕒 (outdated, no lesson learned) or ❌ (avoid topics like this).
 - Approved reels post within the hour, or immediately if you hit **Run workflow** on
   *Post approved reels* (works from the GitHub mobile app).
 - The agent pulls YouTube view counts for everything it posted and tells the scriptwriter which
