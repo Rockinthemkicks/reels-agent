@@ -3301,7 +3301,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-24T07:29:51+00:00"
+    "seen": "2026-12-24T13:01:12+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -3877,7 +3877,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-24T07:29:51+00:00"
+    "seen": "2026-12-24T13:01:12+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -4260,7 +4260,7 @@
         "context": "Bluesky trend (science-tech)"
       }
     ],
-    "seen": "2026-12-24T07:01:24+00:00"
+    "seen": "2026-12-24T13:01:12+00:00"
   },
   "hollow knight: silksong – steelslayer expansion": {
     "topic": "Hollow Knight: Silksong – Steelslayer expansion",
@@ -4355,12 +4355,12 @@
         "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
       }
     ],
-    "seen": "2026-12-24T07:29:51+00:00"
+    "seen": "2026-12-24T13:01:12+00:00"
   },
   "hollow knight: silksong - steelslayer expansion": {
     "topic": "Hollow Knight: Silksong - Steelslayer expansion",
-    "angle": "Silksong is getting Steelslayer in 2027, and the teaser shows a trio of lethal assassins. Here's what's coming.",
-    "score": 1.01,
+    "angle": "Silksong's first big expansion, Steelslayer, is coming in 2027 with a trio of lethal assassins. Here is what the teaser reveals.",
+    "score": 1.13,
     "stage": "late",
     "sources": [
       "youtube"
@@ -4374,7 +4374,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-24T07:29:51+00:00"
+    "seen": "2026-12-24T13:01:12+00:00"
   },
   "ancient demon head found at heathrow": {
     "topic": "Ancient demon head found at Heathrow",
@@ -4394,5 +4394,164 @@
       }
     ],
     "seen": "2026-12-24T07:29:51+00:00"
+  },
+  "joe russo says avengers: doomsday is a kids' movie": {
+    "topic": "Joe Russo says Avengers: Doomsday is a kids' movie",
+    "angle": "Joe Russo called Avengers: Doomsday a kids' movie, and Marvel fans are not happy. What he actually said and why people are arguing.",
+    "score": 2.79,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Joe Russo Says ‘Avengers: Doomsday’ Is a Kids’ Movie, and Marvel Fans Are Not Taking It Well",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwSWFMTkZEb3hDcmV2Zk1hRWhSUzROYVo1MFJnMWdjSWNJcUh0QnBRQUF3ZEo2WDFMZEpTZ3ZVYTNMV3pXTVlSSG8xdkk3T2oxZzNPRzJzMFlsOHcxTjV3TWNR?oc=5",
+        "context": "Google News top story (IMDb)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Russo brothers' remarks about fans",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c1737bbacc1a",
+        "context": "Bluesky trend (entertainment)"
+      },
+      {
+        "source": "youtube",
+        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
+        "url": "https://youtu.be/7nvgbJi1cqE",
+        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
+      }
+    ],
+    "seen": "2026-12-24T13:01:12+00:00"
+  },
+  "ai finds a nuclear test flash in a 1968 space photo": {
+    "topic": "AI finds a nuclear test flash in a 1968 space photo",
+    "angle": "A 1968 photo from space sat in an archive for decades. Now AI has found the flash of a nuclear test hidden in it.",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLVgyRW5PbHNMeVlGWjZOVFB6NzBib1dVNC1fQVhreWZoeklGalBCX1lSem1QQS1JVTlEdEVsQkNOZ004d1NLelFGdGhnNUNyV3NVTUdjaDNmSmRlQnVGYW11c0o1Ul9LUklPXzVsRE9HZ0RkUkg3ZlJTZHl0RHBGRnRrNkZJMjB0QUhMcTYzWElnVElxQVVZbEIyRFNVaUgzSFRScWw4eDIwSDRoVW9QWjNmX3VRMkU?oc=5",
+        "context": "Google News top story (The New York Times)"
+      }
+    ],
+    "seen": "2026-12-24T13:01:12+00:00"
+  },
+  "winter tv and anime returns: 3 body problem s2, the pitt s3, sekiro: no defeat": {
+    "topic": "Winter TV and anime returns: 3 Body Problem S2, The Pitt S3, Sekiro: No Defeat",
+    "angle": "Three big January premieres to know about: 3 Body Problem S2 (Jan 14), The Pitt S3 (Jan 7), Sekiro: No Defeat (Jan 6).",
+    "score": 1.61,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
+        "url": "https://youtu.be/_7NcHgMewJk",
+        "context": "We’ll keep fighting ’til the end.\r\n\r\nThe Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix.\r\n\r\nWatch on Netflix: https://www.netflix.com/title/81609456\r\n\r\nAbout Netflix:\r\nNetflix is one of the world’s leading entertainment services offering TV ser"
+      },
+      {
+        "source": "youtube",
+        "title": "The Pitt Season 3 | Official Trailer | HBO Max",
+        "url": "https://youtu.be/uGHNo4WRhe8",
+        "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
+      },
+      {
+        "source": "youtube",
+        "title": "Sekiro: No Defeat | Official Trailer 3 | Crunchyroll",
+        "url": "https://youtu.be/9uAqB6fFYIk",
+        "context": "Sekiro: No Defeat is coming to Crunchyroll January 6th! ❄️ Check out our full Winter line-up! https://got.cr/cc-2027winter \n\nABOUT SEKIRO: NO DEFEAT\nThe time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth an"
+      }
+    ],
+    "seen": "2026-12-24T13:01:12+00:00"
+  },
+  "dutch court halts meta smart glasses sales": {
+    "topic": "Dutch court halts Meta smart glasses sales",
+    "angle": "A Dutch court has ordered Meta to stop selling its smart glasses in the Netherlands. Why, and what it means for wearable cameras.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQa3kwTmZ0QUV3TVBXNUNSOEVtNzJxMUFIa3JWYlUyYXZsaHctaHE5X3F6WmEwc3NzM0hrQ0NLLTBBbThaM2ZhZEp1eUZoamg3QWdadDR0blJfeVlrUG96dVctMWQ3cGp6TkQ5aVhWM0taMk9fR1B0U0NhLVF6WGwtbEh2WnpzWUQzc1lVaXJmYVFrdTZa0gGaAUFVX3lxTE5pYlE1bVF2YWxDemJkYlFqQU1aTGhuWWtwR1ZrT3gwTHNOdjNhS2xrWnVkTnBpWUsxNVVTcG41VlRJRzFrNWpvaHo1V1Zac1dlMzd0UHRma2dHVlFpZFB6ZUswYUl5ay1LZ1RldkZxMm9RV0NiamJ1elpNMUdmVGMxcWdwdHNpTjBaVWFCRHNFek5VZ1Z0Ti1ZQmc?oc=5",
+        "context": "Google News top story (CNBC)"
+      }
+    ],
+    "seen": "2026-12-24T13:01:12+00:00"
+  },
+  "spacewalk to replace failed cooling loop on the space station": {
+    "topic": "Spacewalk to replace failed cooling loop on the space station",
+    "angle": "Astronauts are going out on an urgent spacewalk to replace a failed cooling loop on the ISS. Why a cooling loop matters so much in space.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Astronauts head out for urgent spacewalk to replace failed cooling loop on space station",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9xOEhWQmNRcHJQRXVfX1BIYm1XOEVFUVlkNUtqbjI1cUw2R1diWXczdU1rc2dwODB2TUJubllNcDUyUlA3cUtoT2ZSVHFKeTVvam4xM19NX0JtNGhycnV0cEtKNzhqVzlHUTlrMVJleDF5Q1N2V3NVSWtYSHM?oc=5",
+        "context": "Google News top story (CNN)"
+      }
+    ],
+    "seen": "2026-12-24T13:01:12+00:00"
+  },
+  "ancient demon head at heathrow": {
+    "topic": "Ancient demon head at Heathrow",
+    "angle": "An ancient demon head turned up at Heathrow Airport. What is it, where is it from, and how did it get there?",
+    "score": 1.26,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Ancient demon head at Heathrow",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/368373a82060",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-24T13:01:12+00:00"
+  },
+  "emily in paris ending": {
+    "topic": "Emily in Paris ending",
+    "angle": "Emily in Paris is saying au revoir. What the ending means for the show and how a Paris-set series became so popular.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "‘Emily in Paris’ Says Au Revoir",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnREbG1jSVRFSDYtdXBrdjRBTnN1ZmQ2NHBsQm5Wd2t3SEZxSlFQOFJvbFp0OXBxQ1V2bjBGNlVhQTZNUE5WRG5uX0dMVHhGR0M2NXg4aDlpOXhEeFl4dWVuQUhpbk9TRXVLOFJmZnJxVWh3Y0JORkItSVdXYm4tcTdKODFMWDEzRm04?oc=5",
+        "context": "Google News top story (The New York Times)"
+      }
+    ],
+    "seen": "2026-12-24T13:01:12+00:00"
   }
 }

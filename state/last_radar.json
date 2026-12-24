@@ -1,95 +1,127 @@
 {
-  "at": "2026-12-24T07:29:51+00:00",
+  "at": "2026-12-24T13:01:12+00:00",
   "ranked": [
     {
-      "topic": "Travis Scott GTA VI album track",
-      "score": 2.18,
-      "stage": "early",
-      "growth": 9.3,
+      "topic": "Joe Russo says Avengers: Doomsday is a kids' movie",
+      "score": 2.79,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
+        "bluesky",
+        "google_news",
         "youtube"
       ],
-      "why": "It has 2.1M views, but GTA VI has been drafted several times recently, so only draft it if there's a clearly new development."
+      "why": "A strong fan-debate hook with signals across three sources. The exact quote must be verified, and the 'deleted scenes' video should not be treated as fact."
     },
     {
       "topic": "Stockfish chess engine milestone",
-      "score": 2.0,
+      "score": 1.94,
       "stage": "early",
-      "growth": 7.0,
+      "growth": 6.4,
       "sources": [
         "youtube"
       ],
-      "why": "Chess has curiosity appeal and 1.5M views, but the signal has no details on what actually happened, so the claim needs checking first."
+      "why": "A solid explainer angle, but the signal gives few concrete facts, and the clickbait title may overstate what actually happened."
     },
     {
       "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 1.67,
+      "score": 1.63,
       "stage": "late",
-      "growth": 17.7,
+      "growth": 16.0,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has about 14.7M views and broad appeal, and generic gaming and fantasy footage can cover it. Skip the casting culture-war angle in signal 53 and stick to the trailer itself."
+      "why": "Huge broad-appeal franchise, a trailer with many visible details to break down, and plenty of reaction signals. Skip the casting culture-war angle in signal 57."
     },
     {
-      "topic": "Sekiro: No Defeat anime on Crunchyroll",
-      "score": 1.49,
+      "topic": "AI finds a nuclear test flash in a 1968 space photo",
+      "score": 1.63,
       "stage": "early",
-      "growth": 3.0,
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "Gaming-to-anime adaptations draw a broad audience, but the signals give limited detail."
+      "why": "A surprising mix of AI and Cold War history with strong curiosity. The signal has only a headline, so the facts must be verified before drafting."
     },
     {
-      "topic": "The Pitt Season 3 premiere",
-      "score": 1.21,
+      "topic": "Winter TV and anime returns: 3 Body Problem S2, The Pitt S3, Sekiro: No Defeat",
+      "score": 1.61,
       "stage": "early",
-      "growth": 1.7,
+      "growth": 3.7,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 2.1M views and a confirmed premiere date, but the signals say little about the plot. Needs extra fact-checking."
+      "why": "A useful roundup built on official release dates, though the three items have only a loose link."
     },
     {
-      "topic": "Anything But Ghosts trailer",
-      "score": 1.19,
-      "stage": "late",
-      "growth": 14.7,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The trailer has 5M+ views and a clear premise, with a May 7 theatrical date and a named cast (Aaron Paul, Bryce Dallas Howard, David Harbour). The signals give only a thin plot summary."
-    },
-    {
-      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
-      "score": 1.01,
-      "stage": "late",
-      "growth": 8.2,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The teaser has 4.3M views and a passionate fanbase, but the signals give few details beyond the 2027 date and the assassin trio."
-    },
-    {
-      "topic": "Ancient demon head found at Heathrow",
-      "score": 1.01,
+      "topic": "Dutch court halts Meta smart glasses sales",
+      "score": 1.39,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A fresh tech story with broad appeal. The reason for the ruling needs to be confirmed in the source article."
+    },
+    {
+      "topic": "Spacewalk to replace failed cooling loop on the space station",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Space stories visualise well with stock footage and explain easily. Keep the script to confirmed facts and no speculation about danger to the crew."
+    },
+    {
+      "topic": "Ancient demon head at Heathrow",
+      "score": 1.26,
+      "stage": "early",
+      "growth": 1.1,
       "sources": [
         "bluesky"
       ],
-      "why": "It's a surprising, curious hook, but the signal has no context, so the facts must be verified before drafting."
+      "why": "A quirky, curiosity-driven hook. The signal has only a title, so the facts need to be found before drafting."
     },
     {
-      "topic": "Costco cuts prices using tariff refunds",
-      "score": 1.0,
+      "topic": "Emily in Paris ending",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.5,
       "sources": [
-        "google_trends"
+        "google_news"
       ],
-      "why": "It's relatable to shoppers and not financial advice, but the figures are partial and need verifying."
+      "why": "A well-known show with broad appeal, but the signal gives only a headline."
+    },
+    {
+      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
+      "score": 1.13,
+      "stage": "late",
+      "growth": 7.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A passionate fanbase and a 4.5M-view teaser. Stock footage will be generic, so the script has to rely on the facts in the teaser description."
+    },
+    {
+      "topic": "Anything But Ghosts trailer",
+      "score": 1.12,
+      "stage": "late",
+      "growth": 11.7,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A trailer with 5.5M views plus a second upload, a known cast and a clear premise."
+    },
+    {
+      "topic": "Realistic AI videos blur reality",
+      "score": 1.07,
+      "stage": "early",
+      "growth": 1.2,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A relatable topic, but the signal is a generic trend with no specific event behind it."
     }
   ]
 }

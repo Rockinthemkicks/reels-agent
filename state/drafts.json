@@ -90,7 +90,12 @@
         "result": "instagram media 18140822083677384"
       }
     },
-    "published_at": "2026-12-24T09:01:23+00:00"
+    "published_at": "2026-12-24T09:01:23+00:00",
+    "stats": {
+      "views": 11,
+      "likes": 0,
+      "comments": 0
+    }
   },
   "d2019f30": {
     "created": "2026-12-08T11:56:21+00:00",
