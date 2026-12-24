@@ -1,87 +1,107 @@
 {
-  "at": "2026-12-24T01:01:12+00:00",
+  "at": "2026-12-24T07:01:24+00:00",
   "ranked": [
     {
-      "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 2.86,
-      "stage": "late",
-      "growth": 48.9,
+      "topic": "Avengers: Doomsday post-credits scenes and Russo Cut",
+      "score": 2.84,
+      "stage": "rising",
+      "growth": 1.6,
       "sources": [
-        "wikipedia",
+        "bluesky",
+        "google_trends",
         "youtube"
       ],
-      "why": "It has huge views, broad appeal, and plenty of material for a breakdown. Generic fantasy stock footage can cover it. Check last 7 days of drafts for a near-duplicate. Leave out the casting culture-war angle (signal 33)."
+      "why": "It's a broad-appeal film topic with several search and trend signals. The deleted-scenes claims need careful fact-checking, and the Russo remarks need a source."
     },
     {
       "topic": "Travis Scott track from the GTA VI album",
-      "score": 2.27,
+      "score": 2.62,
       "stage": "early",
-      "growth": 10.6,
+      "growth": 9.4,
       "sources": [
         "youtube"
       ],
-      "why": "GTA VI has strong interest, but it has been drafted three times recently. Only draft if there is a clear new development. Leave out signal 21, a negative review of unclear reliability."
+      "why": "It has 2M+ views, but GTA VI has been drafted three times already. Only proceed if the album is clearly a new angle, and say so in the report."
     },
     {
-      "topic": "Avengers: Doomsday and the Russo brothers",
-      "score": 1.88,
-      "stage": "rising",
-      "growth": 1.8,
+      "topic": "The Legend of Zelda live-action movie trailer",
+      "score": 1.89,
+      "stage": "late",
+      "growth": 17.9,
       "sources": [
-        "bluesky",
         "youtube"
       ],
-      "why": "Marvel has broad appeal and the video has 1M+ views. The deleted-scenes claim is unverified, so only report what the Russos have confirmed."
+      "why": "The trailer has 14M+ views, huge broad appeal and a clear release date. The casting culture-war angle (id 37) should be left out."
     },
     {
       "topic": "Sekiro: No Defeat anime on Crunchyroll",
-      "score": 1.57,
+      "score": 1.8,
       "stage": "early",
-      "growth": 3.4,
+      "growth": 3.0,
       "sources": [
         "youtube"
       ],
-      "why": "A game-to-anime adaptation has crossover appeal and a firm date. Facts are thin beyond the trailer description."
+      "why": "It has a clear date, a popular game IP and a trailer, and it works with generic footage."
     },
     {
-      "topic": "Anything But Ghosts trailer (Curry Barker)",
-      "score": 1.28,
+      "topic": "Anything But Ghosts trailer",
+      "score": 1.4,
       "stage": "late",
-      "growth": 19.0,
+      "growth": 15.0,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer is trending strongly (4.4M+ views), and the premise is a clear, curiosity-driven hook. Spooky stock footage suits it."
+      "why": "The official trailer has 5M+ views, an in-theatres date of May 7, and a named director and cast to explain."
     },
     {
-      "topic": "Hollow Knight: Silksong - Steelslayer expansion teaser",
-      "score": 1.25,
-      "stage": "late",
-      "growth": 9.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The teaser has about 3.9M views and a passionate fanbase. It is a free expansion, which makes a strong hook, and the signals give enough facts."
-    },
-    {
-      "topic": "The Pitt Season 3 trailer",
-      "score": 1.25,
+      "topic": "The Pitt Season 3 premiere",
+      "score": 1.22,
       "stage": "early",
-      "growth": 1.8,
+      "growth": 1.7,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 2M+ views and a clear premiere date. Facts are limited to the trailer description, and the show's medical setting needs careful handling."
+      "why": "The trailer has 2M+ views and a firm premiere date. The signals contain few plot facts, and it's a medical drama, so it must avoid any medical advice."
     },
     {
-      "topic": "Harry Potter coffee creamers at Walmart",
+      "topic": "Realistic AI videos blur reality",
+      "score": 1.14,
+      "stage": "early",
+      "growth": 1.4,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "It has broad appeal and works with generic tech footage, but the signal is thin on specifics."
+    },
+    {
+      "topic": "Hollow Knight: Silksong – Steelslayer expansion",
+      "score": 1.01,
+      "stage": "late",
+      "growth": 8.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The teaser has 4M+ views and a dedicated fanbase, but the signals give only a few facts."
+    },
+    {
+      "topic": "Costco cuts prices using tariff refunds",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "It is a light, widely appealing story that works with stock footage of coffee and magic. The signals are thin and need fact-checking on flavors and dates."
+      "why": "It's a relatable consumer story with generic retail footage, but it needs a careful, non-partisan, non-financial-advice framing."
+    },
+    {
+      "topic": "Toyotarou brings back Dragon Ball's first movie villain",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "It has strong fandom appeal, but the signals don't name the villain, so we'd need to verify."
     }
   ]
 }
