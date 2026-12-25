@@ -37,6 +37,12 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-24 17:01 · Workflow 02
+• Did: posted "SpaceX Just Caught Both Halves of Starship" to youtube, facebook, instagram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-24 12:35 · Workflow 01
 • Did: drafted a Why Is Everyone Talking About…? reel about "Dutch court bans Meta glasses sales" (rising), sent for approval
 • Key findings: top trends: Dutch court bans Meta glasses sales (rising), Avengers: Doomsday deleted scenes (rising), The Legend of Zelda movie trailer (late)
@@ -397,17 +403,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-20 00:02 · Workflow 01
 • Did: Run finished
 • Key findings: top trends: none above the bar
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-19 23:31 · Workflow 01
-• Did: Run finished
-• Key findings:
-   – top trends: Avengers: Doomsday release and reactions (rising), Dune: Part Three hits theaters (rising), Christmas week storm threatens holiday travel (early)
-   – skipped "Avengers: Doomsday release and reactions" as a repeat of "Avengers: Doomsday reactions and Doctor Doom theories / Avengers: Doomsday critics reaction / Avengers: Doomsday and the road to Secret Wars"
-   – skipped "Dune: Part Three hits theaters" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
 ```

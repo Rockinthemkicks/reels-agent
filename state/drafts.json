@@ -2436,7 +2436,7 @@
   "9e439c13": {
     "created": "2026-12-23T01:03:48+00:00",
     "day": "2026-12-23",
-    "status": "approved",
+    "status": "published",
     "format": "why_everyone",
     "trend": {
       "topic": "SpaceX first double catch of Starship",
@@ -2543,7 +2543,22 @@
       "message_id": 229,
       "file_id": "BAACAgEAAxkDAAPlaysd9N2eG_65PoikjpTUaosRUpwAAhMJAAJuUlhFn3gQUlFPc3I9BA",
       "buttons": 2
-    }
+    },
+    "published": {
+      "youtube": {
+        "ok": true,
+        "result": "https://youtube.com/shorts/H6lb8pYFprI"
+      },
+      "facebook": {
+        "ok": true,
+        "result": "https://facebook.com/reel/3127249830956564"
+      },
+      "instagram": {
+        "ok": true,
+        "result": "instagram media 18001220226064107"
+      }
+    },
+    "published_at": "2026-12-25T00:01:37+00:00"
   },
   "e9b068d7": {
     "created": "2026-12-24T19:35:44+00:00",
