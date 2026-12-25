@@ -37,6 +37,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-25 00:02 · Workflow 01
+• Did: drafted a Early Signal reel about "The Further Mis-Adventures of Cliff Booth" (early), sent for approval
+• Key findings:
+   – top trends: Santa tracking on Christmas Eve (early), The Further Mis-Adventures of Cliff Booth (early), 3 Body Problem Season 2 (early)
+   – skipped "Santa tracking on Christmas Eve" as a repeat of "Santa trackers: how they follow Santa live"
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-24 18:02 · Workflow 01
 • Did: drafted a Early Signal reel about "Santa trackers: how they follow Santa live" (early), sent for approval
 • Key findings:
@@ -395,17 +405,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – skipped "Avengers: Doomsday reviews and the Secret Wars setup" as a repeat of "Avengers: Doomsday release, premiere and reviews / Avengers: Doomsday critics reaction / Avengers: Doomsday and the road to Secret Wars"
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
-```
-
-```
-[Trend Scout + Writer] NEEDS ATTENTION — 2026-12-20 06:03 · Workflow 01
-• Key findings:
-   – top trends: Avengers: Doomsday release and reactions (rising), Chainsaw Man Assassins Arc trailer (early), Dune: Part Three hits theaters (rising)
-   – skipped "Avengers: Doomsday release and reactions" as a repeat of "Avengers: Doomsday critics reaction / Avengers: Doomsday reactions and Doctor Doom theories (plus about eight other Doomsday reels)"
-   – skipped "Dune: Part Three hits theaters" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
-• Blocked:
-   – couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
-   – Run failed (exit 1).
-• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/50628359211
 ```
 

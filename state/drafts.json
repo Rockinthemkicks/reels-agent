@@ -92,7 +92,7 @@
     },
     "published_at": "2026-12-24T09:01:23+00:00",
     "stats": {
-      "views": 30,
+      "views": 31,
       "likes": 1,
       "comments": 0
     }
@@ -2560,8 +2560,8 @@
     },
     "published_at": "2026-12-25T00:01:37+00:00",
     "stats": {
-      "views": 31,
-      "likes": 1,
+      "views": 128,
+      "likes": 2,
       "comments": 0
     }
   },
@@ -2778,6 +2778,120 @@
     "telegram": {
       "message_id": 261,
       "file_id": "BAACAgEAAxkDAAIBBWstwKRGQewlSnDbl_9YuOIFDDZAAAK7CAACjTxxReeAXiuSnFigPQQ",
+      "buttons": 2
+    }
+  },
+  "7f04e125": {
+    "created": "2026-12-25T07:02:32+00:00",
+    "day": "2026-12-25",
+    "status": "pending",
+    "format": "early_signal",
+    "trend": {
+      "topic": "The Further Mis-Adventures of Cliff Booth",
+      "angle": "Why the Cliff Booth film is trending and what is known about it.",
+      "score": 2.59,
+      "stage": "early",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Cliff Booth spin-off - Early Signal",
+      "scenes": [
+        {
+          "text": "Cliff Booth just got his own movie. Fincher's directing.",
+          "broll": [
+            "film set lights",
+            "movie camera closeup",
+            "director chair"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Its Wikipedia page pulled 207,045 views in one day. That's about 17 times its normal.",
+          "broll": [
+            "laptop screen scrolling",
+            "analytics graph rising",
+            "typing on keyboard"
+          ],
+          "image": ""
+        },
+        {
+          "text": "It's a spin-off of Once Upon a Time in Hollywood, with Brad Pitt back as the stunt double.",
+          "broll": [
+            "car stunt driving",
+            "vintage convertible street",
+            "los angeles boulevard night"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Quentin Tarantino wrote the script. Pitt's a producer too.",
+          "broll": [
+            "typewriter keys",
+            "script pages desk",
+            "film producer meeting"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Add Elizabeth Debicki, Carla Gugino and Peter Weller to the cast, and you can see the pull.",
+          "broll": [
+            "red carpet crowd",
+            "cinema audience",
+            "movie theater seats"
+          ],
+          "image": ""
+        },
+        {
+          "text": "It's listed as a 2026 crime comedy drama. That's the solid stuff so far.",
+          "broll": [
+            "calendar page flipping",
+            "cinema marquee night",
+            "film reel spinning"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Follow along, and you'll hear about the next one before it blows up.",
+          "broll": [
+            "phone notification closeup",
+            "city lights timelapse",
+            "thumb scrolling phone"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "Cliff Booth is getting his own film, with Fincher directing a Tarantino script, and its Wikipedia page just spiked. Are you seeing this one in theaters?",
+      "hashtags": [
+        "CliffBooth",
+        "BradPitt",
+        "DavidFincher",
+        "Tarantino",
+        "MovieNews",
+        "EarlySignal",
+        "Trending",
+        "Hollywood"
+      ],
+      "youtube_title": "Cliff Booth Gets His Own Movie With David Fincher",
+      "fact_check": [
+        "The film is titled The Further Mis-Adventures of Cliff Booth (Wikipedia)",
+        "It is a 2026 American crime comedy drama film (Wikipedia)",
+        "It is directed by David Fincher (Wikipedia)",
+        "It is written by Quentin Tarantino (Wikipedia)",
+        "Produced by Peter Mavromates, Ceán Chaffin and Brad Pitt, so Pitt is a producer (Wikipedia)",
+        "It is a spin-off to Once Upon a Time in Hollywood (2019) (Wikipedia)",
+        "Brad Pitt reprises his role as stunt double Cliff Booth (Wikipedia)",
+        "Cast also includes Elizabeth Debicki, Carla Gugino and Peter Weller (Wikipedia)",
+        "The Wikipedia page had 207,045 views in the latest day (radar numbers)",
+        "That is 17.1x its normal daily views, said as 'about 17 times' (radar numbers)",
+        "'Just got his own movie' refers to the film's existence per the Wikipedia article; no release date is claimed"
+      ],
+      "narration": "Cliff Booth just got his own movie. Fincher's directing. Its Wikipedia page pulled 207,045 views in one day. That's about 17 times its normal. It's a spin-off of Once Upon a Time in Hollywood, with Brad Pitt back as the stunt double. Quentin Tarantino wrote the script. Pitt's a producer too. Add Elizabeth Debicki, Carla Gugino and Peter Weller to the cast, and you can see the pull. It's listed as a 2026 crime comedy drama. That's the solid stuff so far. Follow along, and you'll hear about the next one before it blows up."
+    },
+    "telegram": {
+      "message_id": 264,
+      "file_id": "BAACAgEAAxkDAAIBCGsuFQhEyoAsWEPL5-dFIIyb7ixSAALvCAACjTxxRVbxDBeboIaAPQQ",
       "buttons": 2
     }
   }
