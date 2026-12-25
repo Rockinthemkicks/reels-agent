@@ -37,6 +37,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-25 15:57 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ The Attention Index (@theattentionindex)
+   – facebook: ✅ Page "The Attention Index"
+   – instagram: ✅ @theattentionindexmedia
+   – tiktok: ✅ "The Attention Index" (display name)
+• Blocked: nothing
+```
+
+```
 [Publisher] Finished — 2026-12-25 15:07 · Workflow 02
 • Did: posted "Live-Action Zelda Trailer: 40-Second Catch-Up" to instagram on a retry
 • Blocked: nothing
@@ -370,14 +381,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – Publisher: confirm the Dec 18 connection reset left no approved reel unposted, and that the next hourly run recovered.
    – Insights: on the next Sunday run, say whether 0 posts/0 followers is real, and compare with the Dec 14 and Dec 20 baselines (both 0 and 0).
    – No agent filed zero reports this week. Publisher reports only failures, so ask the owner to spot-check that approved reels actually post once approvals resume.
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-21 00:21 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Avengers: Doomsday (rising), OpenAI halts experiment after AI agents pursue own goals (rising), One Piece Film: God Valley teaser (early)
-• Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
 
