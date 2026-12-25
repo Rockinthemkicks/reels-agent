@@ -2558,7 +2558,12 @@
         "result": "instagram media 18001220226064107"
       }
     },
-    "published_at": "2026-12-25T00:01:37+00:00"
+    "published_at": "2026-12-25T00:01:37+00:00",
+    "stats": {
+      "views": 31,
+      "likes": 1,
+      "comments": 0
+    }
   },
   "e9b068d7": {
     "created": "2026-12-24T19:35:44+00:00",
@@ -2667,6 +2672,112 @@
     "telegram": {
       "message_id": 257,
       "file_id": "BAACAgEAAxkDAAIBAWstdBCOk4PXcm2e9M59yuSmQ0bkAAKKCwACDXJwRYIFLfcodwS8PQQ",
+      "buttons": 2
+    }
+  },
+  "faaa06a1": {
+    "created": "2026-12-25T01:02:28+00:00",
+    "day": "2026-12-25",
+    "status": "pending",
+    "format": "early_signal",
+    "trend": {
+      "topic": "Santa trackers: how they follow Santa live",
+      "angle": "Where is Santa right now? How live Santa trackers work, from the 6 AM ET takeoff on December 24 until he lands back home.",
+      "score": 2.94,
+      "stage": "early",
+      "sources": [
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "Santa trackers: following Santa live",
+      "scenes": [
+        {
+          "text": "Soon, everyone you know will be tracking Santa.",
+          "broll": [
+            "child looking at sky",
+            "christmas lights night",
+            "family window winter"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Right now it's just starting to spike. One source on our radar so far: YouTube.",
+          "broll": [
+            "phone screen scrolling",
+            "video streaming laptop"
+          ],
+          "image": ""
+        },
+        {
+          "text": "It's a live Santa tracker. You follow his sleigh in real time.",
+          "broll": [
+            "sleigh snow night",
+            "reindeer snowy field",
+            "night sky stars"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Takeoff is 6 AM Eastern on December 24. You can follow him until he lands back home.",
+          "broll": [
+            "alarm clock morning",
+            "christmas eve window",
+            "snowy rooftop night"
+          ],
+          "image": "Christmas Eve"
+        },
+        {
+          "text": "That's the pull. A fixed start time, and a live answer to one question: where is he right now?",
+          "broll": [
+            "kids waiting excited",
+            "countdown clock closeup",
+            "child pointing sky"
+          ],
+          "image": ""
+        },
+        {
+          "text": "One tracker, Portable North Pole, reportedly also offers a personalized video or call from Santa for your kid.",
+          "broll": [
+            "child video call tablet",
+            "kid smiling phone",
+            "christmas tree living room"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Follow, and you'll hear about the next one before everyone else does.",
+          "broll": [
+            "phone notification closeup",
+            "snow falling night"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "Santa takes off at 6 AM ET on December 24, and live trackers are starting to pick up. Will you be watching the sleigh this year?",
+      "hashtags": [
+        "santatracker",
+        "christmas",
+        "christmaseve",
+        "santa",
+        "earlysignal",
+        "trending",
+        "holiday"
+      ],
+      "youtube_title": "Where Is Santa Right Now? Live Trackers Explained",
+      "fact_check": [
+        "Live Santa trackers let you follow Santa's sleigh live (source: YouTube video 'Where Is Santa Right Now? Santa Tracker LIVE 2026').",
+        "Takeoff is at 6 AM ET on December 24 (source description).",
+        "The tracking runs until Santa lands back home (source description).",
+        "Radar: the topic is confirmed by 1 source, YouTube. No growth figure is given, so the script says only that it is 'just starting to spike'.",
+        "Portable North Pole is named in the source as offering a personalized video or call from Santa made for your child. The script says 'reportedly' because this comes from the video description's promotion.",
+        "'Fixed start time' and 'where is he right now' framing is based on the source's title and description. The script makes no claim about how the tracking technology works."
+      ],
+      "narration": "Soon, everyone you know will be tracking Santa. Right now it's just starting to spike. One source on our radar so far: YouTube. It's a live Santa tracker. You follow his sleigh in real time. Takeoff is 6 AM Eastern on December 24. You can follow him until he lands back home. That's the pull. A fixed start time, and a live answer to one question: where is he right now? One tracker, Portable North Pole, reportedly also offers a personalized video or call from Santa for your kid. Follow, and you'll hear about the next one before everyone else does."
+    },
+    "telegram": {
+      "message_id": 261,
+      "file_id": "BAACAgEAAxkDAAIBBWstwKRGQewlSnDbl_9YuOIFDDZAAAK7CAACjTxxReeAXiuSnFigPQQ",
       "buttons": 2
     }
   }

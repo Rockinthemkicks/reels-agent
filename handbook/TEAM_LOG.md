@@ -37,6 +37,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-24 18:02 · Workflow 01
+• Did: drafted a Early Signal reel about "Santa trackers: how they follow Santa live" (early), sent for approval
+• Key findings:
+   – top trends: Santa trackers: how they follow Santa live (early), Avengers: Doomsday box office and deleted scenes (rising), 3 Body Problem Season 2 trailer (early)
+   – skipped "Avengers: Doomsday box office and deleted scenes" as a repeat of "Avengers: Doomsday reactions and Doctor Doom theories / Avengers: Doomsday box office and Secret Wars buzz / Avengers: Doomsday opening / Avengers: Doomsday opening weekend / Avengers: Doomsday opening and Marvel's Doctor Doom — roundup"
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Publisher] Finished — 2026-12-24 17:01 · Workflow 02
 • Did: posted "SpaceX Just Caught Both Halves of Starship" to youtube, facebook, instagram
 • Blocked: nothing
@@ -397,13 +407,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
    – Run failed (exit 1).
 • Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/50628359211
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-20 00:02 · Workflow 01
-• Did: Run finished
-• Key findings: top trends: none above the bar
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
 ```
 

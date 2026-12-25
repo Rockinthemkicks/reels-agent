@@ -1,77 +1,118 @@
 {
-  "at": "2026-12-24T19:34:28+00:00",
+  "at": "2026-12-25T01:01:16+00:00",
   "ranked": [
     {
-      "topic": "Dutch court bans Meta glasses sales",
-      "score": 2.44,
+      "topic": "Santa trackers: how they follow Santa live",
+      "score": 2.94,
+      "stage": "early",
+      "growth": 13.9,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a seasonal evergreen with broad appeal and 770K views, but the date window is short."
+    },
+    {
+      "topic": "Avengers: Doomsday box office and deleted scenes",
+      "score": 2.81,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news",
+        "youtube"
+      ],
+      "why": "It is a huge franchise with several corroborating signals, but the deleted-scenes claims are unverified, so the script should stick to the box-office facts."
+    },
+    {
+      "topic": "3 Body Problem Season 2 trailer",
+      "score": 1.78,
+      "stage": "early",
+      "growth": 2.9,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a well-known Netflix sci-fi series with a confirmed premiere date and ~2M views."
+    },
+    {
+      "topic": "Jake Paul knocked out by Cedric Doumbe",
+      "score": 1.74,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "It is a fresh, non-partisan tech story with a clear hook and can be shown with generic tech and city footage."
+      "why": "It is a trending sports story, but boxing has already been drafted twice recently, so only draft it if the owner sees a clear new angle."
     },
     {
-      "topic": "Avengers: Doomsday deleted scenes",
-      "score": 1.61,
-      "stage": "rising",
-      "growth": 1.2,
-      "sources": [
-        "bluesky",
-        "youtube"
-      ],
-      "why": "There is strong fan interest (1.1M views plus a Bluesky trend), but the signals are thin and some content may be speculation, so claims need careful checking."
-    },
-    {
-      "topic": "The Legend of Zelda movie trailer",
-      "score": 1.58,
-      "stage": "late",
-      "growth": 14.3,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The official trailer has 15M views and several reaction and analysis videos, so interest is broad and there is plenty to explain."
-    },
-    {
-      "topic": "Winter 2027 premieres: The Pitt S3, 3 Body Problem S2 and Sekiro: No Defeat",
-      "score": 1.54,
+      "topic": "Sekiro: No Defeat anime",
+      "score": 1.68,
       "stage": "early",
-      "growth": 3.2,
+      "growth": 2.5,
       "sources": [
         "youtube"
       ],
-      "why": "The dates are concrete and the trailers are popular, but they are three separate stories combined into one roundup."
+      "why": "It has a firm release date and a big gaming and anime audience, but the signals hold only limited facts, so the script needs care."
     },
     {
-      "topic": "Ray Gunn on Netflix",
-      "score": 1.2,
+      "topic": "The Legend of Zelda movie first trailer",
+      "score": 1.55,
+      "stage": "late",
+      "growth": 13.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a huge franchise with 15M+ views on the trailer, broad appeal, a confirmed release date, and plenty of fan-analysis signals."
+    },
+    {
+      "topic": "Christmas Eve ISS spacewalk cooling fix",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It is a fresh, curiosity-driven space story that works with generic space footage, though the signals contain only the headline."
+    },
+    {
+      "topic": "Talking John Dog app",
+      "score": 1.13,
+      "stage": "early",
+      "growth": 1.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a strange internet curiosity that is trending in two videos, but the signals contain few verifiable facts about the app."
+    },
+    {
+      "topic": "Lucy Guo's Givespree Christmas giveaway",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "A star name and a concrete viewing figure give a clear hook, though the signal has limited detail on the plot."
+      "why": "It is a feel-good, curiosity-driven story with a clear hook, but the signals are thin."
+    },
+    {
+      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
+      "score": 0.9,
+      "stage": "late",
+      "growth": 5.7,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It has 5M views and a passionate fanbase, but the signals give few details beyond the teaser."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 1.05,
+      "score": 0.84,
       "stage": "late",
-      "growth": 9.5,
+      "growth": 8.2,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has two uploads with 5.7M and 2.2M views, a named cast and a firm release date."
-    },
-    {
-      "topic": "Hollow Knight: Silksong - Steelslayer",
-      "score": 0.93,
-      "stage": "late",
-      "growth": 6.3,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The teaser has 4.8M views and a passionate fanbase, but the signal only gives a few facts, so the script has to stay close to the teaser."
+      "why": "The trailer has ~5.9M views and a clear hook, but the signals say little about the plot."
     }
   ]
 }
