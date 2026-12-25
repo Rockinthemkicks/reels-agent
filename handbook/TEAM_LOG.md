@@ -37,6 +37,12 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-25 11:01 · Workflow 02
+• Did: posted "Live-Action Zelda Trailer: 40-Second Catch-Up" to youtube, facebook
+• Blocked: instagram post failed: 400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v21.0/18097328339300957 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-25 06:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: NORAD Tracks Santa origin story (early), HBO's Harry Potter as a '90s-style period drama (rising), Tiny Tim 'did not die' – A Christmas Carol (early)
@@ -387,18 +393,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Blocked:
    – couldn't make "One Piece Film: God Valley teaser" (Early Signal): ('Connection aborted.', TimeoutError('The write operation timed out'))
    – couldn't make "Timothée Chalamet's anti-AI SNL speech" (Why Is Everyone Talking About…?): ('Connection aborted.', TimeoutError('The write operation timed out'))
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-20 15:32 · Workflow 01
-• Did: Run finished
-• Key findings:
-   – top trends: Avengers: Doomsday opening weekend (rising), Dune: Part Three hits theaters (rising), One Piece Film: God Valley teaser (early)
-   – skipped "Avengers: Doomsday opening weekend" as a repeat of "Avengers: Doomsday opening / Avengers: Doomsday opening weekend (roundup), plus Avengers: Doomsday and the road to Secret Wars"
-   – skipped "Dune: Part Three hits theaters" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked:
-   – trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-   – couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
 ```
 

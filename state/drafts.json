@@ -2324,7 +2324,7 @@
   "233c3a25": {
     "created": "2026-12-23T01:02:21+00:00",
     "day": "2026-12-23",
-    "status": "approved",
+    "status": "published",
     "format": "catch_up",
     "trend": {
       "topic": "Live-action Legend of Zelda movie first trailer",
@@ -2431,7 +2431,22 @@
       "message_id": 228,
       "file_id": "BAACAgEAAxkDAAPkaysdnT-CyZJufp1NnbJjN48N5pAAAhIJAAJuUlhFk1DdOyhFCHQ9BA",
       "buttons": 2
-    }
+    },
+    "published": {
+      "youtube": {
+        "ok": true,
+        "result": "https://youtube.com/shorts/2AFxBAXGmsU"
+      },
+      "facebook": {
+        "ok": true,
+        "result": "https://facebook.com/reel/1502116925370964"
+      },
+      "instagram": {
+        "ok": false,
+        "error": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v21.0/18097328339300957 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+      }
+    },
+    "published_at": "2026-12-25T18:01:20+00:00"
   },
   "9e439c13": {
     "created": "2026-12-23T01:03:48+00:00",
