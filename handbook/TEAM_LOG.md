@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-25 06:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: NORAD Tracks Santa origin story (early), HBO's Harry Potter as a '90s-style period drama (rising), Tiny Tim 'did not die' – A Christmas Carol (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-25 00:43 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: How NORAD tracks Santa (rising), OpenAI's AI agents 'wedding' (rising), Sekiro: No Defeat anime (early)
@@ -392,16 +400,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Blocked:
    – trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
    – couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-20 12:02 · Workflow 01
-• Did: Run finished
-• Key findings:
-   – top trends: Avengers: Doomsday opening weekend record (rising), ONE PIECE FILM: GOD VALLEY teaser (early), Dune: Part Three hits theaters (rising)
-   – skipped "Avengers: Doomsday opening weekend record" as a repeat of "Avengers: Doomsday opening / Avengers: Doomsday opening weekend (roundup)"
-   – skipped "Dune: Part Three hits theaters" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
 ```
 

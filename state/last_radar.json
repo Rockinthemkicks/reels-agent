@@ -1,19 +1,18 @@
 {
-  "at": "2026-12-25T07:43:52+00:00",
+  "at": "2026-12-25T13:01:42+00:00",
   "ranked": [
     {
-      "topic": "How NORAD tracks Santa",
-      "score": 5.36,
-      "stage": "rising",
-      "growth": 42.2,
+      "topic": "NORAD Tracks Santa origin story",
+      "score": 2.56,
+      "stage": "early",
+      "growth": 8.6,
       "sources": [
-        "google_news",
         "youtube"
       ],
-      "why": "Over 2M live views and a topic with broad appeal and an interesting backstory. It is time-sensitive, so it must go out fast."
+      "why": "A Santa-tracking livestream is trending and the story is a well-known, charming fact that needs only a source check. Timing is tight, as it is already Christmas Day."
     },
     {
-      "topic": "OpenAI's AI agents 'wedding'",
+      "topic": "HBO's Harry Potter as a '90s-style period drama",
       "score": 2.44,
       "stage": "rising",
       "growth": 1.5,
@@ -21,67 +20,98 @@
         "bluesky",
         "google_news"
       ],
-      "why": "It is a quirky AI story covered by Al Jazeera and trending on Bluesky, with wide curiosity appeal. The signals give only headlines, so the script will need careful sourcing."
+      "why": "Harry Potter has huge broad appeal and is trending on both Google News and Bluesky. The boycott angle is divisive, so the script should avoid it."
     },
     {
-      "topic": "Sekiro: No Defeat anime",
-      "score": 1.35,
+      "topic": "Tiny Tim 'did not die' – A Christmas Carol",
+      "score": 1.62,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "It is a Christmas-timed curiosity hook that is easy to explain with stock footage and well-documented facts from the public-domain book."
+    },
+    {
+      "topic": "The Legend of Zelda live-action movie trailer",
+      "score": 1.48,
+      "stage": "late",
+      "growth": 11.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The trailer has about 16M views, Zelda appeals to a broad audience, and the 2027 release date is in the signal, but footage must be generic or licensed."
+    },
+    {
+      "topic": "Astronauts' spacewalk to repair the ISS cooling system",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Space stories have broad appeal and generic space footage is easy to find. The script needs a source check for the details."
+    },
+    {
+      "topic": "3 Body Problem Season 2 trailer",
+      "score": 1.36,
       "stage": "early",
       "growth": 2.3,
       "sources": [
         "youtube"
       ],
-      "why": "It appeals to both gamers and anime fans and has a clear premiere date. Stock footage is generic, and anime clips can't be used."
+      "why": "The trailer has 2M views and a release date, but the signals give few plot facts."
     },
     {
-      "topic": "The Legend of Zelda movie trailer",
-      "score": 1.32,
+      "topic": "GTA VI hype: Travis Scott track and the 30fps debate",
+      "score": 1.22,
       "stage": "late",
-      "growth": 12.1,
+      "growth": 7.4,
       "sources": [
+        "google_trends",
         "youtube"
       ],
-      "why": "Huge view count, a broad nostalgic audience and a confirmed release date, and it can be shown with generic gaming and cinema visuals."
+      "why": "Interest is very high (6M+ views), but GTA VI has already been drafted several times, so only draft it if the album track or frame-rate story counts as a clear new development."
     },
     {
-      "topic": "Tiny Tim 'did not die' and the Scrooge meme",
-      "score": 1.26,
+      "topic": "NYC's record-breaking wet Christmas Eve",
+      "score": 1.0,
       "stage": "early",
-      "growth": 1.1,
+      "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_news"
       ],
-      "why": "A seasonal literary curiosity with a surprising fact that is easy to explain over generic Christmas and Victorian stock footage."
+      "why": "It is a fresh, seasonal weather record that works with generic stock footage, but the signals give no numbers, so the script needs sourcing."
     },
     {
-      "topic": "Nintendo acquires PUX Corporation",
+      "topic": "iPhone AirDrop certificate flaw",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "A fresh announcement with broad fan interest. Facts are thin beyond the headlines, so it needs verification."
+      "why": "It affects many iPhone users and is easy to explain, but the signal has limited detail. Avoid giving advice beyond 'install the latest update'."
     },
     {
-      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
-      "score": 0.86,
+      "topic": "Hollow Knight: Silksong – Steelslayer expansion",
+      "score": 0.98,
       "stage": "late",
-      "growth": 5.1,
+      "growth": 4.6,
       "sources": [
         "youtube"
       ],
-      "why": "A very large fanbase and 5M views, but facts are limited to the teaser text, so the script must stay close to what is confirmed."
+      "why": "The teaser has 5M+ views and a dedicated fanbase, and the description gives a date and the main premise."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 0.8,
+      "score": 0.93,
       "stage": "late",
-      "growth": 7.1,
+      "growth": 6.3,
       "sources": [
         "youtube"
       ],
-      "why": "A 6M-view trailer with a clear release date, though the signals give limited plot detail."
+      "why": "The trailer has 6M views and a clear premise and date, but the signals hold few other facts."
     }
   ]
 }

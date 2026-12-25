@@ -3301,7 +3301,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-24T13:01:12+00:00"
+    "seen": "2026-12-25T13:01:42+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -3877,7 +3877,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-25T07:43:52+00:00"
+    "seen": "2026-12-25T13:01:42+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -4279,7 +4279,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-24T07:01:24+00:00"
+    "seen": "2026-12-25T13:01:42+00:00"
   },
   "costco cuts prices using tariff refunds": {
     "topic": "Costco cuts prices using tariff refunds",
@@ -4832,7 +4832,7 @@
         "context": "We’ll keep fighting ’til the end.\r\n\r\nThe Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix.\r\n\r\nWatch on Netflix: https://www.netflix.com/title/81609456\r\n\r\nAbout Netflix:\r\nNetflix is one of the world’s leading entertainment services offering TV ser"
       }
     ],
-    "seen": "2026-12-25T01:01:16+00:00"
+    "seen": "2026-12-25T13:01:42+00:00"
   },
   "jake paul knocked out by cedric doumbe": {
     "topic": "Jake Paul knocked out by Cedric Doumbe",
@@ -5150,5 +5150,158 @@
       }
     ],
     "seen": "2026-12-25T07:43:52+00:00"
+  },
+  "norad tracks santa origin story": {
+    "topic": "NORAD Tracks Santa origin story",
+    "angle": "How a misprinted phone number in a 1955 ad turned a military command into Santa's official tracker.",
+    "score": 2.56,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "🔴LIVE! TRACKING SANTA 2026 (CHRISTMAS EVE)",
+        "url": "https://youtu.be/ZHWHarIo5-8",
+        "context": "✅ BECOME A MEMBER - https://www.youtube.com/channel/UCxsk7hqE_CwZWGEJEkGanbA/join\n🧢 KREEKCRAFT MERCH - https://kreekcraft.store\n⭐ GET A SHOUTOUT - https://www.cameo.com/kreekcraft\n\n🐦 TWITTER - https://twitter.com/kreekcraft\n📸 INSTAGRAM - https://www.instagram.com/kreekcraft\n📱 TIKTOK - https://www.ti"
+      }
+    ],
+    "seen": "2026-12-25T13:01:42+00:00"
+  },
+  "hbo's harry potter as a '90s-style period drama": {
+    "topic": "HBO's Harry Potter as a '90s-style period drama",
+    "angle": "Why HBO's Harry Potter series is leaning on 90s nostalgia, and why the story is set in the past. Keep it on the show's look and setting, not the boycott debate.",
+    "score": 2.44,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "‘Harry Potter’ as a Period Drama? HBO Leans on ’90s Nostalgia.",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT3NTN0ViNTl3MlZnWHA3R2E1MmVCZE5wUWJSN2hoSGpaYW1SeEYtZzJjOWl1cmlYNUhDX0syZU9vNEoxUjJyQWZpVXVSUkhFQTFvNEx6TUFianY5RUUtWGZlbXc5ck5iTzByTnhGLXNkX2xLVU43THhyczRySDJLYWp5bEQzampkTklSU2o4UjM5eW0xS205S3BLR1BRMWQ2?oc=5",
+        "context": "Google News top story (The New York Times)"
+      },
+      {
+        "source": "bluesky",
+        "title": "HBO Harry Potter boycott calls",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-25T13:01:42+00:00"
+  },
+  "tiny tim 'did not die' – a christmas carol": {
+    "topic": "Tiny Tim 'did not die' – A Christmas Carol",
+    "angle": "Does Tiny Tim actually die in A Christmas Carol? The surprising truth about Dickens's ending and the 'three spirits' meme.",
+    "score": 1.62,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Tiny Tim 'did not die'",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8dbd14198b95",
+        "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Scrooge \"three spirits\" meme",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-25T13:01:42+00:00"
+  },
+  "astronauts' spacewalk to repair the iss cooling system": {
+    "topic": "Astronauts' spacewalk to repair the ISS cooling system",
+    "angle": "Why a space station's cooling system matters so much, and what astronauts did during a 6-hour spacewalk to fix it.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
+        "context": "Google News top story (Reuters)"
+      }
+    ],
+    "seen": "2026-12-25T13:01:42+00:00"
+  },
+  "gta vi hype: travis scott track and the 30fps debate": {
+    "topic": "GTA VI hype: Travis Scott track and the 30fps debate",
+    "angle": "Travis Scott's track from 'GTA VI: The Album' lands, and the 30fps panic is called overblown. What is actually confirmed?",
+    "score": 1.22,
+    "stage": "late",
+    "sources": [
+      "google_trends",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+        "url": "https://youtu.be/vpx3xSFXfSo",
+        "context": "Travis Scott online: https://travisscott.com/\n\nShop: \nhttps://shop.travisscott.com/\n\nFollow:\nhttps://x.com/trvisXX\nhttps://www.instagram.com/travisscott\nhttps://www.tiktok.com/@travisscott\nhttps://www.facebook.com/travisscottlaflame/"
+      },
+      {
+        "source": "google_trends",
+        "title": "xbox",
+        "url": "",
+        "context": "The 30fps frame rate issue in GTA 6 has been massively overblown, here's why | GTA VI on Xbox Series X: rAge Nation Demo Feels Smooth Despite Reported 30 FPS Cap | An enthusiast compared the graphics in the PengVIn version of Grand Theft Auto VI on PC with the Xbox Series X in 4K."
+      }
+    ],
+    "seen": "2026-12-25T13:01:42+00:00"
+  },
+  "nyc's record-breaking wet christmas eve": {
+    "topic": "NYC's record-breaking wet Christmas Eve",
+    "angle": "The wettest Christmas Eve ever recorded in New York City. How the record fell and why it matters.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Wettest. Christmas. Eve. Ever: NYC shatters rainfall record",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRF9ZV3dTX05vRzZwRGYtVFVlY2hBSENSZ0NPZmgxbDZPRzFuVXBPTzRLVVh0SFRxZHg3Q2ZxV2Q0enRpXzBHRVB3U1drRkd0QjVYNEMtaFZyMDBwclotbTc0NU1TRGE2cldlOWNGUnNrS29CaU5DN2Q3cjdpRElpaktUYjZQWHc4VWc?oc=5",
+        "context": "Google News top story (Gothamist)"
+      }
+    ],
+    "seen": "2026-12-25T13:01:42+00:00"
+  },
+  "iphone airdrop certificate flaw": {
+    "topic": "iPhone AirDrop certificate flaw",
+    "angle": "A security flaw could let nearby attackers force AirDrop files onto iPhones. What it means and why to update.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "apple iphone update security",
+        "url": "",
+        "context": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap | Apple says security flaw exploited in 'extremely sophisticated attack' | Apple Sends Warning to iPhone Users After ‘Extremely Sophisticated Attack’"
+      }
+    ],
+    "seen": "2026-12-25T13:01:42+00:00"
   }
 }
