@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-25 12:22 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: HBO's Harry Potter series (rising), Werwulf (early), Tiny Tim 'did not die' (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-25 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: HBO's Harry Potter series premiere (rising), Potent Christmas storm hits US (rising), Tiny Tim 'did not die' (early)
@@ -377,16 +385,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – skipped "Avengers: Doomsday backlash and explained" as a repeat of "Avengers: Doomsday critics reaction / Avengers: Doomsday reactions and Doctor Doom theories (and the other Doomsday reels)"
    – skipped "Dune: Part Three" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
 • Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Insights] Finished — 2026-12-20 22:37 · Workflow 07
-• Did: read this week's Instagram/Facebook numbers (since 2026-12-14)
-• Key findings:
-   – Instagram @theattentionindexmedia: 0 posts this week, 0 followers (+0 vs last week)
-   – Facebook The Attention Index: 0 posts this week, 0 followers
-• Next: the weekly manager review turns these into lessons for the next videos
 • Blocked: nothing
 ```
 
