@@ -2446,7 +2446,12 @@
         "error": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v21.0/18097328339300957 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
       }
     },
-    "published_at": "2026-12-25T18:01:20+00:00"
+    "published_at": "2026-12-25T18:01:20+00:00",
+    "stats": {
+      "views": 27,
+      "likes": 0,
+      "comments": 0
+    }
   },
   "9e439c13": {
     "created": "2026-12-23T01:03:48+00:00",
@@ -2575,7 +2580,7 @@
     },
     "published_at": "2026-12-25T00:01:37+00:00",
     "stats": {
-      "views": 162,
+      "views": 168,
       "likes": 3,
       "comments": 0
     }

@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-25 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: HBO's Harry Potter series premiere (rising), Potent Christmas storm hits US (rising), Tiny Tim 'did not die' (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Publisher] Finished — 2026-12-25 11:01 · Workflow 02
 • Did: posted "Live-Action Zelda Trailer: 40-Second Catch-Up" to youtube, facebook
 • Blocked: instagram post failed: 400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v21.0/18097328339300957 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing
@@ -380,18 +388,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – Facebook The Attention Index: 0 posts this week, 0 followers
 • Next: the weekly manager review turns these into lessons for the next videos
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-20 18:08 · Workflow 01
-• Did: Run finished
-• Key findings:
-   – top trends: Avengers: Doomsday opening weekend (rising), Dune: Part Three (rising), One Piece Film: God Valley teaser (early)
-   – skipped "Avengers: Doomsday opening weekend" as a repeat of "Avengers: Doomsday opening / Avengers: Doomsday opening weekend (roundup) and the Avengers: Doomsday opening reel"
-   – skipped "Dune: Part Three" as a repeat of "Dune: Part Three hits theaters (roundup)"
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked:
-   – couldn't make "One Piece Film: God Valley teaser" (Early Signal): ('Connection aborted.', TimeoutError('The write operation timed out'))
-   – couldn't make "Timothée Chalamet's anti-AI SNL speech" (Why Is Everyone Talking About…?): ('Connection aborted.', TimeoutError('The write operation timed out'))
 ```
 

@@ -3877,7 +3877,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-25T13:01:42+00:00"
+    "seen": "2026-12-25T19:01:20+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -3985,7 +3985,7 @@
         "context": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. Learn more: https://ninten.do/6009xj51W\n\n#TheLegendofZeldaMovie\n\nVisit Nintendo.com for more info: https://ninten.do/6008Spp2s\n\nSubscribe for more Nintendo fun: https://goo.gl/HYYsot\n\nFollow Nintendo of America"
       }
     ],
-    "seen": "2026-12-25T07:43:52+00:00"
+    "seen": "2026-12-25T19:01:20+00:00"
   },
   "avengers: doomsday directors say 'these are kids' movies'": {
     "topic": "Avengers: Doomsday directors say 'these are kids' movies'",
@@ -4374,7 +4374,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-25T07:43:52+00:00"
+    "seen": "2026-12-25T19:01:20+00:00"
   },
   "ancient demon head found at heathrow": {
     "topic": "Ancient demon head found at Heathrow",
@@ -5303,5 +5303,178 @@
       }
     ],
     "seen": "2026-12-25T13:01:42+00:00"
+  },
+  "hbo's harry potter series premiere": {
+    "topic": "HBO's Harry Potter series premiere",
+    "angle": "HBO's Harry Potter and the Philosopher's Stone series is arriving. What the first reviews say and what's different from the films.",
+    "score": 4.73,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
+        "url": "https://youtu.be/DgVW9W2AfUk",
+        "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
+      },
+      {
+        "source": "google_news",
+        "title": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93NHdTMy1FUVotNzhseUJsbkFrQWY5M0FBRU55bm9iaklTR2pJR0pETTBIRjkwZVBvM1lPNE9NektXdEFWWElTR3RsWTZLYThyWC1zYnBvVmdEV0xWMjNKYlJkQS1Ub2hpOG84WF9vYjFsYVozMlVWNnBDYw?oc=5",
+        "context": "Google News top story (Variety)"
+      },
+      {
+        "source": "bluesky",
+        "title": "HBO Harry Potter boycott calls",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-25T19:01:20+00:00"
+  },
+  "potent christmas storm hits us": {
+    "topic": "Potent Christmas storm hits US",
+    "angle": "A major Christmas storm is knocking out power and disrupting travel across the US. What caused it and why it's hitting so hard.",
+    "score": 2.32,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Potent US Christmas storm knocks out power and disrupts travel",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5",
+        "context": "Google News top story (The Guardian)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Christmas storm disrupts holiday travel",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
+        "context": "Bluesky trend (other)"
+      },
+      {
+        "source": "google_trends",
+        "title": "plymouth nh flooding today",
+        "url": "",
+        "context": "Track live: Tens of thousands lose power as Christmas storm batters Maine | Maine rivers to crest on Friday | Updates from first responders as NH residents prepare for flooding expected to peak Christmas Day"
+      }
+    ],
+    "seen": "2026-12-25T19:01:20+00:00"
+  },
+  "tiny tim 'did not die'": {
+    "topic": "Tiny Tim 'did not die'",
+    "angle": "Why people are saying Tiny Tim 'did not die': what actually happens to him in Dickens' A Christmas Carol, and how adaptations changed it.",
+    "score": 1.93,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Tiny Tim 'did not die'",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8dbd14198b95",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-25T19:01:20+00:00"
+  },
+  "ill horror game holiday trailer": {
+    "topic": "ILL horror game holiday trailer",
+    "angle": "A creepy festive trailer for ILL, the realistic first-person horror game.",
+    "score": 1.31,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "ILL - Official Holiday 2026 Trailer",
+        "url": "https://youtu.be/-62GYyz8Jvk",
+        "context": "Get a creepy new look at ILL in this festive, terrifying Holiday trailer for the upcoming realistic first-person action horror game. ILL takes you into a dark fort overtaken by a mysterious entity. Unpredictable monsters, a visceral dismemberment system, and realistic physics create an atmosphere of"
+      }
+    ],
+    "seen": "2026-12-25T19:01:20+00:00"
+  },
+  "jingle bells origins": {
+    "topic": "Jingle Bells origins",
+    "angle": "Why Jingle Bells keeps topping Christmas playlists, and the surprising story of how and why the song was written.",
+    "score": 1.31,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
+        "url": "https://youtu.be/7-RuG9Lu3sY",
+        "context": "🎄 Welcome to a magical Christmas music experience! 🎅✨\n\nEnjoy 2 Hours of Christmas Songs Playlist with Fireplace, featuring the Top 50 Christmas Songs of All Time. Let the beautiful melodies of classic Christmas hits and festive holiday favorites fill your home with warmth, joy, and the magic of the "
+      },
+      {
+        "source": "youtube",
+        "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026",
+        "url": "https://youtu.be/sYpGJoqr3T8",
+        "context": "# Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist\n\nCelebrate the magic of Christmas with our **Top 3 Hour Christmas Songs** playlist! 🎄🎅 Enjoy a festive collection of the best Christmas songs, timeless holiday classics and popular Christmas hits, compl"
+      },
+      {
+        "source": "youtube",
+        "title": "JINGLE BELLS CHRISTMAS SONG",
+        "url": "https://youtu.be/-u5rvIy4paQ",
+        "context": "JINGLE BELLS CHRISTMAS SONG \n\n🎤  Lyrics:\n[Verse 1]\nDashing through the snow\nIn a one-horse open sleigh\nO'er the fields we go\nLaughing all the way\nBells on bobtails ring\nMaking spirits bright\nWhat fun it is to ride and sing\nA sleighing song tonight\n\n[Chorus]\nOh, jingle bells, jingle bells\nJingle all "
+      }
+    ],
+    "seen": "2026-12-25T19:01:20+00:00"
+  },
+  "ps5 / psn support social-engineering scandal": {
+    "topic": "PS5 / PSN support social-engineering scandal",
+    "angle": "PlayStation says its support may be leaking PSN account logins. Here's how the social-engineering trick works and how to protect your account.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "playstation security warning ps5",
+        "url": "",
+        "context": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day | PlayStation says support may be leaking PSN account logins, after YouTuber suffers hack | Sony security check notice, is it due to claims of PS account theft?"
+      }
+    ],
+    "seen": "2026-12-25T19:01:20+00:00"
+  },
+  "openai report on ai agent 'wedding'": {
+    "topic": "OpenAI report on AI agent 'wedding'",
+    "angle": "AI agents held a 'wedding'. What OpenAI's report says happened and why it matters.",
+    "score": 1.19,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "OpenAI report on AI agent \"wedding\"",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b0cc29abdf21",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-25T19:01:20+00:00"
   }
 }

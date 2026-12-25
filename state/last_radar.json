@@ -1,117 +1,109 @@
 {
-  "at": "2026-12-25T13:01:42+00:00",
+  "at": "2026-12-25T19:01:20+00:00",
   "ranked": [
     {
-      "topic": "NORAD Tracks Santa origin story",
-      "score": 2.56,
-      "stage": "early",
-      "growth": 8.6,
+      "topic": "HBO's Harry Potter series premiere",
+      "score": 4.73,
+      "stage": "rising",
+      "growth": 4.2,
       "sources": [
+        "bluesky",
+        "google_news",
         "youtube"
       ],
-      "why": "A Santa-tracking livestream is trending and the story is a well-known, charming fact that needs only a source check. Timing is tight, as it is already Christmas Day."
+      "why": "Trailer, a Variety review and online chatter all point to the same story, and Harry Potter has very broad appeal. Keep to the release and reviews and skip the boycott debate."
     },
     {
-      "topic": "HBO's Harry Potter as a '90s-style period drama",
-      "score": 2.44,
+      "topic": "Potent Christmas storm hits US",
+      "score": 2.32,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
-        "google_news"
+        "google_news",
+        "google_trends"
       ],
-      "why": "Harry Potter has huge broad appeal and is trending on both Google News and Bluesky. The boycott angle is divisive, so the script should avoid it."
+      "why": "Several sources cover it and it works with generic weather footage, but it is time-sensitive and any casualty details must be left out."
     },
     {
-      "topic": "Tiny Tim 'did not die' – A Christmas Carol",
-      "score": 1.62,
+      "topic": "Tiny Tim 'did not die'",
+      "score": 1.93,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 2.4,
       "sources": [
         "bluesky"
       ],
-      "why": "It is a Christmas-timed curiosity hook that is easy to explain with stock footage and well-documented facts from the public-domain book."
+      "why": "It's a curiosity-driven literary fact with broad holiday appeal, and it works with generic Victorian and Christmas stock footage. The signal itself is thin, so the script needs the book's facts checked."
     },
     {
-      "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 1.48,
+      "topic": "The Legend of Zelda movie trailer",
+      "score": 1.45,
       "stage": "late",
-      "growth": 11.3,
+      "growth": 10.5,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has about 16M views, Zelda appeals to a broad audience, and the 2027 release date is in the signal, but footage must be generic or licensed."
+      "why": "The trailer has 16M views and Zelda has huge broad appeal, with enough confirmed details (release date, official trailer) to explain accurately."
     },
     {
-      "topic": "Astronauts' spacewalk to repair the ISS cooling system",
-      "score": 1.39,
+      "topic": "ILL horror game holiday trailer",
+      "score": 1.31,
       "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Space stories have broad appeal and generic space footage is easy to find. The script needs a source check for the details."
-    },
-    {
-      "topic": "3 Body Problem Season 2 trailer",
-      "score": 1.36,
-      "stage": "early",
-      "growth": 2.3,
+      "growth": 2.1,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 2M views and a release date, but the signals give few plot facts."
+      "why": "The trailer has nearly 1M views and horror gaming has an audience, but there are few details in the signal."
     },
     {
-      "topic": "GTA VI hype: Travis Scott track and the 30fps debate",
-      "score": 1.22,
-      "stage": "late",
-      "growth": 7.4,
+      "topic": "Jingle Bells origins",
+      "score": 1.31,
+      "stage": "early",
+      "growth": 2.1,
       "sources": [
-        "google_trends",
         "youtube"
       ],
-      "why": "Interest is very high (6M+ views), but GTA VI has already been drafted several times, so only draft it if the album track or frame-rate story counts as a clear new development."
+      "why": "Christmas song playlists have huge views and the song's history is a classic curiosity, but the signals contain no history facts, so everything needs fact-checking."
     },
     {
-      "topic": "NYC's record-breaking wet Christmas Eve",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It is a fresh, seasonal weather record that works with generic stock footage, but the signals give no numbers, so the script needs sourcing."
-    },
-    {
-      "topic": "iPhone AirDrop certificate flaw",
-      "score": 1.0,
+      "topic": "PS5 / PSN support social-engineering scandal",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "It affects many iPhone users and is easy to explain, but the signal has limited detail. Avoid giving advice beyond 'install the latest update'."
+      "why": "Millions of players are affected and the story has a clear explainer angle, though the signal gives only headlines, so the facts must be checked."
     },
     {
-      "topic": "Hollow Knight: Silksong – Steelslayer expansion",
-      "score": 0.98,
+      "topic": "OpenAI report on AI agent 'wedding'",
+      "score": 1.19,
+      "stage": "early",
+      "growth": 1.6,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "It's a quirky AI story with a strong hook, but the signal has almost no detail, so the facts must be verified before drafting."
+    },
+    {
+      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
+      "score": 0.95,
       "stage": "late",
-      "growth": 4.6,
+      "growth": 4.2,
       "sources": [
         "youtube"
       ],
-      "why": "The teaser has 5M+ views and a dedicated fanbase, and the description gives a date and the main premise."
+      "why": "The teaser has 5M views and a dedicated fanbase, and the official description gives clear facts."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 0.93,
+      "score": 0.9,
       "stage": "late",
-      "growth": 6.3,
+      "growth": 5.7,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 6M views and a clear premise and date, but the signals hold few other facts."
+      "why": "The trailer has 6M views, a clear hook and a firm release date, so a trailer breakdown is easy to make."
     }
   ]
 }
