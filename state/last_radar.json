@@ -1,77 +1,148 @@
 {
-  "at": "2026-12-25T19:22:17+00:00",
+  "at": "2026-12-25T23:28:59+00:00",
   "ranked": [
     {
-      "topic": "HBO's Harry Potter series",
-      "score": 4.71,
+      "topic": "Robert Eggers' Werwulf",
+      "score": 3.3,
       "stage": "rising",
-      "growth": 4.2,
-      "sources": [
-        "bluesky",
-        "google_news",
-        "youtube"
-      ],
-      "why": "Mass appeal, a trailer, a Variety review and chatter on several platforms. Keep it on the show and skip the boycott debate, which is partisan."
-    },
-    {
-      "topic": "Werwulf",
-      "score": 1.84,
-      "stage": "early",
       "growth": 5.4,
       "sources": [
+        "bluesky",
         "wikipedia"
       ],
-      "why": "There is search interest, but the signal has no context, so it needs fact-checking before drafting."
+      "why": "Wikipedia and Bluesky are both spiking, but the signals have few plot facts."
     },
     {
-      "topic": "Tiny Tim 'did not die'",
-      "score": 1.42,
+      "topic": "Oswald the Lucky Rabbit",
+      "score": 2.84,
       "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "A seasonal literary curiosity with an easy hook, and the facts come straight from a public-domain book."
-    },
-    {
-      "topic": "3 Body Problem Season 2 trailer",
-      "score": 1.31,
-      "stage": "early",
-      "growth": 2.1,
+      "growth": 7.3,
       "sources": [
         "youtube"
       ],
-      "why": "A well-known Netflix series with a 2M-view trailer, but the release date in the signal looks inconsistent and should be verified."
+      "why": "A trailer tie-in with a surprising origin story that works as a hook. The history is not in the signals, so it needs fact-checking."
+    },
+    {
+      "topic": "Pokémon Winds and Waves and the fan-made Kanto game",
+      "score": 2.22,
+      "stage": "rising",
+      "growth": 1.8,
+      "sources": [
+        "google_trends",
+        "youtube"
+      ],
+      "why": "Pokémon has broad appeal and the signals give concrete facts. Leaked footage needs careful wording and cannot be shown."
+    },
+    {
+      "topic": "Avengers: Doomsday box office",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Broad appeal and talked about on both Bluesky and Google News. Actual figures must be checked against the Variety article."
+    },
+    {
+      "topic": "HBO Harry Potter series",
+      "score": 1.97,
+      "stage": "early",
+      "growth": 3.9,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Huge fan base and a trailer. Skip the boycott calls (signal 64), which are controversy, and stick to the release facts."
     },
     {
       "topic": "The Legend of Zelda movie trailer",
-      "score": 1.27,
+      "score": 1.43,
       "stage": "late",
-      "growth": 10.5,
+      "growth": 10.0,
       "sources": [
         "youtube"
       ],
-      "why": "It has huge broad appeal, 16M views and a confirmed release date, and it can be shown with generic gaming and cinema stock footage."
+      "why": "The trailer has 16M views and huge broad appeal, and game or fantasy stock footage can cover it."
     },
     {
-      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
-      "score": 0.81,
-      "stage": "late",
-      "growth": 4.2,
+      "topic": "Multigenerational living",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Relatable, easy to show with stock footage and explainable with general facts. Figures must be sourced from the NYT piece."
+    },
+    {
+      "topic": "Tiny Tim 'did not die'",
+      "score": 1.3,
+      "stage": "early",
+      "growth": 1.2,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A Christmas curiosity with broad appeal. The signals say little, so the facts must come from the book."
+    },
+    {
+      "topic": "3 Body Problem Season 2",
+      "score": 1.28,
+      "stage": "early",
+      "growth": 2.0,
       "sources": [
         "youtube"
       ],
-      "why": "A big indie fanbase and 5M teaser views, though the signals hold only a few details."
+      "why": "A well-known show with a clear premiere date."
+    },
+    {
+      "topic": "Godzilla Junior in the GxK Supernova trailer",
+      "score": 1.26,
+      "stage": "early",
+      "growth": 1.9,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Fan theory with strong niche interest. The signals give limited facts, so it must be framed as speculation."
+    },
+    {
+      "topic": "OpenAI report on AI agent 'wedding'",
+      "score": 1.06,
+      "stage": "early",
+      "growth": 1.2,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A curious tech story, but the signals have very little detail."
+    },
+    {
+      "topic": "Hollow Knight: Silksong - Steelslayer",
+      "score": 0.93,
+      "stage": "late",
+      "growth": 4.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The teaser has 5M views and a loyal, broad gaming audience, and the signals give clear facts."
+    },
+    {
+      "topic": "GTA VI: The Album",
+      "score": 0.81,
+      "stage": "late",
+      "growth": 7.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "7.5M views, but GTA VI was covered three times recently, so only draft it with a clear new angle (the album)."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 0.75,
+      "score": 0.73,
       "stage": "late",
-      "growth": 5.7,
+      "growth": 5.3,
       "sources": [
         "youtube"
       ],
-      "why": "A trailer with 6M views and a clear premise and date, though the signals give limited detail."
+      "why": "A trailer with 6M views, but the plot facts are limited."
     }
   ]
 }

@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-25 16:29 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: Robert Eggers' Werwulf (rising), Oswald the Lucky Rabbit (early), Pokémon Winds and Waves and the fan-made Kanto game (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Claude (engineer)] Finished — 2026-12-25 15:57 · Workflow 02
 • Did: Added retries for refused Instagram uploads; Zelda reel posted to Instagram; TikTok posting switched on in inbox mode
 • Next: Check the first TikTok upload (OpenAI wedding reel, Dec 25)
@@ -351,14 +359,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-21 09:58 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: OpenAI halts experiment after AI agents pursue their own goals (rising), Seattle gets nearly a year's snow in one day (rising), Burial shaft linked to a legendary king's son found in Egypt (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-21 06:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Christmas week mega storm (rising), Avengers: Doomsday opening weekend (rising), OpenAI halts experiment after AI agents pursue their own goals (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

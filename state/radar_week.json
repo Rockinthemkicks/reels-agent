@@ -32,25 +32,6 @@
     ],
     "seen": "2026-12-21T07:21:07+00:00"
   },
-  "ah meng": {
-    "topic": "Ah Meng",
-    "angle": "Who was Ah Meng, the orangutan who became a global tourism icon, and why is she trending again?",
-    "score": 3.57,
-    "stage": "early",
-    "sources": [
-      "wikipedia"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Ah Meng",
-        "url": "https://en.wikipedia.org/wiki/Ah_Meng",
-        "context": ""
-      }
-    ],
-    "seen": "2026-12-18T22:52:12+00:00"
-  },
   "dune: part three": {
     "topic": "Dune: Part Three",
     "angle": "Dune: Part Three hits theaters. What to remember from the first two films before you watch.",
@@ -134,25 +115,6 @@
     ],
     "seen": "2026-12-20T13:01:35+00:00"
   },
-  "the star of bethlehem": {
-    "topic": "The Star of Bethlehem",
-    "angle": "The Star of Bethlehem may not have been a star at all. Here is what astronomers now suggest.",
-    "score": 1.63,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "The Star of Bethlehem may not have been a star at all — or any other cosmic object",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdmYxamJ2akVoT3VoTnNWZEZlemprRVNVY3FFUmw2QWFlLTl5dDZqNmI1dGVuWDN6eFRyTU9obkM3Yjc5RUVLODB1Y3dEZmhpX0RTMVhWeFVnOVl2c0Vod1B2amg1SDd5VVdUVnAycWVkdnJCbERWTHhlOEl0TS04dTVHNENldHdxR3NSYjRleURyX1Z0Mi10V1hqUW9zZVdXeTZ4dVJRa0tIeVVCcjNIMXo2ZHduMVNmYWc?oc=5",
-        "context": "Google News top story (Space)"
-      }
-    ],
-    "seen": "2026-12-18T22:52:12+00:00"
-  },
   "jumanji: open world final trailer": {
     "topic": "Jumanji: Open World final trailer",
     "angle": "The final Jumanji: Open World trailer is out. Here is what we know a week before release.",
@@ -197,44 +159,6 @@
       }
     ],
     "seen": "2026-12-21T01:01:57+00:00"
-  },
-  "spaceballs 2: the new one": {
-    "topic": "Spaceballs 2: The New One",
-    "angle": "Spaceballs is getting a sequel, with Rick Moranis back. What the teaser reveals.",
-    "score": 1.35,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
-        "url": "https://youtu.be/GBfZabLT1I8",
-        "context": "Official Spaceballs 2: The New One Movie Teaser Trailer 2027 | More ➤ https://KinoCheck.com/App | Rick Moranis Movie Trailer | Cinema: 23 Apr 2027 | Details ➤ https://KinoCheck.com/movie/wde/spaceballs-2-the-new-one-2027?utm_source=youtube&utm_medium=description\nForty years after the events of the f"
-      }
-    ],
-    "seen": "2026-12-18T22:52:12+00:00"
-  },
-  "why florida's population growth slowed": {
-    "topic": "Why Florida's population growth slowed",
-    "angle": "Where did everyone go? Why Florida's boom is cooling.",
-    "score": 1.16,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Where did everyone go? Why Florida’s population growth has slowed",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWtqSVdadGQ0aThweE9xQVNpNTJ0aEswMmNuN080WnVwanM2T2hrMFdiX2xNSHVfd1pCa3RMZlBrdkVSQVdWWjNuSVBmUHFsN3BEbThLUnN2U3YycXV1b1A0ZURRakNqd2dCM01mOC0tU1VsdDJOMFRXeHZIX09lRk1XSWM4U0JqUWlzYnFEcjNQUzNoNjl4SXVwdUV0N09rdkww?oc=5",
-        "context": "Google News top story (Tampa Bay Times)"
-      }
-    ],
-    "seen": "2026-12-18T22:52:12+00:00"
   },
   "play house horror trailer": {
     "topic": "Play House horror trailer",
@@ -3743,7 +3667,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-25T07:01:30+00:00"
+    "seen": "2026-12-25T23:28:59+00:00"
   },
   "avengers: doomsday deleted scenes and russo brothers": {
     "topic": "Avengers: Doomsday deleted scenes and Russo brothers",
@@ -3877,7 +3801,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-25T19:22:17+00:00"
+    "seen": "2026-12-25T23:28:59+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -3985,7 +3909,7 @@
         "context": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. Learn more: https://ninten.do/6009xj51W\n\n#TheLegendofZeldaMovie\n\nVisit Nintendo.com for more info: https://ninten.do/6008Spp2s\n\nSubscribe for more Nintendo fun: https://goo.gl/HYYsot\n\nFollow Nintendo of America"
       }
     ],
-    "seen": "2026-12-25T19:22:17+00:00"
+    "seen": "2026-12-25T23:28:59+00:00"
   },
   "avengers: doomsday directors say 'these are kids' movies'": {
     "topic": "Avengers: Doomsday directors say 'these are kids' movies'",
@@ -4621,7 +4545,7 @@
         "context": "We’ll keep fighting ’til the end.\r\n\r\nThe Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix.\r\n\r\nWatch on Netflix: https://www.netflix.com/title/81609456\r\n\r\nAbout Netflix:\r\nNetflix is one of the world’s leading entertainment services offering TV ser"
       }
     ],
-    "seen": "2026-12-25T07:01:30+00:00"
+    "seen": "2026-12-25T23:28:59+00:00"
   },
   "norad's reply to peta about santa's reindeer": {
     "topic": "NORAD's reply to PETA about Santa's reindeer",
@@ -5387,7 +5311,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-25T19:22:17+00:00"
+    "seen": "2026-12-25T23:28:59+00:00"
   },
   "ill horror game holiday trailer": {
     "topic": "ILL horror game holiday trailer",
@@ -5475,7 +5399,7 @@
         "context": "Bluesky trend (science-tech)"
       }
     ],
-    "seen": "2026-12-25T19:01:20+00:00"
+    "seen": "2026-12-25T23:28:59+00:00"
   },
   "hbo's harry potter series": {
     "topic": "HBO's Harry Potter series",
@@ -5528,5 +5452,178 @@
       }
     ],
     "seen": "2026-12-25T19:22:17+00:00"
+  },
+  "robert eggers' werwulf": {
+    "topic": "Robert Eggers' Werwulf",
+    "angle": "What we know about Robert Eggers' werewolf film Werwulf and why horror fans are watching.",
+    "score": 3.3,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Werwulf",
+        "url": "https://en.wikipedia.org/wiki/Werwulf",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Robert Eggers' Werwulf",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be992ad021a7",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-25T23:28:59+00:00"
+  },
+  "oswald the lucky rabbit": {
+    "topic": "Oswald the Lucky Rabbit",
+    "angle": "Disney's new Oswald special streams Feb 17. The twist is that Walt Disney once lost Oswald and created Mickey Mouse afterwards.",
+    "score": 2.84,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
+        "url": "https://youtu.be/RUEoBAXjhls",
+        "context": "he's been waiting to share his magic with the world ✨ #Oswald, a 3-Episode Special Event, streams February 17 only on @disneyplus.\n\n► SUBSCRIBE to the channel to get notified when new Disney videos are posted: https://www.youtube.com/user/DisneysShows?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to st"
+      }
+    ],
+    "seen": "2026-12-25T23:28:59+00:00"
+  },
+  "pokémon winds and waves and the fan-made kanto game": {
+    "topic": "Pokémon Winds and Waves and the fan-made Kanto game",
+    "angle": "Pokémon Winds and Waves beta gameplay has leaked, and Game Freak says development is 'going strong'. Plus the game built with help from nearly 4 million people.",
+    "score": 2.22,
+    "stage": "rising",
+    "sources": [
+      "google_trends",
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "pokemon winds and waves gameplay",
+        "url": "",
+        "context": "Pokemon Winds and Waves beta battle gameplay footage has leaked | Game Freak says Pokémon Winds & Waves development \"going strong\" | Pokémon Winds and Waves Gameplay Footage Leaks Online Months Before Release"
+      },
+      {
+        "source": "youtube",
+        "title": "I let nearly 4,000,000 people create a Pokémon game",
+        "url": "https://youtu.be/Du7TRQ9i2pY",
+        "context": "We've made a lot of Pokémon games, but this is the first one where we've asked YOU for help! This is the first time we've tackled the world of Kanto and turned FireRed / LeafGreen into Prime Purple!\n\nIt's a mostly* vanilla adventure through Kanto, but there are 151 new encounters and all important N"
+      }
+    ],
+    "seen": "2026-12-25T23:28:59+00:00"
+  },
+  "avengers: doomsday box office": {
+    "topic": "Avengers: Doomsday box office",
+    "angle": "Avengers: Doomsday leads the Christmas Eve box office over Jumanji 3. What the numbers say.",
+    "score": 2.09,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads Over 'Jumanji 3'",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0VFYlA4RGl6MFlyM1dBRy1fUUtMZXFXdThMcHNjVFZPaE5fSlFCalYtRWdFOUhjRXZ5V2stdXA4aVF3SDVvV294LS12ODUyUEt4Z2FGWXU4ejdmTzdEVERGZzlRd3JKSHhlcF95cHJjVEdvT2ZQVFgyVFJmSUFURkVhTFdVSGpzMUdWYjVTT2dMSnRsWEtTNHZNdTUtZl8zUnlORU1BcWk1aHF2SXNjVmhyY1g?oc=5",
+        "context": "Google News top story (Variety)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-25T23:28:59+00:00"
+  },
+  "hbo harry potter series": {
+    "topic": "HBO Harry Potter series",
+    "angle": "HBO's Harry Potter and the Philosopher's Stone series has a new trailer. When it airs and what to expect.",
+    "score": 1.97,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
+        "url": "https://youtu.be/DgVW9W2AfUk",
+        "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
+      }
+    ],
+    "seen": "2026-12-25T23:28:59+00:00"
+  },
+  "multigenerational living": {
+    "topic": "Multigenerational living",
+    "angle": "Why more families are living together across generations as housing costs rise.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzhGdzNaLV9OOFZxbmNHNFp1MkhhV2p3NzZpNGs1U0tWYmFfTHo0WDRKUnJ6cUx5MDBIYlF5R3BiYkc0cFRJRFJuVEpwN0N4UjVaVDV3MkViVVU0X1dRaGxpckNCOS1xN3dpZE0xUjdXVUlFaEM4UXRaNDJkQ1RqamtuQQ?oc=5",
+        "context": "Google News top story (The New York Times)"
+      }
+    ],
+    "seen": "2026-12-25T23:28:59+00:00"
+  },
+  "godzilla junior in the gxk supernova trailer": {
+    "topic": "Godzilla Junior in the GxK Supernova trailer",
+    "angle": "Did fans just spot Godzilla Junior in the GxK Supernova trailer?",
+    "score": 1.26,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
+        "url": "https://youtu.be/_gCiby6eXCs",
+        "context": "Check out our merch store here! https://gojicenter.creator-spring.com/\n\nJoin our membership and enjoy the perks such as livestreams, behind the scenes updates, early access to videos and more! https://www.youtube.com/channel/UCghPFyXBc8ObPyoJ9ifeN0Q/join"
+      }
+    ],
+    "seen": "2026-12-25T23:28:59+00:00"
+  },
+  "gta vi: the album": {
+    "topic": "GTA VI: The Album",
+    "angle": "Travis Scott's 'Burn This Shit Down' from GTA VI: The Album. The new development is that the tie-in album is now out.",
+    "score": 0.81,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+        "url": "https://youtu.be/vpx3xSFXfSo",
+        "context": "Travis Scott online: https://travisscott.com/\n\nShop: \nhttps://shop.travisscott.com/\n\nFollow:\nhttps://x.com/trvisXX\nhttps://www.instagram.com/travisscott\nhttps://www.tiktok.com/@travisscott\nhttps://www.facebook.com/travisscottlaflame/"
+      }
+    ],
+    "seen": "2026-12-25T23:28:59+00:00"
   }
 }
