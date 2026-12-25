@@ -37,6 +37,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-25 00:43 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: How NORAD tracks Santa (rising), OpenAI's AI agents 'wedding' (rising), Sekiro: No Defeat anime (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-25 00:02 · Workflow 01
 • Did: drafted a Early Signal reel about "The Further Mis-Adventures of Cliff Booth" (early), sent for approval
 • Key findings:
@@ -393,16 +401,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – top trends: Avengers: Doomsday opening weekend record (rising), ONE PIECE FILM: GOD VALLEY teaser (early), Dune: Part Three hits theaters (rising)
    – skipped "Avengers: Doomsday opening weekend record" as a repeat of "Avengers: Doomsday opening / Avengers: Doomsday opening weekend (roundup)"
    – skipped "Dune: Part Three hits theaters" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-20 06:30 · Workflow 01
-• Did: Run finished
-• Key findings:
-   – top trends: Avengers: Doomsday reviews and the Secret Wars setup (rising), Chainsaw Man: Assassins Arc trailer (early), Kagurabachi anime announced for April 3, 2027 (early)
-   – skipped "Avengers: Doomsday reviews and the Secret Wars setup" as a repeat of "Avengers: Doomsday release, premiere and reviews / Avengers: Doomsday critics reaction / Avengers: Doomsday and the road to Secret Wars"
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte
 ```

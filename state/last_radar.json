@@ -1,95 +1,57 @@
 {
-  "at": "2026-12-25T07:01:30+00:00",
+  "at": "2026-12-25T07:43:52+00:00",
   "ranked": [
     {
-      "topic": "Santa tracking on Christmas Eve",
-      "score": 4.17,
-      "stage": "early",
-      "growth": 53.9,
+      "topic": "How NORAD tracks Santa",
+      "score": 5.36,
+      "stage": "rising",
+      "growth": 42.2,
       "sources": [
+        "google_news",
         "youtube"
       ],
-      "why": "Over 1M live viewers and a timely, family-friendly hook. The history facts must be checked, since the signals only cover the Portable North Pole tracker."
+      "why": "Over 2M live views and a topic with broad appeal and an interesting backstory. It is time-sensitive, so it must go out fast."
     },
     {
-      "topic": "The Further Mis-Adventures of Cliff Booth",
-      "score": 2.59,
-      "stage": "early",
-      "growth": 17.1,
+      "topic": "OpenAI's AI agents 'wedding'",
+      "score": 2.44,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "wikipedia"
+        "bluesky",
+        "google_news"
       ],
-      "why": "A Wikipedia spike with no context in the signals, so the facts must be gathered and checked before drafting."
-    },
-    {
-      "topic": "3 Body Problem Season 2",
-      "score": 1.7,
-      "stage": "early",
-      "growth": 2.6,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A recognisable Netflix title with a confirmed date, and an explainer fits easily. Plot details need checking against reliable sources."
+      "why": "It is a quirky AI story covered by Al Jazeera and trending on Bluesky, with wide curiosity appeal. The signals give only headlines, so the script will need careful sourcing."
     },
     {
       "topic": "Sekiro: No Defeat anime",
-      "score": 1.63,
+      "score": 1.35,
       "stage": "early",
       "growth": 2.3,
       "sources": [
         "youtube"
       ],
-      "why": "Strong gaming and anime crossover with a confirmed date. Only generic footage can be used."
+      "why": "It appeals to both gamers and anime fans and has a clear premiere date. Stock footage is generic, and anime clips can't be used."
     },
     {
       "topic": "The Legend of Zelda movie trailer",
-      "score": 1.51,
+      "score": 1.32,
       "stage": "late",
-      "growth": 12.2,
+      "growth": 12.1,
       "sources": [
         "youtube"
       ],
-      "why": "Huge view counts, broad appeal, and a confirmed date. It can be shown with generic gaming stock footage and no clips from the trailer."
+      "why": "Huge view count, a broad nostalgic audience and a confirmed release date, and it can be shown with generic gaming and cinema visuals."
     },
     {
-      "topic": "ILL holiday trailer",
-      "score": 1.39,
+      "topic": "Tiny Tim 'did not die' and the Scrooge meme",
+      "score": 1.26,
       "stage": "early",
-      "growth": 2.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Horror-game curiosity with a seasonal hook, but the facts in the signals are thin."
-    },
-    {
-      "topic": "Tiny Tim and the Scrooge 'three spirits' meme",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
+      "growth": 1.1,
       "sources": [
         "bluesky"
       ],
-      "why": "A Christmas-timed literary curiosity with broad appeal. The book is public domain, and stock footage of winter and Victorian scenes would fit."
-    },
-    {
-      "topic": "OpenAI report on an AI agent 'wedding'",
-      "score": 1.19,
-      "stage": "early",
-      "growth": 1.6,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "A quirky tech curiosity, but there is only a headline and little volume, so the facts must be verified first."
-    },
-    {
-      "topic": "Hollow Knight: Silksong - Steelslayer",
-      "score": 1.01,
-      "stage": "late",
-      "growth": 5.1,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A passionate fanbase and a 5M-view teaser. The signals give only a few facts, so the script has to stay close to the official description."
+      "why": "A seasonal literary curiosity with a surprising fact that is easy to explain over generic Christmas and Victorian stock footage."
     },
     {
       "topic": "Nintendo acquires PUX Corporation",
@@ -99,27 +61,27 @@
       "sources": [
         "google_trends"
       ],
-      "why": "A fresh Nintendo story that fits alongside the Zelda interest. The signals give few details, so it needs a fact check. Do not add any financial angle."
+      "why": "A fresh announcement with broad fan interest. Facts are thin beyond the headlines, so it needs verification."
+    },
+    {
+      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
+      "score": 0.86,
+      "stage": "late",
+      "growth": 5.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A very large fanbase and 5M views, but facts are limited to the teaser text, so the script must stay close to what is confirmed."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 0.97,
+      "score": 0.8,
       "stage": "late",
-      "growth": 7.2,
+      "growth": 7.1,
       "sources": [
         "youtube"
       ],
-      "why": "Nearly 6M trailer views and a clear premise. Few other facts are in the signals."
-    },
-    {
-      "topic": "Travis Scott track from GTA VI: The Album",
-      "score": 0.83,
-      "stage": "late",
-      "growth": 7.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "5.5M views, but GTA VI has been drafted three times recently. Draft it only if there is a clear new development such as the album announcement, and say what is new. Otherwise skip."
+      "why": "A 6M-view trailer with a clear release date, though the signals give limited plot detail."
     }
   ]
 }

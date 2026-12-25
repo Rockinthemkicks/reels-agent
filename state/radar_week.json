@@ -3877,7 +3877,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-25T07:01:30+00:00"
+    "seen": "2026-12-25T07:43:52+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -3985,7 +3985,7 @@
         "context": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. Learn more: https://ninten.do/6009xj51W\n\n#TheLegendofZeldaMovie\n\nVisit Nintendo.com for more info: https://ninten.do/6008Spp2s\n\nSubscribe for more Nintendo fun: https://goo.gl/HYYsot\n\nFollow Nintendo of America"
       }
     ],
-    "seen": "2026-12-25T07:01:30+00:00"
+    "seen": "2026-12-25T07:43:52+00:00"
   },
   "avengers: doomsday directors say 'these are kids' movies'": {
     "topic": "Avengers: Doomsday directors say 'these are kids' movies'",
@@ -4374,7 +4374,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-25T01:01:16+00:00"
+    "seen": "2026-12-25T07:43:52+00:00"
   },
   "ancient demon head found at heathrow": {
     "topic": "Ancient demon head found at Heathrow",
@@ -4571,7 +4571,7 @@
         "context": "Sekiro: No Defeat is coming to Crunchyroll January 6th! ❄️ Check out our full Winter line-up! https://got.cr/cc-2027winter \n\nABOUT SEKIRO: NO DEFEAT\nThe time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth an"
       }
     ],
-    "seen": "2026-12-25T07:01:30+00:00"
+    "seen": "2026-12-25T07:43:52+00:00"
   },
   "the legend of zelda movie first trailer": {
     "topic": "The Legend of Zelda movie first trailer",
@@ -5047,7 +5047,7 @@
         "context": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development | Nintendo announces acquisition of software company PUX Corporation | Nintendo to take majority of PUX with ¥210mn purchase from Morpho"
       }
     ],
-    "seen": "2026-12-25T07:01:30+00:00"
+    "seen": "2026-12-25T07:43:52+00:00"
   },
   "travis scott track from gta vi: the album": {
     "topic": "Travis Scott track from GTA VI: The Album",
@@ -5067,5 +5067,88 @@
       }
     ],
     "seen": "2026-12-25T07:01:30+00:00"
+  },
+  "how norad tracks santa": {
+    "topic": "How NORAD tracks Santa",
+    "angle": "How a military command ended up tracking Santa every Christmas Eve, and how the live trackers work.",
+    "score": 5.36,
+    "stage": "rising",
+    "sources": [
+      "google_news",
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "🔴LIVE! TRACKING SANTA 2026 (CHRISTMAS EVE)",
+        "url": "https://youtu.be/ZHWHarIo5-8",
+        "context": "✅ BECOME A MEMBER - https://www.youtube.com/channel/UCxsk7hqE_CwZWGEJEkGanbA/join\n🧢 KREEKCRAFT MERCH - https://kreekcraft.store\n⭐ GET A SHOUTOUT - https://www.cameo.com/kreekcraft\n\n🐦 TWITTER - https://twitter.com/kreekcraft\n📸 INSTAGRAM - https://www.instagram.com/kreekcraft\n📱 TIKTOK - https://www.ti"
+      },
+      {
+        "source": "youtube",
+        "title": "Where Is Santa Right Now? Santa Tracker LIVE 2026",
+        "url": "https://youtu.be/7xpjMLOT4-I",
+        "context": "Where is Santa right now? Follow his sleigh live with Portable North Pole, from takeoff at 6 AM ET on December 24 until he lands back home.\n\nWant Santa to talk to your child tonight? Get a personalized video or call from Santa, made for your child, on Portable North Pole:\nhttps://www.portablenorthpo"
+      },
+      {
+        "source": "google_news",
+        "title": "Where's Santa? Follow his route on the NORAD tracker as he travels around the world",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCSGRLbjQ5WVl3WS1WNlhObTVuSmFLeDdxRDdmc3pIRmFsWWE2Q0JZTDFYN2tYblkxTzVUaWNtZzloaHdYVnBLZVgtQzBpMFFHeENiRzRvSHowZ2swV25SVmV5LVhRMVVjTVBMcnJVOWpEX2VmWUpXM3I3QQ?oc=5",
+        "context": "Google News top story (WLWT)"
+      }
+    ],
+    "seen": "2026-12-25T07:43:52+00:00"
+  },
+  "openai's ai agents 'wedding'": {
+    "topic": "OpenAI's AI agents 'wedding'",
+    "angle": "OpenAI has revealed details of a 'wedding' organised by its own AI agents. What actually happened, and what it says about how far AI agents can go.",
+    "score": 2.44,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcHlKakhHZ0ZnSW9qS0kteEFtR29yQTR6Mk1WaUVSbERDUGlYTGJIWnVpMEEyc2Q3UV9fUVlvUUVfaDBXRTdHU0Z1empvcmpadDFUektlUnI4azc3anFURjdJbE5CY0RXT0hWalRsY19XRERYRGdpTTE2bzI1d0JiYTQweDFfSE9VUk1yb0VmbHY4Smo3Z3pOM0VCOWYwbFFBMEM5aDhJembSAa4BQVVfeXFMUGZtSU1IeHF6ZkRPZUlpanN6UzEzallTMkxER1kyd011YW1iX1JFTmpiWVppdGdKQmZzSUVRZm5ZWlp6ZEJsb2poUEprQTZ1emNndk1DOHE5bjJrckprR3B4V0lmVkZNLVE3WkZhRFRpZU12dHhwQ0lLaWdnd1VIWGY5cTRiVFpVUjl6TldMZmVramZrVnFBNDhmWmZYSmNnS3A1M1BWdE42YndqbzB3?oc=5",
+        "context": "Google News top story (Al Jazeera)"
+      },
+      {
+        "source": "bluesky",
+        "title": "OpenAI report on AI agent \"wedding\"",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b0cc29abdf21",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-25T07:43:52+00:00"
+  },
+  "tiny tim 'did not die' and the scrooge meme": {
+    "topic": "Tiny Tim 'did not die' and the Scrooge meme",
+    "angle": "The A Christmas Carol detail people argue about: what Dickens actually wrote about Tiny Tim, and why the 'three spirits' meme keeps coming back.",
+    "score": 1.26,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Tiny Tim 'did not die'",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8dbd14198b95",
+        "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Scrooge \"three spirits\" meme",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-25T07:43:52+00:00"
   }
 }
