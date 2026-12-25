@@ -91,7 +91,7 @@ publish:
   youtube: true
   facebook: true
   instagram: true
-  tiktok: false     # turn on once connected
+  tiktok: true      # on since 2026-12-25 (owner); lands in TikTok drafts, see tiktok_mode
   youtube_privacy: public
   label_ai_content: true
   # TikTok: "inbox" sends it to your TikTok drafts (works without app review).

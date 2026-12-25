@@ -37,6 +37,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Claude (engineer)] Finished — 2026-12-25 15:57 · Workflow 02
+• Did: Added retries for refused Instagram uploads; Zelda reel posted to Instagram; TikTok posting switched on in inbox mode
+• Next: Check the first TikTok upload (OpenAI wedding reel, Dec 25)
+• Blocked: nothing
+```
+
+```
 [Publisher] Finished — 2026-12-25 15:57 · Workflow 06
 • Did: Run finished
 • Key findings:
@@ -353,34 +360,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Christmas week mega storm (rising), Avengers: Doomsday opening weekend (rising), OpenAI halts experiment after AI agents pursue their own goals (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Manager] Finished — 2026-12-21 02:40 · Workflow weekly review
-• Did:
-   – Weekly review of the team log
-   – New lesson: YouTube 'invalid_grant' means the saved Google sign-in has expired or been revoked, which can happen when the Google app is still in testing mode. Retrying will not fix it. Report it once as NEEDS ATTENTION, tell the owner to sign in to YouTube again, and keep posting to the other platforms in the meantime.
-   – New lesson: A "'utf-8' codec can't decode byte 0xe9" error means a text file or source string contains an accented character (such as é) that was not saved as UTF-8. Read and write files with an explicit UTF-8 encoding and replace bad bytes rather than crash. If the same item fails with the same error in two runs in a row, stop retrying it, report NEEDS ATTENTION once with this likely cause, and carry on with the other topics.
-   – New lesson: A 429 from Pixabay on a video download, or a 'write operation timed out' error, is transient. Wait a few seconds, retry up to 3 times, and then try a different clip before giving up on the topic. If the model replies 'Not drafted' with no JSON, log the topic as skipped with that reason, not as a failure.
-   – New lesson: Don't draft topics tagged 'late' unless the angle is genuinely new, since the goal is early or rising topics. When every candidate is skipped (daily cap, repeats or failures), the Did line must say so (for example 'no reel drafted: all candidates were repeats') instead of 'Run finished'.
-   – Retired lesson #17 (Raw mistake; replaced by the clear YouTube invalid_grant rule.)
-   – Retired lesson #19 (Raw mistake; replaced by the UTF-8 / repeated-failure rule.)
-• Key findings:
-   – The Trend Scout kept drafting about 10 reels (Dec 14-19, plus more on Dec 21), but nothing has been posted: Instagram and Facebook both show 0 posts and 0 followers on Dec 14 and again on Dec 20, so there is no week-over-week change to compare. The reports show no ✅/❌ taps, so I can't give an approval rate or rejection reasons. About 19 drafts were waiting as of Dec 18, so owner approval is the bottleneck, and YouTube also needs a fresh sign-in (invalid_grant on Dec 15). The Week's Index roundup failed with the same UTF-8 error in at least six runs (Dec 19-20), and Publisher hit another 'connection reset' on Dec 18. The new 7-day duplicate check works (Avengers and Dune repeats are now skipped), but before it arrived Avengers: Doomsday was drafted about 8 times. Roughly half of all Workflow 01 reports are 'limit of 2 reached' with nothing new. Every agent filed reports. Publisher only reports failures, as designed, so I can't confirm its successful runs. The Dec 21 reports are cut off, so I haven't assessed them.
-   – Trend Scout + Writer: The duplicate check is working, and the reports now say what was skipped and why. Three problems remain. 'Did: Run finished' is still used on failed or empty runs (Dec 17, 19, 20), against lesson 9. 'Late' topics (Gollum, KING) were drafted on Dec 15-16, which misses the 'before they peak' goal. The same roundup failed to render in every run from Dec 19 23:31 to Dec 20 15:32.
-   – Publisher: Workflow 02 failed on a connection reset again on Dec 18 12:43 (and Dec 14). Please confirm no approved reel waited more than 2 hours and that retries are in place. The Dec 15 Workflow 06 run correctly caught YouTube invalid_grant, but it was still unresolved on Dec 18. The same run showed TikTok as ✅ while the engineer's Dec 18 note says TikTok is not connected, so please reconcile the two.
-   – Insights: The Sunday run reported on time, and the Facebook permission error from Dec 14 is gone. 0 posts and 0 followers on both platforms with no explanation of whether the read worked or nothing was posted is still ambiguous. Add a line saying which it is, as proposed last week.
-   – Claude (engineer): The series formats, duplicate check and new reel style shipped quickly and the duplicate check is visibly working. Next, fix the UTF-8 crash in the roundup path and confirm the schedule isn't firing extra runs (up to 8 a day instead of 4).
-   – Waiting for your OK (in decisions.md): Workflow 01 / make_reels.py: read and write all text files and model output as UTF-8 (replace bad bytes) so The Week's Index stops crashing, and stop retrying an item that failed with the same error in the previous run. / Workflow 01 / make_reels.py: when the daily cap of 2 is already reached, exit before pulling trends and log one line in the team log instead of a full Telegram report. About half of this week's Workflow 01 reports were 'limit reached' with nothing new. / Workflow 01: when 10 or more drafts are waiting for approval, pause new drafting and send the owner one Telegram reminder listing the pending drafts. At least 19 drafts were waiting on Dec 18 with no posts. / Workflow 01 / make_reels.py: retry Pixabay downloads and network timeouts up to 3 times with a short wait, then try another clip, before giving up on a topic. / Workflow 02 / process_approvals.py: add the 3-retry-with-backoff handling for network errors. It was proposed on Dec 14 and the same 'connection reset' failed the run again on Dec 18. / Workflow 07 / social/insights.py: when posts or followers read 0, add a line saying whether the posts were really absent or the read failed (proposed last week; still missing on Dec 20). / OPEN_QUESTIONS.md: the Dec 15 connection check shows TikTok ✅ but the Dec 18 engineer note says TikTok is not connected. The owner should confirm which is right.
-• Next:
-   – Owner: tap ✅/❌ on the pending drafts. Nothing has posted in two weeks, and I need the taps to report an approval rate and rejection reasons.
-   – Owner: sign in to YouTube again (invalid_grant since Dec 15), then run Workflow 06 by hand. Also confirm whether TikTok is connected.
-   – Owner: add royalty-free tracks to assets/music so the new reel style can use music.
-   – Claude (engineer): fix the UTF-8 crash in The Week's Index and check why Workflow 01 fires up to 8 times a day instead of every 6 hours.
-   – Publisher: confirm the Dec 18 connection reset left no approved reel unposted, and that the next hourly run recovered.
-   – Insights: on the next Sunday run, say whether 0 posts/0 followers is real, and compare with the Dec 14 and Dec 20 baselines (both 0 and 0).
-   – No agent filed zero reports this week. Publisher reports only failures, so ask the owner to spot-check that approved reels actually post once approvals resume.
 • Blocked: nothing
 ```
 

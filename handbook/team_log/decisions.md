@@ -56,3 +56,7 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 
 ### 2026-12-24 — approved by the owner (outdated button)
 - APPROVED: A 🕒 Outdated button clears an old draft without counting as a dislike, in the topics to avoid or in the approval rate by series. ❌ still means "avoid topics like this".
+
+### 2026-12-25 — approved by the owner
+- APPROVED (2026-12-25, owner): Retry refused Instagram uploads, and send the Zelda reel to Instagram.
+- APPROVED (2026-12-25, owner): Switch TikTok posting on in inbox (drafts) mode.
