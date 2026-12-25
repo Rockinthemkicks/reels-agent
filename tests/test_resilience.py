@@ -200,3 +200,77 @@ def test_waiting_drafts_get_new_buttons_once(env):
     pa.main()
     pa.main()
     assert edits == [1, 2, 3]     # each once, a deleted message isn't retried, decided drafts untouched
+
+
+class IG:
+    """A fake Meta: refuses the first `refuse` uploads, then accepts."""
+    def __init__(self, refuse):
+        self.refuse, self.containers, self.uploads, self.published = refuse, 0, 0, []
+
+    def post(self, url, **kw):
+        r = Resp(data={"id": "m1"})
+        r.text, r.raise_for_status = "", lambda: None
+        if "rupload" in url:
+            self.uploads += 1
+            if self.uploads <= self.refuse:
+                r.status_code, r.text = 400, '{"debug_info":{"type":"ProcessingFailedError"}}'
+        elif url.endswith("media_publish"):
+            self.published.append(kw["data"]["creation_id"])
+        else:
+            self.containers += 1
+            r._d = {"id": f"c{self.containers}"}
+        return r
+
+    def get(self, url, **kw):
+        return Resp(data={"status_code": "FINISHED"})
+
+
+def fake_instagram(env, refuse):
+    ig = IG(refuse)
+    env.setenv("IG_USER_ID", "1")
+    env.setenv("FB_PAGE_TOKEN", "t")
+    env.setattr(publish.requests, "post", ig.post)
+    env.setattr(publish.requests, "get", ig.get)
+    env.setattr(publish.time, "sleep", lambda s: None)
+    posts = []
+    env.setattr(publish, "PLATFORMS", {"youtube": lambda *a: posts.append("youtube") or "ok",
+                                       "facebook": lambda *a: posts.append("facebook") or "ok",
+                                       "instagram": publish.instagram})
+    env.setitem(CFG["publish"], "graph_api_version", "v21.0")
+    return ig, posts
+
+
+def test_instagram_refusal_uses_a_fresh_container(env):  # the Dec 25 failure
+    ig, posts = fake_instagram(env, refuse=2)
+    state.save("drafts", {"d1": copy.deepcopy(DRAFT)})
+    telegram(env, [tap("approve")])
+    pa.main()
+    assert ig.published == ["c3"] and posts == ["youtube", "facebook"]
+
+
+def test_refused_upload_is_retried_next_hour_on_instagram_only(env):
+    ig, posts = fake_instagram(env, refuse=3)
+    state.save("drafts", {"d1": copy.deepcopy(DRAFT)})
+    telegram(env, [tap("approve")])
+    pa.main()
+    d = state.load("drafts", {})["d1"]
+    assert d["status"] == "published" and d["published"]["instagram"]["retry"] and not ig.published
+    telegram(env, [])
+    pa.main()
+    pa.main()
+    assert ig.published == ["c4"] and posts == ["youtube", "facebook"]
+    after = state.load("drafts", {})["d1"]
+    assert after["published"]["instagram"]["ok"] and after["published_at"] == d["published_at"]
+
+
+def test_refused_upload_gives_up_and_says_so_once(env):
+    ig, posts = fake_instagram(env, refuse=99)
+    sent = []
+    env.setattr(review, "notify", lambda t: sent.append(t) or True)
+    state.save("drafts", {"d1": copy.deepcopy(DRAFT)})
+    telegram(env, [tap("approve")])
+    for _ in range(7):
+        pa.main()
+        telegram(env, [])
+    assert ig.uploads == pa.MAX_ROUNDS * 3 and not ig.published
+    assert len(sent) == 2 and "stopped trying" in sent[1]

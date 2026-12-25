@@ -69,9 +69,15 @@ def facebook(video: Path, d: dict, cfg: dict) -> str:
 
 # ── Instagram Reels (Business/Creator account linked to the Page) ─────
 
-def instagram(video: Path, d: dict, cfg: dict) -> str:
-    v = cfg["publish"]["graph_api_version"]
-    ig, tok = secret("IG_USER_ID", True), secret("FB_PAGE_TOKEN", True)
+class UploadRefused(RuntimeError):
+    """The platform turned the file away before anything was published, so trying again can't double-post."""
+
+
+IG_UPLOAD_WAITS = (30, 60)  # seconds before the 2nd and 3rd upload
+
+
+def _instagram_upload(video: Path, d: dict, v: str, ig: str, tok: str) -> str:
+    """One upload into a fresh container; returns the container id."""
     c = requests.post(f"https://graph.facebook.com/{v}/{ig}/media", data={
         "media_type": "REELS", "upload_type": "resumable", "caption": caption_text(d),
         "share_to_feed": "true", "access_token": tok}, timeout=60)
@@ -81,7 +87,24 @@ def instagram(video: Path, d: dict, cfg: dict) -> str:
                        headers={"Authorization": f"OAuth {tok}", "offset": "0",
                                 "file_size": str(video.stat().st_size)},
                        data=video.read_bytes(), timeout=600)
+    if up.status_code >= 500 or "ProcessingFailedError" in up.text:
+        raise UploadRefused(f"Instagram refused the upload ({up.status_code}): {up.text[:200]}")
     up.raise_for_status()
+    return cid
+
+
+def instagram(video: Path, d: dict, cfg: dict) -> str:
+    v = cfg["publish"]["graph_api_version"]
+    ig, tok = secret("IG_USER_ID", True), secret("FB_PAGE_TOKEN", True)
+    for wait in (*IG_UPLOAD_WAITS, None):  # Meta's upload server sometimes refuses a good file
+        try:
+            cid = _instagram_upload(video, d, v, ig, tok)
+            break
+        except UploadRefused as e:
+            if wait is None:
+                raise
+            print(f"[instagram] {e}; trying again in {wait}s")
+            time.sleep(wait)
     for _ in range(40):  # Instagram processes the video before it can be published
         s = requests.get(f"https://graph.facebook.com/{v}/{cid}",
                          params={"fields": "status_code,status", "access_token": tok}, timeout=30).json()
@@ -133,13 +156,16 @@ def tiktok(video: Path, d: dict, cfg: dict) -> str:
 PLATFORMS = {"youtube": youtube, "facebook": facebook, "instagram": instagram, "tiktok": tiktok}
 
 
-def publish_all(video: Path, draft: dict, cfg: dict, results: dict | None = None, save=lambda: None) -> dict:
+def publish_all(video: Path, draft: dict, cfg: dict, results: dict | None = None, save=lambda: None,
+                only=None) -> dict:
     """Post to each enabled platform. `results` holds what earlier attempts did and is updated in place;
     `save` runs before and after each platform, so an interrupted run can never post twice. A platform
-    left as "started" may or may not have posted, so it is reported for a manual check, not retried."""
+    left as "started" may or may not have posted, so it is reported for a manual check, not retried.
+    A refused upload is marked "retry": nothing was published, so a later run may try it again.
+    `only` limits the run to those platforms."""
     results = {} if results is None else results
     for name, fn in PLATFORMS.items():
-        if not cfg["publish"].get(name):
+        if not cfg["publish"].get(name) or (only is not None and name not in only):
             continue
         if results.get(name, {}).get("ok"):
             continue
@@ -150,10 +176,13 @@ def publish_all(video: Path, draft: dict, cfg: dict, results: dict | None = None
             continue
         if results.get(name, {}).get("unsure"):
             continue
+        tries = results.get(name, {}).get("tries", 0)
         results[name] = {"ok": False, "started": True}
         save()
         try:
             results[name] = {"ok": True, "result": fn(video, draft, cfg)}
+        except UploadRefused as e:
+            results[name] = {"ok": False, "retry": True, "tries": tries + 1, "error": str(e)}
         except Exception as e:
             detail = getattr(getattr(e, "response", None), "text", "")[:300]
             results[name] = {"ok": False, "error": f"{e} {detail}".strip()}

@@ -57,7 +57,37 @@ def post(draft_id: str, d: dict, drafts: dict, cfg: dict) -> None:
             print(f"[report] blocked: {p} post failed: {str(r.get('error'))[:200]}")
     head = f"Posted “{title}”" if done else f"⚠️ “{title}” didn't post anywhere"
     review.notify(head + "\n" + "\n".join(
-        f"{'✅' if r['ok'] else '❌'} {p}: {r.get('result') or r.get('error')}" for p, r in results.items()))
+        f"{'✅' if r['ok'] else '❌'} {p}: {r.get('result') or r.get('error')}"
+        + (" (I'll try again next hour)" if r.get("retry") else "") for p, r in results.items()))
+
+
+MAX_ROUNDS = 4  # hourly runs that try a refused upload before giving up
+
+
+def retry_refused(d: dict, draft_id: str, drafts: dict, cfg: dict) -> None:
+    """Try again only on platforms that refused the upload; the ones that already posted are left alone."""
+    results = d["published"]
+    only = [p for p, r in results.items() if r.get("retry") and cfg["publish"].get(p)]
+    if not only:
+        return
+    title = d["script"]["youtube_title"]
+    WORK_DIR.mkdir(exist_ok=True)
+    try:
+        video = review.download(d["telegram"]["file_id"], WORK_DIR / f"{draft_id}.mp4")
+    except Exception as e:  # still marked "retry", so the next hourly run tries again
+        print(f"[report] blocked: couldn't fetch the video for a retry: {str(e)[:200]}")
+        return
+    publish.publish_all(video, d["script"], cfg, results, lambda: state.save("drafts", drafts), only)
+    for p in only:
+        r = results[p]
+        if r["ok"]:
+            print(f"[report] did: posted \"{title}\" to {p} on a retry")
+            review.notify(f"✅ “{title}” is now on {p} too: {r['result']}")
+        elif not r.get("retry") or r["tries"] >= MAX_ROUNDS:
+            r.pop("retry", None)
+            print(f"[report] blocked: {p} post failed, no more retries: {str(r.get('error'))[:200]}")
+            review.notify(f"⚠️ “{title}” couldn't be posted to {p}, and I've stopped trying: {r.get('error')}")
+    state.save("drafts", drafts)
 
 
 def main():
@@ -77,6 +107,8 @@ def main():
         if d["status"] == "approved":
             post(draft_id, d, drafts, cfg)
             state.save("drafts", drafts)
+        elif d["status"] == "published":
+            retry_refused(d, draft_id, drafts, cfg)
 
     # One missed check is harmless. Several in a row (about 3 hours) is worth an alert.
     if failed:
