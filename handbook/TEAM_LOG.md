@@ -37,6 +37,12 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-25 15:07 · Workflow 02
+• Did: posted "Live-Action Zelda Trailer: 40-Second Catch-Up" to instagram on a retry
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-25 12:22 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: HBO's Harry Potter series (rising), Werwulf (early), Tiny Tim 'did not die' (early)
@@ -371,19 +377,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-21 00:21 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Avengers: Doomsday (rising), OpenAI halts experiment after AI agents pursue own goals (rising), One Piece Film: God Valley teaser (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-21 00:03 · Workflow 01
-• Did:
-   – drafted a Why Is Everyone Talking About…? reel about "OpenAI agents hold a virtual wedding" (rising), sent for approval
-   – drafted a Why Is Everyone Talking About…? reel about "Christmas storm travel disruption" (rising), sent for approval
-• Key findings:
-   – top trends: Avengers: Doomsday backlash and explained (rising), OpenAI agents hold a virtual wedding (rising), Dune: Part Three (rising)
-   – skipped "Avengers: Doomsday backlash and explained" as a repeat of "Avengers: Doomsday critics reaction / Avengers: Doomsday reactions and Doctor Doom theories (and the other Doomsday reels)"
-   – skipped "Dune: Part Three" as a repeat of "Harvest now, decrypt later / Ah Meng the orangutan / Dune: Part Three hits theaters — roundup"
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

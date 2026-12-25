@@ -2442,10 +2442,8 @@
         "result": "https://facebook.com/reel/1502116925370964"
       },
       "instagram": {
-        "ok": false,
-        "error": "400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v21.0/18097328339300957 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-        "retry": true,
-        "tries": 1
+        "ok": true,
+        "result": "instagram media 18117867590132586"
       }
     },
     "published_at": "2026-12-25T18:01:20+00:00",
