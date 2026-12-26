@@ -38,6 +38,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-26 06:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Harry Potter HBO series (rising), North Pole oddities (early), Cape Cod Air Force Station radar (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-26 00:41 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: HBO's Harry Potter series (rising), Christmas movie trivia: Die Hard, Home Alone, White Christmas, Last Christmas (early), Tiny Tim 'did not die' in A Christmas Carol (early)
@@ -346,13 +354,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Mittens vs GothamChess (early), The M4TCHB0X puzzle (early), The Pitt Season 3 (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-21 18:34 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: The Exorcist: Martyrs trailer 2 (early), OpenAI experiment: AIs plan a wedding and write poetry (early), Christmas travel chaos from US winter storms (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 

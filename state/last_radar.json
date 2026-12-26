@@ -1,107 +1,116 @@
 {
-  "at": "2026-12-26T07:41:30+00:00",
+  "at": "2026-12-26T13:01:06+00:00",
   "ranked": [
     {
-      "topic": "HBO's Harry Potter series",
-      "score": 7.18,
+      "topic": "Harry Potter HBO series",
+      "score": 6.16,
       "stage": "rising",
       "growth": 16.5,
       "sources": [
-        "bluesky",
         "wikipedia",
         "youtube"
       ],
-      "why": "Very high Wikipedia volume and a fresh trailer. Avoid the boycott angle unless the facts are verified, and compare with recent drafts first."
+      "why": "Huge broad appeal and a fresh trailer, and stock magic or castle footage can carry it. Keep the boycott calls (71) out of the script, since they are contested and partisan."
     },
     {
-      "topic": "Christmas movie trivia: Die Hard, Home Alone, White Christmas, Last Christmas",
-      "score": 2.21,
+      "topic": "North Pole oddities",
+      "score": 3.57,
       "stage": "early",
-      "growth": 5.4,
+      "growth": 47.5,
       "sources": [
         "wikipedia"
       ],
-      "why": "A seasonal pattern across several Wikipedia spikes. The link is inferred, not stated in the signals, so every film claim must go on the fact-check list."
+      "why": "Wikipedia views are spiking at Christmas, there are plenty of verifiable facts, and arctic stock footage is easy to find."
     },
     {
-      "topic": "Tiny Tim 'did not die' in A Christmas Carol",
-      "score": 1.4,
+      "topic": "Cape Cod Air Force Station radar",
+      "score": 2.98,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 451.6,
       "sources": [
-        "bluesky"
+        "wikipedia"
       ],
-      "why": "Timely Christmas curiosity about a fictional character, easy to cover with generic winter or book stock footage. Facts need checking against the text."
+      "why": "Page views are up 450x, which makes it an interesting oddity. The signal gives no reason for the spike, so the script should stick to well-documented facts."
     },
     {
-      "topic": "LeBron and Bronny James Christmas Day NBA matchup",
-      "score": 1.39,
+      "topic": "Werwulf film",
+      "score": 2.62,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 9.3,
       "sources": [
-        "google_news"
+        "wikipedia"
       ],
-      "why": "Broad appeal and a fresh event. Needs the exact history claim from the article, since the signal only gives the headline."
+      "why": "The Wikipedia page is spiking at 333k views and the film is a high-profile horror release. The signal has little context, so the script needs facts checked from outside it."
+    },
+    {
+      "topic": "Disney+ Oswald special",
+      "score": 1.92,
+      "stage": "early",
+      "growth": 6.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The trailer has 2.7M views and there is a good history hook about Oswald the Lucky Rabbit. The history facts would need extra checking."
     },
     {
       "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 1.22,
+      "score": 1.37,
       "stage": "late",
-      "growth": 9.2,
+      "growth": 8.8,
       "sources": [
         "youtube"
       ],
-      "why": "Huge view count and broad appeal. Only the trailer details are confirmed in the signal, so the script should stick to those and use generic gaming stock footage."
+      "why": "The trailer has 16M views, Zelda appeals to a wide audience, and the release date is confirmed in the signal."
     },
     {
-      "topic": "Cabela's Survival: Shadows of Katmai",
-      "score": 1.17,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Obscure gaming curiosity with a built-in hook, though the signal has limited detail."
-    },
-    {
-      "topic": "TV shows that lasted only one season",
-      "score": 1.03,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Evergreen entertainment list with broad appeal, but the signal has no specific titles, so facts must be researched."
-    },
-    {
-      "topic": "Avengers: Doomsday",
-      "score": 1.0,
+      "topic": "Tiny Tim 'did not die'",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "Broad Marvel appeal, but the signal has no specifics, so the script would need verified facts."
+      "why": "A timely, curious point about a classic story that works with generic Christmas stock footage. The Bluesky signal has few details, so it needs checking against the text."
+    },
+    {
+      "topic": "Godzilla x Kong: Supernova trailer",
+      "score": 1.05,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Fan speculation around a popular franchise gets engagement, but the signal is a fan theory with little confirmed information."
     },
     {
       "topic": "Hollow Knight: Silksong - Steelslayer",
-      "score": 0.77,
+      "score": 0.88,
       "stage": "late",
-      "growth": 3.6,
+      "growth": 3.4,
       "sources": [
         "youtube"
       ],
-      "why": "5M+ views on the teaser, and the key facts (2027 date, three assassins) are in the description."
+      "why": "The teaser has 5M+ views and a dedicated fanbase, and the signal confirms the 2027 window and the 'trio of assassins' hook."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 0.7,
+      "score": 0.83,
       "stage": "late",
-      "growth": 4.7,
+      "growth": 4.4,
       "sources": [
         "youtube"
       ],
-      "why": "6M+ views on the trailer and a clear hook in the description."
+      "why": "The trailer has 6.3M views and a clear premise, and the date is confirmed."
+    },
+    {
+      "topic": "Travis Scott GTA VI album track",
+      "score": 0.78,
+      "stage": "late",
+      "growth": 6.6,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The video has 8.5M views. GTA VI has been drafted repeatedly in the last 7 days, so only draft this if the album tie-in counts as a new development, and say so in the report."
     }
   ]
 }

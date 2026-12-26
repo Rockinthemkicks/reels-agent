@@ -2769,7 +2769,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-26T07:41:30+00:00"
+    "seen": "2026-12-26T13:01:06+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -3211,7 +3211,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-26T07:41:30+00:00"
+    "seen": "2026-12-26T13:01:06+00:00"
   },
   "avengers: doomsday deleted scenes and russo brothers": {
     "topic": "Avengers: Doomsday deleted scenes and Russo brothers",
@@ -3345,7 +3345,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-26T07:41:30+00:00"
+    "seen": "2026-12-26T13:01:06+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -3804,7 +3804,7 @@
         "context": "Travis Scott online: https://travisscott.com/\n\nShop: \nhttps://shop.travisscott.com/\n\nFollow:\nhttps://x.com/trvisXX\nhttps://www.instagram.com/travisscott\nhttps://www.tiktok.com/@travisscott\nhttps://www.facebook.com/travisscottlaflame/"
       }
     ],
-    "seen": "2026-12-24T07:29:51+00:00"
+    "seen": "2026-12-26T13:01:06+00:00"
   },
   "stockfish chess engine milestone": {
     "topic": "Stockfish chess engine milestone",
@@ -4855,7 +4855,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-26T01:01:18+00:00"
+    "seen": "2026-12-26T13:01:06+00:00"
   },
   "ill horror game holiday trailer": {
     "topic": "ILL horror game holiday trailer",
@@ -5327,5 +5327,126 @@
       }
     ],
     "seen": "2026-12-26T07:41:30+00:00"
+  },
+  "harry potter hbo series": {
+    "topic": "Harry Potter HBO series",
+    "angle": "The new HBO Harry Potter series is airing weekly on Sundays. What's different from the films and why everyone is talking about it",
+    "score": 6.16,
+    "stage": "rising",
+    "sources": [
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Harry Potter (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
+        "url": "https://youtu.be/DgVW9W2AfUk",
+        "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
+      }
+    ],
+    "seen": "2026-12-26T13:01:06+00:00"
+  },
+  "north pole oddities": {
+    "topic": "North Pole oddities",
+    "angle": "The North Pole has no land, no real time zone and no country. Weird facts about the top of the world",
+    "score": 3.57,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "North Pole",
+        "url": "https://en.wikipedia.org/wiki/North_Pole",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-26T13:01:06+00:00"
+  },
+  "cape cod air force station radar": {
+    "topic": "Cape Cod Air Force Station radar",
+    "angle": "The mysterious radar base on Cape Cod that watches for missiles over the Atlantic",
+    "score": 2.98,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Cape Cod Air Force Station",
+        "url": "https://en.wikipedia.org/wiki/Cape_Cod_Air_Force_Station",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-26T13:01:06+00:00"
+  },
+  "werwulf film": {
+    "topic": "Werwulf film",
+    "angle": "Why a werewolf horror film set in medieval England is suddenly everywhere on Christmas week",
+    "score": 2.62,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Werwulf",
+        "url": "https://en.wikipedia.org/wiki/Werwulf",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-26T13:01:06+00:00"
+  },
+  "disney+ oswald special": {
+    "topic": "Disney+ Oswald special",
+    "angle": "Oswald, Disney's forgotten first cartoon star, gets a 3-episode special on Disney+ on February 17",
+    "score": 1.92,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
+        "url": "https://youtu.be/RUEoBAXjhls",
+        "context": "he's been waiting to share his magic with the world ✨ #Oswald, a 3-Episode Special Event, streams February 17 only on @disneyplus.\n\n► SUBSCRIBE to the channel to get notified when new Disney videos are posted: https://www.youtube.com/user/DisneysShows?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to st"
+      }
+    ],
+    "seen": "2026-12-26T13:01:06+00:00"
+  },
+  "godzilla x kong: supernova trailer": {
+    "topic": "Godzilla x Kong: Supernova trailer",
+    "angle": "Did fans just spot Godzilla Junior in the new Supernova trailer? What the trailer reveals",
+    "score": 1.05,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
+        "url": "https://youtu.be/_gCiby6eXCs",
+        "context": "Check out our merch store here! https://gojicenter.creator-spring.com/\n\nJoin our membership and enjoy the perks such as livestreams, behind the scenes updates, early access to videos and more! https://www.youtube.com/channel/UCghPFyXBc8ObPyoJ9ifeN0Q/join"
+      }
+    ],
+    "seen": "2026-12-26T13:01:06+00:00"
   }
 }
