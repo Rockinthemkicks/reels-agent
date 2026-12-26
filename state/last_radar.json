@@ -1,96 +1,87 @@
 {
-  "at": "2026-12-26T19:01:53+00:00",
+  "at": "2026-12-26T22:50:45+00:00",
   "ranked": [
     {
-      "topic": "HBO's Harry Potter series",
-      "score": 6.16,
+      "topic": "Harry Potter HBO series",
+      "score": 8.21,
       "stage": "rising",
       "growth": 16.5,
       "sources": [
+        "google_news",
         "wikipedia",
         "youtube"
       ],
-      "why": "Wikipedia traffic is high (446k) and the trailer has 2M views. The audience is broad and the signals give a premiere window (Sundays at 8 pm ET)."
+      "why": "Cast pages, the HBO trailer and a news story about Rowling's reaction all spiked together. Check the exact premiere date against the trailer description before scripting."
     },
     {
-      "topic": "The North Pole",
+      "topic": "Alert, Nunavut and the North Pole",
       "score": 3.57,
       "stage": "early",
-      "growth": 47.5,
+      "growth": 63.6,
       "sources": [
         "wikipedia"
       ],
-      "why": "A Christmas-season traffic spike (growth 47) on a surprising-facts topic. Arctic and ice stock footage is plentiful."
+      "why": "Both pages are rising and the place is an obscure curiosity that works with generic Arctic stock footage. The reason for the spike is not in the signals, so facts need checking."
     },
     {
-      "topic": "Classic Christmas movies resurging (It's a Wonderful Life, Home Alone, A Christmas Story)",
-      "score": 2.69,
+      "topic": "Christmas classics: It's a Wonderful Life and White Christmas",
+      "score": 2.93,
       "stage": "early",
-      "growth": 10.1,
+      "growth": 8.1,
       "sources": [
         "wikipedia"
       ],
-      "why": "A seasonal spike across several classic-film pages with broad appeal. The script must avoid the real-person pages (obituary-style traffic) and stick to the films."
+      "why": "Many cast pages from these classics rose together over the holiday, and the topic has broad appeal. The script needs a clear angle and fact-checked trivia."
     },
     {
-      "topic": "Doomsday opens big and Jumanji sets a Christmas Day record",
-      "score": 1.39,
+      "topic": "Home Alone and A Christmas Story cast",
+      "score": 2.66,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 9.8,
       "sources": [
-        "google_news"
+        "wikipedia"
       ],
-      "why": "Fresh box-office news with solid numbers from Deadline. Cinema stock footage works, and the numbers must be labelled as preliminary estimates."
+      "why": "Several cast pages rose together at Christmas, and the topic has broad nostalgia appeal. Keep it to the films and avoid private-life gossip."
+    },
+    {
+      "topic": "Werwulf",
+      "score": 2.62,
+      "stage": "early",
+      "growth": 9.3,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "The page has 333k views, but the signals give few facts. Check details before scripting."
     },
     {
       "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 1.35,
+      "score": 1.34,
       "stage": "late",
-      "growth": 8.3,
+      "growth": 8.0,
       "sources": [
         "youtube"
       ],
-      "why": "Huge audience and a broad fan base. The release date is confirmed in the signal, and game and fantasy stock footage can carry it."
+      "why": "The trailer has 16.8M views and broad appeal. Only the release date is in the signals, so the script should stick to what the trailer shows."
     },
     {
-      "topic": "Rich retirees pricing out workers in a Florida town",
+      "topic": "Los Angeles speed cameras start issuing fines",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "A relatable economic story with visuals that suit stock footage. The signal gives only a headline, so more sourcing is needed, and it must not drift into financial advice."
-    },
-    {
-      "topic": "Reported Christmas ban in the Maldives and US tourist warning",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A curiosity hook and easy beach and travel footage. The report is unverified (Fox News only), so it needs cross-checking and careful wording."
+      "why": "It is fresh, relatable news, but the signals contain few details, so the facts need checking."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 0.8,
+      "score": 0.66,
       "stage": "late",
-      "growth": 4.1,
+      "growth": 3.9,
       "sources": [
         "youtube"
       ],
-      "why": "6.4M trailer views and a clear premise. The context is short, so facts need checking before scripting."
-    },
-    {
-      "topic": "Travis Scott track from the GTA VI album",
-      "score": 0.78,
-      "stage": "late",
-      "growth": 6.3,
-      "sources": [
-        "youtube"
-      ],
-      "why": "9M views, but GTA VI has been drafted three times recently. Draft it only if there is a clear new development, and music and clips must follow licensing rules."
+      "why": "The trailer has 6.4M views and a clear premise, but the signals give limited detail."
     }
   ]
 }

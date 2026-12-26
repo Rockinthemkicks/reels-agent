@@ -294,58 +294,6 @@
     ],
     "seen": "2026-12-21T19:01:01+00:00"
   },
-  "dune: part three release": {
-    "topic": "Dune: Part Three release",
-    "angle": "Dune: Part Three is in theaters. What to remember from the first two films before you watch.",
-    "score": 3.41,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "wikipedia"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Dune: Part Three",
-        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-        "context": ""
-      },
-      {
-        "source": "bluesky",
-        "title": "Dune: Part Three hits theaters",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-19T22:15:33+00:00"
-  },
-  "eastern us pre-christmas storm": {
-    "topic": "Eastern US pre-Christmas storm",
-    "angle": "A massive storm threatens Christmas travel across the eastern half of the US. Why this storm is big and what travelers should know.",
-    "score": 1.74,
-    "stage": "rising",
-    "sources": [
-      "google_news",
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk5mUEVjWHRwNUtoNFhvb3lSY3AxUFNYQ3FRTDRBNm4wdzg4QmRCcXU3V3ltdHJNanU5b0lyckMyUlYzX3VtYnMxeHBQRllhRmJoTFRwMHZRRmpjSDc1bEFyMXR2WmJZVWFPNFhwVi1oN1kxNGJHbUs2LVFnMk43WmxtR2pSNlktcmg5U1Y2YW5VMTY2SzNkRXFGUUViV281SHZaSmg3ekhkbFRlelVjNFdJUGUyTlFnYTBfOA?oc=5",
-        "context": "Google News top story (PBS)"
-      },
-      {
-        "source": "google_trends",
-        "title": "winter storm",
-        "url": "",
-        "context": "Heavy rain, snow to hit Pacific Northwest this weekend | Atmospheric river to drench western Oregon this weekend | FIRST ALERT: Strong storm to bring heavy rain and mountain snow Sunday"
-      }
-    ],
-    "seen": "2026-12-19T22:15:33+00:00"
-  },
   "spaceballs 2: the new one trailer": {
     "topic": "Spaceballs 2: The New One trailer",
     "angle": "Spaceballs is back after decades with Rick Moranis. Here is what the new trailers show and when it opens (23 Apr 2027).",
@@ -370,25 +318,6 @@
       }
     ],
     "seen": "2026-12-20T06:31:06+00:00"
-  },
-  "ohio black vultures bird flu": {
-    "topic": "Ohio black vultures bird flu",
-    "angle": "72 dead black vultures were found on Ohio baseball fields and tests confirmed bird flu. Scientists then watched other vultures eat their dead flockmates.",
-    "score": 1.16,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Ohio school staff found 72 dead black vultures on the baseball fields. Tests confirmed bird flu, and scientists studying other die-offs watched black vultures eat their dead flockmates",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fdkkyQy1oU2lVSGNHdm9JazlIWU9mbDZIalJXY2JlQlVhcmN4VVZqZTAzNXVMckFSWDhxZFJiaWxvVXJYdmhjd01WY3VwcTRqeHRYZk1WeFNVOW10MEM5OEZLVmhjQjBDR1Jfa3hpYURYRmlFYWM1aw?oc=5",
-        "context": "Google News top story (A-Z Animals)"
-      }
-    ],
-    "seen": "2026-12-19T22:15:33+00:00"
   },
   "dune: part three and china's scrapped premiere": {
     "topic": "Dune: Part Three and China's scrapped premiere",
@@ -2249,7 +2178,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-26T19:01:53+00:00"
+    "seen": "2026-12-26T22:50:45+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -2825,7 +2754,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-26T19:01:53+00:00"
+    "seen": "2026-12-26T22:50:45+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -4460,8 +4389,8 @@
   },
   "werwulf": {
     "topic": "Werwulf",
-    "angle": "A gothic werewolf film arrives with a lot of buzz. Explain what Werwulf is and why it's trending.",
-    "score": 1.84,
+    "angle": "Robert Eggers' medieval werewolf film Werwulf. What we know and why people are searching for it.",
+    "score": 2.62,
     "stage": "early",
     "sources": [
       "wikipedia"
@@ -4475,7 +4404,7 @@
         "context": ""
       }
     ],
-    "seen": "2026-12-25T19:22:17+00:00"
+    "seen": "2026-12-26T22:50:45+00:00"
   },
   "robert eggers' werwulf": {
     "topic": "Robert Eggers' Werwulf",
@@ -4810,11 +4739,11 @@
   },
   "harry potter hbo series": {
     "topic": "Harry Potter HBO series",
-    "angle": "HBO's Harry Potter reboot is arriving: what the new series changes, how the 'Weeks Ahead' trailer sets it up, and why people are talking about it",
-    "score": 7.18,
+    "angle": "The new HBO Harry Potter series is almost here. Who is in the cast, what is different from the films, and why people are talking about it again.",
+    "score": 8.21,
     "stage": "rising",
     "sources": [
-      "bluesky",
+      "google_news",
       "wikipedia",
       "youtube"
     ],
@@ -4827,19 +4756,19 @@
         "context": ""
       },
       {
-        "source": "youtube",
-        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
-        "url": "https://youtu.be/DgVW9W2AfUk",
-        "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
+        "source": "wikipedia",
+        "title": "Elizabeth Debicki",
+        "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
+        "context": ""
       },
       {
-        "source": "bluesky",
-        "title": "HBO Harry Potter boycott calls",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
-        "context": "Bluesky trend (entertainment)"
+        "source": "wikipedia",
+        "title": "Nick Frost",
+        "url": "https://en.wikipedia.org/wiki/Nick_Frost",
+        "context": ""
       }
     ],
-    "seen": "2026-12-26T14:18:23+00:00"
+    "seen": "2026-12-26T22:50:45+00:00"
   },
   "north pole oddities": {
     "topic": "North Pole oddities",
@@ -5156,5 +5085,111 @@
       }
     ],
     "seen": "2026-12-26T19:01:53+00:00"
+  },
+  "alert, nunavut and the north pole": {
+    "topic": "Alert, Nunavut and the North Pole",
+    "angle": "Alert, the northernmost permanently inhabited place on Earth. It is closer to the North Pole than to most of Canada.",
+    "score": 3.57,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Alert, Nunavut",
+        "url": "https://en.wikipedia.org/wiki/Alert,_Nunavut",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "North Pole",
+        "url": "https://en.wikipedia.org/wiki/North_Pole",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-26T22:50:45+00:00"
+  },
+  "christmas classics: it's a wonderful life and white christmas": {
+    "topic": "Christmas classics: It's a Wonderful Life and White Christmas",
+    "angle": "The surprising behind-the-scenes facts about the Christmas movies everyone rewatches every December.",
+    "score": 2.93,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Christmas",
+        "url": "https://en.wikipedia.org/wiki/Christmas",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Donna Reed",
+        "url": "https://en.wikipedia.org/wiki/Donna_Reed",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Lionel Barrymore",
+        "url": "https://en.wikipedia.org/wiki/Lionel_Barrymore",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-26T22:50:45+00:00"
+  },
+  "home alone and a christmas story cast": {
+    "topic": "Home Alone and A Christmas Story cast",
+    "angle": "Where the Home Alone and A Christmas Story casts are now, and little-known facts about how the films were made.",
+    "score": 2.66,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Peter Billingsley",
+        "url": "https://en.wikipedia.org/wiki/Peter_Billingsley",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Daniel Stern (actor)",
+        "url": "https://en.wikipedia.org/wiki/Daniel_Stern_(actor)",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Catherine O'Hara",
+        "url": "https://en.wikipedia.org/wiki/Catherine_O'Hara",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-26T22:50:45+00:00"
+  },
+  "los angeles speed cameras start issuing fines": {
+    "topic": "Los Angeles speed cameras start issuing fines",
+    "angle": "Los Angeles speed cameras have started issuing fines now the warning period is over. What drivers need to know.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Los Angeles speed cameras begin issuing fines as warning period ends; here's how an app alerts drivers",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObUgtNDB2WUxPNVlyNmQ1dzNwNUxVN3NEa1dBQlJ5WGxCeWsyNFRMZENoQmJLS29zYVVMbmxPR0JacUQ4cXYtWEFEeTV1V1dlRlY3VVVsWkpiQjNlX194SGc4LXRMcjJ5Zl9hYUhTaUtZZ0hGbGhWSFJQRF9kVHJNNTdJMWRneWM3WmMwUDZ0MXpEbm9PVnctZWtDc01HQdIBowFBVV95cUxQR1lobkQ3QTVZQTJrX0JUY1drbVljUlRhR3F1VGNGZ0RUdjNPUUN0SHA4eXhtMFJ2aUstbzdwS1A5MUdEdExxVnA1eWtIX3hIWkRsMEZWaWpDZHkzZE1uUlN3NWxqSzNjX1JfNXB1Rjk2VGNBNmdjSDlldGdvNzRhTGVsNjVUUEp5X2RZUFMzY3dGWkZkbmtyNWhNSnA4UVJ2ckNV?oc=5",
+        "context": "Google News top story (ABC7 Los Angeles)"
+      }
+    ],
+    "seen": "2026-12-26T22:50:45+00:00"
   }
 }
