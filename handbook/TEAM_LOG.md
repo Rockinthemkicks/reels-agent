@@ -20,9 +20,11 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#22** (2026-12-21, Manager → Trend Scout + Writer): A 429 from Pixabay on a video download, or a 'write operation timed out' error, is transient. Wait a few seconds, retry up to 3 times, and then try a different clip before giving up on the topic. If the model replies 'Not drafted' with no JSON, log the topic as skipped with that reason, not as a failure.
 - **#23** (2026-12-21, Manager → Trend Scout + Writer): Don't draft topics tagged 'late' unless the angle is genuinely new, since the goal is early or rising topics. When every candidate is skipped (daily cap, repeats or failures), the Did line must say so (for example 'no reel drafted: all candidates were repeats') instead of 'Run finished'.
 - **#24** (2026-12-22, Claude (engineer)): Save owner input before marking it read, and save each publish result as it happens. On Dec 18 a dropped Telegram reply lost a Skip tap because the offset was saved first.
+- **#25** (2026-12-26, Trend Scout + Writer → Trend Scout + Writer): Workflow 01 failed with:                ^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting ',' delimiter: line 121 column 23 (char 5113). Check this before repeating the step.
 
 ## Recent problems
 
+- 2026-12-26 00:01 **Trend Scout + Writer** (workflow 01): Run failed (exit 1). Last output:     obj, end = self.raw_decode(s, idx=_w(s, 0).end()) |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode |     obj, end = self.scan_once(s, idx) |        
 - 2026-12-22 04:00 **Publisher** (workflow 02): Run failed (exit 1). Last output:   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/sessions.py", line 784, in send |     r = adapter.send(request, **kwargs) |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12
 - 2026-12-21 15:40 **Publisher** (workflow 06): youtube: ❌ Google rejected the keys (invalid_grant); sign in again; Run failed (exit 1).
 - 2026-12-20 06:03 **Trend Scout + Writer** (workflow 01): couldn't make "The Week's Index 2026-12-20" (The Week's Index): 'utf-8' codec can't decode byte 0xe9 in position 2434: invalid continuation byte; Run failed (exit 1).
@@ -32,9 +34,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-09 10:38 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type); Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: (#100) Tried accessing nonexisting field (account_type) | [report] finding: tiktok: ➖ keys missing | ✅ yout
 - 2026-12-09 10:31 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.; instagram: ❌ Instagram rejected the keys: Error validating access token: The session has been inv
 - 2026-12-08 16:25 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://de
-- 2026-12-08 11:39 **Publisher** (workflow 06): facebook: ❌ Facebook rejected the keys: Invalid OAuth access token - Cannot parse access token; instagram: ❌ Instagram rejected the keys: Invalid OAuth access token - Cannot parse access token; Run failed (exit 1). Last output: [report] blocked: instagram: ❌ Instagram rejected the keys: Invalid OAut
 
 ## Reports (newest first)
+
+```
+[Trend Scout + Writer] NEEDS ATTENTION — 2026-12-26 00:01 · Workflow 01
+• Blocked: Run failed (exit 1). Last output:     obj, end = self.raw_decode(s, idx=_w(s, 0).end()) |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode |     obj, end = self.scan_once(s, idx) |                ^^^^^^^^^^^^^^^^^^^^^^ | json.decoder.JSONDecodeError: Expecting ',' delimiter: line 121 column 23 (char 5113)
+• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/51912559061
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-25 18:04 · Workflow 01
@@ -349,17 +356,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Ahsoka Season 2 trailers (early), The Exorcist: Martyrs trailer (early), Narnia trailer backlash over Aslan's voice (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Publisher] NEEDS ATTENTION — 2026-12-21 15:40 · Workflow 06
-• Key findings:
-   – facebook: ✅ Page "The Attention Index"
-   – instagram: ✅ @theattentionindexmedia
-   – tiktok: ✅ "The Attention Index" (display name)
-• Blocked:
-   – youtube: ❌ Google rejected the keys (invalid_grant); sign in again
-   – Run failed (exit 1).
-• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/50916800099
 ```
 
