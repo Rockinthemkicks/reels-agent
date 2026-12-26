@@ -1,117 +1,96 @@
 {
-  "at": "2026-12-26T14:18:23+00:00",
+  "at": "2026-12-26T19:01:53+00:00",
   "ranked": [
     {
-      "topic": "Harry Potter HBO series",
-      "score": 7.18,
+      "topic": "HBO's Harry Potter series",
+      "score": 6.16,
       "stage": "rising",
       "growth": 16.5,
       "sources": [
-        "bluesky",
         "wikipedia",
         "youtube"
       ],
-      "why": "Huge broad appeal and an official trailer to work from. Cover the series and release only, and leave out the boycott calls."
+      "why": "Wikipedia traffic is high (446k) and the trailer has 2M views. The audience is broad and the signals give a premiere window (Sundays at 8 pm ET)."
     },
     {
-      "topic": "Oswald Disney+ special",
-      "score": 1.9,
+      "topic": "The North Pole",
+      "score": 3.57,
       "stage": "early",
-      "growth": 6.0,
+      "growth": 47.5,
       "sources": [
-        "youtube"
+        "wikipedia"
       ],
-      "why": "The Oswald the Lucky Rabbit history gives a good hook, but the signal has little detail on the special itself."
+      "why": "A Christmas-season traffic spike (growth 47) on a surprising-facts topic. Arctic and ice stock footage is plentiful."
     },
     {
-      "topic": "Tiny Tim 'did not die'",
-      "score": 1.4,
+      "topic": "Classic Christmas movies resurging (It's a Wonderful Life, Home Alone, A Christmas Story)",
+      "score": 2.69,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 10.1,
       "sources": [
-        "bluesky"
+        "wikipedia"
       ],
-      "why": "A seasonal literary curiosity that is trending and easy to explain with generic stock footage. It is also a classic fact-check topic."
+      "why": "A seasonal spike across several classic-film pages with broad appeal. The script must avoid the real-person pages (obituary-style traffic) and stick to the films."
+    },
+    {
+      "topic": "Doomsday opens big and Jumanji sets a Christmas Day record",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Fresh box-office news with solid numbers from Deadline. Cinema stock footage works, and the numbers must be labelled as preliminary estimates."
     },
     {
       "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 1.37,
+      "score": 1.35,
       "stage": "late",
-      "growth": 8.7,
+      "growth": 8.3,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 16M+ views and Zelda has universal recognition. Stock gaming and cinema footage can cover the visuals."
+      "why": "Huge audience and a broad fan base. The release date is confirmed in the signal, and game and fantasy stock footage can carry it."
     },
     {
-      "topic": "Hidden Palace releases Sonic source code",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "An interesting game-preservation story with fan appeal. The signal is small, so the details need checking."
-    },
-    {
-      "topic": "Kwanzaa turns 60",
+      "topic": "Rich retirees pricing out workers in a Florida town",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "A timely cultural-history explainer. Stick to the origins and traditions and avoid the political debate."
+      "why": "A relatable economic story with visuals that suit stock footage. The signal gives only a headline, so more sourcing is needed, and it must not drift into financial advice."
     },
     {
-      "topic": "Boxing Day football history",
-      "score": 1.05,
+      "topic": "Reported Christmas ban in the Maldives and US tourist warning",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.1,
+      "growth": 1.5,
       "sources": [
-        "bluesky"
+        "google_news"
       ],
-      "why": "A seasonal sports tradition with a clear history that stock footage can illustrate."
-    },
-    {
-      "topic": "GxK Supernova trailer: Godzilla Junior?",
-      "score": 1.01,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Godzilla fans love a trailer theory, but the signal is a single fan video with limited facts."
-    },
-    {
-      "topic": "Xbox Game Pass removals on December 31",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "A practical gaming story for subscribers. The headlines list the games, but the volume is low."
-    },
-    {
-      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
-      "score": 0.87,
-      "stage": "late",
-      "growth": 3.3,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The teaser has 5M+ views and a passionate fanbase. The signal gives a release year and the headline details."
+      "why": "A curiosity hook and easy beach and travel footage. The report is unverified (Fox News only), so it needs cross-checking and careful wording."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 0.82,
+      "score": 0.8,
       "stage": "late",
-      "growth": 4.3,
+      "growth": 4.1,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 6M+ views and a clear hook with a release date (May 7)."
+      "why": "6.4M trailer views and a clear premise. The context is short, so facts need checking before scripting."
+    },
+    {
+      "topic": "Travis Scott track from the GTA VI album",
+      "score": 0.78,
+      "stage": "late",
+      "growth": 6.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "9M views, but GTA VI has been drafted three times recently. Draft it only if there is a clear new development, and music and clips must follow licensing rules."
     }
   ]
 }

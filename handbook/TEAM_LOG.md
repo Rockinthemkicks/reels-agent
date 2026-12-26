@@ -38,6 +38,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-26 12:01 · Workflow 01
+• Did: no reel drafted this run: today's limit of 2 is already reached
+• Key findings: top trends: HBO's Harry Potter series (rising), The North Pole (early), Classic Christmas movies resurging (It's a Wonderful Life, Home Alone, A Christmas Story) (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Publisher] Finished — 2026-12-26 11:02 · Workflow 02
 • Did: posted "Ahsoka Season 2: New Trailer and Special Look" to youtube, facebook, instagram, tiktok
 • Blocked: nothing
@@ -346,13 +354,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Winter solstice (early), Mittens vs GothamChess (early), Winter storms and holiday travel (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-22 06:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Winter solstice (early), Christmas week winter storms (rising), The Pitt Season 3 (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 
