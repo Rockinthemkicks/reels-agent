@@ -2114,7 +2114,7 @@
   "e54c9bde": {
     "created": "2026-12-22T01:02:15+00:00",
     "day": "2026-12-22",
-    "status": "approved",
+    "status": "published",
     "format": "early_signal",
     "trend": {
       "topic": "Ahsoka Season 2 trailers",
@@ -2217,7 +2217,26 @@
       "message_id": 211,
       "file_id": "BAACAgEAAxkDAAPTaynMFpwasaqwpJHTuIWyNsCsKmUAAqYJAAJuUlBFyF4ZiLni-iU9BA",
       "buttons": 2
-    }
+    },
+    "published": {
+      "youtube": {
+        "ok": true,
+        "result": "https://youtube.com/shorts/d8ziKvmYEcI"
+      },
+      "facebook": {
+        "ok": true,
+        "result": "https://facebook.com/reel/3125188181166144"
+      },
+      "instagram": {
+        "ok": true,
+        "result": "instagram media 17998546398077338"
+      },
+      "tiktok": {
+        "ok": true,
+        "result": "tiktok inbox upload v_inbox_file~v2.7723674599296256013"
+      }
+    },
+    "published_at": "2026-12-26T18:02:16+00:00"
   },
   "8962dcd0": {
     "created": "2026-12-22T01:04:05+00:00",
