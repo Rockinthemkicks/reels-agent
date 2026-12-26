@@ -37,6 +37,16 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-25 18:04 · Workflow 01
+• Did:
+   – drafted a The 40-Second Catch-Up reel about "Robert Eggers' Werwulf" (rising), sent for approval
+   – drafted a The 40-Second Catch-Up reel about "HBO Harry Potter series" (rising), sent for approval
+• Key findings: top trends: Robert Eggers' Werwulf (rising), HBO Harry Potter series (rising), Christmas movie debate: Die Hard and Home Alone (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Publisher] Finished — 2026-12-25 17:01 · Workflow 02
 • Did: posted "OpenAI's AI Agents Held a Wedding. Then It Got Shut Off" to youtube, facebook, instagram, tiktok
 • Blocked: nothing
@@ -351,13 +361,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – youtube: ❌ Google rejected the keys (invalid_grant); sign in again
    – Run failed (exit 1).
 • Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/50916800099
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-21 12:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: OpenAI halts AI agent experiment (EIM1) (rising), Avengers: Doomsday opening weekend and Secret Wars (rising), Egypt burial shaft linked to a son of Ramses II (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
 ```
 

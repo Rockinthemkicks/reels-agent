@@ -1991,7 +1991,12 @@
         "result": "tiktok inbox upload v_inbox_file~v2.7723396026199099405"
       }
     },
-    "published_at": "2026-12-26T00:01:16+00:00"
+    "published_at": "2026-12-26T00:01:16+00:00",
+    "stats": {
+      "views": 13,
+      "likes": 0,
+      "comments": 0
+    }
   },
   "c8b97cd1": {
     "created": "2026-12-21T07:03:48+00:00",
@@ -2467,8 +2472,8 @@
     },
     "published_at": "2026-12-25T18:01:20+00:00",
     "stats": {
-      "views": 331,
-      "likes": 6,
+      "views": 405,
+      "likes": 7,
       "comments": 0
     }
   },
@@ -2599,7 +2604,7 @@
     },
     "published_at": "2026-12-25T00:01:37+00:00",
     "stats": {
-      "views": 178,
+      "views": 180,
       "likes": 3,
       "comments": 0
     }
@@ -2931,6 +2936,232 @@
     "telegram": {
       "message_id": 264,
       "file_id": "BAACAgEAAxkDAAIBCGsuFQhEyoAsWEPL5-dFIIyb7ixSAALvCAACjTxxRVbxDBeboIaAPQQ",
+      "buttons": 2
+    }
+  },
+  "8d272800": {
+    "created": "2026-12-26T01:02:59+00:00",
+    "day": "2026-12-26",
+    "status": "pending",
+    "format": "catch_up",
+    "trend": {
+      "topic": "Robert Eggers' Werwulf",
+      "angle": "The director of The Witch and Nosferatu is making a werewolf film. Why horror fans are watching Werwulf so closely.",
+      "score": 3.3,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "Werwulf: Eggers' werewolf film",
+      "scenes": [
+        {
+          "text": "Seeing Werwulf everywhere? It's a werewolf film from the Nosferatu director.",
+          "broll": [
+            "dark movie theater",
+            "audience watching screen",
+            "popcorn closeup"
+          ]
+        },
+        {
+          "text": "Robert Eggers made The Witch and Nosferatu. Now he's gone full werewolf. It's a 2026 film.",
+          "broll": [
+            "cinema projector beam",
+            "empty theater seats",
+            "foggy forest night"
+          ]
+        },
+        {
+          "text": "It's set in 14th-century England. A town is haunted by a beast, and one man's family is in danger.",
+          "broll": [
+            "medieval village",
+            "misty woods",
+            "candlelit stone room"
+          ]
+        },
+        {
+          "text": "Eggers co-wrote it with Sjón. Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp star.",
+          "broll": [
+            "red theater curtain",
+            "friends watching movie",
+            "cinema ticket booth"
+          ]
+        },
+        {
+          "text": "Its Wikipedia page pulled 179,375 views in one day. That's 5.4 times normal.",
+          "broll": [
+            "phone scrolling closeup",
+            "laptop screen glow",
+            "crowd looking at phones"
+          ]
+        },
+        {
+          "text": "Period gothic folk horror, from this director? Horror fans are paying attention.",
+          "broll": [
+            "gothic castle fog",
+            "crowd in cinema",
+            "dark forest path"
+          ]
+        },
+        {
+          "text": "No spoilers here. Promise.",
+          "broll": [
+            "finger over lips",
+            "cinema screen dark",
+            "popcorn bucket"
+          ]
+        },
+        {
+          "text": "So, are you seeing Werwulf, or waiting for the reviews first?",
+          "broll": [
+            "movie theater entrance",
+            "audience laughing cinema",
+            "cinema seats closeup"
+          ]
+        }
+      ],
+      "caption": "Robert Eggers' werewolf film Werwulf is everywhere this week, and here's the quick catch-up with no spoilers. Are you seeing it, or waiting for reviews?",
+      "hashtags": [
+        "Werwulf",
+        "RobertEggers",
+        "horror",
+        "werewolf",
+        "folkhorror",
+        "movies",
+        "filmtok",
+        "catchup"
+      ],
+      "youtube_title": "Werwulf: Why Horror Fans Are Watching Robert Eggers' Film",
+      "fact_check": [
+        "Werwulf is a 2026 period gothic supernatural folk horror film (Wikipedia summary).",
+        "It is directed by Robert Eggers (Wikipedia summary).",
+        "The screenplay was co-written by Eggers and Sjón (Wikipedia summary).",
+        "It stars Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp (Wikipedia summary).",
+        "It is set in 14th-century England and follows a town haunted by a beast that threatens a man and his family (Wikipedia summary).",
+        "The Wikipedia page 'Werwulf' had 179,375 views in the latest day, 5.4x its normal daily views (radar).",
+        "Werwulf is confirmed as trending by 2 sources: Bluesky and Wikipedia (radar). The script doesn't name the sources.",
+        "Eggers directed The Witch and Nosferatu. This comes from the angle brief, not the source material, so the reviewer should verify it before posting.",
+        "No release date is given in the sources, so the script says only '2026 film'."
+      ],
+      "narration": "Seeing Werwulf everywhere? It's a werewolf film from the Nosferatu director. Robert Eggers made The Witch and Nosferatu. Now he's gone full werewolf. It's a 2026 film. It's set in 14th-century England. A town is haunted by a beast, and one man's family is in danger. Eggers co-wrote it with Sjón. Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp star. Its Wikipedia page pulled 179,375 views in one day. That's 5.4 times normal. Period gothic folk horror, from this director? Horror fans are paying attention. No spoilers here. Promise. So, are you seeing Werwulf, or waiting for the reviews first?"
+    },
+    "telegram": {
+      "message_id": 282,
+      "file_id": "BAACAgEAAxkDAAIBGmsvEkIHO8st5iGISggH8-UfWNPcAAIzCAACjTx5RQABvvI9uRsRjT0E",
+      "buttons": 2
+    }
+  },
+  "f3c65eeb": {
+    "created": "2026-12-26T01:04:22+00:00",
+    "day": "2026-12-26",
+    "status": "pending",
+    "format": "catch_up",
+    "trend": {
+      "topic": "HBO Harry Potter series",
+      "angle": "HBO's Harry Potter and the Philosopher's Stone is airing Sundays at 8pm ET. What to expect from Season 1 and why it's everywhere right now.",
+      "score": 2.93,
+      "stage": "rising",
+      "sources": [
+        "bluesky",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "HBO Harry Potter: what to know before Sunday",
+      "scenes": [
+        {
+          "text": "Harry Potter just took over Sunday nights.",
+          "broll": [
+            "living room television",
+            "popcorn bowl closeup",
+            "couch evening"
+          ],
+          "image": ""
+        },
+        {
+          "text": "It's HBO's new series, Harry Potter and the Philosopher's Stone. Episodes land Sundays at 8 pm Eastern, starting January 3.",
+          "broll": [
+            "streaming on tv",
+            "remote control hand",
+            "clock evening"
+          ],
+          "image": ""
+        },
+        {
+          "text": "First thing to know: it's a full TV season. So it unfolds week by week, not in one sitting.",
+          "broll": [
+            "calendar page flipping",
+            "people watching tv",
+            "popcorn eating"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Second: HBO's trailer promises magic and mischief. That's their wording, not mine.",
+          "broll": [
+            "cinema screen glow",
+            "audience watching movie",
+            "projector light beam"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Third: it's loud online. Calls to boycott it are trending on Bluesky too, which is part of why it's everywhere.",
+          "broll": [
+            "scrolling phone social",
+            "smartphone night",
+            "typing on phone"
+          ],
+          "image": ""
+        },
+        {
+          "text": "No spoilers here. Promise.",
+          "broll": [
+            "finger over lips",
+            "closed book table",
+            "cinema seats empty"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Sunday, 8 pm Eastern. Are you tuning in, or sitting this one out?",
+          "broll": [
+            "cinema audience dark",
+            "tv screen glowing",
+            "popcorn tub"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "HBO's Harry Potter and the Philosopher's Stone starts Sundays at 8 pm ET on January 3, and it's all over your feed. No spoilers, just the quick catch-up. Are you watching?",
+      "hashtags": [
+        "HarryPotter",
+        "HBO",
+        "HBOMax",
+        "HarryPotterHBO",
+        "TVseries",
+        "streaming",
+        "TheAttentionIndex",
+        "CatchUp"
+      ],
+      "youtube_title": "HBO's Harry Potter series: what to know before Sunday",
+      "fact_check": [
+        "The HBO series is titled Harry Potter and the Philosopher's Stone (YouTube trailer title/description).",
+        "It is described as an HBO Original Series and the trailer is from HBO Max, with 'Season 1' named in the description.",
+        "New episodes air Sundays at 8 pm ET beginning January 3 (trailer description).",
+        "The trailer description says to see what 'magic and mischief' awaits in Season 1 (quoted as HBO's wording).",
+        "Weekly release is inferred from 'new episodes Sundays'.",
+        "'Calls to boycott' HBO Harry Potter is a trending Bluesky topic (Bluesky entertainment trend). The source gives no reason, so the script states none.",
+        "The radar confirms the topic from 2 sources: Bluesky and YouTube. No view or growth numbers are used.",
+        "The title as 'the first book's title' is general knowledge and not used in the narration."
+      ],
+      "narration": "Harry Potter just took over Sunday nights. It's HBO's new series, Harry Potter and the Philosopher's Stone. Episodes land Sundays at 8 pm Eastern, starting January 3. First thing to know: it's a full TV season. So it unfolds week by week, not in one sitting. Second: HBO's trailer promises magic and mischief. That's their wording, not mine. Third: it's loud online. Calls to boycott it are trending on Bluesky too, which is part of why it's everywhere. No spoilers here. Promise. Sunday, 8 pm Eastern. Are you tuning in, or sitting this one out?"
+    },
+    "telegram": {
+      "message_id": 283,
+      "file_id": "BAACAgEAAxkDAAIBG2svEpU9itP-hWbxZWhdqMkV4Zc0AAI0CAACjTx5RbSXzwsKlzBiPQQ",
       "buttons": 2
     }
   }

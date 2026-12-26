@@ -3225,7 +3225,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-25T13:01:42+00:00"
+    "seen": "2026-12-26T01:01:18+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -3801,7 +3801,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-25T23:28:59+00:00"
+    "seen": "2026-12-26T01:01:18+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -4298,7 +4298,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-25T19:22:17+00:00"
+    "seen": "2026-12-26T01:01:18+00:00"
   },
   "ancient demon head found at heathrow": {
     "topic": "Ancient demon head found at Heathrow",
@@ -5311,7 +5311,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-25T23:28:59+00:00"
+    "seen": "2026-12-26T01:01:18+00:00"
   },
   "ill horror game holiday trailer": {
     "topic": "ILL horror game holiday trailer",
@@ -5399,7 +5399,7 @@
         "context": "Bluesky trend (science-tech)"
       }
     ],
-    "seen": "2026-12-25T23:28:59+00:00"
+    "seen": "2026-12-26T01:01:18+00:00"
   },
   "hbo's harry potter series": {
     "topic": "HBO's Harry Potter series",
@@ -5477,7 +5477,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-25T23:28:59+00:00"
+    "seen": "2026-12-26T01:01:18+00:00"
   },
   "oswald the lucky rabbit": {
     "topic": "Oswald the Lucky Rabbit",
@@ -5552,10 +5552,11 @@
   },
   "hbo harry potter series": {
     "topic": "HBO Harry Potter series",
-    "angle": "HBO's Harry Potter and the Philosopher's Stone series has a new trailer. When it airs and what to expect.",
-    "score": 1.97,
-    "stage": "early",
+    "angle": "HBO's Harry Potter and the Philosopher's Stone is airing Sundays at 8pm ET. What to expect from Season 1 and why it's everywhere right now.",
+    "score": 2.93,
+    "stage": "rising",
     "sources": [
+      "bluesky",
       "youtube"
     ],
     "kind": "release",
@@ -5565,9 +5566,15 @@
         "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
         "url": "https://youtu.be/DgVW9W2AfUk",
         "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
+      },
+      {
+        "source": "bluesky",
+        "title": "HBO Harry Potter boycott calls",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
+        "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-25T23:28:59+00:00"
+    "seen": "2026-12-26T01:01:18+00:00"
   },
   "multigenerational living": {
     "topic": "Multigenerational living",
@@ -5625,5 +5632,49 @@
       }
     ],
     "seen": "2026-12-25T23:28:59+00:00"
+  },
+  "christmas movie debate: die hard and home alone": {
+    "topic": "Christmas movie debate: Die Hard and Home Alone",
+    "angle": "Why Die Hard and Home Alone spike every Christmas, and the surprising facts behind each film.",
+    "score": 1.46,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Home Alone",
+        "url": "https://en.wikipedia.org/wiki/Home_Alone",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Die Hard",
+        "url": "https://en.wikipedia.org/wiki/Die_Hard",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-26T01:01:18+00:00"
+  },
+  "gta vi: the album (travis scott single)": {
+    "topic": "GTA VI: The Album (Travis Scott single)",
+    "angle": "A tie-in album for GTA VI exists, and Travis Scott's 'Burn This Shit Down' is the first track pushing it.",
+    "score": 0.81,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
+        "url": "https://youtu.be/vpx3xSFXfSo",
+        "context": "Travis Scott online: https://travisscott.com/\n\nShop: \nhttps://shop.travisscott.com/\n\nFollow:\nhttps://x.com/trvisXX\nhttps://www.instagram.com/travisscott\nhttps://www.tiktok.com/@travisscott\nhttps://www.facebook.com/travisscottlaflame/"
+      }
+    ],
+    "seen": "2026-12-26T01:01:18+00:00"
   }
 }
