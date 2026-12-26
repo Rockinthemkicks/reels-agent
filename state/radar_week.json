@@ -293,31 +293,6 @@
     ],
     "seen": "2026-12-20T01:01:51+00:00"
   },
-  "kagurabachi anime announcement": {
-    "topic": "Kagurabachi anime announcement",
-    "angle": "The hit swordsmith revenge manga finally gets an anime, arriving 3 April 2027. What the story is about.",
-    "score": 2.98,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Kagurabachi | Official Trailer | Crunchyroll",
-        "url": "https://youtu.be/h3oz5l1aq2I",
-        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
-      },
-      {
-        "source": "youtube",
-        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
-        "url": "https://youtu.be/WKxTx5WL7nA",
-        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
-      }
-    ],
-    "seen": "2026-12-19T13:20:40+00:00"
-  },
   "faa pushes ai for air traffic control": {
     "topic": "FAA pushes AI for air traffic control",
     "angle": "The FAA wants AI to help run air traffic control. What that could change in the sky.",
@@ -337,73 +312,6 @@
     ],
     "seen": "2026-12-19T17:42:45+00:00"
   },
-  "avengers: doomsday reviews and reactions": {
-    "topic": "Avengers: Doomsday reviews and reactions",
-    "angle": "Avengers: Doomsday is out and reviews call it chaotic. What critics and fans are saying, with no spoilers.",
-    "score": 6.78,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_trends",
-      "wikipedia",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-        "context": ""
-      },
-      {
-        "source": "youtube",
-        "title": "New DELETED SCENE In Avengers Doomsday Revealed - Doctor Doom Footage",
-        "url": "https://youtu.be/9Nb3hEiIxv4",
-        "context": "Every Avengers: Doomsday deleted scene and missing trailer moment explained! We break down Letitia Wright's deleted Black Panther fight scenes, Robert Downey Jr.'s missing Doctor Doom speech, the rumored Deadpool vs. Mister Fantastic fight, and the mysterious masked sorcerer Boris. Plus, deleted Ste"
-      }
-    ],
-    "seen": "2026-12-19T13:01:33+00:00"
-  },
-  "dune: part three release and china pulling screenings": {
-    "topic": "Dune: Part Three release and China pulling screenings",
-    "angle": "Dune: Part Three hits theaters, but China has pulled its first screenings. What happened?",
-    "score": 3.9,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news",
-      "wikipedia"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Dune: Part Three",
-        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-        "context": ""
-      },
-      {
-        "source": "google_news",
-        "title": "China pulls first screenings of ‘Dune: Part Three’",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQUlocE9wVWxaOTZvb0NHRE1LekRESWltbnZETmVQME9MMnVMYjRsc05yM2RRcGVVQ2hHcHplUGs1Q25tT3dMYTVKZzVwZkNhN19lcVBXMVFMVmFQMjBkVkY2Z2FwdU9zUTd1bkRPX05YNUhFQWwxYlNob3A5R0hkOENDTmc?oc=5",
-        "context": "Google News top story (Financial Times)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Dune: Part Three hits theaters",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-19T13:01:33+00:00"
-  },
   "megabonk: the viral game made by one dev": {
     "topic": "Megabonk: the viral game made by one dev",
     "angle": "How a solo developer's joke-y indie game blew up into a viral hit, with 6M+ views on the making-of video.",
@@ -422,116 +330,6 @@
       }
     ],
     "seen": "2026-12-20T13:29:13+00:00"
-  },
-  "hamlet: first feature-length animated shakespeare adaptation": {
-    "topic": "Hamlet: first feature-length animated Shakespeare adaptation",
-    "angle": "The world's first feature-length animated adaptation of Shakespeare's Hamlet. What will it look like?",
-    "score": 1.12,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "HAMLET Teaser Trailer (2026)",
-        "url": "https://youtu.be/Cls-wB8-6rE",
-        "context": "Experience William Shakespeare’s timeless tragedy as you’ve never seen it before in the world’s first feature-length animated adaptation of Shakespeare in HAMLET.\n\nBlending breathtaking traditional animation by the team at Powerhouse Animation Studios, (CASTLEVANIA, BLOOD OF ZEUS, SEIS MANOS, MASTER"
-      }
-    ],
-    "seen": "2026-12-19T13:01:33+00:00"
-  },
-  "play house horror film": {
-    "topic": "Play House horror film",
-    "angle": "A couple renovates a dilapidated house in the new horror film Play House, in theaters 2 April.",
-    "score": 0.89,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "PLAY HOUSE - Official Trailer [HD] - Only In Theaters April 2",
-        "url": "https://youtu.be/UYVF-4ZTXFw",
-        "context": "\"The stuff of nightmares.\" Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.\n\nWhile renovating a dilapidated house in hopes of winning back his ex, Elliot (Will Harrison) discovers VHS tapes of a forgotten children’s TV show, Mr. Morton’s Monster Alley."
-      },
-      {
-        "source": "youtube",
-        "title": "PLAY HOUSE | Official Trailer",
-        "url": "https://youtu.be/BebPcLANCgg",
-        "context": "You’re not alone. Watch the trailer for PLAY HOUSE, a twisted original vision in horror. Only in theaters April 2.\n\nDirected by: Nicolas Curcio\nWritten by: Nicolas Curcio, Kirby Gladstein\nStarring: Will Harrison, James Urbaniak, Jessica Sula, Jordan Gonzalez\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van"
-      }
-    ],
-    "seen": "2026-12-19T13:01:33+00:00"
-  },
-  "avengers: doomsday reviews and spoiler buzz": {
-    "topic": "Avengers: Doomsday reviews and spoiler buzz",
-    "angle": "Avengers: Doomsday is out and reviews are rolling in. Why fans are arguing over the deleted scenes, Doctor Doom, and the road to Secret Wars.",
-    "score": 6.33,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "wikipedia",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-        "context": ""
-      },
-      {
-        "source": "youtube",
-        "title": "New DELETED SCENE In Avengers Doomsday Revealed - Doctor Doom Footage",
-        "url": "https://youtu.be/9Nb3hEiIxv4",
-        "context": "Every Avengers: Doomsday deleted scene and missing trailer moment explained! We break down Letitia Wright's deleted Black Panther fight scenes, Robert Downey Jr.'s missing Doctor Doom speech, the rumored Deadpool vs. Mister Fantastic fight, and the mysterious masked sorcerer Boris. Plus, deleted Ste"
-      }
-    ],
-    "seen": "2026-12-19T13:20:40+00:00"
-  },
-  "dune: part three release and china screening pull": {
-    "topic": "Dune: Part Three release and China screening pull",
-    "angle": "Dune: Part Three hits theaters, but China pulled its first screenings. What we know about the film and the delay.",
-    "score": 3.9,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news",
-      "wikipedia"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Dune: Part Three",
-        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-        "context": ""
-      },
-      {
-        "source": "google_news",
-        "title": "China pulls first screenings of ‘Dune: Part Three’",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQUlocE9wVWxaOTZvb0NHRE1LekRESWltbnZETmVQME9MMnVMYjRsc05yM2RRcGVVQ2hHcHplUGs1Q25tT3dMYTVKZzVwZkNhN19lcVBXMVFMVmFQMjBkVkY2Z2FwdU9zUTd1bkRPX05YNUhFQWwxYlNob3A5R0hkOENDTmc?oc=5",
-        "context": "Google News top story (Financial Times)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Dune: Part Three hits theaters",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-19T13:20:40+00:00"
   },
   "spaceballs: the new one trailer": {
     "topic": "Spaceballs: The New One trailer",
@@ -557,25 +355,6 @@
       }
     ],
     "seen": "2026-12-21T07:01:09+00:00"
-  },
-  "megabonk: the viral game made in secret": {
-    "topic": "Megabonk: the viral game made in secret",
-    "angle": "One solo developer secretly built a game that went viral. The story of Megabonk, from nowhere to everywhere.",
-    "score": 1.18,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "I Secretly Made a Viral Game",
-        "url": "https://youtu.be/-sGBeJfB8MU",
-        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
-      }
-    ],
-    "seen": "2026-12-19T13:20:40+00:00"
   },
   "avengers: doomsday opening and marvel's doctor doom": {
     "topic": "Avengers: Doomsday opening and Marvel's Doctor Doom",
@@ -2769,7 +2548,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-26T13:01:06+00:00"
+    "seen": "2026-12-26T14:18:23+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -3345,7 +3124,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-26T13:01:06+00:00"
+    "seen": "2026-12-26T14:18:23+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -3842,7 +3621,7 @@
         "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
       }
     ],
-    "seen": "2026-12-26T01:01:18+00:00"
+    "seen": "2026-12-26T14:18:23+00:00"
   },
   "ancient demon head found at heathrow": {
     "topic": "Ancient demon head found at Heathrow",
@@ -4855,7 +4634,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-26T13:01:06+00:00"
+    "seen": "2026-12-26T14:18:23+00:00"
   },
   "ill horror game holiday trailer": {
     "topic": "ILL horror game holiday trailer",
@@ -5330,10 +5109,11 @@
   },
   "harry potter hbo series": {
     "topic": "Harry Potter HBO series",
-    "angle": "The new HBO Harry Potter series is airing weekly on Sundays. What's different from the films and why everyone is talking about it",
-    "score": 6.16,
+    "angle": "HBO's Harry Potter reboot is arriving: what the new series changes, how the 'Weeks Ahead' trailer sets it up, and why people are talking about it",
+    "score": 7.18,
     "stage": "rising",
     "sources": [
+      "bluesky",
       "wikipedia",
       "youtube"
     ],
@@ -5350,9 +5130,15 @@
         "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
         "url": "https://youtu.be/DgVW9W2AfUk",
         "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
+      },
+      {
+        "source": "bluesky",
+        "title": "HBO Harry Potter boycott calls",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
+        "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-26T13:01:06+00:00"
+    "seen": "2026-12-26T14:18:23+00:00"
   },
   "north pole oddities": {
     "topic": "North Pole oddities",
@@ -5448,5 +5234,119 @@
       }
     ],
     "seen": "2026-12-26T13:01:06+00:00"
+  },
+  "oswald disney+ special": {
+    "topic": "Oswald Disney+ special",
+    "angle": "Disney's Oswald, a 3-episode special event, streams February 17: who he is and why he matters to Disney history",
+    "score": 1.9,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
+        "url": "https://youtu.be/RUEoBAXjhls",
+        "context": "he's been waiting to share his magic with the world ✨ #Oswald, a 3-Episode Special Event, streams February 17 only on @disneyplus.\n\n► SUBSCRIBE to the channel to get notified when new Disney videos are posted: https://www.youtube.com/user/DisneysShows?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to st"
+      }
+    ],
+    "seen": "2026-12-26T14:18:23+00:00"
+  },
+  "hidden palace releases sonic source code": {
+    "topic": "Hidden Palace releases Sonic source code",
+    "angle": "Lost Sonic source code has been released by preservation group Hidden Palace: what's inside and why game archivists care",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Hidden Palace releases Sonic source code",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2301292fbabd",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-26T14:18:23+00:00"
+  },
+  "kwanzaa turns 60": {
+    "topic": "Kwanzaa turns 60",
+    "angle": "Kwanzaa turns 60: where the holiday came from, what the seven principles are, and how it's celebrated",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Kwanzaa turns 60 amid renewed battles over Black history and identity",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UMkdzaGdKWi1hVnR4MkNYaktPUVoyd1Fld01pdnZaMVdWSjZKREJPSDZfMk92Qjh1QUtxX3I1NDFTSVpaZHF2TUFMTVgxZEh2RmdKOW9PTG1EeURnYVJ1ekVtdUd4Z0laSWtoSzZzcw?oc=5",
+        "context": "Google News top story (Axios)"
+      }
+    ],
+    "seen": "2026-12-26T14:18:23+00:00"
+  },
+  "boxing day football history": {
+    "topic": "Boxing Day football history",
+    "angle": "Why English football plays on Boxing Day, and how the tradition began",
+    "score": 1.05,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Boxing Day football history",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4483ef211c99",
+        "context": "Bluesky trend (sports)"
+      }
+    ],
+    "seen": "2026-12-26T14:18:23+00:00"
+  },
+  "gxk supernova trailer: godzilla junior?": {
+    "topic": "GxK Supernova trailer: Godzilla Junior?",
+    "angle": "Did a Godzilla Junior sighting just show up in the Godzilla x Kong Supernova trailer?",
+    "score": 1.01,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
+        "url": "https://youtu.be/_gCiby6eXCs",
+        "context": "Check out our merch store here! https://gojicenter.creator-spring.com/\n\nJoin our membership and enjoy the perks such as livestreams, behind the scenes updates, early access to videos and more! https://www.youtube.com/channel/UCghPFyXBc8ObPyoJ9ifeN0Q/join"
+      }
+    ],
+    "seen": "2026-12-26T14:18:23+00:00"
+  },
+  "xbox game pass removals on december 31": {
+    "topic": "Xbox Game Pass removals on December 31",
+    "angle": "Eight games leave Xbox Game Pass on December 31: which ones, and why subscription libraries keep changing",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "xbox game pass game removals",
+        "url": "",
+        "context": "December 31 Is A Dark Day For Xbox Game Pass | Xbox Game Pass Leaving December 31: All 8 Games on Cloud, Console and PC, and the Arkheron Addition Explained | Xbox Game Pass loses three EA games in early 2027"
+      }
+    ],
+    "seen": "2026-12-26T14:18:23+00:00"
   }
 }

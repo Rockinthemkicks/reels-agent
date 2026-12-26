@@ -1,116 +1,117 @@
 {
-  "at": "2026-12-26T13:01:06+00:00",
+  "at": "2026-12-26T14:18:23+00:00",
   "ranked": [
     {
       "topic": "Harry Potter HBO series",
-      "score": 6.16,
+      "score": 7.18,
       "stage": "rising",
       "growth": 16.5,
       "sources": [
+        "bluesky",
         "wikipedia",
         "youtube"
       ],
-      "why": "Huge broad appeal and a fresh trailer, and stock magic or castle footage can carry it. Keep the boycott calls (71) out of the script, since they are contested and partisan."
+      "why": "Huge broad appeal and an official trailer to work from. Cover the series and release only, and leave out the boycott calls."
     },
     {
-      "topic": "North Pole oddities",
-      "score": 3.57,
+      "topic": "Oswald Disney+ special",
+      "score": 1.9,
       "stage": "early",
-      "growth": 47.5,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "Wikipedia views are spiking at Christmas, there are plenty of verifiable facts, and arctic stock footage is easy to find."
-    },
-    {
-      "topic": "Cape Cod Air Force Station radar",
-      "score": 2.98,
-      "stage": "early",
-      "growth": 451.6,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "Page views are up 450x, which makes it an interesting oddity. The signal gives no reason for the spike, so the script should stick to well-documented facts."
-    },
-    {
-      "topic": "Werwulf film",
-      "score": 2.62,
-      "stage": "early",
-      "growth": 9.3,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "The Wikipedia page is spiking at 333k views and the film is a high-profile horror release. The signal has little context, so the script needs facts checked from outside it."
-    },
-    {
-      "topic": "Disney+ Oswald special",
-      "score": 1.92,
-      "stage": "early",
-      "growth": 6.1,
+      "growth": 6.0,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 2.7M views and there is a good history hook about Oswald the Lucky Rabbit. The history facts would need extra checking."
+      "why": "The Oswald the Lucky Rabbit history gives a good hook, but the signal has little detail on the special itself."
+    },
+    {
+      "topic": "Tiny Tim 'did not die'",
+      "score": 1.4,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A seasonal literary curiosity that is trending and easy to explain with generic stock footage. It is also a classic fact-check topic."
     },
     {
       "topic": "The Legend of Zelda live-action movie trailer",
       "score": 1.37,
       "stage": "late",
-      "growth": 8.8,
+      "growth": 8.7,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 16M views, Zelda appeals to a wide audience, and the release date is confirmed in the signal."
+      "why": "The trailer has 16M+ views and Zelda has universal recognition. Stock gaming and cinema footage can cover the visuals."
     },
     {
-      "topic": "Tiny Tim 'did not die'",
+      "topic": "Hidden Palace releases Sonic source code",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "A timely, curious point about a classic story that works with generic Christmas stock footage. The Bluesky signal has few details, so it needs checking against the text."
+      "why": "An interesting game-preservation story with fan appeal. The signal is small, so the details need checking."
     },
     {
-      "topic": "Godzilla x Kong: Supernova trailer",
+      "topic": "Kwanzaa turns 60",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A timely cultural-history explainer. Stick to the origins and traditions and avoid the political debate."
+    },
+    {
+      "topic": "Boxing Day football history",
       "score": 1.05,
       "stage": "early",
       "growth": 1.1,
       "sources": [
-        "youtube"
+        "bluesky"
       ],
-      "why": "Fan speculation around a popular franchise gets engagement, but the signal is a fan theory with little confirmed information."
+      "why": "A seasonal sports tradition with a clear history that stock footage can illustrate."
     },
     {
-      "topic": "Hollow Knight: Silksong - Steelslayer",
-      "score": 0.88,
-      "stage": "late",
-      "growth": 3.4,
+      "topic": "GxK Supernova trailer: Godzilla Junior?",
+      "score": 1.01,
+      "stage": "early",
+      "growth": 1.0,
       "sources": [
         "youtube"
       ],
-      "why": "The teaser has 5M+ views and a dedicated fanbase, and the signal confirms the 2027 window and the 'trio of assassins' hook."
+      "why": "Godzilla fans love a trailer theory, but the signal is a single fan video with limited facts."
+    },
+    {
+      "topic": "Xbox Game Pass removals on December 31",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A practical gaming story for subscribers. The headlines list the games, but the volume is low."
+    },
+    {
+      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
+      "score": 0.87,
+      "stage": "late",
+      "growth": 3.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The teaser has 5M+ views and a passionate fanbase. The signal gives a release year and the headline details."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 0.83,
+      "score": 0.82,
       "stage": "late",
-      "growth": 4.4,
+      "growth": 4.3,
       "sources": [
         "youtube"
       ],
-      "why": "The trailer has 6.3M views and a clear premise, and the date is confirmed."
-    },
-    {
-      "topic": "Travis Scott GTA VI album track",
-      "score": 0.78,
-      "stage": "late",
-      "growth": 6.6,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The video has 8.5M views. GTA VI has been drafted repeatedly in the last 7 days, so only draft this if the album tie-in counts as a new development, and say so in the report."
+      "why": "The trailer has 6M+ views and a clear hook with a release date (May 7)."
     }
   ]
 }
