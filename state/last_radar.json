@@ -1,97 +1,107 @@
 {
-  "at": "2026-12-26T01:01:18+00:00",
+  "at": "2026-12-26T07:41:30+00:00",
   "ranked": [
     {
-      "topic": "Robert Eggers' Werwulf",
-      "score": 3.3,
+      "topic": "HBO's Harry Potter series",
+      "score": 7.18,
       "stage": "rising",
+      "growth": 16.5,
+      "sources": [
+        "bluesky",
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "Very high Wikipedia volume and a fresh trailer. Avoid the boycott angle unless the facts are verified, and compare with recent drafts first."
+    },
+    {
+      "topic": "Christmas movie trivia: Die Hard, Home Alone, White Christmas, Last Christmas",
+      "score": 2.21,
+      "stage": "early",
       "growth": 5.4,
       "sources": [
-        "bluesky",
         "wikipedia"
       ],
-      "why": "A Wikipedia spike of 179k plus a Bluesky entertainment trend. The signals have few details, so facts about the cast and release date must be verified before scripting."
+      "why": "A seasonal pattern across several Wikipedia spikes. The link is inferred, not stated in the signals, so every film claim must go on the fact-check list."
     },
     {
-      "topic": "HBO Harry Potter series",
-      "score": 2.93,
-      "stage": "rising",
-      "growth": 3.8,
-      "sources": [
-        "bluesky",
-        "youtube"
-      ],
-      "why": "A big fandom and a trailer with a firm air schedule. Leave the boycott discussion out, since it is contested and the signals have no detail on it."
-    },
-    {
-      "topic": "Christmas movie debate: Die Hard and Home Alone",
-      "score": 1.46,
-      "stage": "early",
-      "growth": 2.8,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "Seasonal interest and well-known facts, but the growth is low and the angle is not fresh. Best run as a Christmas-week filler."
-    },
-    {
-      "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 1.42,
-      "stage": "late",
-      "growth": 9.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Huge view volume and broad appeal, and the release date is a hard fact in the signal. Explain it over generic stock footage; no Nintendo clips."
-    },
-    {
-      "topic": "Tiny Tim 'did not die'",
-      "score": 1.22,
+      "topic": "Tiny Tim 'did not die' in A Christmas Carol",
+      "score": 1.4,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "Christmas-timed, a surprising and easily checkable literary fact, and it works with generic stock footage. Keep it about the fictional character and the book only."
+      "why": "Timely Christmas curiosity about a fictional character, easy to cover with generic winter or book stock footage. Facts need checking against the text."
     },
     {
-      "topic": "OpenAI report on AI agent 'wedding'",
-      "score": 1.02,
+      "topic": "LeBron and Bronny James Christmas Day NBA matchup",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Broad appeal and a fresh event. Needs the exact history claim from the article, since the signal only gives the headline."
+    },
+    {
+      "topic": "The Legend of Zelda live-action movie trailer",
+      "score": 1.22,
+      "stage": "late",
+      "growth": 9.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Huge view count and broad appeal. Only the trailer details are confirmed in the signal, so the script should stick to those and use generic gaming stock footage."
+    },
+    {
+      "topic": "Cabela's Survival: Shadows of Katmai",
+      "score": 1.17,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Obscure gaming curiosity with a built-in hook, though the signal has limited detail."
+    },
+    {
+      "topic": "TV shows that lasted only one season",
+      "score": 1.03,
       "stage": "early",
       "growth": 1.1,
       "sources": [
         "bluesky"
       ],
-      "why": "A quirky, broad-appeal AI story. The signal has no detail, so don't draft until the report is confirmed from a real source."
+      "why": "Evergreen entertainment list with broad appeal, but the signal has no specific titles, so facts must be researched."
     },
     {
-      "topic": "GTA VI: The Album (Travis Scott single)",
-      "score": 0.81,
+      "topic": "Avengers: Doomsday",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Broad Marvel appeal, but the signal has no specifics, so the script would need verified facts."
+    },
+    {
+      "topic": "Hollow Knight: Silksong - Steelslayer",
+      "score": 0.77,
       "stage": "late",
-      "growth": 7.3,
+      "growth": 3.6,
       "sources": [
         "youtube"
       ],
-      "why": "7.7M views and a GTA VI tie-in. GTA VI has already been drafted three times, so only draft this if there is a clear new angle, i.e. the album, and say so in the report."
-    },
-    {
-      "topic": "Hollow Knight: Silksong - Steelslayer expansion",
-      "score": 0.79,
-      "stage": "late",
-      "growth": 3.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A passionate fanbase and a teaser with 5M+ views. The signal confirms the 2027 date and the three-assassin boss premise."
+      "why": "5M+ views on the teaser, and the key facts (2027 date, three assassins) are in the description."
     },
     {
       "topic": "Anything But Ghosts trailer",
-      "score": 0.73,
+      "score": 0.7,
       "stage": "late",
-      "growth": 5.2,
+      "growth": 4.7,
       "sources": [
         "youtube"
       ],
-      "why": "6.2M trailer views and a clear premise and release date. The context is short, so check the facts before drafting."
+      "why": "6M+ views on the trailer and a clear hook in the description."
     }
   ]
 }
