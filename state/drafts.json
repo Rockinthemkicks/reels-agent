@@ -1863,7 +1863,7 @@
   "c2ed86ab": {
     "created": "2026-12-21T07:02:32+00:00",
     "day": "2026-12-21",
-    "status": "approved",
+    "status": "published",
     "format": "why_everyone",
     "trend": {
       "topic": "OpenAI agents hold a virtual wedding",
@@ -1972,7 +1972,26 @@
       "message_id": 197,
       "file_id": "BAACAgEAAxkDAAPFayjPB9hj7bRyL6iW3CRlvksRq4AAAhkJAAJrXkhFjPP1nknMWhc9BA",
       "buttons": 2
-    }
+    },
+    "published": {
+      "youtube": {
+        "ok": true,
+        "result": "https://youtube.com/shorts/Qi_71qduopA"
+      },
+      "facebook": {
+        "ok": true,
+        "result": "https://facebook.com/reel/1887461365899757"
+      },
+      "instagram": {
+        "ok": true,
+        "result": "instagram media 18120839411597387"
+      },
+      "tiktok": {
+        "ok": true,
+        "result": "tiktok inbox upload v_inbox_file~v2.7723396026199099405"
+      }
+    },
+    "published_at": "2026-12-26T00:01:16+00:00"
   },
   "c8b97cd1": {
     "created": "2026-12-21T07:03:48+00:00",

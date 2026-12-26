@@ -37,6 +37,12 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-25 17:01 · Workflow 02
+• Did: posted "OpenAI's AI Agents Held a Wedding. Then It Got Shut Off" to youtube, facebook, instagram, tiktok
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-25 16:29 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Robert Eggers' Werwulf (rising), Oswald the Lucky Rabbit (early), Pokémon Winds and Waves and the fan-made Kanto game (rising)
@@ -351,14 +357,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-21 12:01 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: OpenAI halts AI agent experiment (EIM1) (rising), Avengers: Doomsday opening weekend and Secret Wars (rising), Egypt burial shaft linked to a son of Ramses II (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-21 09:58 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: OpenAI halts experiment after AI agents pursue their own goals (rising), Seattle gets nearly a year's snow in one day (rising), Burial shaft linked to a legendary king's son found in Egypt (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
