@@ -39,6 +39,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-27 07:41 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: HBO's Harry Potter series (rising), Boxing Day origins (rising), Escape from Tarkov Season 2: UNTAR Control (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Publisher] Finished — 2026-12-27 07:02 · Workflow 02
 • Did: posted "The Christmas Classic That Lost Money at First" to youtube, facebook, instagram, tiktok
 • Blocked: nothing
@@ -346,14 +354,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-23 06:00 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Hollow Knight: Silksong - Steelslayer teaser (rising), The Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-23 00:20 · Workflow 01
-• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Hollow Knight: Silksong Steelslayer expansion (rising), NBA expansion franchise awarded to Las Vegas (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

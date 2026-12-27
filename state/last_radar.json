@@ -1,48 +1,78 @@
 {
-  "at": "2026-12-27T13:01:07+00:00",
+  "at": "2026-12-27T14:41:51+00:00",
   "ranked": [
     {
-      "topic": "Why Boxing Day is called Boxing Day",
-      "score": 4.87,
+      "topic": "HBO's Harry Potter series",
+      "score": 6.45,
+      "stage": "rising",
+      "growth": 19.8,
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "A huge, broad-appeal franchise with a trailer and Wikipedia spikes, and it works with generic stock footage. Avoid the boycott/Rowling controversy, which is partisan, and check recent drafts for duplicates."
+    },
+    {
+      "topic": "Boxing Day origins",
+      "score": 4.06,
       "stage": "rising",
       "growth": 20.3,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "It is timely today and a classic curiosity hook that works with generic stock footage. Check the last 7 days of drafts first, since the lessons flag an earlier boxing topic. Draft only if the angle is clearly different, for example the name's origin and not the sport."
+      "why": "Seasonal and broadly interesting, but a boxing topic was already drafted recently. Check the last 7 days for a near-duplicate before using it."
+    },
+    {
+      "topic": "Escape from Tarkov Season 2: UNTAR Control",
+      "score": 2.63,
+      "stage": "early",
+      "growth": 18.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Active gaming interest and a trailer description with real details, but it's niche and needs licensed or generic footage."
     },
     {
       "topic": "Avengers: Doomsday / Secret Wars teaser buzz",
-      "score": 2.47,
+      "score": 2.41,
       "stage": "rising",
-      "growth": 2.4,
+      "growth": 2.2,
       "sources": [
         "bluesky",
         "youtube"
       ],
-      "why": "Broad fan interest across YouTube and Bluesky. Only use confirmed information in the script, since the YouTube source is a speculation-style video."
+      "why": "Reliable broad interest, but the signals mix confirmed news with speculation, so only confirmed casting should be used."
     },
     {
-      "topic": "Possible bomb cyclone on the US East Coast",
-      "score": 2.15,
-      "stage": "rising",
-      "growth": 1.1,
+      "topic": "Deltarune Chapter 7",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
       "sources": [
-        "bluesky",
-        "google_trends"
+        "youtube"
       ],
-      "why": "Broad appeal, easy to show with generic storm and snow stock footage, and the signals give concrete figures (snow totals, gust speeds). The explainer should stay on the weather science and avoid any casualty coverage."
+      "why": "A passionate gaming fanbase and a fresh trailer. Gameplay would need licensed footage or generic stock visuals."
+    },
+    {
+      "topic": "What is a bomb cyclone?",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A science explainer with easy stock weather footage and timely interest. Keep it general and avoid casualty or damage claims."
     },
     {
       "topic": "Salman Khan 'Monster' title glimpse",
-      "score": 1.43,
+      "score": 1.19,
       "stage": "late",
-      "growth": 38.0,
+      "growth": 38.2,
       "sources": [
         "youtube"
       ],
-      "why": "The glimpse has 3.7M views, and the signal gives the cast, director and release date. Footage will be generic because film clips can't be used."
+      "why": "The YouTube view count is very high, but the signal gives few facts beyond the title and release date, so the script would be thin."
     }
   ]
 }

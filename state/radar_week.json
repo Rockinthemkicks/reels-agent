@@ -58,25 +58,6 @@
     ],
     "seen": "2026-12-27T07:21:17+00:00"
   },
-  "raft: the deep expansion": {
-    "topic": "Raft: The Deep expansion",
-    "angle": "Raft is getting a deep-sea expansion. What the reveal trailer shows.",
-    "score": 2.22,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Raft: The Deep - Expansion Reveal Trailer",
-        "url": "https://youtu.be/v_J1i9PC65k",
-        "context": "Get ready to dive into the depths of the upcoming Raft expansion ‘The Deep’. Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles and the sunken ruins of a hopeful past. Coming early 2027. \n\nGet Raft here: https://store.steampowered.com/app/648800/Raft/"
-      }
-    ],
-    "seen": "2026-12-20T13:01:35+00:00"
-  },
   "golmaal 5 trailer": {
     "topic": "Golmaal 5 trailer",
     "angle": "The Golmaal gang is back. What the trailer shows and the Jan 8, 2027 release date.",
@@ -128,25 +109,6 @@
       }
     ],
     "seen": "2026-12-20T22:31:36+00:00"
-  },
-  "megabonk: the viral game made by one dev": {
-    "topic": "Megabonk: the viral game made by one dev",
-    "angle": "How a solo developer's joke-y indie game blew up into a viral hit, with 6M+ views on the making-of video.",
-    "score": 1.38,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "I Secretly Made a Viral Game",
-        "url": "https://youtu.be/-sGBeJfB8MU",
-        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
-      }
-    ],
-    "seen": "2026-12-20T13:29:13+00:00"
   },
   "spaceballs: the new one trailer": {
     "topic": "Spaceballs: The New One trailer",
@@ -231,40 +193,6 @@
     ],
     "seen": "2026-12-21T19:01:01+00:00"
   },
-  "avengers: doomsday release and reactions": {
-    "topic": "Avengers: Doomsday release and reactions",
-    "angle": "Avengers: Doomsday is out and everyone is arguing about it. Why does Doctor Doom look like Iron Man, and what does it mean for Secret Wars? Keep it spoiler-light.",
-    "score": 7.28,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_trends",
-      "wikipedia",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-        "context": ""
-      },
-      {
-        "source": "youtube",
-        "title": "Avengers Doomsday SPOILER DISCUSSION - Were we wrong?",
-        "url": "https://youtu.be/Hc4TxNAjoQM",
-        "context": "Visit the ScreenCrush Merch Store to find fan merch that we designed just for you. From T-shirts to unique accessories, find your favorites. For 15% off your first order subscribe here! https://screencrushmerch.com/pages/subscribe \n\nConnect with ScreenCrush\nhttps://discord.gg/VSYHqbDwwj\nhttp://scree"
-      }
-    ],
-    "seen": "2026-12-20T13:01:35+00:00"
-  },
   "chainsaw man assassins arc trailer": {
     "topic": "Chainsaw Man Assassins Arc trailer",
     "angle": "Trailer 3 for Chainsaw Man's Assassins Arc just dropped with a Summer 2027 premiere. Explain what happened after the Reze fight and why Denji is now known worldwide.",
@@ -309,103 +237,6 @@
     ],
     "seen": "2026-12-20T22:31:36+00:00"
   },
-  "timothée chalamet calls for ai guardrails on snl": {
-    "topic": "Timothée Chalamet calls for AI guardrails on SNL",
-    "angle": "Chalamet used his SNL hosting slot to call for AI guardrails. Cover what he said and why the entertainment world is debating AI.",
-    "score": 1.74,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUUlTZEhqZm5yeldMZ3N4VTlYM3k0UFpyZ2JaYkwtQ3JfM1Y2aUVxRDRJclpPR2V2X1kybU56U0owSW9lSDcxa3VoV2g1b0JMdENpNVhtYWdmYjVSODhqNGZ4SVoyZTZqUFhKdDlyUUxYTHl0c3NnMVpEV251UEM3VUZxYTZoWENmYkpxdjF1MHdHTTRPR3p5MFdDbFY0QQ?oc=5",
-        "context": "Google News top story (NBC News)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Timothée Chalamet urges AI guardrails on SNL",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/65e96c0e9744",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-20T13:29:13+00:00"
-  },
-  "wegmans opens just one store in 2026": {
-    "topic": "Wegmans opens just one store in 2026",
-    "angle": "25,000 shoppers turned up on opening day for a single grocery store. Explain why Wegmans fans are so loyal and why it is expanding slowly.",
-    "score": 1.0,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "wegmans",
-        "url": "",
-        "context": "Wegmans opened just one grocery store in 2026 — and 25,000 shoppers showed up on day one. Here’s what’s next | Wegmans Opens One Supermarket in 2026 as Expansion Plans Advance | Packaged Bread Sold in 12 States Is Recalled Over Aluminum Risk"
-      }
-    ],
-    "seen": "2026-12-20T13:01:35+00:00"
-  },
-  "megabonk: how one dev made a viral game": {
-    "topic": "Megabonk: how one dev made a viral game",
-    "angle": "A solo developer secretly built Megabonk, and it blew up. Explain how a simple indie game went viral overnight.",
-    "score": 0.88,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "I Secretly Made a Viral Game",
-        "url": "https://youtu.be/-sGBeJfB8MU",
-        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
-      }
-    ],
-    "seen": "2026-12-20T13:01:35+00:00"
-  },
-  "avengers: doomsday reviews and the secret wars setup": {
-    "topic": "Avengers: Doomsday reviews and the Secret Wars setup",
-    "angle": "Why everyone is talking about Avengers: Doomsday, and how it sets up Secret Wars. Keep it spoiler-free: what the reviews say and what comes next.",
-    "score": 5.43,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "wikipedia",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Secret_Wars",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-        "context": ""
-      }
-    ],
-    "seen": "2026-12-20T13:29:13+00:00"
-  },
   "chainsaw man: assassins arc trailer": {
     "topic": "Chainsaw Man: Assassins Arc trailer",
     "angle": "After the Reze fight is broadcast on TV, the whole world knows Chainsaw Man exists and assassins come for Denji's heart. The anime arrives in summer 2027.",
@@ -424,31 +255,6 @@
       }
     ],
     "seen": "2026-12-21T07:21:07+00:00"
-  },
-  "kagurabachi anime announced for april 3, 2027": {
-    "topic": "Kagurabachi anime announced for April 3, 2027",
-    "angle": "The hit sword-smith manga gets its anime on 3 April 2027. Explain who Chihiro Rokuhira is and why fans are hyped.",
-    "score": 1.98,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Kagurabachi | Official Trailer | Crunchyroll",
-        "url": "https://youtu.be/h3oz5l1aq2I",
-        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
-      },
-      {
-        "source": "youtube",
-        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
-        "url": "https://youtu.be/WKxTx5WL7nA",
-        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
-      }
-    ],
-    "seen": "2026-12-20T13:29:13+00:00"
   },
   "one piece film: god valley teaser": {
     "topic": "ONE PIECE FILM: GOD VALLEY teaser",
@@ -4112,7 +3918,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-27T01:01:42+00:00"
+    "seen": "2026-12-27T14:41:51+00:00"
   },
   "werwulf": {
     "topic": "Werwulf",
@@ -5062,7 +4868,7 @@
         "context": "Bluesky trend (sports)"
       }
     ],
-    "seen": "2026-12-27T07:01:18+00:00"
+    "seen": "2026-12-27T14:41:51+00:00"
   },
   "avengers: doomsday / secret wars teaser": {
     "topic": "Avengers: Doomsday / Secret Wars teaser",
@@ -5229,7 +5035,7 @@
         "context": "DELTARUNE Chapter 7 is available for pre-order today: or tomorrow: or in a week: or a month: or a year: or 10 years: or 100 years: o\n \nDive into the long-awaited parallel story to UNDERTALE! Make friends or defeat foes in action-packed battles as you explore a mysterious world alongside an endearing"
       }
     ],
-    "seen": "2026-12-27T07:21:17+00:00"
+    "seen": "2026-12-27T14:41:51+00:00"
   },
   "why boxing day is called boxing day": {
     "topic": "Why Boxing Day is called Boxing Day",
@@ -5287,7 +5093,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-27T13:01:07+00:00"
+    "seen": "2026-12-27T14:41:51+00:00"
   },
   "possible bomb cyclone on the us east coast": {
     "topic": "Possible bomb cyclone on the US East Coast",
@@ -5332,6 +5138,50 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-27T13:01:07+00:00"
+    "seen": "2026-12-27T14:41:51+00:00"
+  },
+  "escape from tarkov season 2: untar control": {
+    "topic": "Escape from Tarkov Season 2: UNTAR Control",
+    "angle": "Tarkov's update 1.4.0.0 starts a new season focused on the UNTAR contingent in Norvinsk.",
+    "score": 2.63,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "🔴LIVE | NEW Tarkov Season | Hutch X Cloakzy | SLUR SATURDAY | #BUNGULATE",
+        "url": "https://youtu.be/th3Zpc5jsmY",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "Escape from Tarkov - UNTAR Control Trailer",
+        "url": "https://youtu.be/hfADvpJeGmQ",
+        "context": "With the release of update 1.4.0.0, Escape from Tarkov’s second season – UNTAR Control – begins, focusing on the UNTAR contingent in the Norvinsk region. You’ll be able to take part in preparations for a major operation to evacuate the population from Tarkov, as well as gain access to special in-gam"
+      }
+    ],
+    "seen": "2026-12-27T14:41:51+00:00"
+  },
+  "what is a bomb cyclone?": {
+    "topic": "What is a bomb cyclone?",
+    "angle": "A possible bomb cyclone is threatening the East Coast. Explain what the term means and why storms 'bomb out'.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Possible bomb cyclone threatens East Coast",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-27T14:41:51+00:00"
   }
 }

@@ -2238,8 +2238,8 @@
     },
     "published_at": "2026-12-26T18:02:16+00:00",
     "stats": {
-      "views": 316,
-      "likes": 2,
+      "views": 338,
+      "likes": 3,
       "comments": 0
     }
   },
@@ -2496,7 +2496,7 @@
     },
     "published_at": "2026-12-25T18:01:20+00:00",
     "stats": {
-      "views": 686,
+      "views": 690,
       "likes": 8,
       "comments": 0
     }
@@ -3324,7 +3324,12 @@
         "result": "tiktok inbox upload v_inbox_file~v2.7723983971444344846"
       }
     },
-    "published_at": "2026-12-27T14:02:47+00:00"
+    "published_at": "2026-12-27T14:02:47+00:00",
+    "stats": {
+      "views": 52,
+      "likes": 0,
+      "comments": 0
+    }
   },
   "2e2515f2": {
     "created": "2026-12-27T01:04:58+00:00",
