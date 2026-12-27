@@ -1993,7 +1993,7 @@
     },
     "published_at": "2026-12-26T00:01:16+00:00",
     "stats": {
-      "views": 46,
+      "views": 47,
       "likes": 0,
       "comments": 0
     }
@@ -2238,7 +2238,7 @@
     },
     "published_at": "2026-12-26T18:02:16+00:00",
     "stats": {
-      "views": 348,
+      "views": 359,
       "likes": 3,
       "comments": 0
     }
@@ -2628,7 +2628,7 @@
     },
     "published_at": "2026-12-25T00:01:37+00:00",
     "stats": {
-      "views": 185,
+      "views": 183,
       "likes": 3,
       "comments": 0
     }
@@ -3326,8 +3326,8 @@
     },
     "published_at": "2026-12-27T14:02:47+00:00",
     "stats": {
-      "views": 383,
-      "likes": 5,
+      "views": 448,
+      "likes": 6,
       "comments": 0
     }
   },

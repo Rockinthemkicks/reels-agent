@@ -84,32 +84,6 @@
     ],
     "seen": "2026-12-21T01:01:57+00:00"
   },
-  "dune: part three hits theaters": {
-    "topic": "Dune: Part Three hits theaters",
-    "angle": "Dune: Part Three is in theaters. Recap what happened so far and why this one closes the saga.",
-    "score": 3.42,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "wikipedia"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Dune: Part Three",
-        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-        "context": ""
-      },
-      {
-        "source": "bluesky",
-        "title": "Dune: Part Three hits theaters",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-20T22:31:36+00:00"
-  },
   "spaceballs: the new one trailer": {
     "topic": "Spaceballs: The New One trailer",
     "angle": "Spaceballs is coming back after decades, with Rick Moranis returning. What the new trailers show and the April 2027 date.",
@@ -212,31 +186,6 @@
     ],
     "seen": "2026-12-22T15:04:56+00:00"
   },
-  "kagurabachi anime announced for april 2027": {
-    "topic": "Kagurabachi anime announced for April 2027",
-    "angle": "The manga everyone called the next big shonen now has an anime coming to Crunchyroll on April 3, 2027. Cover who Chihiro is and why fans hyped it so early.",
-    "score": 1.99,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Kagurabachi | Official Trailer | Crunchyroll",
-        "url": "https://youtu.be/h3oz5l1aq2I",
-        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
-      },
-      {
-        "source": "youtube",
-        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
-        "url": "https://youtu.be/WKxTx5WL7nA",
-        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
-      }
-    ],
-    "seen": "2026-12-20T22:31:36+00:00"
-  },
   "chainsaw man: assassins arc trailer": {
     "topic": "Chainsaw Man: Assassins Arc trailer",
     "angle": "After the Reze fight is broadcast on TV, the whole world knows Chainsaw Man exists and assassins come for Denji's heart. The anime arrives in summer 2027.",
@@ -312,25 +261,6 @@
       }
     ],
     "seen": "2026-12-21T19:01:01+00:00"
-  },
-  "dougdoug's twitch chat quest to land on the moon in ksp": {
-    "topic": "DougDoug's Twitch Chat quest to land on the Moon in KSP",
-    "angle": "Twitch chat tried to land on the Moon in Kerbal Space Program. What happened",
-    "score": 1.07,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "The Quest to land on the Moon (KSP)",
-        "url": "https://youtu.be/Tg5LAhh91fk",
-        "context": "Where Twitch Chat has never gone before\n\nStreaming live on Twitch! https://www.twitch.tv/dougdoug\nFull stream recording: \n- Pt .1 - https://www.youtube.com/watch?v=nqMulk2aU8g\n- Pt. 2 - https://www.youtube.com/watch?v=DR5IrE2Ra9s\n- Pt. 3 - https://www.youtube.com/watch?v=0_SWnq_7dhg\n- Pt. 4 - https:"
-      }
-    ],
-    "seen": "2026-12-20T22:31:36+00:00"
   },
   "timothée chalamet's anti-ai snl speech": {
     "topic": "Timothée Chalamet's anti-AI SNL speech",
@@ -4160,7 +4090,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-27T07:21:17+00:00"
+    "seen": "2026-12-27T22:56:22+00:00"
   },
   "north pole oddities": {
     "topic": "North Pole oddities",
@@ -4997,7 +4927,7 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-27T14:41:51+00:00"
+    "seen": "2026-12-27T22:56:22+00:00"
   },
   "escape from tarkov season 2: untar control": {
     "topic": "Escape from Tarkov Season 2: UNTAR Control",
@@ -5100,7 +5030,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-27T19:01:23+00:00"
+    "seen": "2026-12-27T22:56:22+00:00"
   },
   "ai finds nuclear test flash in 1968 space photo": {
     "topic": "AI finds nuclear test flash in 1968 space photo",
@@ -5177,5 +5107,69 @@
       }
     ],
     "seen": "2026-12-27T19:01:23+00:00"
+  },
+  "why is it called boxing day?": {
+    "topic": "Why is it called Boxing Day?",
+    "angle": "Nobody boxes on Boxing Day. Where the name actually comes from and why it's trending right now.",
+    "score": 5.69,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Boxing Day",
+        "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Boxing Day activities",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-27T22:56:22+00:00"
+  },
+  "iss spacewalk coolant pump swap": {
+    "topic": "ISS spacewalk coolant pump swap",
+    "angle": "Astronauts just swapped out a failed coolant pump on the International Space Station. How a spacewalk repair works.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Astronauts remove and replace failed coolant pump module on ISS spacewalk",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPT2lWeWh5MGJHdDRaRlJOZGNWVUlYcEszbGZXZWdiNnB4RDJOZXJPTkl5THdJOFNoTUJDNlUwQ3EzVVViSld4Q2VYcVlrMzBNaE5KMnpEeWQxTUpreG5aRGhYMXZWeVBBaHpaYXVzTGYyR1dxWnV5cndjb1A3dUFrN09FRllzSzZ0RzA4M3ZjNHBKd3d3N25yVFJuUHdxaVNIUW03aU1CM3hCejdhTHA5bXVMY3JJd2lPTzhlb1NmOUpjcFk0d2FibjlXVHY0bDRlWkpzZERqRmQ5aWhWcnJHc1A1ekRpYm5o?oc=5",
+        "context": "Google News top story (Space)"
+      }
+    ],
+    "seen": "2026-12-27T22:56:22+00:00"
+  },
+  "star wars: knights of the old republic remake": {
+    "topic": "Star Wars: Knights of the Old Republic remake",
+    "angle": "The Saber CEO speaks openly about the KOTOR remake and a possible KOTOR II. What fans can expect.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "star wars: knights of the old republic remake",
+        "url": "",
+        "context": "Saber CEO on KOTOR Remake, a Possible KOTOR II, & Mass Effect | Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more | ‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak"
+      }
+    ],
+    "seen": "2026-12-27T22:56:22+00:00"
   }
 }

@@ -1,20 +1,8 @@
 {
-  "at": "2026-12-27T19:01:23+00:00",
+  "at": "2026-12-27T22:56:22+00:00",
   "ranked": [
     {
-      "topic": "HBO's Harry Potter series",
-      "score": 7.53,
-      "stage": "rising",
-      "growth": 19.8,
-      "sources": [
-        "google_news",
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "It has huge broad appeal, trailer and ratings signals give concrete facts, and generic magic or castle stock footage fits. The boycott-call signal (81) is left out as too politically charged."
-    },
-    {
-      "topic": "Boxing Day: why it's called that",
+      "topic": "Why is it called Boxing Day?",
       "score": 5.69,
       "stage": "rising",
       "growth": 20.3,
@@ -22,59 +10,60 @@
         "bluesky",
         "wikipedia"
       ],
-      "why": "It is a seasonal 'why' question with broad appeal, stable verifiable facts and easy stock footage. Check the last 7 days of drafts for a near-duplicate before drafting."
+      "why": "It's a seasonal curiosity with broad appeal and a spike in interest. Generic holiday, shopping and sports footage covers it."
+    },
+    {
+      "topic": "Harry Potter HBO series",
+      "score": 5.65,
+      "stage": "rising",
+      "growth": 19.8,
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "It has broad appeal and a fresh trailer. Generic castle, magic and owl stock footage would work. Keep it to the release and leave out the boycott controversy."
     },
     {
       "topic": "Avengers: Doomsday box office and Secret Wars teaser",
-      "score": 3.15,
+      "score": 3.1,
       "stage": "rising",
-      "growth": 2.1,
+      "growth": 2.0,
       "sources": [
         "bluesky",
         "google_news",
         "youtube"
       ],
-      "why": "It has broad fandom appeal and a concrete box-office figure from Variety. The Secret Wars character claims come from a clickbait YouTube title, so they need careful fact-checking."
+      "why": "Marvel gets wide attention and the box-office result is a concrete fact. The cast details in the signals are speculative and would need careful fact-checking."
     },
     {
-      "topic": "AI finds nuclear test flash in 1968 space photo",
-      "score": 1.63,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It is a surprising, curiosity-driven science and history story, though the signals give only a headline and the facts need a source check."
-    },
-    {
-      "topic": "ISS spacewalk for crucial repairs",
+      "topic": "ISS spacewalk coolant pump swap",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Space topics have broad appeal and the explainer works with generic space stock footage, but the signal has few specifics."
+      "why": "Space stories get strong curiosity and are easy to show with licensed space footage. The facts would need checking against the source."
     },
     {
-      "topic": "Dune: Part Three in theaters",
-      "score": 1.11,
-      "stage": "early",
-      "growth": 1.3,
+      "topic": "Salman Khan 'Monster' title glimpse",
+      "score": 1.19,
+      "stage": "late",
+      "growth": 52.3,
       "sources": [
-        "bluesky"
+        "youtube"
       ],
-      "why": "A big franchise release with a built-in audience and desert stock footage, but the signals give little detail beyond the release itself."
+      "why": "It has huge view counts and clear facts: title, birthday reveal, release date and cast. Stock footage is limited, so it would rely on generic cinema visuals."
     },
     {
-      "topic": "Possible bomb cyclone on the East Coast",
-      "score": 1.02,
+      "topic": "Star Wars: Knights of the Old Republic remake",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_trends"
       ],
-      "why": "A weather-science explainer works with stock footage, but the signal is thin and the forecast needs checking before drafting."
+      "why": "It's a popular game franchise with a fresh interview. The signal gives little detail, so more facts would be needed."
     }
   ]
 }
