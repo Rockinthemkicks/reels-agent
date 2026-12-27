@@ -38,6 +38,18 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-26 18:04 · Workflow 01
+• Did:
+   – drafted a Early Signal reel about "It's a Wonderful Life: the Christmas classic that flopped" (early), sent for approval
+   – drafted a The Week's Index reel about "The Week's Index 2026-12-27" (roundup), sent for approval
+• Key findings:
+   – top trends: HBO's Harry Potter series (rising), It's a Wonderful Life: the Christmas classic that flopped (early), Dune: Part Three vs Avengers: Doomsday (early)
+   – skipped "HBO's Harry Potter series" as a repeat of "HBO Harry Potter series"
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-26 15:50 · Workflow 01
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Harry Potter HBO series (rising), Alert, Nunavut and the North Pole (early), Christmas classics: It's a Wonderful Life and White Christmas (early)
@@ -346,13 +358,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early), SpaceX catches Starship spacecraft at launch tower (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-22 12:01 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: The Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early), Ahsoka Season 2 teaser and trailer (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 

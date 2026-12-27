@@ -2178,7 +2178,7 @@
         "context": "I'm breaking down references, easter eggs, and things you missed in the first trailer for The Legend of Zelda movie releasing worldwide in April 2027.\n\n▶ Merch: ​https://austinjohnplays.com/merch\n▶ Watch the Newest Videos Here: https://youtube.com/playlist?list=PLwGyU0mZTYHW5kBAcegELKMtAH-a8RRSG&ind"
       }
     ],
-    "seen": "2026-12-26T22:50:45+00:00"
+    "seen": "2026-12-27T01:01:42+00:00"
   },
   "ahsoka season 2 teaser and trailer": {
     "topic": "Ahsoka Season 2 teaser and trailer",
@@ -2754,7 +2754,7 @@
         "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7\n\nDirected by: Curry Barker\nWritten by: Curry & Coop\nStarring: Curry Barker, Cooper Tomlinson, Chris Reinacher, Bryce Dallas Howard, Aaron Paul, Violet McGraw\n\n///\n\nGET IN THE VAN\n\nBlumhouse’s The Van is dr"
       }
     ],
-    "seen": "2026-12-26T22:50:45+00:00"
+    "seen": "2026-12-27T01:01:42+00:00"
   },
   "voyager 1 sending science data again": {
     "topic": "Voyager 1 sending science data again",
@@ -4385,7 +4385,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-26T19:01:53+00:00"
+    "seen": "2026-12-27T01:01:42+00:00"
   },
   "werwulf": {
     "topic": "Werwulf",
@@ -5191,5 +5191,118 @@
       }
     ],
     "seen": "2026-12-26T22:50:45+00:00"
+  },
+  "it's a wonderful life: the christmas classic that flopped": {
+    "topic": "It's a Wonderful Life: the Christmas classic that flopped",
+    "angle": "It's a Wonderful Life lost money on release. It became a Christmas staple only after its copyright lapsed and TV stations aired it constantly.",
+    "score": 2.62,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Rosemary Clooney",
+        "url": "https://en.wikipedia.org/wiki/Rosemary_Clooney",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "White Christmas (film)",
+        "url": "https://en.wikipedia.org/wiki/White_Christmas_(film)",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "It's a Wonderful Life",
+        "url": "https://en.wikipedia.org/wiki/It's_a_Wonderful_Life",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-27T01:01:42+00:00"
+  },
+  "dune: part three vs avengers: doomsday": {
+    "topic": "Dune: Part Three vs Avengers: Doomsday",
+    "angle": "Two huge sci-fi and superhero films are in theaters at the same time. Here's what's going on with the big-screen showdown.",
+    "score": 1.5,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Dune: Part Three in theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/179ad54b4980",
+        "context": "Bluesky trend (entertainment)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-27T01:01:42+00:00"
+  },
+  "steam deck sales reportedly down 76% in 2026": {
+    "topic": "Steam Deck sales reportedly down 76% in 2026",
+    "angle": "Valve's Steam Deck sales are reportedly down an estimated 76% in 2026. Here's why handheld PCs might be cooling off.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Steam Deck Sales Down an Estimated 76% in 2026",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVFl0bkNGWFU2QkdBeWJObWZWLW8wOC1vUG8xVVhGMlR2Q0x0LWtMOWpzandVbFZjVWZEX21oZEU2OUVIWWVBZjJyLUw1UWExOFpmYmRnNzVoM1lxUnNjZ0xROTE5YUZzRFFkTUVOZjlZR3Zvdm1XTzNWVC1uNnE5RTdTN0NPZW_SAYwBQVVfeXFMTWd0RElwYUtNU0JSdmlRekxJQW93WEJBNGxCRWY2VjJZZDdJTGxjcHM4SURVNjJsUUwyOEh3SjVQT0Nsd1ZuclJWeGdHS2QydGN2ZC0xdU5xeDVGMms2b2tkemdFQ205N0FKWDRlZE80SnRDakprU0NnWS16VXF4akRXOThFR25YNHAwSHo?oc=5",
+        "context": "Google News top story (TechPowerUp)"
+      }
+    ],
+    "seen": "2026-12-27T01:01:42+00:00"
+  },
+  "deltarune chapter 7 trailer": {
+    "topic": "Deltarune Chapter 7 trailer",
+    "angle": "Deltarune Chapter 7 has a trailer and a Switch 2 listing. Here's why the indie cult hit's long-awaited next chapter is such a big deal and what the joke pre-order text means.",
+    "score": 1.34,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "DELTARUNE – Chapter 7 Trailer – Nintendo Switch 2",
+        "url": "https://youtu.be/9lLDC--LPT0",
+        "context": "DELTARUNE Chapter 7 is available for pre-order today: or tomorrow: or in a week: or a month: or a year: or 10 years: or 100 years: o\n \nDive into the long-awaited parallel story to UNDERTALE! Make friends or defeat foes in action-packed battles as you explore a mysterious world alongside an endearing"
+      }
+    ],
+    "seen": "2026-12-27T01:01:42+00:00"
+  },
+  "godzilla junior in the gxk supernova trailer?": {
+    "topic": "Godzilla Junior in the GxK Supernova trailer?",
+    "angle": "Fans think they spotted Godzilla Junior in the Godzilla x Kong: Supernova trailer. Here's what they saw and what it could mean.",
+    "score": 1.01,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
+        "url": "https://youtu.be/_gCiby6eXCs",
+        "context": "Check out our merch store here! https://gojicenter.creator-spring.com/\n\nJoin our membership and enjoy the perks such as livestreams, behind the scenes updates, early access to videos and more! https://www.youtube.com/channel/UCghPFyXBc8ObPyoJ9ifeN0Q/join"
+      }
+    ],
+    "seen": "2026-12-27T01:01:42+00:00"
   }
 }

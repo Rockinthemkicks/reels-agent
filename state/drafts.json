@@ -2238,7 +2238,7 @@
     },
     "published_at": "2026-12-26T18:02:16+00:00",
     "stats": {
-      "views": 206,
+      "views": 269,
       "likes": 2,
       "comments": 0
     }
@@ -2496,7 +2496,7 @@
     },
     "published_at": "2026-12-25T18:01:20+00:00",
     "stats": {
-      "views": 666,
+      "views": 674,
       "likes": 8,
       "comments": 0
     }
@@ -3188,5 +3188,247 @@
       "file_id": "BAACAgEAAxkDAAIBG2svEpU9itP-hWbxZWhdqMkV4Zc0AAI0CAACjTx5RbSXzwsKlzBiPQQ",
       "buttons": 2
     }
+  },
+  "c00f50d3": {
+    "created": "2026-12-27T01:03:04+00:00",
+    "day": "2026-12-27",
+    "status": "pending",
+    "format": "early_signal",
+    "trend": {
+      "topic": "It's a Wonderful Life: the Christmas classic that flopped",
+      "angle": "It's a Wonderful Life lost money on release. It became a Christmas staple only after its copyright lapsed and TV stations aired it constantly.",
+      "score": 2.62,
+      "stage": "early",
+      "sources": [
+        "wikipedia"
+      ]
+    },
+    "script": {
+      "title": "It's a Wonderful Life: the Christmas classic that flopped",
+      "scenes": [
+        {
+          "text": "Your favorite Christmas movie lost money when it came out.",
+          "broll": [
+            "empty movie theater",
+            "christmas lights street",
+            "cinema seats closeup"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Its Wikipedia page just hit 5.3 times its normal daily views.",
+          "broll": [
+            "laptop screen scrolling",
+            "typing on keyboard",
+            "phone search closeup"
+          ],
+          "image": ""
+        },
+        {
+          "text": "It's a Wonderful Life. A Christmas classic that flopped on release.",
+          "broll": [
+            "vintage film reel",
+            "old projector light",
+            "snowy small town"
+          ],
+          "image": ""
+        },
+        {
+          "text": "So how did it win? Reportedly, its copyright lapsed.",
+          "broll": [
+            "legal documents desk",
+            "calendar pages turning",
+            "stamp on paper"
+          ],
+          "image": ""
+        },
+        {
+          "text": "That meant TV stations could air it constantly. And they did. Again and again.",
+          "broll": [
+            "old television static",
+            "living room tv glow",
+            "remote control hand"
+          ],
+          "image": ""
+        },
+        {
+          "text": "A flop turned into a tradition just by being on screen.",
+          "broll": [
+            "family watching tv",
+            "christmas tree living room",
+            "fireplace cozy evening"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Christmas is close, so people are looking it up again.",
+          "broll": [
+            "snow falling night",
+            "wrapped presents closeup",
+            "phone scrolling couch"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Follow, and catch the next one while it's still quiet.",
+          "broll": [
+            "phone notification closeup",
+            "city lights night",
+            "finger tapping screen"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "The Christmas movie everyone loves reportedly lost money at first. It took TV to turn it into a tradition. What's a holiday movie you only discovered on TV?",
+      "hashtags": [
+        "itsawonderfullife",
+        "christmasmovies",
+        "movietrivia",
+        "filmhistory",
+        "classicfilm",
+        "christmas",
+        "earlysignal",
+        "tvhistory"
+      ],
+      "youtube_title": "The Christmas Classic That Lost Money at First",
+      "fact_check": [
+        "It's a Wonderful Life lost money on its original release (from the brief's angle; the film's Wikipedia summary was not included in the source material, so verify against the article or a box-office source before posting).",
+        "Its copyright reportedly lapsed (from the brief's angle; hedged with 'reportedly' in the script; verify).",
+        "After the lapse, TV stations aired it constantly, which helped make it a Christmas staple (from the brief's angle; verify).",
+        "Wikipedia page 'It's a Wonderful Life' had 146,777 views in the latest day, 5.3x its normal daily views (radar number; the script says only 5.3x).",
+        "'Christmas is close, so people are looking it up again' is an inference about why the page is spiking, not a sourced fact. Reviewer to confirm or cut.",
+        "No dates, box-office figures or cast names are stated in the script."
+      ],
+      "narration": "Your favorite Christmas movie lost money when it came out. Its Wikipedia page just hit 5.3 times its normal daily views. It's a Wonderful Life. A Christmas classic that flopped on release. So how did it win? Reportedly, its copyright lapsed. That meant TV stations could air it constantly. And they did. Again and again. A flop turned into a tradition just by being on screen. Christmas is close, so people are looking it up again. Follow, and catch the next one while it's still quiet."
+    },
+    "telegram": {
+      "message_id": 299,
+      "file_id": "BAACAgEAAxkDAAIBK2swY8iabMI2niTRlylN1XO4zrfCAALPCQAC_nGBRfKMwmBIe_fePQQ",
+      "buttons": 2
+    }
+  },
+  "2e2515f2": {
+    "created": "2026-12-27T01:04:58+00:00",
+    "day": "2026-12-27",
+    "status": "pending",
+    "format": "weeks_index",
+    "trend": {
+      "topic": "The Week's Index 2026-12-27",
+      "angle": "roundup",
+      "score": "",
+      "stage": "roundup",
+      "sources": [
+        "bluesky",
+        "google_news",
+        "google_trends",
+        "wikipedia",
+        "youtube"
+      ]
+    },
+    "script": {
+      "title": "The Week's Index: Doomsday x3, Harry Potter x2",
+      "scenes": [
+        {
+          "text": "Five things took over your feed this week. Count with me.",
+          "broll": [
+            "phone scrolling night",
+            "crowd looking at phones",
+            "neon city timelapse"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number five: Avengers: Doomsday. Fans are fighting over the reviews, and over deleted scenes. Like a rumored Deadpool versus Mister Fantastic fight.",
+          "broll": [
+            "movie theater audience",
+            "film reel closeup",
+            "people arguing outdoors"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number four: Harry Potter on HBO. The weeks-ahead trailer is out. New episodes land Sundays, 8 pm Eastern.",
+          "broll": [
+            "castle in fog",
+            "candles floating dark",
+            "television living room"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number three: why does Doctor Doom look like Iron Man? Because Robert Downey Jr. plays him. And Secret Wars is the direct sequel.",
+          "broll": [
+            "metal mask closeup",
+            "superhero statue",
+            "comic book pages"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number two: Harry Potter, again. This time it's the cast. Dominic McLaughlin is Harry. Arabella Stanton is Hermione. It's the second screen version, after the films.",
+          "broll": [
+            "school children walking",
+            "old library books",
+            "wooden wand closeup"
+          ],
+          "image": ""
+        },
+        {
+          "text": "Number one: Doomsday's opening day. Reportedly a record. $180 million. Secret Wars is next.",
+          "broll": [
+            "box office ticket counter",
+            "cinema marquee night",
+            "cash counting hands"
+          ],
+          "image": ""
+        },
+        {
+          "text": "That's the week. What did we miss?",
+          "broll": [
+            "empty cinema seats",
+            "phone notification screen"
+          ],
+          "image": ""
+        }
+      ],
+      "caption": "This week's top five: Avengers: Doomsday (reviews, deleted scenes, Doctor Doom and Secret Wars, and the reported $180M opening day) and HBO's Harry Potter series (trailer, Sunday premiere slot and young cast). What did we miss?",
+      "hashtags": [
+        "avengersdoomsday",
+        "doctordoom",
+        "secretwars",
+        "marvel",
+        "harrypotter",
+        "hbo",
+        "moviesnews",
+        "trending"
+      ],
+      "youtube_title": "Doomsday, Doctor Doom & HBO's Harry Potter: This Week's 5",
+      "fact_check": [
+        "Avengers: Doomsday is a 2026 film and the 39th MCU film (Wikipedia).",
+        "Robert Downey Jr. plays Victor von Doom / Doctor Doom (Wikipedia).",
+        "Avengers: Secret Wars is intended to be the direct sequel to Doomsday (Wikipedia).",
+        "Fans are arguing about reviews and deleted scenes. This comes from the topic brief and a YouTube video description. No specific review scores are claimed.",
+        "A Deadpool vs. Mister Fantastic fight is described as rumored, per the YouTube video description (unconfirmed).",
+        "HBO's Harry Potter 'Weeks Ahead' trailer is out, and new episodes air Sundays at 8 pm ET (HBO Max trailer description).",
+        "Dominic McLaughlin stars as Harry Potter and Arabella Stanton as Hermione Granger (Wikipedia).",
+        "The HBO series is the second screen adaptation of the books, after the film series (Wikipedia).",
+        "The $180M opening-day record comes from the topic brief only and is not in the cited sources. It is worded as 'reportedly'. Verify before posting.",
+        "The Bluesky 'boycott calls' trend was deliberately left out to avoid a politics-adjacent topic.",
+        "Topics 1, 3 and 5 are all Doomsday, and topics 2 and 4 are both HBO Harry Potter. Each is given a different angle: reviews and deleted scenes, the Doom casting, and the opening day for Doomsday; the trailer and schedule, and the cast, for Harry Potter."
+      ],
+      "narration": "Five things took over your feed this week. Count with me. Number five: Avengers: Doomsday. Fans are fighting over the reviews, and over deleted scenes. Like a rumored Deadpool versus Mister Fantastic fight. Number four: Harry Potter on HBO. The weeks-ahead trailer is out. New episodes land Sundays, 8 pm Eastern. Number three: why does Doctor Doom look like Iron Man? Because Robert Downey Jr. plays him. And Secret Wars is the direct sequel. Number two: Harry Potter, again. This time it's the cast. Dominic McLaughlin is Harry. Arabella Stanton is Hermione. It's the second screen version, after the films. Number one: Doomsday's opening day. Reportedly a record. $180 million. Secret Wars is next. That's the week. What did we miss?"
+    },
+    "telegram": {
+      "message_id": 300,
+      "file_id": "BAACAgEAAxkDAAIBLGswZDqz2zfsyqHpZ-BYNwcEqa4kAALQCQAC_nGBRVeEOVZIu-R4PQQ",
+      "buttons": 2
+    },
+    "topics": [
+      "Avengers: Doomsday",
+      "HBO's Harry Potter series",
+      "Avengers: Doomsday release and reactions",
+      "Harry Potter HBO series",
+      "Avengers: Doomsday opening weekend"
+    ]
   }
 }
