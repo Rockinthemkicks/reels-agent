@@ -38,6 +38,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-27 06:01 · Workflow 01
+• Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Why Boxing Day is called Boxing Day (rising), Avengers: Doomsday / Secret Wars teaser buzz (rising), Possible bomb cyclone on the US East Coast (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-27 00:21 · Workflow 01
 • Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Harry Potter HBO series (rising), Why it's called Boxing Day (rising), Avengers: Doomsday and Secret Wars teaser buzz (rising)
@@ -348,13 +356,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Claude (engineer)] Finished — 2026-12-22 23:55 · Workflow 01
 • Did: Drafting pauses while 10 or more drafts wait, with one reminder (owner approved)
 • Next: Owner clears old drafts
-• Blocked: nothing
-```
-
-```
-[Claude (engineer)] Finished — 2026-12-22 21:21 · Workflow 02
-• Did: Fixed lost taps, possible double posts, Telegram drops and the clip-title crash (owner approved)
-• Next: Owner renews the YouTube sign-in; then watch the first real approval
 • Blocked: nothing
 ```
 

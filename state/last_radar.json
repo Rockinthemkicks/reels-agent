@@ -1,90 +1,48 @@
 {
-  "at": "2026-12-27T07:21:17+00:00",
+  "at": "2026-12-27T13:01:07+00:00",
   "ranked": [
     {
-      "topic": "Harry Potter HBO series",
-      "score": 8.61,
-      "stage": "rising",
-      "growth": 19.8,
-      "sources": [
-        "bluesky",
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "Very high volume, broad appeal, and the trailer and premiere schedule are in the signals. Leave out the boycott/controversy angle (signal 63) because it drifts into partisan territory."
-    },
-    {
-      "topic": "Why it's called Boxing Day",
-      "score": 5.69,
+      "topic": "Why Boxing Day is called Boxing Day",
+      "score": 4.87,
       "stage": "rising",
       "growth": 20.3,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "Boxing Day is trending today on Wikipedia and Bluesky, and it works with generic stock footage. Check it isn't a near-duplicate of the recent boxing drafts. It is about the holiday, not the sport."
+      "why": "It is timely today and a classic curiosity hook that works with generic stock footage. Check the last 7 days of drafts first, since the lessons flag an earlier boxing topic. Draft only if the angle is clearly different, for example the name's origin and not the sport."
     },
     {
-      "topic": "Avengers: Doomsday and Secret Wars teaser buzz",
-      "score": 2.63,
+      "topic": "Avengers: Doomsday / Secret Wars teaser buzz",
+      "score": 2.47,
       "stage": "rising",
-      "growth": 2.8,
+      "growth": 2.4,
       "sources": [
         "bluesky",
         "youtube"
       ],
-      "why": "Big franchise with steady search interest. Much of the YouTube content is speculation, so the fact-check list must separate confirmed cast from rumour."
+      "why": "Broad fan interest across YouTube and Bluesky. Only use confirmed information in the script, since the YouTube source is a speculation-style video."
     },
     {
-      "topic": "Oswald the Lucky Rabbit Disney+ special",
-      "score": 1.68,
-      "stage": "late",
-      "growth": 4.7,
+      "topic": "Possible bomb cyclone on the US East Coast",
+      "score": 2.15,
+      "stage": "rising",
+      "growth": 1.1,
       "sources": [
         "bluesky",
-        "youtube"
-      ],
-      "why": "Combines a fresh trailer (3.7M views) with a surprising piece of Disney history. Check the history claims before drafting, since the signals only confirm the Feb 17 Disney+ date and the 3-episode format."
-    },
-    {
-      "topic": "Landman Season 3",
-      "score": 1.4,
-      "stage": "early",
-      "growth": 2.5,
-      "sources": [
         "google_trends"
       ],
-      "why": "A popular show with a reported release date, but the date is unconfirmed and the signal volume is low."
+      "why": "Broad appeal, easy to show with generic storm and snow stock footage, and the signals give concrete figures (snow totals, gust speeds). The explainer should stay on the weather science and avoid any casualty coverage."
     },
     {
-      "topic": "Deltarune Chapter 7",
-      "score": 1.21,
-      "stage": "early",
-      "growth": 1.0,
+      "topic": "Salman Khan 'Monster' title glimpse",
+      "score": 1.43,
+      "stage": "late",
+      "growth": 38.0,
       "sources": [
         "youtube"
       ],
-      "why": "A trailer with 300K views and a loyal fan base. The pre-order details in the context are joke text, so don't rely on them."
-    },
-    {
-      "topic": "Dune: Part Three",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "A major release with broad appeal. The signal is small, so facts would need to come from verified sources."
-    },
-    {
-      "topic": "Godzilla x Kong: Supernova trailer",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Fan speculation around a trailer. The signals are thin and the 'Godzilla Junior' claim is unconfirmed."
+      "why": "The glimpse has 3.7M views, and the signal gives the cast, director and release date. Footage will be generic because film clips can't be used."
     }
   ]
 }

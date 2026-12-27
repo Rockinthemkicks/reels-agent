@@ -5230,5 +5230,108 @@
       }
     ],
     "seen": "2026-12-27T07:21:17+00:00"
+  },
+  "why boxing day is called boxing day": {
+    "topic": "Why Boxing Day is called Boxing Day",
+    "angle": "Nothing to do with the sport. Three theories for the name, and why the day is still a big deal in the UK and Commonwealth.",
+    "score": 4.87,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Boxing Day",
+        "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Boxing Day football matches",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4483ef211c99",
+        "context": "Bluesky trend (sports)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Boxing Day activities",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-27T13:01:07+00:00"
+  },
+  "avengers: doomsday / secret wars teaser buzz": {
+    "topic": "Avengers: Doomsday / Secret Wars teaser buzz",
+    "angle": "Every character rumoured or confirmed for the next Avengers films, and what the teasers reveal.",
+    "score": 2.47,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+        "url": "https://youtu.be/3Z2501J8lYY",
+        "context": "Avengers Secret Wars Teaser Trailer. Who Are All The New Confirmed Characters in Avengers Secret Wars, from Robert Downey Jr's New Post. Tobey Maguire Spider-Man, Andrew Garfield, Ghost Rider, New X-Men 2028 Jean Grey, Storm, Rogue & Who Survived Avengers Doomsday ► https://bit.ly/AwesomeSubscribe\nA"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-27T13:01:07+00:00"
+  },
+  "possible bomb cyclone on the us east coast": {
+    "topic": "Possible bomb cyclone on the US East Coast",
+    "angle": "What is a 'bomb cyclone'? How a storm's pressure can drop fast enough to bring up to 15 inches of snow and 60 mph gusts.",
+    "score": 2.15,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Possible bomb cyclone threatens East Coast",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
+        "context": "Bluesky trend (other)"
+      },
+      {
+        "source": "google_trends",
+        "title": "winter storm warnings snow gusts",
+        "url": "",
+        "context": "First Alert Weather Day issued for Sunday PM into Monday AM | Winter Storm Warnings: Up to 15 Inches of Snow and 60 MPH Gusts Into Monday | StormTracker8 Forecast: Sunny today; Major Nor’easter develops Sunday"
+      }
+    ],
+    "seen": "2026-12-27T13:01:07+00:00"
+  },
+  "salman khan 'monster' title glimpse": {
+    "topic": "Salman Khan 'Monster' title glimpse",
+    "angle": "Salman Khan's birthday drop: the 'Monster' title glimpse, the director and the 27 May worldwide release date.",
+    "score": 1.43,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Monster Title Glimpse - Salman Khan | Nayanthara | Vamshi Paidipally | Vishal Mishra | Dil Raju",
+        "url": "https://youtu.be/GYgYqnsIUnU",
+        "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
+      }
+    ],
+    "seen": "2026-12-27T13:01:07+00:00"
   }
 }
