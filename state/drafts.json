@@ -3192,7 +3192,7 @@
   "c00f50d3": {
     "created": "2026-12-27T01:03:04+00:00",
     "day": "2026-12-27",
-    "status": "pending",
+    "status": "published",
     "format": "early_signal",
     "trend": {
       "topic": "It's a Wonderful Life: the Christmas classic that flopped",
@@ -3305,7 +3305,26 @@
       "message_id": 299,
       "file_id": "BAACAgEAAxkDAAIBK2swY8iabMI2niTRlylN1XO4zrfCAALPCQAC_nGBRfKMwmBIe_fePQQ",
       "buttons": 2
-    }
+    },
+    "published": {
+      "youtube": {
+        "ok": true,
+        "result": "https://youtube.com/shorts/3DLQZIFh9X4"
+      },
+      "facebook": {
+        "ok": true,
+        "result": "https://facebook.com/reel/2069269064460137"
+      },
+      "instagram": {
+        "ok": true,
+        "result": "instagram media 18664173517024221"
+      },
+      "tiktok": {
+        "ok": true,
+        "result": "tiktok inbox upload v_inbox_file~v2.7723983971444344846"
+      }
+    },
+    "published_at": "2026-12-27T14:02:47+00:00"
   },
   "2e2515f2": {
     "created": "2026-12-27T01:04:58+00:00",

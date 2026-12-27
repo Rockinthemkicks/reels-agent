@@ -39,6 +39,12 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-27 07:02 · Workflow 02
+• Did: posted "The Christmas Classic That Lost Money at First" to youtube, facebook, instagram, tiktok
+• Blocked: nothing
+```
+
+```
 [Claude (engineer)] Finished — 2026-12-27 07:01 · Workflow 02
 • Did: Fixed Post everywhere taps being discarded after a quiet week
 • Next: Owner taps again; confirm the reel posts
@@ -348,14 +354,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-23 00:20 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Hollow Knight: Silksong Steelslayer expansion (rising), NBA expansion franchise awarded to Las Vegas (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-23 00:01 · Workflow 01
-• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Hollow Knight: Silksong Steelslayer expansion (rising), Avengers: Doomsday and Namor's X-Men connection (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
