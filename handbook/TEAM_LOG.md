@@ -38,6 +38,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-27 00:21 · Workflow 01
+• Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Harry Potter HBO series (rising), Why it's called Boxing Day (rising), Avengers: Doomsday and Secret Wars teaser buzz (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-27 00:01 · Workflow 01
 • Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Boxing Day origins (rising), Avengers: Doomsday / Secret Wars teaser (rising), Men in Black coming to Netflix (early)
@@ -347,16 +355,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Claude (engineer)] Finished — 2026-12-22 21:21 · Workflow 02
 • Did: Fixed lost taps, possible double posts, Telegram drops and the clip-title crash (owner approved)
 • Next: Owner renews the YouTube sign-in; then watch the first real approval
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-22 18:03 · Workflow 01
-• Did:
-   – drafted a The 40-Second Catch-Up reel about "Live-action Legend of Zelda movie first trailer" (late), sent for approval
-   – drafted a Why Is Everyone Talking About…? reel about "SpaceX first double catch of Starship" (rising), sent for approval
-• Key findings: top trends: Live-action Legend of Zelda movie first trailer (late), SpaceX first double catch of Starship (rising), Jumanji: Open World reviews (early)
-• Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
 

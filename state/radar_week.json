@@ -56,7 +56,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-21T07:21:07+00:00"
+    "seen": "2026-12-27T07:21:17+00:00"
   },
   "raft: the deep expansion": {
     "topic": "Raft: The Deep expansion",
@@ -4466,11 +4466,11 @@
   },
   "harry potter hbo series": {
     "topic": "Harry Potter HBO series",
-    "angle": "The new HBO Harry Potter series is almost here. Who is in the cast, what is different from the films, and why people are talking about it again.",
-    "score": 8.21,
+    "angle": "HBO's Harry Potter reboot premieres in January. What the Weeks Ahead trailer shows, and how it differs from the films.",
+    "score": 8.61,
     "stage": "rising",
     "sources": [
-      "google_news",
+      "bluesky",
       "wikipedia",
       "youtube"
     ],
@@ -4483,19 +4483,19 @@
         "context": ""
       },
       {
-        "source": "wikipedia",
-        "title": "Elizabeth Debicki",
-        "url": "https://en.wikipedia.org/wiki/Elizabeth_Debicki",
-        "context": ""
+        "source": "youtube",
+        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
+        "url": "https://youtu.be/DgVW9W2AfUk",
+        "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
       },
       {
-        "source": "wikipedia",
-        "title": "Nick Frost",
-        "url": "https://en.wikipedia.org/wiki/Nick_Frost",
-        "context": ""
+        "source": "bluesky",
+        "title": "Harry Potter writing quality",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/63541360fef2",
+        "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-26T22:50:45+00:00"
+    "seen": "2026-12-27T07:21:17+00:00"
   },
   "north pole oddities": {
     "topic": "North Pole oddities",
@@ -4590,7 +4590,7 @@
         "context": "Check out our merch store here! https://gojicenter.creator-spring.com/\n\nJoin our membership and enjoy the perks such as livestreams, behind the scenes updates, early access to videos and more! https://www.youtube.com/channel/UCghPFyXBc8ObPyoJ9ifeN0Q/join"
       }
     ],
-    "seen": "2026-12-26T13:01:06+00:00"
+    "seen": "2026-12-27T07:21:17+00:00"
   },
   "oswald disney+ special": {
     "topic": "Oswald Disney+ special",
@@ -5108,5 +5108,127 @@
       }
     ],
     "seen": "2026-12-27T07:01:18+00:00"
+  },
+  "why it's called boxing day": {
+    "topic": "Why it's called Boxing Day",
+    "angle": "It has nothing to do with the sport. Where Boxing Day got its name, and why the UK, Canada and Australia celebrate it.",
+    "score": 5.69,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Boxing Day",
+        "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Boxing Day football matches",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4483ef211c99",
+        "context": "Bluesky trend (sports)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Boxing Day activities",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-27T07:21:17+00:00"
+  },
+  "avengers: doomsday and secret wars teaser buzz": {
+    "topic": "Avengers: Doomsday and Secret Wars teaser buzz",
+    "angle": "What's confirmed, and what is only rumoured, about the Avengers: Doomsday and Secret Wars cast.",
+    "score": 2.63,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+        "url": "https://youtu.be/3Z2501J8lYY",
+        "context": "Avengers Secret Wars Teaser Trailer. Who Are All The New Confirmed Characters in Avengers Secret Wars, from Robert Downey Jr's New Post. Tobey Maguire Spider-Man, Andrew Garfield, Ghost Rider, New X-Men 2028 Jean Grey, Storm, Rogue & Who Survived Avengers Doomsday ► https://bit.ly/AwesomeSubscribe\nA"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-27T07:21:17+00:00"
+  },
+  "oswald the lucky rabbit disney+ special": {
+    "topic": "Oswald the Lucky Rabbit Disney+ special",
+    "angle": "Before Mickey there was Oswald. Disney is releasing a 3-episode special on Feb 17. How Walt lost his first star and later got him back.",
+    "score": 1.68,
+    "stage": "late",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
+        "url": "https://youtu.be/RUEoBAXjhls",
+        "context": "he's been waiting to share his magic with the world ✨ #Oswald, a 3-Episode Special Event, streams February 17 only on @disneyplus.\n\n► SUBSCRIBE to the channel to get notified when new Disney videos are posted: https://www.youtube.com/user/DisneysShows?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to st"
+      },
+      {
+        "source": "bluesky",
+        "title": "Films and shows with a bunny",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/252fc57582e5",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-27T07:21:17+00:00"
+  },
+  "landman season 3": {
+    "topic": "Landman Season 3",
+    "angle": "When does Landman Season 3 start? What the reported release month means for Taylor Sheridan fans.",
+    "score": 1.4,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "landman season 3",
+        "url": "",
+        "context": "When does Season 3 of ‘Landman’ start? New season release date update | Taylor Sheridan’s Landman Season 3 Release Month Reportedly Confirmed | Billy Bob Thornton Officially Reunites With Ali Larter in New Look at Taylor Sheridan’s ‘Landman’ Season 3"
+      }
+    ],
+    "seen": "2026-12-27T07:21:17+00:00"
+  },
+  "deltarune chapter 7": {
+    "topic": "Deltarune Chapter 7",
+    "angle": "Deltarune Chapter 7 arrives on Switch 2. Why Toby Fox's slow-release game keeps fans waiting.",
+    "score": 1.21,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "DELTARUNE – Chapter 7 Trailer – Nintendo Switch 2",
+        "url": "https://youtu.be/9lLDC--LPT0",
+        "context": "DELTARUNE Chapter 7 is available for pre-order today: or tomorrow: or in a week: or a month: or a year: or 10 years: or 100 years: o\n \nDive into the long-awaited parallel story to UNDERTALE! Make friends or defeat foes in action-packed battles as you explore a mysterious world alongside an endearing"
+      }
+    ],
+    "seen": "2026-12-27T07:21:17+00:00"
   }
 }

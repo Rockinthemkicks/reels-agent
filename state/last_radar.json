@@ -1,19 +1,31 @@
 {
-  "at": "2026-12-27T07:01:18+00:00",
+  "at": "2026-12-27T07:21:17+00:00",
   "ranked": [
     {
-      "topic": "Boxing Day origins",
-      "score": 4.87,
+      "topic": "Harry Potter HBO series",
+      "score": 8.61,
+      "stage": "rising",
+      "growth": 19.8,
+      "sources": [
+        "bluesky",
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "Very high volume, broad appeal, and the trailer and premiere schedule are in the signals. Leave out the boycott/controversy angle (signal 63) because it drifts into partisan territory."
+    },
+    {
+      "topic": "Why it's called Boxing Day",
+      "score": 5.69,
       "stage": "rising",
       "growth": 20.3,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "It has strong seasonal interest and easy gift and shopping footage, but it was already covered twice in the last 7 days (boxing twice), so the reel only works if the angle is clearly new, such as the history of the name and not the sport."
+      "why": "Boxing Day is trending today on Wikipedia and Bluesky, and it works with generic stock footage. Check it isn't a near-duplicate of the recent boxing drafts. It is about the holiday, not the sport."
     },
     {
-      "topic": "Avengers: Doomsday / Secret Wars teaser",
+      "topic": "Avengers: Doomsday and Secret Wars teaser buzz",
       "score": 2.63,
       "stage": "rising",
       "growth": 2.8,
@@ -21,17 +33,58 @@
         "bluesky",
         "youtube"
       ],
-      "why": "It has broad fan interest and YouTube and Bluesky signals, but the facts are mostly speculation and it is hard to illustrate with stock footage."
+      "why": "Big franchise with steady search interest. Much of the YouTube content is speculation, so the fact-check list must separate confirmed cast from rumour."
     },
     {
-      "topic": "Men in Black coming to Netflix",
+      "topic": "Oswald the Lucky Rabbit Disney+ special",
+      "score": 1.68,
+      "stage": "late",
+      "growth": 4.7,
+      "sources": [
+        "bluesky",
+        "youtube"
+      ],
+      "why": "Combines a fresh trailer (3.7M views) with a surprising piece of Disney history. Check the history claims before drafting, since the signals only confirm the Feb 17 Disney+ date and the 3-episode format."
+    },
+    {
+      "topic": "Landman Season 3",
+      "score": 1.4,
+      "stage": "early",
+      "growth": 2.5,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A popular show with a reported release date, but the date is unconfirmed and the signal volume is low."
+    },
+    {
+      "topic": "Deltarune Chapter 7",
+      "score": 1.21,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A trailer with 300K views and a loyal fan base. The pre-order details in the context are joke text, so don't rely on them."
+    },
+    {
+      "topic": "Dune: Part Three",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A major release with broad appeal. The signal is small, so facts would need to come from verified sources."
+    },
+    {
+      "topic": "Godzilla x Kong: Supernova trailer",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "youtube"
       ],
-      "why": "It's a nostalgic franchise with a clear date, and space and alien stock footage fits, but the signal volume is low."
+      "why": "Fan speculation around a trailer. The signals are thin and the 'Godzilla Junior' claim is unconfirmed."
     }
   ]
 }
