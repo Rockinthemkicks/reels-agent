@@ -103,25 +103,6 @@
     ],
     "seen": "2026-12-21T01:01:57+00:00"
   },
-  "harvest now, decrypt later": {
-    "topic": "Harvest now, decrypt later",
-    "angle": "Hackers may be stealing your encrypted data today to unlock it once quantum computers can crack it. Explain the idea in plain terms.",
-    "score": 4.76,
-    "stage": "early",
-    "sources": [
-      "wikipedia"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Harvest now, decrypt later",
-        "url": "https://en.wikipedia.org/wiki/Harvest_now,_decrypt_later",
-        "context": ""
-      }
-    ],
-    "seen": "2026-12-20T01:01:51+00:00"
-  },
   "dune: part three hits theaters": {
     "topic": "Dune: Part Three hits theaters",
     "angle": "Dune: Part Three is in theaters. Recap what happened so far and why this one closes the saga.",
@@ -147,50 +128,6 @@
       }
     ],
     "seen": "2026-12-20T22:31:36+00:00"
-  },
-  "megabonk: the secretly made viral game": {
-    "topic": "Megabonk: the secretly made viral game",
-    "angle": "How a solo developer secretly built Megabonk and it went viral.",
-    "score": 1.25,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "I Secretly Made a Viral Game",
-        "url": "https://youtu.be/-sGBeJfB8MU",
-        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
-      }
-    ],
-    "seen": "2026-12-20T01:01:51+00:00"
-  },
-  "kagurabachi anime": {
-    "topic": "Kagurabachi anime",
-    "angle": "The hit manga Kagurabachi is becoming an anime on 3 April 2027. Explain the story of a young swordsmith's revenge and why fans are hyped.",
-    "score": 1.71,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Kagurabachi | Official Trailer | Crunchyroll",
-        "url": "https://youtu.be/h3oz5l1aq2I",
-        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
-      },
-      {
-        "source": "youtube",
-        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
-        "url": "https://youtu.be/WKxTx5WL7nA",
-        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
-      }
-    ],
-    "seen": "2026-12-20T01:01:51+00:00"
   },
   "megabonk: the viral game made by one dev": {
     "topic": "Megabonk: the viral game made by one dev",
@@ -294,140 +231,6 @@
     ],
     "seen": "2026-12-21T19:01:01+00:00"
   },
-  "spaceballs 2: the new one trailer": {
-    "topic": "Spaceballs 2: The New One trailer",
-    "angle": "Spaceballs is back after decades with Rick Moranis. Here is what the new trailers show and when it opens (23 Apr 2027).",
-    "score": 1.63,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Spaceballs: The New One Official Trailer 2",
-        "url": "https://youtu.be/XHYC7VwbhoE",
-        "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
-      },
-      {
-        "source": "youtube",
-        "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
-        "url": "https://youtu.be/GBfZabLT1I8",
-        "context": "Official Spaceballs 2: The New One Movie Teaser Trailer 2027 | More ➤ https://KinoCheck.com/App | Rick Moranis Movie Trailer | Cinema: 23 Apr 2027 | Details ➤ https://KinoCheck.com/movie/wde/spaceballs-2-the-new-one-2027?utm_source=youtube&utm_medium=description\nForty years after the events of the f"
-      }
-    ],
-    "seen": "2026-12-20T06:31:06+00:00"
-  },
-  "dune: part three and china's scrapped premiere": {
-    "topic": "Dune: Part Three and China's scrapped premiere",
-    "angle": "Dune: Part Three hits theaters, but China scrapped its premiere over a costume said to be inspired by the Dalai Lama. Cover why a sci-fi costume caused a controversy.",
-    "score": 4.55,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news",
-      "wikipedia"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Dune: Part Three",
-        "url": "https://en.wikipedia.org/wiki/Dune:_Part_Three",
-        "context": ""
-      },
-      {
-        "source": "bluesky",
-        "title": "Dune: Part Three hits theaters",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1105fb9fea75",
-        "context": "Bluesky trend (entertainment)"
-      },
-      {
-        "source": "google_news",
-        "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTBkRkZtaFBoS2tqRUp3QWZqVDNpemFiblhYcXlNMFdWVXRsMHdXMDdSQUtjemU4SWhtSGFVOU9yRWFjMnVEZzRvMUlZQlNhRzFfZFROQUJ6NldSSmdJeVJvM3pVRVlXMzJjdDVFMUtCc25QaGxuUTFkRnZ4VlJWNFZibl9HejBMUGtBWVd0amFaVjR4M3U3TUVhUUQ5c1ZxTzRHZUMwNzl5QVM3aVZkVFNqSdIBuAFBVV95cUxNa3NJdGl6N0EtZzVKQzhYS19WZ2NuUHVBc1NwdFBpcWVBelFPSVhsRGdRRDF3MVREdWI4Vkw2U3R5UzJ2MDFqcUZpZjRiWjNOOXNFcnRVMlV6YUt5VXRxNC14N0VKcnNoenBwN2xNMENNUmtZR1M1eEJTQUF3MGNKSXlxSkQ0cE93d0prZUtkU1Q2QmltemFOZ0FqN3gxVDZORDhqVWU4M0NGV21iZ3NmWDQxMFhHSXow?oc=5",
-        "context": "Google News top story (Al Jazeera)"
-      }
-    ],
-    "seen": "2026-12-20T01:01:51+00:00"
-  },
-  "roman space telescope first images": {
-    "topic": "Roman Space Telescope first images",
-    "angle": "NASA's Roman telescope has released its first images. Explain what it can see that Hubble and Webb can't, and why astronomers are excited.",
-    "score": 1.63,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "First images from Roman telescope foretell bright future",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFeWF4cGRwYUg1a1hoMVo2VzZEOUdFVFc2XzFaZkw1T05RRVlEMThYWFFaaUxJZVhOSE1IdnFheUVzdUR1dVkzUXZLV0JxbGxsZjJyek0tVEE3Sk9Ja0s5eDZMWnFiNEtrQkM1LVNsbnpnaG1rOVEyVGczVQ?oc=5",
-        "context": "Google News top story (Phys.org)"
-      }
-    ],
-    "seen": "2026-12-20T01:01:51+00:00"
-  },
-  "james bond 007 first light sequel": {
-    "topic": "James Bond 007 First Light sequel",
-    "angle": "James Bond will return in a sequel to the 007 First Light game. Explain what's known so far and why gamers are talking about it.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "James Bond Will Return In a ‘007 First Light’ Sequel",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZm95YUZSZXZqWXIyT2l6bFoyTEZyeEVRQkQxZU04R1NTaU1pUXZEaVJTUmpXLXVndEN2eHlNZU9rRDlJd3ZWS0VlaHRpRWNwaWhwSXJUcldlZzZGLTZCcWtMVng1Q1R3RW1NTHFSaEtGQ21zWmR5aWhDSlVQTzZnaXdXZ1lvakdK?oc=5",
-        "context": "Google News top story (Gizmodo)"
-      }
-    ],
-    "seen": "2026-12-20T01:01:51+00:00"
-  },
-  "black vultures and bird flu in ohio": {
-    "topic": "Black vultures and bird flu in Ohio",
-    "angle": "72 dead black vultures were found on Ohio baseball fields, and scientists watched other vultures eat their dead flockmates. Explain why bird flu is hitting these scavengers.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Ohio school staff found 72 dead black vultures on the baseball fields. Tests confirmed bird flu, and scientists studying other die-offs watched black vultures eat their dead flockmates",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9fdkkyQy1oU2lVSGNHdm9JazlIWU9mbDZIalJXY2JlQlVhcmN4VVZqZTAzNXVMckFSWDhxZFJiaWxvVXJYdmhjd01WY3VwcTRqeHRYZk1WeFNVOW10MEM5OEZLVmhjQjBDR1Jfa3hpYURYRmlFYWM1aw?oc=5",
-        "context": "Google News top story (A-Z Animals)"
-      }
-    ],
-    "seen": "2026-12-20T01:01:51+00:00"
-  },
-  "gen z and the physical media comeback": {
-    "topic": "Gen Z and the physical media comeback",
-    "angle": "Why are Gen Z fans buying vinyl, Blu-rays and CDs again when streaming exists?",
-    "score": 1.13,
-    "stage": "early",
-    "sources": [
-      "bluesky"
-    ],
-    "kind": "other",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "Gen Z drives physical media comeback",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8bc204225c75",
-        "context": "Bluesky trend (culture)"
-      }
-    ],
-    "seen": "2026-12-20T01:01:51+00:00"
-  },
   "avengers: doomsday release and reactions": {
     "topic": "Avengers: Doomsday release and reactions",
     "angle": "Avengers: Doomsday is out and everyone is arguing about it. Why does Doctor Doom look like Iron Man, and what does it mean for Secret Wars? Keep it spoiler-light.",
@@ -461,82 +264,6 @@
       }
     ],
     "seen": "2026-12-20T13:01:35+00:00"
-  },
-  "christmas week storm threatens holiday travel": {
-    "topic": "Christmas week storm threatens holiday travel",
-    "angle": "A powerful storm with snow, severe weather and flooding is heading for the busiest travel week. What is happening and how to prepare.",
-    "score": 3.24,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "snow storm weather forecast",
-        "url": "",
-        "context": "Powerful Christmas week storm threatens holiday travel for millions with snow, severe storms and flooding | 'Pack your patience,' DOT says, as storms threaten holiday travel | Colder air to expand for much of U.S. Christmas Eve to Christmas Day"
-      }
-    ],
-    "seen": "2026-12-20T06:31:06+00:00"
-  },
-  "nba strips bucks of two picks over cap circumvention": {
-    "topic": "NBA strips Bucks of two picks over cap circumvention",
-    "angle": "The NBA took away two draft picks and voided part of a contract. What counts as cap circumvention and how rare is this punishment?",
-    "score": 1.16,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "NBA strips Bucks of 2 picks, voids part of Gary Trent Jr. deal for salary cap circumvention - The Athletic",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSzF3b25XaWx4VGVQejczUGdRMjd4VmtvS0E0QWk2aUdBenI1RXdCcGh6YmJVTkJjeHpKMzRPdTl4aEl5YThSOVhNTnVPTDVBOGExdFptckQxemNDTUlZTUJLeS15azlYcGZtU3hCdzF4RjVTWkdYQzI1aUxfcUxUSnd2SlJPYkFqQjJUaVprUWt2b3oy?oc=5",
-        "context": "Google News top story (The New York Times)"
-      }
-    ],
-    "seen": "2026-12-20T06:31:06+00:00"
-  },
-  "megabonk: how a viral game was made": {
-    "topic": "Megabonk: how a viral game was made",
-    "angle": "A solo dev secretly built a game that went viral. What is Megabonk and how did it blow up?",
-    "score": 1.08,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "other",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "I Secretly Made a Viral Game",
-        "url": "https://youtu.be/-sGBeJfB8MU",
-        "context": "haha megabonk go brr\n\n➤ Discord - https://discord.gg/danii\n➤ Twitter - https://twitter.com/DaniDevYT\n\nthis video is about how i made the viral game Megabonk, which i did secretly without the help of my audience. i went undercover as Vedinad (which is just danidev backwards lol) to make Megabonk and "
-      }
-    ],
-    "seen": "2026-12-20T06:31:06+00:00"
-  },
-  "raft: the deep expansion reveal": {
-    "topic": "Raft: The Deep expansion reveal",
-    "angle": "Raft is getting a deep-sea expansion with a diving bell. What is coming.",
-    "score": 1.05,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Raft: The Deep - Expansion Reveal Trailer",
-        "url": "https://youtu.be/v_J1i9PC65k",
-        "context": "Get ready to dive into the depths of the upcoming Raft expansion ‘The Deep’. Let the diving bell submerse you and take you to waters filled with untold tales, perilous puzzles and the sunken ruins of a hopeful past. Coming early 2027. \n\nGet Raft here: https://store.steampowered.com/app/648800/Raft/"
-      }
-    ],
-    "seen": "2026-12-20T06:31:06+00:00"
   },
   "chainsaw man assassins arc trailer": {
     "topic": "Chainsaw Man Assassins Arc trailer",
@@ -5304,5 +5031,82 @@
       }
     ],
     "seen": "2026-12-27T01:01:42+00:00"
+  },
+  "boxing day origins": {
+    "topic": "Boxing Day origins",
+    "angle": "Why is it called Boxing Day? The surprising origins of the holiday and what people actually do on it",
+    "score": 4.87,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Boxing Day",
+        "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Boxing Day activities",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Boxing Day football matches",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4483ef211c99",
+        "context": "Bluesky trend (sports)"
+      }
+    ],
+    "seen": "2026-12-27T07:01:18+00:00"
+  },
+  "avengers: doomsday / secret wars teaser": {
+    "topic": "Avengers: Doomsday / Secret Wars teaser",
+    "angle": "Every returning and new character being teased for Avengers: Doomsday and Secret Wars, and what it means for the MCU",
+    "score": 2.63,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+        "url": "https://youtu.be/3Z2501J8lYY",
+        "context": "Avengers Secret Wars Teaser Trailer. Who Are All The New Confirmed Characters in Avengers Secret Wars, from Robert Downey Jr's New Post. Tobey Maguire Spider-Man, Andrew Garfield, Ghost Rider, New X-Men 2028 Jean Grey, Storm, Rogue & Who Survived Avengers Doomsday ► https://bit.ly/AwesomeSubscribe\nA"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-27T07:01:18+00:00"
+  },
+  "men in black coming to netflix": {
+    "topic": "Men in Black coming to Netflix",
+    "angle": "The Men in Black franchise lands on Netflix January 1, nearly 30 years after the first film. Here are some surprising facts about it.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "will smith",
+        "url": "",
+        "context": "Nearly 30 Years Later, Will Smith’s Beloved Sci-Fi Franchise Is Coming to Netflix | Men in Black Franchise Arrives on Netflix January 1 | Men in Black Films Arrive on Netflix January 1 2027"
+      }
+    ],
+    "seen": "2026-12-27T07:01:18+00:00"
   }
 }

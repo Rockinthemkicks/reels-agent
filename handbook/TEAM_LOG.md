@@ -38,6 +38,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-27 00:01 · Workflow 01
+• Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Boxing Day origins (rising), Avengers: Doomsday / Secret Wars teaser (rising), Men in Black coming to Netflix (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-26 18:04 · Workflow 01
 • Did:
    – drafted a Early Signal reel about "It's a Wonderful Life: the Christmas classic that flopped" (early), sent for approval
@@ -348,14 +356,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – drafted a The 40-Second Catch-Up reel about "Live-action Legend of Zelda movie first trailer" (late), sent for approval
    – drafted a Why Is Everyone Talking About…? reel about "SpaceX first double catch of Starship" (rising), sent for approval
 • Key findings: top trends: Live-action Legend of Zelda movie first trailer (late), SpaceX first double catch of Starship (rising), Jumanji: Open World reviews (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-22 16:53 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early), SpaceX catches Starship spacecraft at launch tower (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

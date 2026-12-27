@@ -1,87 +1,37 @@
 {
-  "at": "2026-12-27T01:01:42+00:00",
+  "at": "2026-12-27T07:01:18+00:00",
   "ranked": [
     {
-      "topic": "HBO's Harry Potter series",
-      "score": 7.18,
+      "topic": "Boxing Day origins",
+      "score": 4.87,
       "stage": "rising",
-      "growth": 16.5,
+      "growth": 20.3,
       "sources": [
-        "google_news",
-        "wikipedia",
-        "youtube"
-      ],
-      "why": "There is huge broad appeal and a fresh announcement, and it works with generic stock footage. Keep it to casting and the show itself and leave out the boycott debate (signal 80)."
-    },
-    {
-      "topic": "It's a Wonderful Life: the Christmas classic that flopped",
-      "score": 2.62,
-      "stage": "early",
-      "growth": 5.7,
-      "sources": [
+        "bluesky",
         "wikipedia"
       ],
-      "why": "Holiday-season interest in classic films (It's a Wonderful Life, White Christmas, James Stewart) pairs with a surprising backstory that is easy to explain over stock footage. Facts must be checked before drafting."
+      "why": "It has strong seasonal interest and easy gift and shopping footage, but it was already covered twice in the last 7 days (boxing twice), so the reel only works if the angle is clearly new, such as the history of the name and not the sport."
     },
     {
-      "topic": "Dune: Part Three vs Avengers: Doomsday",
-      "score": 1.5,
-      "stage": "early",
-      "growth": 1.8,
+      "topic": "Avengers: Doomsday / Secret Wars teaser",
+      "score": 2.63,
+      "stage": "rising",
+      "growth": 2.8,
       "sources": [
-        "bluesky"
-      ],
-      "why": "Both are trending on Bluesky and have broad appeal. The signals are thin, so the release details need verifying."
-    },
-    {
-      "topic": "Steam Deck sales reportedly down 76% in 2026",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It is a fresh gaming-hardware story with a striking number. It is a single-source estimate, so the script must say so and avoid any buying advice."
-    },
-    {
-      "topic": "Deltarune Chapter 7 trailer",
-      "score": 1.34,
-      "stage": "early",
-      "growth": 1.4,
-      "sources": [
+        "bluesky",
         "youtube"
       ],
-      "why": "It has a passionate fanbase and an unusual, memeable pre-order message. Facts on the chapter number and platform are in the signal."
+      "why": "It has broad fan interest and YouTube and Bluesky signals, but the facts are mostly speculation and it is hard to illustrate with stock footage."
     },
     {
-      "topic": "The Legend of Zelda live-action movie trailer",
-      "score": 1.16,
-      "stage": "late",
-      "growth": 7.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The trailer has 16M+ views and Nintendo's name has broad pull. The release date is in the signal, though the visuals would need to be non-copyrighted stock or generic footage."
-    },
-    {
-      "topic": "Godzilla Junior in the GxK Supernova trailer?",
-      "score": 1.01,
+      "topic": "Men in Black coming to Netflix",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "youtube"
+        "google_trends"
       ],
-      "why": "It is a fan-theory story with a popular franchise, but it rests on one fan-channel signal and needs careful wording as speculation."
-    },
-    {
-      "topic": "Anything But Ghosts trailer",
-      "score": 0.79,
-      "stage": "late",
-      "growth": 3.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The trailer has 6M+ views and a clear hook (a rising horror director), but the signal gives only a short plot summary."
+      "why": "It's a nostalgic franchise with a clear date, and space and alien stock footage fits, but the signal volume is low."
     }
   ]
 }
