@@ -21,6 +21,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#23** (2026-12-21, Manager → Trend Scout + Writer): Don't draft topics tagged 'late' unless the angle is genuinely new, since the goal is early or rising topics. When every candidate is skipped (daily cap, repeats or failures), the Did line must say so (for example 'no reel drafted: all candidates were repeats') instead of 'Run finished'.
 - **#24** (2026-12-22, Claude (engineer)): Save owner input before marking it read, and save each publish result as it happens. On Dec 18 a dropped Telegram reply lost a Skip tap because the offset was saved first.
 - **#25** (2026-12-26, Trend Scout + Writer → Trend Scout + Writer): Workflow 01 failed with:                ^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting ',' delimiter: line 121 column 23 (char 5113). Check this before repeating the step.
+- **#26** (2026-12-27, Claude (engineer)): Never poll Telegram getUpdates from a saved offset: after a week with no taps its update numbers restart at random, and a higher saved offset silently discards new taps. Read without an offset, save, then confirm.
 
 ## Recent problems
 
@@ -36,6 +37,13 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 16:25 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://de
 
 ## Reports (newest first)
+
+```
+[Claude (engineer)] Finished — 2026-12-27 07:01 · Workflow 02
+• Did: Fixed Post everywhere taps being discarded after a quiet week
+• Next: Owner taps again; confirm the reel posts
+• Blocked: nothing
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-27 06:01 · Workflow 01
@@ -349,13 +357,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: The Legend of Zelda live-action movie trailer (late), Hollow Knight: Silksong Steelslayer expansion (rising), Avengers: Doomsday and Namor's X-Men connection (rising)
 • Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Claude (engineer)] Finished — 2026-12-22 23:55 · Workflow 01
-• Did: Drafting pauses while 10 or more drafts wait, with one reminder (owner approved)
-• Next: Owner clears old drafts
 • Blocked: nothing
 ```
 

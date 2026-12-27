@@ -122,19 +122,31 @@ def send_draft(draft_id: str, video: Path, summary: str) -> dict:
             "buttons": BUTTONS}
 
 
-def get_decisions(offset: int) -> tuple[list[dict], int]:
-    """Returns ([{"action", "draft_id", "callback_id"}], new_offset)."""
-    updates = _api("getUpdates", data={"offset": offset, "timeout": 0,
-                                       "allowed_updates": json.dumps(["callback_query"])})
-    out = []
+def get_decisions() -> tuple[list[dict], int | None]:
+    """Returns ([{"action", "draft_id", "callback_id"}], offset to confirm, or None if nothing waits).
+
+    Never asks from a saved offset: after a week without taps Telegram restarts its numbering at random,
+    and an old, higher offset makes it throw the new taps away. It hands over whatever is unconfirmed."""
+    updates = _api("getUpdates", data={"timeout": 0, "allowed_updates": json.dumps(["callback_query"])})
+    out, offset = [], None
     for u in updates:
-        offset = max(offset, u["update_id"] + 1)
+        offset = u["update_id"] + 1
         cq = u.get("callback_query")
         if not cq or str(cq["message"]["chat"]["id"]) != str(chat_id()):
             continue  # ignore anyone who isn't you
         action, _, draft_id = cq.get("data", "").partition(":")
         out.append({"action": action, "draft_id": draft_id, "callback_id": cq["id"]})
     return out, offset
+
+
+def confirm(offset: int) -> None:
+    """Tells Telegram these taps are handled. If it fails they come back next hour, where
+    already-handled drafts are ignored."""
+    try:
+        _api("getUpdates", data={"offset": offset, "limit": 1, "timeout": 0,
+                                 "allowed_updates": json.dumps(["callback_query"])})
+    except TelegramError as e:
+        print(f"[telegram] taps not confirmed this time: {e}")
 
 
 def ack(callback_id: str, text: str) -> None:

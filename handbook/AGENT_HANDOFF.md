@@ -31,3 +31,6 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 - The Zelda reel (233c3a25) reached YouTube and Facebook but Instagram refused the upload with ProcessingFailedError. `publish.UploadRefused` now marks a refused platform `retry`; `process_approvals.retry_refused` tries only that platform on later hourly runs and messages the owner on success or when it gives up.
 - If Instagram keeps refusing direct uploads, the fallback to build is `video_url` (Instagram fetches the file from a public link).
 - TikTok is on in config.yaml (`inbox` mode). No reel has gone through it yet: check the first upload, the OpenAI wedding reel on Dec 25. The three earlier reels are not sent to TikTok.
+
+## 2026-12-27 — Claude (lost taps)
+- Owner's Post everywhere taps after Dec 18 were discarded because `state/telegram.json` held a higher offset than Telegram's new numbering. `review.get_decisions` no longer sends an offset; `review.confirm` clears taps after they are saved. `offset` in the state file is now only a record.

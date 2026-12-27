@@ -274,3 +274,29 @@ def test_refused_upload_gives_up_and_says_so_once(env):
         telegram(env, [])
     assert ig.uploads == pa.MAX_ROUNDS * 3 and not ig.published
     assert len(sent) == 2 and "stopped trying" in sent[1]
+
+
+class TapQueue:
+    """Telegram's real rule: asking with an offset throws away every tap numbered below it."""
+    def __init__(self, *updates):
+        self.waiting = list(updates)
+
+    def __call__(self, verb, url, **kw):
+        if url.endswith("getUpdates"):
+            if "offset" in kw["data"]:
+                self.waiting = [u for u in self.waiting if u["update_id"] >= kw["data"]["offset"]]
+            return Resp(data={"ok": True, "result": list(self.waiting)})
+        return Resp(data={"ok": True, "result": {"file_path": "x.mp4"}})
+
+
+def test_tap_with_a_lower_number_after_a_quiet_week(env):  # the Dec 27 failure
+    state.save("drafts", {"d1": copy.deepcopy(DRAFT)})
+    state.save("telegram", {"offset": 24473400})
+    q = TapQueue(tap("approve", uid=1200))
+    env.setattr(review.requests, "request", q)
+    posts = []
+    env.setattr(publish, "PLATFORMS", {"youtube": lambda *a: posts.append("youtube") or "ok"})
+    pa.main()
+    pa.main()
+    assert posts == ["youtube"] and not q.waiting
+    assert state.load("drafts", {})["d1"]["status"] == "published"

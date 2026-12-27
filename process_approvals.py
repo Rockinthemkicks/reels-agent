@@ -8,7 +8,7 @@ from reels.config import WORK_DIR, load_config
 
 
 def record_taps(drafts: dict, tg_state: dict) -> None:
-    decisions, offset = review.get_decisions(tg_state["offset"])
+    decisions, offset = review.get_decisions()
     acks = []
     for dec in decisions:
         d = drafts.get(dec["draft_id"])
@@ -26,8 +26,10 @@ def record_taps(drafts: dict, tg_state: dict) -> None:
             d["status"] = "approved"
             acks.append((dec["callback_id"], "Posting…"))
     state.save("drafts", drafts)      # taps first…
-    tg_state["offset"] = offset
-    state.save("telegram", tg_state)  # …then never re-read them
+    if offset is not None:
+        tg_state["offset"] = offset   # only a record of the last tap read
+        state.save("telegram", tg_state)
+        review.confirm(offset)        # …then never re-read them
     for callback_id, text in acks:
         review.ack(callback_id, text)
 
