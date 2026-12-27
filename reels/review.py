@@ -125,8 +125,8 @@ def send_draft(draft_id: str, video: Path, summary: str) -> dict:
 def get_decisions() -> tuple[list[dict], int | None]:
     """Returns ([{"action", "draft_id", "callback_id"}], offset to confirm, or None if nothing waits).
 
-    Never asks from a saved offset: after a week without taps Telegram restarts its numbering at random,
-    and an old, higher offset makes it throw the new taps away. It hands over whatever is unconfirmed."""
+    Never asks from a saved offset: after a week without taps Telegram may restart its numbering at random,
+    and an old, higher offset would make it throw the new taps away. It hands over whatever is unconfirmed."""
     updates = _api("getUpdates", data={"timeout": 0, "allowed_updates": json.dumps(["callback_query"])})
     out, offset = [], None
     for u in updates:
@@ -136,6 +136,7 @@ def get_decisions() -> tuple[list[dict], int | None]:
             continue  # ignore anyone who isn't you
         action, _, draft_id = cq.get("data", "").partition(":")
         out.append({"action": action, "draft_id": draft_id, "callback_id": cq["id"]})
+        print(f"[telegram] tap {u['update_id']}: {action} {draft_id}")
     return out, offset
 
 

@@ -33,4 +33,4 @@ The last agent to work here leaves notes for the next one: what it did, what's h
 - TikTok is on in config.yaml (`inbox` mode). No reel has gone through it yet: check the first upload, the OpenAI wedding reel on Dec 25. The three earlier reels are not sent to TikTok.
 
 ## 2026-12-27 — Claude (lost taps)
-- Owner's Post everywhere taps after Dec 18 were discarded because `state/telegram.json` held a higher offset than Telegram's new numbering. `review.get_decisions` no longer sends an offset; `review.confirm` clears taps after they are saved. `offset` in the state file is now only a record.
+- The owner reported Post everywhere taps not working. The 14:00 UTC run found none; the 14:01 run, with the fix, found one. CAUSE NOT PROVEN: a stale offset was suspected, but that tap was numbered 24473411, above the saved 24473400. About 11 numbers in between were never seen here, so also check whether another program reads this bot's updates. Every tap is now logged as `[telegram] tap <id>`. `review.get_decisions` no longer sends an offset; `review.confirm` clears taps after they are saved. `offset` in the state file is now only a record.

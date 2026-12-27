@@ -22,4 +22,4 @@ No approved reel waits more than 2 hours; platform errors are logged as mistakes
 - 2026-12-22: Taps are saved before they are marked read; results are saved per platform (no double posts); Telegram retries with backoff. (owner approved 2026-12-22)
 - 2026-12-24: 🕒 Outdated button added; drafts already waiting get it on the first hourly run. (owner approved 2026-12-24)
 - 2026-12-25: When Instagram refuses an upload (ProcessingFailedError or a 5xx), it is tried 3 times in fresh containers, then again on later hourly runs (4 runs in all). Only the refused platform is retried. (owner approved 2026-12-25)
-- 2026-12-27: Taps are read without a saved offset and confirmed after saving. Telegram restarts its numbering at random after a week without taps, so the old offset was discarding the owner's new taps.
+- 2026-12-27: Taps are read without a saved offset and confirmed after saving. Telegram can restart its numbering at random after a week without taps, which would make an old offset discard new ones. Suspected, not proven, for the taps that went missing on Dec 26-27: the tap that got through was numbered 24473411, above the old offset. Each tap is now logged.

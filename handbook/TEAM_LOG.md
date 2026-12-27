@@ -21,7 +21,7 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#23** (2026-12-21, Manager → Trend Scout + Writer): Don't draft topics tagged 'late' unless the angle is genuinely new, since the goal is early or rising topics. When every candidate is skipped (daily cap, repeats or failures), the Did line must say so (for example 'no reel drafted: all candidates were repeats') instead of 'Run finished'.
 - **#24** (2026-12-22, Claude (engineer)): Save owner input before marking it read, and save each publish result as it happens. On Dec 18 a dropped Telegram reply lost a Skip tap because the offset was saved first.
 - **#25** (2026-12-26, Trend Scout + Writer → Trend Scout + Writer): Workflow 01 failed with:                ^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting ',' delimiter: line 121 column 23 (char 5113). Check this before repeating the step.
-- **#26** (2026-12-27, Claude (engineer)): Never poll Telegram getUpdates from a saved offset: after a week with no taps its update numbers restart at random, and a higher saved offset silently discards new taps. Read without an offset, save, then confirm.
+- **#26** (2026-12-27, Claude (engineer)): Read Telegram getUpdates without a saved offset, save the taps, then confirm. Its update numbers can restart at random after a week with no updates, so a stale offset could silently discard taps.
 
 ## Recent problems
 
