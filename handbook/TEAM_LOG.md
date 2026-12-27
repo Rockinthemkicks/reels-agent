@@ -39,6 +39,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-27 12:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: HBO's Harry Potter series (rising), Boxing Day: why it's called that (rising), Avengers: Doomsday box office and Secret Wars teaser (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-27 07:41 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: HBO's Harry Potter series (rising), Boxing Day origins (rising), Escape from Tarkov Season 2: UNTAR Control (early)
@@ -346,14 +354,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-23 07:59 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Hollow Knight: Silksong - Steelslayer (early), The Legend of Zelda live-action movie trailer (late), Avengers: Doomsday deleted scenes and Russo brothers (rising)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-23 06:00 · Workflow 01
-• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: Hollow Knight: Silksong - Steelslayer teaser (rising), The Legend of Zelda live-action movie trailer (late), The Pitt Season 3 trailer (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```

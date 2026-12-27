@@ -275,90 +275,6 @@
     ],
     "seen": "2026-12-22T15:04:56+00:00"
   },
-  "avengers: doomsday opening weekend record": {
-    "topic": "Avengers: Doomsday opening weekend record",
-    "angle": "Avengers: Doomsday reportedly broke the opening-weekend record with $365M. Explain what the record beat and why the whole internet is talking about the film.",
-    "score": 4.74,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news",
-      "wikipedia"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-        "context": ""
-      },
-      {
-        "source": "google_news",
-        "title": "Avengers Doomsday Breaks Opening Weekend Record With $365 Million",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3AyUUhHMFRhRVZNdHF5M0VsMzJidDZRQlFrTlNmaFBfYVhtN2NjQzVfVnZpRjZyR1NTRTY5M1hseVhSNEQ3aWN0RWtqdGxYekd2MEs3UlQ4NUZORmpld0QyRkREVG5MMDIwTlNFTUZTM0xYM0kyRHJkT0dESTZkSm90Z0k3a2wwaEpYV0RhTmN3VldLdHh6UVVKTHY1UzFmTDhCMmN3Z3VMM29DM2Nsd01JMFNJbnFf?oc=5",
-        "context": "Google News top story (Variety)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Avengers: Doomsday reviews",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-20T19:01:04+00:00"
-  },
-  "mariah carey and the annual christmas-song return": {
-    "topic": "Mariah Carey and the annual Christmas-song return",
-    "angle": "Why does one 1994 song take over the world every December? Cover the surprising numbers behind the Christmas-music machine.",
-    "score": 3.19,
-    "stage": "rising",
-    "sources": [
-      "wikipedia",
-      "youtube"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Mariah Carey",
-        "url": "https://en.wikipedia.org/wiki/Mariah_Carey",
-        "context": ""
-      },
-      {
-        "source": "youtube",
-        "title": "Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026",
-        "url": "https://youtu.be/Gn87IQvlQ6Y",
-        "context": "# Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026\n\nCelebrate the magic of Christmas with our **Top 2 Hour Christmas Songs** playlist! 🎄🎅 Enjoy a festive collection of the best Christmas songs, timeless holiday classics and popular Christmas hits, complete with lyrics"
-      },
-      {
-        "source": "youtube",
-        "title": "Top 50 Christmas Songs of All Time 🎅 Best Christmas Music Playlist 🎄 Best Holiday Songs",
-        "url": "https://youtu.be/fOZqppr_dnY",
-        "context": "🎄🎅 Enjoy Top 50 Christmas Songs of All Time with an amazing collection of the greatest Christmas hits, timeless holiday classics, and beautiful festive melodies!\n\nCelebrate the magic of the holiday season with this wonderful Best Christmas Music Playlist, featuring unforgettable Christmas favorites "
-      }
-    ],
-    "seen": "2026-12-20T19:01:04+00:00"
-  },
-  "spacex starship flight 16 double landing test": {
-    "topic": "SpaceX Starship Flight 16 double landing test",
-    "angle": "SpaceX is trying to land both the booster and the ship on Dec. 20. Explain why a double landing is such a big deal for reusable rockets.",
-    "score": 1.63,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline)",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5",
-        "context": "Google News top story (Space)"
-      }
-    ],
-    "seen": "2026-12-20T19:01:04+00:00"
-  },
   "chainsaw man: assassins arc trailer 3": {
     "topic": "Chainsaw Man: Assassins Arc trailer 3",
     "angle": "Denji's fame is now global after the Reze fight. Explain what the Assassins Arc is and when it arrives (summer 2027).",
@@ -378,25 +294,6 @@
     ],
     "seen": "2026-12-21T19:01:01+00:00"
   },
-  "apple's $250m iphone settlement": {
-    "topic": "Apple's $250M iPhone settlement",
-    "angle": "Own one of these iPhones? Here is how a $250M payout works and who can claim a share.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Own one of these iPhones? Claim your share of Apple's $250M",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb3RTZzJ6TXlJbWEzX3hta1prYkQ3MWtacFk3dnhrWUlkc1pLdzhDWUFUM3dMLS1LQ2ZiN3RWNmlibXBqUmR3RlVacVpiOVg1ZzY1cG9RTThvSVZQTGxXd25DcTEyTjdTTThTTnAwOWN3UUdIemlrTzhzU2Fhck9abXRhWFpnd3pxeTVXaU9JWFhTdTNWZ0UzRl9xbmpxOEFFYzlOQ0QyNkh0dlpaU1c4VXlrMXRsaEZsREtj?oc=5",
-        "context": "Google News top story (USA Today)"
-      }
-    ],
-    "seen": "2026-12-20T19:01:04+00:00"
-  },
   "spaceballs: the new one trailer 2": {
     "topic": "Spaceballs: The New One trailer 2",
     "angle": "The Schwartz is back. Explain the original 1987 cult comedy and what the sequel is bringing.",
@@ -415,44 +312,6 @@
       }
     ],
     "seen": "2026-12-21T19:01:01+00:00"
-  },
-  "honkai: star rail × zenless zone zero collab": {
-    "topic": "Honkai: Star Rail × Zenless Zone Zero collab",
-    "angle": "Two hit HoYoverse games cross over in a 'King of Drama' trailer. Explain what the collab includes.",
-    "score": 1.19,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
-        "url": "https://youtu.be/HqH2rtxa1zo",
-        "context": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\"\n\"A-And I think you can stop there...\"\n\nEnglish Voice:\nEllen — Giselle Fernandez\nAstra Yao — Molly Zhang / Song Vocals: 于梓贝\nAeon ★ Aha — Amber Lee Connors\nYao Guang — Ari Thras"
-      }
-    ],
-    "seen": "2026-12-20T19:01:04+00:00"
-  },
-  "avatar legends: the fighting game, tagah reveal": {
-    "topic": "Avatar Legends: The Fighting Game, Tagah reveal",
-    "angle": "Meet Tagah, a fallen disciple of a forgotten Avatar and the new fighter in Avatar Legends: The Fighting Game.",
-    "score": 1.09,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Tagah Reveal Trailer (Avatar Legends: The Fighting Game)",
-        "url": "https://youtu.be/hF62IQPJxJQ",
-        "context": "The fallen disciple of a long-forgotten Avatar, with a war-forged style all his own, Tagah fights like nothing the world has ever seen before.\n\nWatch the full reveal of our newest challenger to join the roster, Tagah, from Avatar Aang: The Last Airbender 🌪️ Claim him for free (and keep him forever) "
-      }
-    ],
-    "seen": "2026-12-20T19:01:04+00:00"
   },
   "dougdoug's twitch chat quest to land on the moon in ksp": {
     "topic": "DougDoug's Twitch Chat quest to land on the Moon in KSP",
@@ -3889,11 +3748,11 @@
   },
   "hbo's harry potter series": {
     "topic": "HBO's Harry Potter series",
-    "angle": "HBO's Harry Potter reboot is airing on Sundays, and the 'weeks ahead' trailer is out. Why everyone is talking about it.",
-    "score": 7.18,
+    "angle": "The HBO Harry Potter reboot is airing, and its audience scores are tied with Sorcerer's Stone. What the new series changes, and why everyone is comparing it to the films.",
+    "score": 7.53,
     "stage": "rising",
     "sources": [
-      "bluesky",
+      "google_news",
       "wikipedia",
       "youtube"
     ],
@@ -3906,19 +3765,19 @@
         "context": ""
       },
       {
+        "source": "wikipedia",
+        "title": "Harry Potter",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter",
+        "context": ""
+      },
+      {
         "source": "youtube",
         "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
         "url": "https://youtu.be/DgVW9W2AfUk",
         "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
-      },
-      {
-        "source": "bluesky",
-        "title": "HBO Harry Potter boycott calls",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
-        "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-27T14:41:51+00:00"
+    "seen": "2026-12-27T19:01:23+00:00"
   },
   "werwulf": {
     "topic": "Werwulf",
@@ -5183,5 +5042,140 @@
       }
     ],
     "seen": "2026-12-27T14:41:51+00:00"
+  },
+  "boxing day: why it's called that": {
+    "topic": "Boxing Day: why it's called that",
+    "angle": "Why is the day after Christmas called Boxing Day? It has nothing to do with the sport, and the real origin is surprising.",
+    "score": 5.69,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Boxing Day",
+        "url": "https://en.wikipedia.org/wiki/Boxing_Day",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Boxing Day activities",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-27T19:01:23+00:00"
+  },
+  "avengers: doomsday box office and secret wars teaser": {
+    "topic": "Avengers: Doomsday box office and Secret Wars teaser",
+    "angle": "Avengers: Doomsday made $118M over Christmas weekend. What that means and what the Secret Wars 2027 teaser hints at.",
+    "score": 3.15,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+        "url": "https://youtu.be/3Z2501J8lYY",
+        "context": "Avengers Secret Wars Teaser Trailer. Who Are All The New Confirmed Characters in Avengers Secret Wars, from Robert Downey Jr's New Post. Tobey Maguire Spider-Man, Andrew Garfield, Ghost Rider, New X-Men 2028 Jean Grey, Storm, Rogue & Who Survived Avengers Doomsday ► https://bit.ly/AwesomeSubscribe\nA"
+      },
+      {
+        "source": "google_news",
+        "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5",
+        "context": "Google News top story (Variety)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-27T19:01:23+00:00"
+  },
+  "ai finds nuclear test flash in 1968 space photo": {
+    "topic": "AI finds nuclear test flash in 1968 space photo",
+    "angle": "A 1968 photo taken from space held a hidden detail for decades: AI has now spotted the flash of a nuclear test.",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "A new AI find in a 1968 photo from space: The flash of a nuclear test",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWU1FdmJqdm11cHo3RVRmRURxZjNpYnQ0Smw1SV9rSzRmVzJfZU1uc3k0dzlxaGpKa1U5N185VkplMjV6cGUwTlo3MWR2anVRa3dZeWctR2JsX1BPMy1UWnRlbUdra0REVzJHNkk0VC1PdnFKV3FPdU9rOGwySGFHZHhaUnl6RkpCRkQyRThPMDA2TTNVWmRYMGVIV0o3R18yTFNuenJNb3o4Q3FpVUdvRS1uU1Z2aU9uOFFR?oc=5",
+        "context": "Google News top story (The Seattle Times)"
+      }
+    ],
+    "seen": "2026-12-27T19:01:23+00:00"
+  },
+  "iss spacewalk for crucial repairs": {
+    "topic": "ISS spacewalk for crucial repairs",
+    "angle": "Astronauts stepped outside the International Space Station for crucial repairs. What a spacewalk involves and why these repairs matter.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Astronauts carry out spacewalk for crucial repairs to International Space Station",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2g1UzdfNXdGRk1KQVFPR0ExTW1CTzZkczhHLUFjRnZqUUFPQThneGZjR09CNGNaTk5nazMxMWMwTVBJR0ljYVdua2FhU2NmQTVpRWdoRlI1b0ZaM19zTVNDRGxiWU9sR2lnVDY1T2gyT0xGVzdQQ2VRQV9uVWk0WlBJeXN1VlRfbG1iR21weWVvZ0FKY0p5ZnZTNGNRSHk0?oc=5",
+        "context": "Google News top story (The Independent)"
+      }
+    ],
+    "seen": "2026-12-27T19:01:23+00:00"
+  },
+  "dune: part three in theaters": {
+    "topic": "Dune: Part Three in theaters",
+    "angle": "Dune: Part Three has reached theaters. A quick recap of where Parts One and Two left off and what the finale covers.",
+    "score": 1.11,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Dune: Part Three in theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/179ad54b4980",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-27T19:01:23+00:00"
+  },
+  "possible bomb cyclone on the east coast": {
+    "topic": "Possible bomb cyclone on the East Coast",
+    "angle": "What is a bomb cyclone, and why do forecasters use that name for storms that intensify this fast?",
+    "score": 1.02,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Possible bomb cyclone threatens East Coast",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-27T19:01:23+00:00"
   }
 }
