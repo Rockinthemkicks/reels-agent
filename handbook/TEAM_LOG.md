@@ -39,6 +39,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-28 01:17 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Harry Potter HBO series (rising), Avengers: Doomsday box office and Secret Wars teaser (rising), Werwulf box office debut (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-28 00:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Avengers: Doomsday box office and Secret Wars (rising), HBO Harry Potter TV series (rising), Werwulf (Robert Eggers) (rising)
@@ -348,16 +356,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Avengers: Doomsday post-credits scenes and Russo Cut (rising), Travis Scott track from the GTA VI album (early), The Legend of Zelda live-action movie trailer (late)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Publisher] Finished — 2026-12-23 21:37 · Workflow 06
-• Did: Run finished
-• Key findings:
-   – youtube: ✅ The Attention Index (@theattentionindex)
-   – facebook: ✅ Page "The Attention Index"
-   – instagram: ✅ @theattentionindexmedia
-   – tiktok: ✅ "The Attention Index" (display name)
-• Blocked: nothing
 ```
 

@@ -1,110 +1,110 @@
 {
-  "at": "2026-12-28T07:01:35+00:00",
+  "at": "2026-12-28T08:16:59+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday box office and Secret Wars",
-      "score": 4.36,
-      "stage": "rising",
-      "growth": 1.8,
-      "sources": [
-        "bluesky",
-        "google_news",
-        "google_trends",
-        "youtube"
-      ],
-      "why": "Broad appeal, several corroborating signals, and easy to cover with generic cinema stock footage."
-    },
-    {
-      "topic": "HBO Harry Potter TV series",
-      "score": 4.31,
+      "topic": "Harry Potter HBO series",
+      "score": 5.03,
       "stage": "rising",
       "growth": 12.8,
       "sources": [
         "bluesky",
         "wikipedia"
       ],
-      "why": "Huge broad appeal and high search volume. The boycott chatter is culture-war material, so the script must stay on production facts."
+      "why": "Huge broad appeal and high search growth, but the signals carry few hard facts and the boycott angle is divisive, so the script must stay on verified release details."
     },
     {
-      "topic": "Werwulf (Robert Eggers)",
-      "score": 3.56,
+      "topic": "Avengers: Doomsday box office and Secret Wars teaser",
+      "score": 3.46,
+      "stage": "rising",
+      "growth": 1.8,
+      "sources": [
+        "bluesky",
+        "google_news",
+        "youtube"
+      ],
+      "why": "A broad-appeal franchise with fresh box office news and teaser chatter, easy to cover with generic cinema stock footage."
+    },
+    {
+      "topic": "Werwulf box office debut",
+      "score": 3.05,
       "stage": "rising",
       "growth": 4.3,
       "sources": [
-        "bluesky",
+        "google_news",
         "wikipedia"
       ],
-      "why": "A major film release with a distinctive director, high Wikipedia volume, and a box-office mention."
+      "why": "A high-volume Wikipedia spike plus a box office mention make a decent 'what is this movie' explainer, but the signals give little plot detail."
     },
     {
-      "topic": "GTA VI bus system",
-      "score": 2.14,
-      "stage": "early",
-      "growth": 5.0,
+      "topic": "GTA 6 public transit and online leaks",
+      "score": 2.64,
+      "stage": "rising",
+      "growth": 4.7,
       "sources": [
+        "google_trends",
         "youtube"
       ],
-      "why": "A fun niche angle with high views. GTA VI has been drafted three times in the last 7 days, so only draft it if there is a clearly new angle versus those drafts."
-    },
-    {
-      "topic": "Atmospheric river hits California",
-      "score": 1.29,
-      "stage": "early",
-      "growth": 2.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Timely, explainable with generic weather stock footage, and tied to a famous event."
-    },
-    {
-      "topic": "Pope Leo XIV's dog",
-      "score": 1.23,
-      "stage": "early",
-      "growth": 1.7,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "A light, curious story, but the signals hold almost no facts, so sourcing is needed."
+      "why": "A strong-interest topic, but GTA VI has been drafted several times recently, so only proceed if there is a clearly new development. Leave out the Polymarket odds."
     },
     {
       "topic": "Salman Khan 'Monster' title glimpse",
-      "score": 1.19,
+      "score": 1.43,
       "stage": "late",
-      "growth": 35.2,
+      "growth": 35.4,
       "sources": [
         "youtube"
       ],
-      "why": "A very large view count and a clear announcement, but the signals hold few facts beyond the title, cast and date."
+      "why": "A massive view count and a clear set of facts (cast, director, release date), though stock footage will be generic."
+    },
+    {
+      "topic": "Moon corona and halo over Manitoba (NASA APOD)",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A visual science curiosity that works well with generic sky and moon stock footage, and the facts are easy to verify."
     },
     {
       "topic": "Angry Birds Movie 3",
-      "score": 1.06,
-      "stage": "early",
-      "growth": 1.2,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Broad family appeal and a clear release date, though the signal is modest."
-    },
-    {
-      "topic": "Heart of the Beast (Brad Pitt)",
-      "score": 1.0,
+      "score": 1.01,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "youtube"
       ],
-      "why": "A high-curiosity search question, but the signals are thin and the film's facts must be verified."
+      "why": "A familiar brand with a current theatrical release, though the signals have few details."
     },
     {
-      "topic": "Oswald the Lucky Rabbit Disney+ special",
-      "score": 0.89,
+      "topic": "Star Citizen Alpha 5.0 New Horizons",
+      "score": 1.01,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A well-known long-running game with a fresh trailer, but the signals give limited facts and the audience is niche."
+    },
+    {
+      "topic": "Pope Leo XIV's dog",
+      "score": 1.01,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A light, wholesome human-interest story, but the signals have almost no facts, so it would need verification."
+    },
+    {
+      "topic": "Disney+ Oswald special",
+      "score": 0.63,
       "stage": "late",
       "growth": 3.5,
       "sources": [
         "youtube"
       ],
-      "why": "A surprising history hook tied to a real trailer and release date, with a lot of well-known background to draw on."
+      "why": "A trailer with a clear release date and family appeal, but the signals offer little background to explain it accurately."
     }
   ]
 }

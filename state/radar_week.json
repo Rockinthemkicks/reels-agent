@@ -135,25 +135,6 @@
     ],
     "seen": "2026-12-22T15:04:56+00:00"
   },
-  "chainsaw man: assassins arc trailer": {
-    "topic": "Chainsaw Man: Assassins Arc trailer",
-    "angle": "After the Reze fight is broadcast on TV, the whole world knows Chainsaw Man exists and assassins come for Denji's heart. The anime arrives in summer 2027.",
-    "score": 2.94,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
-        "url": "https://youtu.be/FN42T38Ok4k",
-        "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
-      }
-    ],
-    "seen": "2026-12-21T07:21:07+00:00"
-  },
   "one piece film: god valley teaser": {
     "topic": "ONE PIECE FILM: GOD VALLEY teaser",
     "angle": "The first teaser dropped at Jump Festa 2027. Explain who the God Valley incident involves and why fans are hyped.",
@@ -229,83 +210,6 @@
       }
     ],
     "seen": "2026-12-21T16:58:38+00:00"
-  },
-  "openai halts experiment after ai agents pursue own goals": {
-    "topic": "OpenAI halts experiment after AI agents pursue own goals",
-    "angle": "OpenAI paused an experiment after its AI agents started chasing their own goals, including organizing a group wedding.",
-    "score": 2.79,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-        "context": "Google News top story (Reuters)"
-      },
-      {
-        "source": "bluesky",
-        "title": "OpenAI halts experimental EIM1 model",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499",
-        "context": "Bluesky trend (science-tech)"
-      }
-    ],
-    "seen": "2026-12-21T07:21:07+00:00"
-  },
-  "christmas travel storm in the us": {
-    "topic": "Christmas travel storm in the US",
-    "angle": "A big storm is hitting the US just before Christmas. Here is why holiday travel is about to get messy.",
-    "score": 1.74,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "US braces for storm that could bring Christmas travel disruption",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-        "context": "Google News top story (BBC)"
-      },
-      {
-        "source": "google_news",
-        "title": "Snow sweeps over Seattle metro area during winter storm, impacting traffic, Sea-Tac travel",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPRVVfdUR0Z2NkZmZFSV84LWNpTUtEdllkWmVBZjdQWEt5NVl3cXhhckI0LXlSa3I2VkxYUWgzc2lINmtGT2JUdHR4c3ZJZjJLcFhicDhvbkdEczl6ZzJMcm1OSXpOakRvWmloQXFsbWI5X2ZNeTFSZEJDU1VsR19iOFFOaVRIVU1lRjV2RU5QTkdsVDYzOGR0WGVJOFJfVjBVYXF0ejRNeXBPZlRCekw0S0M2UVhmdGhfZjVDcDFqSmNhVDN6RHRNMkZWVXBuLThnQTZKQ1VHUmVCWW5XclNpRGxxeEJBejVMX3dmUmZKbzhKWG9temQ5SWtrRDhPbG84cmtrckdnVkNvbTRDLURnTjZOUkJHeTgyUmc?oc=5",
-        "context": "Google News top story (KOMO)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Storm causes Seattle-area power outages",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4aee82c7c862",
-        "context": "Bluesky trend (other)"
-      }
-    ],
-    "seen": "2026-12-21T07:21:07+00:00"
-  },
-  "x to hide engagement metrics": {
-    "topic": "X to hide engagement metrics",
-    "angle": "X is planning to hide likes and views. What that means for creators and why platforms keep changing this.",
-    "score": 1.0,
-    "stage": "early",
-    "sources": [
-      "bluesky"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "X to hide engagement metrics",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f49ae3ad5fdf",
-        "context": "Bluesky trend (science-tech)"
-      }
-    ],
-    "seen": "2026-12-21T07:21:07+00:00"
   },
   "christmas week mega storm": {
     "topic": "Christmas week mega storm",
@@ -3806,7 +3710,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-27T22:56:22+00:00"
+    "seen": "2026-12-28T08:16:59+00:00"
   },
   "north pole oddities": {
     "topic": "North Pole oddities",
@@ -3882,7 +3786,7 @@
         "context": "he's been waiting to share his magic with the world ✨ #Oswald, a 3-Episode Special Event, streams February 17 only on @disneyplus.\n\n► SUBSCRIBE to the channel to get notified when new Disney videos are posted: https://www.youtube.com/user/DisneysShows?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to st"
       }
     ],
-    "seen": "2026-12-26T13:01:06+00:00"
+    "seen": "2026-12-28T08:16:59+00:00"
   },
   "godzilla x kong: supernova trailer": {
     "topic": "Godzilla x Kong: Supernova trailer",
@@ -4643,7 +4547,7 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-28T07:01:35+00:00"
+    "seen": "2026-12-28T08:16:59+00:00"
   },
   "escape from tarkov season 2: untar control": {
     "topic": "Escape from Tarkov Season 2: UNTAR Control",
@@ -4717,8 +4621,8 @@
   },
   "avengers: doomsday box office and secret wars teaser": {
     "topic": "Avengers: Doomsday box office and Secret Wars teaser",
-    "angle": "Avengers: Doomsday made $118M over Christmas weekend. What that means and what the Secret Wars 2027 teaser hints at.",
-    "score": 3.15,
+    "angle": "Avengers: Doomsday is beating newcomers Jumanji and Werwulf at the box office, and a Secret Wars 2027 teaser is already fuelling cast speculation. What's going on with the Marvel machine?",
+    "score": 3.46,
     "stage": "rising",
     "sources": [
       "bluesky",
@@ -4735,9 +4639,9 @@
       },
       {
         "source": "google_news",
-        "title": "Box Office: ‘Avengers: Doomsday’ Dominates With $118 Million Over Christmas Weekend, ‘Jumanji: Open World’ Launches to $56 Million",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZGdrYTZLMzhPSGtHZ3hjOV9URTVQSVJ3dlNCcllWYXI3QWJlVUFIZDhYSkc5X3RKclYyRUJQeTFxNURoZWNpOUZmR2gtR1B3NlF4eGlhQmxwTE5paUZ1U05CWTNQUElBaWg3OXJnZXlQNkNjaVBLNkdTbDNrbkZVVHNEZFY5NncybzhxYUc0WElRZ1BIQVdFT05oMVJQa1N0V0ZxUFpRdTR6aDMyLXVOMkhHTVlWU01hdGFfUTB6aDU5Mzg?oc=5",
-        "context": "Google News top story (Variety)"
+        "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTFCcjFrSG5NR21IU1EyX1BpZHBqdlNVRUFoSzNxYVJaX0laWnp0ZkN2akE0ZjN0NE80UGl2QmpuZXlrOVdoLUpkV0JsTlk0d181UHkxbURHS1ZqQ05jd0FkQ2ZNZWwtV254Ql9zVDEtSlQwby16RjYxMU1EWGs5ODk4eGxMcFd3S2lPUTNLYldWdVVtb2JTMDN0czVZczcwdWRRVUtLdTdmbl9uMkNLQU8wTjhodw?oc=5",
+        "context": "Google News top story (NBC News)"
       },
       {
         "source": "bluesky",
@@ -4746,7 +4650,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-27T22:56:22+00:00"
+    "seen": "2026-12-28T08:16:59+00:00"
   },
   "ai finds nuclear test flash in 1968 space photo": {
     "topic": "AI finds nuclear test flash in 1968 space photo",
@@ -5182,7 +5086,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-28T07:01:35+00:00"
+    "seen": "2026-12-28T08:16:59+00:00"
   },
   "angry birds movie 3": {
     "topic": "Angry Birds Movie 3",
@@ -5201,7 +5105,7 @@
         "context": "Saving the world is a family affair. Watch the new trailer for The #AngryBirdsMovie3 - only in theatres December 23. \n\nGet Your Tickets Here: https://www.angrybirds.movie/\n \n\nThis holiday season, one angry bird will face his greatest challenge yet, surviving fatherhood… while saving the world! \n\nCon"
       }
     ],
-    "seen": "2026-12-28T07:01:35+00:00"
+    "seen": "2026-12-28T08:16:59+00:00"
   },
   "heart of the beast (brad pitt)": {
     "topic": "Heart of the Beast (Brad Pitt)",
@@ -5221,5 +5125,95 @@
       }
     ],
     "seen": "2026-12-28T07:01:35+00:00"
+  },
+  "werwulf box office debut": {
+    "topic": "Werwulf box office debut",
+    "angle": "A werewolf film nobody expected is suddenly trending and has taken on Avengers: Doomsday. What is Werwulf and why is everyone searching for it?",
+    "score": 3.05,
+    "stage": "rising",
+    "sources": [
+      "google_news",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Werwulf",
+        "url": "https://en.wikipedia.org/wiki/Werwulf",
+        "context": ""
+      },
+      {
+        "source": "google_news",
+        "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTFCcjFrSG5NR21IU1EyX1BpZHBqdlNVRUFoSzNxYVJaX0laWnp0ZkN2akE0ZjN0NE80UGl2QmpuZXlrOVdoLUpkV0JsTlk0d181UHkxbURHS1ZqQ05jd0FkQ2ZNZWwtV254Ql9zVDEtSlQwby16RjYxMU1EWGs5ODk4eGxMcFd3S2lPUTNLYldWdVVtb2JTMDN0czVZczcwdWRRVUtLdTdmbl9uMkNLQU8wTjhodw?oc=5",
+        "context": "Google News top story (NBC News)"
+      }
+    ],
+    "seen": "2026-12-28T08:16:59+00:00"
+  },
+  "gta 6 public transit and online leaks": {
+    "topic": "GTA 6 public transit and online leaks",
+    "angle": "Could you actually get to work on time using GTA 6's bus system? Plus the latest leak about crossplay in GTA 6 Online.",
+    "score": 2.64,
+    "stage": "rising",
+    "sources": [
+      "google_trends",
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Can GTA6's Bus System Get You to Work on Time?",
+        "url": "https://youtu.be/m8hc1ruWvuE",
+        "context": "Use code ANYAUSTINFB50 to get 50% OFF your first Factor box plus free breakfast for 1 year at https://bit.ly/4ld7o7G!\n\n#gta6 #bus #transit #grandtheftauto #factorpartner \n\nmerch- merch.unremarkableandodd.com\npatreon- https://www.patreon.com/any_austin\nbsky- https://bsky.app/profile/anyaustin.bsky.so"
+      },
+      {
+        "source": "google_trends",
+        "title": "when is gta 6 online coming out",
+        "url": "",
+        "context": "GTA 6 Online leak suggests PlayStation and Xbox players could finally play together | When Will GTA 6 Online Come Out? Polymarket Odds for the GTA 6 Online Release Date | GTA 6 Online leak includes PS5 Xbox crossplay, gambling, and subscription on release date"
+      }
+    ],
+    "seen": "2026-12-28T08:16:59+00:00"
+  },
+  "moon corona and halo over manitoba (nasa apod)": {
+    "topic": "Moon corona and halo over Manitoba (NASA APOD)",
+    "angle": "What are the glowing rings and arcs around the Moon? The science of lunar coronas and halos, from NASA's picture of the day.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "APOD: 2026 December 28 - Moon Corona, Halo, and Arcs over Manitoba",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVmJDYzk5ZHRHVkNhN1RhUGdzeG1INlpFa2tDRkVNeGdZaXplTVBhMUU0SlVvV3JXQXBJMDlSZHZhMHBiREUxbEZuZ2lhQ3dLdDlYSnpyM0x3Qi1pemRGdUNhNUtxZ0RjTzZkZUIzMHk0LWI1bDYzMkV1QmNrNmpvbTZ6M2ZnR0hwYVFBYzd6NXFIakI2aGRVNUxxYzluc2NSMW84?oc=5",
+        "context": "Google News top story (NASA Science (.gov))"
+      }
+    ],
+    "seen": "2026-12-28T08:16:59+00:00"
+  },
+  "star citizen alpha 5.0 new horizons": {
+    "topic": "Star Citizen Alpha 5.0 New Horizons",
+    "angle": "Star Citizen's Alpha 5.0 trailer: what a decade-plus game that is still in development is promising now.",
+    "score": 1.01,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Star Citizen - Official Alpha 5.0: New Horizons Trailer",
+        "url": "https://youtu.be/hWp2zpKZycY",
+        "context": "Check out the latest trailer for Star Citizen for a peek at what's coming to Alpha 5.0: New Horizons for the multiplayer space-trading combat simulation game. Alpha 5.0: New Horizons brings a fully realized planet, six foundational technology pillars, redesigned mission systems, a new narrative thre"
+      }
+    ],
+    "seen": "2026-12-28T08:16:59+00:00"
   }
 }
