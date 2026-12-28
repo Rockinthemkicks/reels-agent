@@ -1,77 +1,68 @@
 {
-  "at": "2026-12-28T19:01:25+00:00",
+  "at": "2026-12-28T23:25:38+00:00",
   "ranked": [
     {
-      "topic": "Avengers: Doomsday post-credits and Secret Wars teaser",
-      "score": 3.25,
+      "topic": "Harry Potter TV series record debut",
+      "score": 7.66,
       "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news",
-        "youtube"
-      ],
-      "why": "A big franchise with broad appeal, and a Variety quote plus teaser chatter give enough facts. It can be shown with generic cinema and sci-fi stock footage."
-    },
-    {
-      "topic": "Harry Potter TV series",
-      "score": 2.87,
-      "stage": "early",
       "growth": 12.8,
       "sources": [
+        "google_news",
+        "google_trends",
         "wikipedia"
       ],
-      "why": "It has huge broad appeal and heavy Wikipedia traffic. The signal has no context, so the facts must be checked before drafting."
+      "why": "It has broad appeal, a concrete record viewership figure from Deadline, and plenty of generic fantasy and TV stock imagery to use."
     },
     {
-      "topic": "Bing Crosby hits No. 1 on the US album chart after 69 years",
+      "topic": "The Onion Holiday Bowl",
+      "score": 2.62,
+      "stage": "rising",
+      "growth": 2.8,
+      "sources": [
+        "bluesky",
+        "google_trends"
+      ],
+      "why": "It is a quirky, shareable curiosity trending across several signals, though the facts need care since the context is thin."
+    },
+    {
+      "topic": "2027 space spectaculars: eclipses and more",
       "score": 1.63,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It's a surprising and feel-good record with a strong curiosity hook, and the visuals can be generic vinyl, Christmas and music footage."
+      "why": "It has broad curiosity appeal, a forward-looking hook, and space and sky footage is easy to find in stock libraries."
+    },
+    {
+      "topic": "2 Kansas men and the fast-food burger",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It is a curious food-history hook with broad appeal that works with generic burger and restaurant stock footage, though the details must be verified from the AP story."
     },
     {
       "topic": "Salman Khan 'Monster' title glimpse",
-      "score": 1.43,
+      "score": 1.19,
       "stage": "late",
-      "growth": 46.4,
+      "growth": 41.5,
       "sources": [
         "youtube"
       ],
-      "why": "The video has 32M views and a clear release date. The signal gives only limited details: Nayanthara, Vamshi Paidipally and Dil Raju."
+      "why": "The 32M-view glimpse shows massive interest, but the signal only gives the title, cast, director and release date, so the script must stay on those."
     },
     {
-      "topic": "Winter storms: bomb cyclone nor'easter and California atmospheric rivers",
+      "topic": "Sierra Nevada storm and Tahoe blizzard warning",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Explaining the weather terms works well with generic storm footage. It must stay on the science and avoid any casualty angle."
-    },
-    {
-      "topic": "iPhone 20 Pro rumors",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It's an evergreen tech-rumor topic with broad appeal. It must be framed clearly as rumor."
-    },
-    {
-      "topic": "Video game nostalgia: first game you remember and dream remakes",
-      "score": 1.04,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "It's a relatable nostalgia hook that works with generic gaming footage. The signals have little factual content, so the script would lean on general facts."
+      "why": "It is visual, with plenty of snow and storm stock footage, but it is a local weather story, so keep it to the forecast facts and leave out any harm."
     }
   ]
 }

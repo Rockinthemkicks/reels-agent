@@ -4188,7 +4188,7 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-28T19:01:25+00:00"
+    "seen": "2026-12-28T23:25:38+00:00"
   },
   "escape from tarkov season 2: untar control": {
     "topic": "Escape from Tarkov Season 2: UNTAR Control",
@@ -5099,5 +5099,133 @@
       }
     ],
     "seen": "2026-12-28T19:01:25+00:00"
+  },
+  "harry potter tv series record debut": {
+    "topic": "Harry Potter TV series record debut",
+    "angle": "The new Harry Potter series pulled 46.8 million global viewers in just 3 days. Why is the wizarding world pulling people back in?",
+    "score": 7.66,
+    "stage": "rising",
+    "sources": [
+      "google_news",
+      "google_trends",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Harry Potter (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "context": ""
+      },
+      {
+        "source": "google_news",
+        "title": "‘Harry Potter’ TV Series Debuts To Record 46.8 Million Global Viewers In 3 Days",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOHdFdkUzVi1kbzhzYUs1UERsQVlndjdFMlE1Ykp4Y0VSdkdCcU1oOU02LWprbGZ6WnIwYXVnVHN5dUdEQXlaOFRQWm5iMlE1U2hicVdRT2I0ZzdyMVpLcnkwVlJaMVVVYTJGM1Q0SnVheTlUWFBGV3I0c3VXaUhYWGMtSU9OWnZDQ3FqWnVsQ3Q?oc=5",
+        "context": "Google News top story (Deadline)"
+      },
+      {
+        "source": "google_trends",
+        "title": "what is the onion",
+        "url": "",
+        "context": "‘Harry Potter’ Adds Disclaimer That Any Gender Ambiguity Is Accidental | The Onion Holiday Bowl Jokingly Posts Amusing Fun Facts in Photos During Duke vs. Arizona | The fun part of Bowl Week: Duke's Mayo, Pop-Tarts, Snoop Dogg, The Onion and more steal the show"
+      }
+    ],
+    "seen": "2026-12-28T23:25:38+00:00"
+  },
+  "the onion holiday bowl": {
+    "topic": "The Onion Holiday Bowl",
+    "angle": "A satirical news site got into college football bowl season: the Onion Holiday Bowl, Duke vs. Arizona, with jokey fun facts posted in photos.",
+    "score": 2.62,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_trends"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "The Onion Holiday Bowl",
+        "url": "https://bsky.apphttps://bsky.app/profile/did:plc:ywhnrsllsu7ep7ovkf2ln3cy/feed/onionholidaybowl",
+        "context": "Bluesky trend (general)"
+      },
+      {
+        "source": "google_trends",
+        "title": "what is the onion",
+        "url": "",
+        "context": "‘Harry Potter’ Adds Disclaimer That Any Gender Ambiguity Is Accidental | The Onion Holiday Bowl Jokingly Posts Amusing Fun Facts in Photos During Duke vs. Arizona | The fun part of Bowl Week: Duke's Mayo, Pop-Tarts, Snoop Dogg, The Onion and more steal the show"
+      },
+      {
+        "source": "bluesky",
+        "title": "Thom Brennaman calls Onion Bowl",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/9d5f55aa1d31",
+        "context": "Bluesky trend (sports)"
+      }
+    ],
+    "seen": "2026-12-28T23:25:38+00:00"
+  },
+  "2027 space spectaculars: eclipses and more": {
+    "topic": "2027 space spectaculars: eclipses and more",
+    "angle": "The moon and sun team up for a banner year of sky events in 2027. Here's what to mark on your calendar.",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmNhaFh3X2ZIR2IzNl9VSWVmcGZrUEdfakdkYWNrUUxCREJtT09SYTBJX1JSbDNCQllfUzFlcHVzaDJKSmRhU25memJ0endFMjNrcXdNOUJHWWdHTlF0ZmNmelIwOVNVcjdxOGdtSmFJNmJSX0NmcW84M2kzNWhFaDllRGNiZmI1YkYzTFRYSXZ4V0hEb3Br?oc=5",
+        "context": "Google News top story (AP News)"
+      }
+    ],
+    "seen": "2026-12-28T23:25:38+00:00"
+  },
+  "2 kansas men and the fast-food burger": {
+    "topic": "2 Kansas men and the fast-food burger",
+    "angle": "You can get the same fast-food burger almost anywhere, and it traces back to two men from Kansas. How did they shape what we eat?",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTRiMk5qeDBrZ2JUek5VMm5qZXVISXhiRGE3eV9WUkRhcW8tNHRwYWQ4UmhIb181cTNSYWR6YjZ3WnFScHlzV181ajBVV3paZEcyX2VJMGJMVVRBQWY0cmVRZXlvM294bERYbWJCb0Q5YjNmR254NWpRWUdOc0NKdENYcEpTSldSeGkyZjdmNVJNbW5LanBxZ1A4MTdRNFpPVmxjaw?oc=5",
+        "context": "Google News top story (AP News)"
+      }
+    ],
+    "seen": "2026-12-28T23:25:38+00:00"
+  },
+  "sierra nevada storm and tahoe blizzard warning": {
+    "topic": "Sierra Nevada storm and Tahoe blizzard warning",
+    "angle": "A rare multiday blizzard warning for Tahoe and up to 12 feet of Sierra snow: why this storm is so unusual.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Rare multiday blizzard warning issued for Tahoe",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUJMRXdTREZQZTFkOFotNWQtMXEwck1WN1BKekdwMy1xQTFoUE9JMWRCc3k2aUtjQUJCcllpN0ZkdW9JcXZBbWpleXNqTEI0OThqZ2lUb0F5aWt4YW96VXBteHZsTUZfM0s1ckczWjZoZmJTUGxNY3JXZnhLZTR6QnpYb0Rpdw?oc=5",
+        "context": "Google News top story (San Francisco Chronicle)"
+      },
+      {
+        "source": "google_news",
+        "title": "California storms to bring flooding rain, up to 12 feet of Sierra snow",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnN5MllpRmdTUHRFWlhWdmRqdF9wRkFXdDUzQUV6YjlqMGxud2RGekxIOTR5d0RFRTlfMUxjUXVQdGQ4NEtVX2RoenlIWjFhYWRRMEtuVjJzMHFjVnR4c1RId01oQnJld2IxQlBhV01GZ1cySUNfMlJPNjg0U2pHUjhDRGpLZTR5NTlKZG9HOVFZczlxVENqZ2dZMGxPZXV1?oc=5",
+        "context": "Google News top story (The Weather Channel)"
+      }
+    ],
+    "seen": "2026-12-28T23:25:38+00:00"
   }
 }

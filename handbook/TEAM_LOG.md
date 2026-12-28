@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-28 16:25 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Harry Potter TV series record debut (rising), The Onion Holiday Bowl (rising), 2027 space spectaculars: eclipses and more (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-28 12:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Avengers: Doomsday post-credits and Secret Wars teaser (rising), Harry Potter TV series (early), Bing Crosby hits No. 1 on the US album chart after 69 years (early)
@@ -368,15 +376,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Sekiro: No Defeat anime (early), The Legend of Zelda movie first trailer (late), 3 Body Problem Season 2 (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-24 06:01 · Workflow 01
-• Did: no reel drafted this run: no new (non-repeat) trend scored 2.0 or more
-• Key findings:
-   – top trends: Joe Russo says Avengers: Doomsday is a kids' movie (rising), Stockfish chess engine milestone (early), The Legend of Zelda live-action movie trailer (late)
-   – skipped "Joe Russo says Avengers: Doomsday is a kids' movie" as a repeat of "Avengers: Doomsday reactions and Doctor Doom theories / Avengers: Doomsday opening / Avengers: Doomsday and the road to Secret Wars"
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
 ```
 
