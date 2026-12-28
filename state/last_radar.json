@@ -1,98 +1,110 @@
 {
-  "at": "2026-12-28T01:01:44+00:00",
+  "at": "2026-12-28T07:01:35+00:00",
   "ranked": [
     {
-      "topic": "Harry Potter HBO series premiere",
-      "score": 5.65,
+      "topic": "Avengers: Doomsday box office and Secret Wars",
+      "score": 4.36,
       "stage": "rising",
-      "growth": 19.8,
+      "growth": 1.8,
       "sources": [
-        "wikipedia",
+        "bluesky",
+        "google_news",
+        "google_trends",
         "youtube"
       ],
-      "why": "Huge broad appeal, a fresh trailer and weekly Sunday episodes, and it works with generic magic or castle stock footage."
+      "why": "Broad appeal, several corroborating signals, and easy to cover with generic cinema stock footage."
     },
     {
-      "topic": "Why it's called Boxing Day",
-      "score": 3.25,
-      "stage": "early",
-      "growth": 20.3,
+      "topic": "HBO Harry Potter TV series",
+      "score": 4.31,
+      "stage": "rising",
+      "growth": 12.8,
       "sources": [
+        "bluesky",
         "wikipedia"
       ],
-      "why": "A classic 'surprising origin' hook with broad appeal. Not a near-duplicate of the earlier boxing-sport drafts, but check recent drafts before using it."
+      "why": "Huge broad appeal and high search volume. The boycott chatter is culture-war material, so the script must stay on production facts."
     },
     {
-      "topic": "Bomb cyclone / nor'easter on the East Coast",
-      "score": 2.44,
+      "topic": "Werwulf (Robert Eggers)",
+      "score": 3.56,
       "stage": "rising",
-      "growth": 1.5,
+      "growth": 4.3,
       "sources": [
         "bluesky",
-        "google_news"
+        "wikipedia"
       ],
-      "why": "A timely weather explainer with broad appeal, easy to cover with generic storm footage. Needs a fact-check on the forecast details."
+      "why": "A major film release with a distinctive director, high Wikipedia volume, and a box-office mention."
     },
     {
-      "topic": "Avengers: Doomsday / Secret Wars teaser buzz",
-      "score": 1.92,
-      "stage": "rising",
-      "growth": 1.9,
+      "topic": "GTA VI bus system",
+      "score": 2.14,
+      "stage": "early",
+      "growth": 5.0,
       "sources": [
-        "bluesky",
         "youtube"
       ],
-      "why": "High interest, but much of the YouTube coverage is speculation, so the script must stick to confirmed facts."
+      "why": "A fun niche angle with high views. GTA VI has been drafted three times in the last 7 days, so only draft it if there is a clearly new angle versus those drafts."
     },
     {
-      "topic": "Atmospheric river in Southern California",
-      "score": 1.39,
+      "topic": "Atmospheric river hits California",
+      "score": 1.29,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 2.0,
       "sources": [
-        "google_news"
+        "google_trends"
       ],
-      "why": "A curiosity-driven science explainer tied to a current event, and easy to illustrate with rain and cloud stock footage."
+      "why": "Timely, explainable with generic weather stock footage, and tied to a famous event."
     },
     {
-      "topic": "Gmail losing two features in January",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Useful to many people. The signal gives no details, so the features must be confirmed from the source before writing."
-    },
-    {
-      "topic": "Star Citizen Alpha 5.0: New Horizons",
-      "score": 1.21,
+      "topic": "Pope Leo XIV's dog",
+      "score": 1.23,
       "stage": "early",
       "growth": 1.7,
       "sources": [
-        "youtube"
+        "bluesky"
       ],
-      "why": "A curiosity hook about a famously long development, though the signals have few facts and the trailer footage can't be used."
+      "why": "A light, curious story, but the signals hold almost no facts, so sourcing is needed."
     },
     {
-      "topic": "iPhone 20 Pro rumours",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Broad tech appeal and easy to show with generic phone footage. It's a rumour, so it must be labelled clearly."
-    },
-    {
-      "topic": "Brawl Stars free Brawl Pass Plus event",
-      "score": 0.96,
+      "topic": "Salman Khan 'Monster' title glimpse",
+      "score": 1.19,
       "stage": "late",
-      "growth": 12.8,
+      "growth": 35.2,
       "sources": [
         "youtube"
       ],
-      "why": "A big view count and a clear hook, but it's niche to gamers and the facts in the signal are thin."
+      "why": "A very large view count and a clear announcement, but the signals hold few facts beyond the title, cast and date."
+    },
+    {
+      "topic": "Angry Birds Movie 3",
+      "score": 1.06,
+      "stage": "early",
+      "growth": 1.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Broad family appeal and a clear release date, though the signal is modest."
+    },
+    {
+      "topic": "Heart of the Beast (Brad Pitt)",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A high-curiosity search question, but the signals are thin and the film's facts must be verified."
+    },
+    {
+      "topic": "Oswald the Lucky Rabbit Disney+ special",
+      "score": 0.89,
+      "stage": "late",
+      "growth": 3.5,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A surprising history hook tied to a real trailer and release date, with a lot of well-known background to draw on."
     }
   ]
 }

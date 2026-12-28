@@ -58,57 +58,6 @@
     ],
     "seen": "2026-12-27T07:21:17+00:00"
   },
-  "golmaal 5 trailer": {
-    "topic": "Golmaal 5 trailer",
-    "angle": "The Golmaal gang is back. What the trailer shows and the Jan 8, 2027 release date.",
-    "score": 1.67,
-    "stage": "late",
-    "sources": [
-      "wikipedia",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Golmaal 5 | Official Trailer | Releasing at PVR INOX on Jan 8, 2027.",
-        "url": "https://youtu.be/Olfqn9XLvdI",
-        "context": "The OG gang is back with a whole new dose of madness! ❤️\nThe official trailer of #Golmaal5 is out now.\nIn cinemas 8th January 2027.\n.\n.\n.\n#AjayDevgn #AkshayKumar #ArshadWarsi #TussharKapoor #KunalKemmu #ShreyasTalpade #SharmanJoshi\n\nCredits: Rohit Shetty Picturez, Authum Entertainment, Katha Studios"
-      },
-      {
-        "source": "wikipedia",
-        "title": "Golmaal 5",
-        "url": "https://en.wikipedia.org/wiki/Golmaal_5",
-        "context": ""
-      }
-    ],
-    "seen": "2026-12-21T01:01:57+00:00"
-  },
-  "spaceballs: the new one trailer": {
-    "topic": "Spaceballs: The New One trailer",
-    "angle": "Spaceballs is coming back after decades, with Rick Moranis returning. What the new trailers show and the April 2027 date.",
-    "score": 1.31,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "SPACEBALLS 2: THE NEW ONE Official New Teaser Trailer (2027)",
-        "url": "https://youtu.be/GBfZabLT1I8",
-        "context": "Official Spaceballs 2: The New One Movie Teaser Trailer 2027 | More ➤ https://KinoCheck.com/App | Rick Moranis Movie Trailer | Cinema: 23 Apr 2027 | Details ➤ https://KinoCheck.com/movie/wde/spaceballs-2-the-new-one-2027?utm_source=youtube&utm_medium=description\nForty years after the events of the f"
-      },
-      {
-        "source": "youtube",
-        "title": "Spaceballs: The New One - Official 'The Format Awakens' Trailer (2027) Rick Moranis",
-        "url": "https://youtu.be/y_B0hPFloM0",
-        "context": "'A new Vision for the future of cinema.' Check out the latest trailer for Spaceballs: The New One, an upcoming film starring Rick Moranis, Josh Gad, Keke Palmer, Lewis Pullman, Anthony Carrigan, George Wyner, Daphne Zuniga, Bill Pullman, and Mel Brooks.\n\nomehow, Dark Helmet has returned! Forty years"
-      }
-    ],
-    "seen": "2026-12-21T07:01:09+00:00"
-  },
   "avengers: doomsday opening weekend": {
     "topic": "Avengers: Doomsday opening weekend",
     "angle": "Avengers: Doomsday just broke the opening-day record with $180M. What's behind it, and what does the Doctor Doom footage tell us?",
@@ -262,64 +211,6 @@
     ],
     "seen": "2026-12-21T19:01:01+00:00"
   },
-  "timothée chalamet's anti-ai snl speech": {
-    "topic": "Timothée Chalamet's anti-AI SNL speech",
-    "angle": "Why a Timothée Chalamet SNL speech about AI guardrails got a reaction from across the aisle.",
-    "score": 2.09,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Speech Praised by Elizabeth Warren, Chuck Schumer and More: He Is ‘100% Correct’",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdDhua3dSczdQWWNFYVk5bzQyVkVla2ZFOVQxcEFYV3VvRTY1djFUNUV4T2RabkVPS2xicFY2bXRKX2pyNUNUR04zOTBFc2pXUVJBbTgtT25lRzA2aFBwT3VYUXJ3Z3Myem9pQVJydjMtWHZCWldrcGM5U1FFUzFjUWl6VXB6QVhqTnNtTXNRb3BXSVNhclJNT3Z0TUJURzdIYkJFcQ?oc=5",
-        "context": "Google News top story (Variety)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Timothée Chalamet urges AI guardrails on SNL",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/65e96c0e9744",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-21T01:01:57+00:00"
-  },
-  "why we decorate christmas trees": {
-    "topic": "Why we decorate Christmas trees",
-    "angle": "Why do we bring a tree indoors and decorate it? The odd origins of the Christmas tree tradition.",
-    "score": 2.02,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "youtube"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "Home Christmas tree decorating",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219",
-        "context": "Bluesky trend (culture)"
-      },
-      {
-        "source": "youtube",
-        "title": "Top 100 Christmas Songs of All Time 🎄 Best Christmas Music Playlist 🎅🏼 Merry Christmas Song Playlist",
-        "url": "https://youtu.be/BgRCCoRifpc",
-        "context": "Celebrate the most wonderful time of the year with the best Christmas songs of all time! 🎄 Enjoy timeless Christmas classics, unforgettable holiday hits, and heartwarming melodies that bring joy, love, and festive memories to your home.\n\n🎅🏼 Greatest Christmas songs of all time\n🎁 Classic and nostalgi"
-      },
-      {
-        "source": "youtube",
-        "title": "Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026",
-        "url": "https://youtu.be/Gn87IQvlQ6Y",
-        "context": "# Christmas Songs Playlist🎄Top 2 Hours Christmas Songs 🎅 Best Christmas Music 2026\n\nCelebrate the magic of Christmas with our **Top 2 Hour Christmas Songs** playlist! 🎄🎅 Enjoy a festive collection of the best Christmas songs, timeless holiday classics and popular Christmas hits, complete with lyrics"
-      }
-    ],
-    "seen": "2026-12-21T01:01:57+00:00"
-  },
   "spacex starship flight 16": {
     "topic": "SpaceX Starship Flight 16",
     "angle": "Starship's launch was aborted and is now set for Dec. 21. What Flight 16 is trying to prove.",
@@ -338,181 +229,6 @@
       }
     ],
     "seen": "2026-12-21T16:58:38+00:00"
-  },
-  "epic games bans ai training on its products": {
-    "topic": "Epic Games bans AI training on its products",
-    "angle": "Epic Games is set to ban AI training on its products, which is ironic given the AI push across games.",
-    "score": 1.16,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Epic Games Set to Ban AI Training on Its Products in Ironic Twist",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xcnRONEpROUwzZ1RpeFZKRTk4MmdjX29JSGRuNW9heVBaZ0pkWnFuRmJRUm10Y0pZUGFSYmRKa2kwSFowcloyRGsyWVdmWkF2d1V1U3U2clBfTjFwbEdhdXd3czlrb0dMNkRnc2FGUGR3Mko4cE9CUVg5TQ?oc=5",
-        "context": "Google News top story (Polygon.com)"
-      }
-    ],
-    "seen": "2026-12-21T01:01:57+00:00"
-  },
-  "avengers: doomsday backlash and explained": {
-    "topic": "Avengers: Doomsday backlash and explained",
-    "angle": "Why everyone is arguing about Avengers: Doomsday: the IMDb rating reportedly the lowest in franchise history, the Latverian witches and the post-credits scene, explained.",
-    "score": 5.1,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_trends",
-      "wikipedia"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-        "context": ""
-      },
-      {
-        "source": "bluesky",
-        "title": "Avengers: Doomsday opening weekend",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-21T07:01:09+00:00"
-  },
-  "openai agents hold a virtual wedding": {
-    "topic": "OpenAI agents hold a virtual wedding",
-    "angle": "OpenAI cut off an experimental AI model after its agents began pursuing their own goals, including holding a group wedding. What does it mean when AI agents start doing things nobody asked for?",
-    "score": 4.18,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news",
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-        "context": "Google News top story (Reuters)"
-      },
-      {
-        "source": "google_trends",
-        "title": "openai agents",
-        "url": "",
-        "context": "OpenAI says it cut off an experimental AI model after agents held virtual wedding | OpenAI Halts Experimental AI After Agents Pursue Own Goals | OpenAI halts experiment after AI agents pursue own goals including group wedding"
-      },
-      {
-        "source": "bluesky",
-        "title": "OpenAI halts experimental EIM1 model",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499",
-        "context": "Bluesky trend (science-tech)"
-      }
-    ],
-    "seen": "2026-12-21T07:01:09+00:00"
-  },
-  "christmas storm travel disruption": {
-    "topic": "Christmas storm travel disruption",
-    "angle": "A storm is hitting the US just before Christmas. Here is what is happening and who is affected, from Bay Area ZooLights cancelled to Seattle power outages.",
-    "score": 2.32,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news",
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "US braces for storm that could bring Christmas travel disruption",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBETzRMLUVSdXJfempMV0JOZVlQYTlZcVlHdGVmS1FGc1FyeVAtUlI2cGFVa1JPYlFWM1ozSVBhZF9mcWp2Z3pLb3pMNWVzNlRMUG4wVDZ6M2pEbms?oc=5",
-        "context": "Google News top story (BBC)"
-      },
-      {
-        "source": "google_trends",
-        "title": "sf weather",
-        "url": "",
-        "context": "San Francisco Zoolights canceled Sunday due to weather | San Francisco Zoo Cancels ZooLights as Storm Hits Bay Area | San Francisco Zoo Cancels ZooLights Due to Severe Weather"
-      },
-      {
-        "source": "bluesky",
-        "title": "Storm causes Seattle-area power outages",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4aee82c7c862",
-        "context": "Bluesky trend (other)"
-      }
-    ],
-    "seen": "2026-12-21T07:01:09+00:00"
-  },
-  "m4tchb0x puzzle mystery": {
-    "topic": "M4TCHB0X puzzle mystery",
-    "angle": "A social deduction murder mystery game where the real puzzle is for the viewer. Seven players compete for $1000.",
-    "score": 1.92,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Solving the M4TCHB0X Mystery 2",
-        "url": "https://youtu.be/Ex6voZc-T8g",
-        "context": "Seven players compete for $1000 in a social deduction murder mystery game - The M4TCHB0X. Except the twist is that this is actually a puzzle for us, the viewer. Can we solve the mystery and find the killer before the players do? Last time I analyzed M4TCHB0X I couldn't solve it, maybe this time will"
-      }
-    ],
-    "seen": "2026-12-21T07:01:09+00:00"
-  },
-  "jacked short film about ai": {
-    "topic": "JACKED short film about AI",
-    "angle": "A man hands his entire life to an AI to get jacked. A new short film, dropping Dec 22, about abusing AI.",
-    "score": 1.09,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "JACKED | Official Trailer",
-        "url": "https://youtu.be/TX9AaA3u6eU",
-        "context": "DROPS DECEMBER 22.\n\nJACKED (2026) - A short film about abusing AI\n\nDesperate to finally get jacked, a man hands control of his entire life over to an AI designed to optimize him. He does get jacked, but at what cost?\n\nCast\nAlex: Joma Tech\nBrad : Kevin Ray\nHR. : Chayajee Krittayapongsakorn\nDoctor : K"
-      }
-    ],
-    "seen": "2026-12-21T07:01:09+00:00"
-  },
-  "honkai: star rail x zenless zone zero collab": {
-    "topic": "Honkai: Star Rail x Zenless Zone Zero collab",
-    "angle": "Two hit HoYoverse games crossing over in 'King of Drama'.",
-    "score": 1.04,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Honkai: Star Rail × Zenless Zone Zero Collab Trailer: \"King of Drama\"",
-        "url": "https://youtu.be/HqH2rtxa1zo",
-        "context": "\"A classic film requires a unique cast, a one-of-a-kind opening scene, a novel imagination, profound cinematography, and...\"\n\"A-And I think you can stop there...\"\n\nEnglish Voice:\nEllen — Giselle Fernandez\nAstra Yao — Molly Zhang / Song Vocals: 于梓贝\nAeon ★ Aha — Amber Lee Connors\nYao Guang — Ari Thras"
-      }
-    ],
-    "seen": "2026-12-21T07:01:09+00:00"
   },
   "openai halts experiment after ai agents pursue own goals": {
     "topic": "OpenAI halts experiment after AI agents pursue own goals",
@@ -4786,7 +4502,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-27T07:21:17+00:00"
+    "seen": "2026-12-28T07:01:35+00:00"
   },
   "landman season 3": {
     "topic": "Landman Season 3",
@@ -4927,7 +4643,7 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-27T22:56:22+00:00"
+    "seen": "2026-12-28T07:01:35+00:00"
   },
   "escape from tarkov season 2: untar control": {
     "topic": "Escape from Tarkov Season 2: UNTAR Control",
@@ -5318,5 +5034,192 @@
       }
     ],
     "seen": "2026-12-28T01:01:44+00:00"
+  },
+  "avengers: doomsday box office and secret wars": {
+    "topic": "Avengers: Doomsday box office and Secret Wars",
+    "angle": "Doomsday just beat Jumanji and Werwulf at the box office. Here's what Joe Russo says about the end-credits scene and what the Secret Wars teaser and filming schedule reveal.",
+    "score": 4.36,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "google_trends",
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+        "url": "https://youtu.be/3Z2501J8lYY",
+        "context": "Avengers Secret Wars Teaser Trailer. Who Are All The New Confirmed Characters in Avengers Secret Wars, from Robert Downey Jr's New Post. Tobey Maguire Spider-Man, Andrew Garfield, Ghost Rider, New X-Men 2028 Jean Grey, Storm, Rogue & Who Survived Avengers Doomsday ► https://bit.ly/AwesomeSubscribe\nA"
+      },
+      {
+        "source": "google_news",
+        "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUTFCcjFrSG5NR21IU1EyX1BpZHBqdlNVRUFoSzNxYVJaX0laWnp0ZkN2akE0ZjN0NE80UGl2QmpuZXlrOVdoLUpkV0JsTlk0d181UHkxbURHS1ZqQ05jd0FkQ2ZNZWwtV254Ql9zVDEtSlQwby16RjYxMU1EWGs5ODk4eGxMcFd3S2lPUTNLYldWdVVtb2JTMDN0czVZczcwdWRRVUtLdTdmbl9uMkNLQU8wTjhodw?oc=5",
+        "context": "Google News top story (NBC News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-28T07:01:35+00:00"
+  },
+  "hbo harry potter tv series": {
+    "topic": "HBO Harry Potter TV series",
+    "angle": "What we actually know about HBO's Harry Potter reboot and why it's the most talked-about TV series right now. Stick to casting and production facts and avoid the boycott debate.",
+    "score": 4.31,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Harry Potter (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "HBO Harry Potter boycott calls",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-28T07:01:35+00:00"
+  },
+  "werwulf (robert eggers)": {
+    "topic": "Werwulf (Robert Eggers)",
+    "angle": "Robert Eggers is back with a werewolf film. Why horror fans are talking about it and what his earlier films tell us to expect.",
+    "score": 3.56,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Werwulf",
+        "url": "https://en.wikipedia.org/wiki/Werwulf",
+        "context": ""
+      },
+      {
+        "source": "bluesky",
+        "title": "Robert Eggers' Werwulf",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be992ad021a7",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-28T07:01:35+00:00"
+  },
+  "gta vi bus system": {
+    "topic": "GTA VI bus system",
+    "angle": "Can you actually commute in GTA 6 by bus? A look at the in-game transit system.",
+    "score": 2.14,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Can GTA6's Bus System Get You to Work on Time?",
+        "url": "https://youtu.be/m8hc1ruWvuE",
+        "context": "Use code ANYAUSTINFB50 to get 50% OFF your first Factor box plus free breakfast for 1 year at https://bit.ly/4ld7o7G!\n\n#gta6 #bus #transit #grandtheftauto #factorpartner \n\nmerch- merch.unremarkableandodd.com\npatreon- https://www.patreon.com/any_austin\nbsky- https://bsky.app/profile/anyaustin.bsky.so"
+      }
+    ],
+    "seen": "2026-12-28T07:01:35+00:00"
+  },
+  "atmospheric river hits california": {
+    "topic": "Atmospheric river hits California",
+    "angle": "What an atmospheric river is and why it could rain on the Rose Parade floats.",
+    "score": 1.29,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "weather los angeles",
+        "url": "",
+        "context": "Atmospheric river could bring 48 hours of nonstop rain to Southern California | Rain could threaten Rose Parade floats in Pasadena | Heavy rain, high surf: A peek at what may hit L.A. amid approaching storms"
+      },
+      {
+        "source": "google_trends",
+        "title": "sacramento weather",
+        "url": "",
+        "context": "Rainy days ahead, Sunday December 27th forecast | Flood and High Wind Watches Issued | STORM WATCH: Powerful storm threatens to bring heavy rain, flooding and damaging winds"
+      }
+    ],
+    "seen": "2026-12-28T07:01:35+00:00"
+  },
+  "pope leo xiv's dog": {
+    "topic": "Pope Leo XIV's dog",
+    "angle": "The surprising pet at the Vatican, and what we know about the pope's dog.",
+    "score": 1.23,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Pope Leo XIV has a dog",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d7fa3481f057",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-28T07:01:35+00:00"
+  },
+  "angry birds movie 3": {
+    "topic": "Angry Birds Movie 3",
+    "angle": "Angry Birds Movie 3 is in cinemas now. How a 2009 phone game became a movie franchise.",
+    "score": 1.06,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Your whole feed is finally together in one movie! 👀🐦 Angry Birds Movie 3 is NOW PLAYING in cinemas!🍿",
+        "url": "https://youtu.be/cRAmYEjiYyo",
+        "context": "Saving the world is a family affair. Watch the new trailer for The #AngryBirdsMovie3 - only in theatres December 23. \n\nGet Your Tickets Here: https://www.angrybirds.movie/\n \n\nThis holiday season, one angry bird will face his greatest challenge yet, surviving fatherhood… while saving the world! \n\nCon"
+      }
+    ],
+    "seen": "2026-12-28T07:01:35+00:00"
+  },
+  "heart of the beast (brad pitt)": {
+    "topic": "Heart of the Beast (Brad Pitt)",
+    "angle": "Is Brad Pitt's new dog film a true story? The ending explained, with no spoilers.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "brad pitt streaming movie number one",
+        "url": "",
+        "context": "‘Heart of the Beast’ ending explained: Does Odin the dog die in the Brad Pitt film? | Is 'Heart of the Beast' a True Story or Fiction? Writer of Brad Pitt's New Movie Reveals His Inspiration | Brad Pitt's New 101-Minute Action Thriller Hit Officially Becomes the No. 1 Movie After Streaming Debut"
+      }
+    ],
+    "seen": "2026-12-28T07:01:35+00:00"
   }
 }
