@@ -4547,7 +4547,7 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-28T08:16:59+00:00"
+    "seen": "2026-12-28T13:01:21+00:00"
   },
   "escape from tarkov season 2: untar control": {
     "topic": "Escape from Tarkov Season 2: UNTAR Control",
@@ -5215,5 +5215,108 @@
       }
     ],
     "seen": "2026-12-28T08:16:59+00:00"
+  },
+  "hbo harry potter series cast": {
+    "topic": "HBO Harry Potter series cast",
+    "angle": "Who's who in HBO's Harry Potter reboot: the big names reportedly joining the cast (Paapa Essiedu, John Lithgow, Janet McTeer, Nick Frost, Lox Pratt) and why fans are buzzing.",
+    "score": 6.01,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Harry Potter (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Paapa Essiedu",
+        "url": "https://en.wikipedia.org/wiki/Paapa_Essiedu",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Lox Pratt",
+        "url": "https://en.wikipedia.org/wiki/Lox_Pratt",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-28T13:01:21+00:00"
+  },
+  "avengers: doomsday / secret wars teaser characters": {
+    "topic": "Avengers: Doomsday / Secret Wars teaser characters",
+    "angle": "Every new character confirmed or rumoured for the next Avengers films, and what the teaser hints at.",
+    "score": 2.15,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+        "url": "https://youtu.be/3Z2501J8lYY",
+        "context": "Avengers Secret Wars Teaser Trailer. Who Are All The New Confirmed Characters in Avengers Secret Wars, from Robert Downey Jr's New Post. Tobey Maguire Spider-Man, Andrew Garfield, Ghost Rider, New X-Men 2028 Jean Grey, Storm, Rogue & Who Survived Avengers Doomsday ► https://bit.ly/AwesomeSubscribe\nA"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-28T13:01:21+00:00"
+  },
+  "bomb cyclone and nor'easter threaten the east coast": {
+    "topic": "Bomb cyclone and nor'easter threaten the East Coast",
+    "angle": "What is a 'bomb cyclone', and why is it about to hit holiday travel on the East Coast?",
+    "score": 2.09,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Possible bomb cyclone threatens East Coast",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
+        "context": "Bluesky trend (other)"
+      },
+      {
+        "source": "google_news",
+        "title": "Nor'easter brings snow, rain, gusty winds, could cause another holiday travel headache",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
+        "context": "Google News top story (CBS News)"
+      }
+    ],
+    "seen": "2026-12-28T13:01:21+00:00"
+  },
+  "waymo cars crowd a florida street": {
+    "topic": "Waymo cars crowd a Florida street",
+    "angle": "A homeowner stepped outside overnight and found nearly 30 driverless Waymos lined up on her street. Why did they gather there?",
+    "score": 1.4,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "waymo cars lined up florida",
+        "url": "",
+        "context": "A Florida homeowner stepped outside her house overnight to discover nearly 30 self-driving Waymo vehicles | Waymo Cars Crowd Florida Residential Street After Concert | About 30 driverless Waymo cars lined up outside a Miami home at 2am"
+      }
+    ],
+    "seen": "2026-12-28T13:01:21+00:00"
   }
 }

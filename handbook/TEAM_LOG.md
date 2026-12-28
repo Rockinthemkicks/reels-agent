@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-28 06:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: HBO Harry Potter series cast (rising), Avengers: Doomsday / Secret Wars teaser characters (rising), Bomb cyclone and nor'easter threaten the East Coast (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Manager] Finished — 2026-12-28 03:24 · Workflow weekly review
 • Did:
    – Weekly review of the team log
@@ -367,14 +375,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ```
 [Publisher] Finished — 2026-12-24 02:01 · Workflow 02
 • Did: posted "Santa Was a Real Man: The True Story of Saint Nicholas" to youtube, facebook, instagram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-24 00:29 · Workflow 01
-• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: Travis Scott GTA VI album track (early), Stockfish chess engine milestone (early), The Legend of Zelda live-action movie trailer (late)
-• Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
 
