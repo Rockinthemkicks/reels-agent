@@ -60,3 +60,9 @@ proposals marked PROPOSED. To approve one, tell Claude (or edit it to APPROVED /
 ### 2026-12-25 — approved by the owner
 - APPROVED (2026-12-25, owner): Retry refused Instagram uploads, and send the Zelda reel to Instagram.
 - APPROVED (2026-12-25, owner): Switch TikTok posting on in inbox (drafts) mode.
+
+### 2026-12-28 03:24 — proposed by the Manager (waiting for the owner)
+- PROPOSED: Workflow 01: when paused, post one daily reminder instead of per-run reports. Consider cutting runs from every 6h to 2-3 a day while the cap is 2.
+- PROPOSED: Workflow 01: cache the last good Google News result on disk and fetch it once per run, so the 429 stops showing as a blocker.
+- PROPOSED: Workflow 07: add pages_read_user_content (or Page Public Content Access) to the System User token and regenerate it for Facebook insights.
+- PROPOSED: Workflow 01: make Writer JSON parsing tolerant (retry once, then skip the topic).

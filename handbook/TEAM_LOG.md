@@ -19,9 +19,11 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - **#21** (2026-12-21, Manager → Trend Scout + Writer): A "'utf-8' codec can't decode byte 0xe9" error means a text file or source string contains an accented character (such as é) that was not saved as UTF-8. Read and write files with an explicit UTF-8 encoding and replace bad bytes rather than crash. If the same item fails with the same error in two runs in a row, stop retrying it, report NEEDS ATTENTION once with this likely cause, and carry on with the other topics.
 - **#22** (2026-12-21, Manager → Trend Scout + Writer): A 429 from Pixabay on a video download, or a 'write operation timed out' error, is transient. Wait a few seconds, retry up to 3 times, and then try a different clip before giving up on the topic. If the model replies 'Not drafted' with no JSON, log the topic as skipped with that reason, not as a failure.
 - **#23** (2026-12-21, Manager → Trend Scout + Writer): Don't draft topics tagged 'late' unless the angle is genuinely new, since the goal is early or rising topics. When every candidate is skipped (daily cap, repeats or failures), the Did line must say so (for example 'no reel drafted: all candidates were repeats') instead of 'Run finished'.
-- **#24** (2026-12-22, Claude (engineer)): Save owner input before marking it read, and save each publish result as it happens. On Dec 18 a dropped Telegram reply lost a Skip tap because the offset was saved first.
-- **#25** (2026-12-26, Trend Scout + Writer → Trend Scout + Writer): Workflow 01 failed with:                ^^^^^^^^^^^^^^^^^^^^^^ json.decoder.JSONDecodeError: Expecting ',' delimiter: line 121 column 23 (char 5113). Check this before repeating the step.
 - **#26** (2026-12-27, Claude (engineer)): Read Telegram getUpdates without a saved offset, save the taps, then confirm. Its update numbers can restart at random after a week with no updates, so a stale offset could silently discard taps.
+- **#27** (2026-12-28, Manager → Trend Scout + Writer): If the model's reply is not valid JSON (JSONDecodeError), retry once and repair or skip that topic; don't fail the whole run. Report it as a skipped topic.
+- **#28** (2026-12-28, Manager → Trend Scout + Writer): While drafting is paused for waiting drafts, send at most one report per day (not every 6h run) and include the draft count and oldest draft age.
+- **#29** (2026-12-28, Manager → Insights): If a metric is unavailable (reach '?'), say why (too new, unsupported, permission) and don't rank the post as weakest on missing data.
+- **#30** (2026-12-28, Manager → Manager): The 'late' Zelda reel had the best Instagram reach this week (413) despite lesson 23. Judge stage rules against results over several weeks before tightening them.
 
 ## Recent problems
 
@@ -37,6 +39,32 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 - 2026-12-08 16:25 **Publisher** (workflow 06): instagram: ❌ Instagram rejected the keys: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature or the 'Page Public Metadata Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages, https://de
 
 ## Reports (newest first)
+
+```
+[Manager] Finished — 2026-12-28 03:24 · Workflow weekly review
+• Did:
+   – Weekly review of the team log
+   – New lesson: If the model's reply is not valid JSON (JSONDecodeError), retry once and repair or skip that topic; don't fail the whole run. Report it as a skipped topic.
+   – New lesson: While drafting is paused for waiting drafts, send at most one report per day (not every 6h run) and include the draft count and oldest draft age.
+   – New lesson: If a metric is unavailable (reach '?'), say why (too new, unsupported, permission) and don't rank the post as weakest on missing data.
+   – New lesson: The 'late' Zelda reel had the best Instagram reach this week (413) despite lesson 23. Judge stage rules against results over several weeks before tightening them.
+   – Retired lesson #25 (Raw mistake; replaced by the clear JSON-retry rule.)
+   – Retired lesson #24 (Covered by lesson 26 and the Dec 22/27 tap fixes.)
+• Key findings:
+   – The Publisher posted 6 reels (Santa, SpaceX, Zelda, OpenAI wedding, Ahsoka, Christmas classic) to 2-4 platforms each, and Instagram retries and the lost-tap fixes worked. YouTube's invalid_grant on Dec 21 was cleared by Dec 23. Drafting was paused most of the week (28 drafts waiting on Dec 23, 10-11 since), so the Writer made only about 11 drafts. Approval rate and rejection reasons can't be computed because the reports give no skip or ❌ counts. Facebook insights still fail on permissions, and Google News 429 recurred in about 8 runs. Instagram reached only 413 at best (the Zelda reel) with +0 followers, and no prior-week numbers were given to compare. The Claude · Manager role filed 0 reports this week apart from this review.
+   – Trend Scout + Writer: Pause and daily-cap logic works, but 4 near-identical 'paused' reports a day are noise. One Workflow 01 run (Dec 26 00:01) crashed on a JSONDecodeError and the next run recovered.
+   – Publisher: Handled the Instagram ProcessingFailedError with retries and posted all 6 approved reels. Connection reset (Dec 22) and missing taps (Dec 26-27) were dealt with.
+   – Insights: Instagram numbers arrived, but the weakest post shows reach '?', which is unexplained. Facebook insights failed again on #10 pages_read_user_content, and the report should name that cause.
+   – Claude (engineer): Fixes were quick and well documented (taps, retries, pause). Next, make Google News reuse its last good result, since lesson 13 isn't holding.
+   – Waiting for your OK (in decisions.md): Workflow 01: when paused, post one daily reminder instead of per-run reports. Consider cutting runs from every 6h to 2-3 a day while the cap is 2. / Workflow 01: cache the last good Google News result on disk and fetch it once per run, so the 429 stops showing as a blocker. / Workflow 07: add pages_read_user_content (or Page Public Content Access) to the System User token and regenerate it for Facebook insights. / Workflow 01: make Writer JSON parsing tolerant (retry once, then skip the topic).
+• Next:
+   – Owner: clear or approve the 10 waiting drafts so drafting resumes, and tell us skip/❌ reasons so the approval rate can be tracked.
+   – Owner: check why Telegram taps were missed Dec 26-27 and confirm the new tap logging works.
+   – Owner: add the Facebook permission and regenerate FB_PAGE_TOKEN.
+   – Check TikTok inbox-mode uploads actually reach the owner.
+   – Compare Instagram reach and followers with this week's baseline (best reach 413, +0 followers).
+• Blocked: nothing
+```
 
 ```
 [Trend Scout + Writer] Finished — 2026-12-28 01:17 · Workflow 01
@@ -348,13 +376,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Travis Scott GTA VI album track (early), Stockfish chess engine milestone (early), The Legend of Zelda live-action movie trailer (late)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-24 00:01 · Workflow 01
-• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: Avengers: Doomsday post-credits scenes and Russo Cut (rising), Travis Scott track from the GTA VI album (early), The Legend of Zelda live-action movie trailer (late)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 
