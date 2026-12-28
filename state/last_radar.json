@@ -1,19 +1,8 @@
 {
-  "at": "2026-12-27T22:56:22+00:00",
+  "at": "2026-12-28T01:01:44+00:00",
   "ranked": [
     {
-      "topic": "Why is it called Boxing Day?",
-      "score": 5.69,
-      "stage": "rising",
-      "growth": 20.3,
-      "sources": [
-        "bluesky",
-        "wikipedia"
-      ],
-      "why": "It's a seasonal curiosity with broad appeal and a spike in interest. Generic holiday, shopping and sports footage covers it."
-    },
-    {
-      "topic": "Harry Potter HBO series",
+      "topic": "Harry Potter HBO series premiere",
       "score": 5.65,
       "stage": "rising",
       "growth": 19.8,
@@ -21,49 +10,89 @@
         "wikipedia",
         "youtube"
       ],
-      "why": "It has broad appeal and a fresh trailer. Generic castle, magic and owl stock footage would work. Keep it to the release and leave out the boycott controversy."
+      "why": "Huge broad appeal, a fresh trailer and weekly Sunday episodes, and it works with generic magic or castle stock footage."
     },
     {
-      "topic": "Avengers: Doomsday box office and Secret Wars teaser",
-      "score": 3.1,
+      "topic": "Why it's called Boxing Day",
+      "score": 3.25,
+      "stage": "early",
+      "growth": 20.3,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "A classic 'surprising origin' hook with broad appeal. Not a near-duplicate of the earlier boxing-sport drafts, but check recent drafts before using it."
+    },
+    {
+      "topic": "Bomb cyclone / nor'easter on the East Coast",
+      "score": 2.44,
       "stage": "rising",
-      "growth": 2.0,
+      "growth": 1.5,
       "sources": [
         "bluesky",
-        "google_news",
-        "youtube"
+        "google_news"
       ],
-      "why": "Marvel gets wide attention and the box-office result is a concrete fact. The cast details in the signals are speculative and would need careful fact-checking."
+      "why": "A timely weather explainer with broad appeal, easy to cover with generic storm footage. Needs a fact-check on the forecast details."
     },
     {
-      "topic": "ISS spacewalk coolant pump swap",
+      "topic": "Avengers: Doomsday / Secret Wars teaser buzz",
+      "score": 1.92,
+      "stage": "rising",
+      "growth": 1.9,
+      "sources": [
+        "bluesky",
+        "youtube"
+      ],
+      "why": "High interest, but much of the YouTube coverage is speculation, so the script must stick to confirmed facts."
+    },
+    {
+      "topic": "Atmospheric river in Southern California",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Space stories get strong curiosity and are easy to show with licensed space footage. The facts would need checking against the source."
+      "why": "A curiosity-driven science explainer tied to a current event, and easy to illustrate with rain and cloud stock footage."
     },
     {
-      "topic": "Salman Khan 'Monster' title glimpse",
-      "score": 1.19,
-      "stage": "late",
-      "growth": 52.3,
+      "topic": "Gmail losing two features in January",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Useful to many people. The signal gives no details, so the features must be confirmed from the source before writing."
+    },
+    {
+      "topic": "Star Citizen Alpha 5.0: New Horizons",
+      "score": 1.21,
+      "stage": "early",
+      "growth": 1.7,
       "sources": [
         "youtube"
       ],
-      "why": "It has huge view counts and clear facts: title, birthday reveal, release date and cast. Stock footage is limited, so it would rely on generic cinema visuals."
+      "why": "A curiosity hook about a famously long development, though the signals have few facts and the trailer footage can't be used."
     },
     {
-      "topic": "Star Wars: Knights of the Old Republic remake",
-      "score": 1.0,
+      "topic": "iPhone 20 Pro rumours",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.5,
       "sources": [
-        "google_trends"
+        "google_news"
       ],
-      "why": "It's a popular game franchise with a fresh interview. The signal gives little detail, so more facts would be needed."
+      "why": "Broad tech appeal and easy to show with generic phone footage. It's a rumour, so it must be labelled clearly."
+    },
+    {
+      "topic": "Brawl Stars free Brawl Pass Plus event",
+      "score": 0.96,
+      "stage": "late",
+      "growth": 12.8,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A big view count and a clear hook, but it's niche to gamers and the facts in the signal are thin."
     }
   ]
 }

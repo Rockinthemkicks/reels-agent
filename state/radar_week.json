@@ -4734,7 +4734,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-27T07:21:17+00:00"
+    "seen": "2026-12-28T01:01:44+00:00"
   },
   "avengers: doomsday and secret wars teaser buzz": {
     "topic": "Avengers: Doomsday and Secret Wars teaser buzz",
@@ -4882,7 +4882,7 @@
         "context": "Bluesky trend (entertainment)"
       }
     ],
-    "seen": "2026-12-27T14:41:51+00:00"
+    "seen": "2026-12-28T01:01:44+00:00"
   },
   "possible bomb cyclone on the us east coast": {
     "topic": "Possible bomb cyclone on the US East Coast",
@@ -5171,5 +5171,152 @@
       }
     ],
     "seen": "2026-12-27T22:56:22+00:00"
+  },
+  "harry potter hbo series premiere": {
+    "topic": "Harry Potter HBO series premiere",
+    "angle": "Harry Potter is back as a long-form HBO series. Why it gets a full season per book, and what the format lets it add that the films cut. Keep it about the show and the books, not the young cast.",
+    "score": 5.65,
+    "stage": "rising",
+    "sources": [
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Harry Potter (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
+        "url": "https://youtu.be/DgVW9W2AfUk",
+        "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
+      }
+    ],
+    "seen": "2026-12-28T01:01:44+00:00"
+  },
+  "bomb cyclone / nor'easter on the east coast": {
+    "topic": "Bomb cyclone / nor'easter on the East Coast",
+    "angle": "What is a 'bomb cyclone'? The pressure drop that qualifies a storm, and why it's heading for holiday travel.",
+    "score": 2.44,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Potential nor'easter could cause another holiday travel headache",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVnVlMGdobXluTlUzdDFMLURCdjc5ODgxOU5QOEN5TnRITUR3bl9wUTg3TUY1cnFXTW0zbmVPWTIwbU5TUVJhanZzWVZkOXVuc0lzRjRUaVYzUzhmTUM5bk90WGdLa2RJeFhTemp5emVhWXdHeDltdll5c3RYam1SX2RuWGdLUTJYTFU4b0JTTmxzWFE?oc=5",
+        "context": "Google News top story (CBS News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Possible bomb cyclone threatens East Coast",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-28T01:01:44+00:00"
+  },
+  "atmospheric river in southern california": {
+    "topic": "Atmospheric river in Southern California",
+    "angle": "What is an atmospheric river, the 'river in the sky' that can drop 48 hours of rain?",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Atmospheric river could bring 48 hours of nonstop rain to Southern California",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GaXBQUTZmVG1URTE0QjJUbklmMjhOcUpZYVFjN3Q1TnIwQzJ6dm9vcWRxazdadTVOUnZiUjdnT1pHTHR1Mzl6N2NEVktJVjdFaTlIOHdkbFF3LXEwbVQzTzVVR1Y3RW43TDk00gFwQVVfeXFMTjJPdnBQcmtSYTd5SldKQ3BsaW9ONk9LWllnN1NDTjhpeXlLOU5Ra2pMRHRFLU1GSVFEME1JdXN0QmhSTU9VTW5KTXpFWXRKS1YyMlktUUNVcGE0T280bnd0RkNubWVnN3pXTDFGa2g3SQ?oc=5",
+        "context": "Google News top story (KTLA)"
+      }
+    ],
+    "seen": "2026-12-28T01:01:44+00:00"
+  },
+  "gmail losing two features in january": {
+    "topic": "Gmail losing two features in January",
+    "angle": "Gmail is dropping two features in January. Here's what's going away and what to do before it does.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Gmail to Lose Two Features in January",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CNktrR3FfVEhuSldWSWtQQkNDNXQ2X1lQSVVqd0V1bUR1S0gya291U29mcmdRVXNsck1uRG5ORVgyai1pYXlNUk5wUldlNjFDd0xLTXFkb0ZNVWl2b2pyS01mX0Y1bzE4SUh5dmwzbTlOUQ?oc=5",
+        "context": "Google News top story (MacRumors)"
+      }
+    ],
+    "seen": "2026-12-28T01:01:44+00:00"
+  },
+  "star citizen alpha 5.0: new horizons": {
+    "topic": "Star Citizen Alpha 5.0: New Horizons",
+    "angle": "Star Citizen, the most crowdfunded game ever, drops a trailer for Alpha 5.0. Why it's still in alpha after all these years.",
+    "score": 1.21,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Star Citizen - Official Alpha 5.0: New Horizons Trailer",
+        "url": "https://youtu.be/hWp2zpKZycY",
+        "context": "Check out the latest trailer for Star Citizen for a peek at what's coming to Alpha 5.0: New Horizons for the multiplayer space-trading combat simulation game. Alpha 5.0: New Horizons brings a fully realized planet, six foundational technology pillars, redesigned mission systems, a new narrative thre"
+      }
+    ],
+    "seen": "2026-12-28T01:01:44+00:00"
+  },
+  "iphone 20 pro rumours": {
+    "topic": "iPhone 20 Pro rumours",
+    "angle": "The iPhone 20 Pro is rumoured to be wider with a bigger battery. What the leak says and why it matters.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU3R5ZDJwNE1mSnNfZG1rMkFPNHhkUTVmUWZXdzJBMC1oT1R2T3YwLUhXU05sbUwyc3FJa3dqVXN2UXpQLXphSzRTSENra1JidHBRTmZweTBLS1hqdm9iVjlwV0hFamdGTUJiYjRiQmNOOUJvUVZ1ZGRjREpkNTRVY2l5NkNEM0lWZEhn?oc=5",
+        "context": "Google News top story (MacRumors)"
+      }
+    ],
+    "seen": "2026-12-28T01:01:44+00:00"
+  },
+  "brawl stars free brawl pass plus event": {
+    "topic": "Brawl Stars free Brawl Pass Plus event",
+    "angle": "Supercell's Brawlidays event gives everyone a free Brawl Pass Plus if the community hits its goal.",
+    "score": 0.96,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "A FREE BRAWL PASS PLUS FOR EVERYONE!",
+        "url": "https://youtu.be/7xflJplL4No",
+        "context": "🎫 A FREE BRAWL PASS PLUS FOR EVERYONE! 🎫\n\nAlready bought a Brawlidays Pass? You'll get extra rewards if the community reaches the goal!\n\n💎 Brawl Pass → 200 Gems + a Brawl Pass Plus upgrade\n💰 Brawl Pass Plus → a Mega Bundle with 500 Gems + 3000 Coins + 3000 Power Points\n✅ And you'll still get the bun"
+      }
+    ],
+    "seen": "2026-12-28T01:01:44+00:00"
   }
 }

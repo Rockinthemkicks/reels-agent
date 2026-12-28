@@ -39,6 +39,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-27 18:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Harry Potter HBO series premiere (rising), Why it's called Boxing Day (early), Bomb cyclone / nor'easter on the East Coast (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-27 15:56 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Why is it called Boxing Day? (rising), Harry Potter HBO series (rising), Avengers: Doomsday box office and Secret Wars teaser (rising)
@@ -346,14 +354,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-23 16:45 · Workflow 01
 • Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: The Legend of Zelda movie trailer (late), Avengers: Doomsday directors say 'these are kids' movies' (rising), Home Alone is Disney+'s No. 1 holiday movie (early)
-• Next: waiting for your ✅ / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-23 12:01 · Workflow 01
-• Did: no reel drafted this run: paused, 28 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: Russo brothers and Avengers: Doomsday (rising), The Legend of Zelda live-action movie trailer (late), Anything But Ghosts trailer (early)
 • Next: waiting for your ✅ / ❌ in Telegram
 • Blocked: nothing
 ```
