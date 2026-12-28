@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-28 12:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Avengers: Doomsday post-credits and Secret Wars teaser (rising), Harry Potter TV series (early), Bing Crosby hits No. 1 on the US album chart after 69 years (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-28 06:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: HBO Harry Potter series cast (rising), Avengers: Doomsday / Secret Wars teaser characters (rising), Bomb cyclone and nor'easter threaten the East Coast (rising)
@@ -369,12 +377,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – top trends: Joe Russo says Avengers: Doomsday is a kids' movie (rising), Stockfish chess engine milestone (early), The Legend of Zelda live-action movie trailer (late)
    – skipped "Joe Russo says Avengers: Doomsday is a kids' movie" as a repeat of "Avengers: Doomsday reactions and Doctor Doom theories / Avengers: Doomsday opening / Avengers: Doomsday and the road to Secret Wars"
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-24 02:01 · Workflow 02
-• Did: posted "Santa Was a Real Man: The True Story of Saint Nicholas" to youtube, facebook, instagram
 • Blocked: nothing
 ```
 

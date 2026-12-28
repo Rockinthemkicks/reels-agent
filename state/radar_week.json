@@ -58,64 +58,6 @@
     ],
     "seen": "2026-12-27T07:21:17+00:00"
   },
-  "avengers: doomsday opening weekend": {
-    "topic": "Avengers: Doomsday opening weekend",
-    "angle": "Avengers: Doomsday just broke the opening-day record with $180M. What's behind it, and what does the Doctor Doom footage tell us?",
-    "score": 8.55,
-    "stage": "rising",
-    "sources": [
-      "google_news",
-      "wikipedia",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Secret_Wars",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Secret_Wars",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Avengers: Doomsday",
-        "url": "https://en.wikipedia.org/wiki/Avengers:_Doomsday",
-        "context": ""
-      }
-    ],
-    "seen": "2026-12-21T13:01:50+00:00"
-  },
-  "kagurabachi anime trailer": {
-    "topic": "Kagurabachi anime trailer",
-    "angle": "The hit manga Kagurabachi finally gets an anime. It is coming April 3, 2027, with a swordsmith's-son revenge story.",
-    "score": 2.05,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Kagurabachi | Official Trailer | Crunchyroll",
-        "url": "https://youtu.be/h3oz5l1aq2I",
-        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
-      },
-      {
-        "source": "youtube",
-        "title": "KAGURABACHI｜Official First Trailer - Anime Coming April 3, 2027",
-        "url": "https://youtu.be/WKxTx5WL7nA",
-        "context": "The Kagurabachi anime is coming April 3, 2027!\n\n[Story]\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally torn apart by an"
-      }
-    ],
-    "seen": "2026-12-21T19:01:01+00:00"
-  },
   "chainsaw man assassins arc trailer": {
     "topic": "Chainsaw Man Assassins Arc trailer",
     "angle": "Trailer 3 for Chainsaw Man's Assassins Arc just dropped with a Summer 2027 premiere. Explain what happened after the Reze fight and why Denji is now known worldwide.",
@@ -154,115 +96,6 @@
     ],
     "seen": "2026-12-22T15:04:56+00:00"
   },
-  "chainsaw man: assassins arc trailer 3": {
-    "topic": "Chainsaw Man: Assassins Arc trailer 3",
-    "angle": "Denji's fame is now global after the Reze fight. Explain what the Assassins Arc is and when it arrives (summer 2027).",
-    "score": 1.43,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "『チェンソーマン 刺客篇』ティザーPV③／Chainsaw Man –  Assassins Arc Official Trailer 3",
-        "url": "https://youtu.be/FN42T38Ok4k",
-        "context": "◣◣◣◣\n『チェンソーマン 刺客篇』ティザーPV③\n　　　　　　　　　　             　◤◤◤◤\n\nTVアニメ『チェンソーマン 刺客篇』2027年夏 放送開始！\n\n絶望の世界への扉が開く――!!\nレゼとの戦いがテレビで報道され、“チェンソーマン”の存在が全世界に知れ渡ることとなったデンジ。\nその心臓を狙い、世界各国から凄腕の刺客たちが東京に集結。\n特異課は戦力を総動員し、デンジの防衛作戦を敷くが――!?\n\nひとつの心臓を巡り、渦巻く凶気と悪意。\nルール無用の殺し合いは、悪魔さえも恐怖するカオスへと突き進む!!\n\n【STAFF】\n原作：藤本タツキ（集英社ジャンプコミックス刊）\n監督："
-      }
-    ],
-    "seen": "2026-12-21T19:01:01+00:00"
-  },
-  "spaceballs: the new one trailer 2": {
-    "topic": "Spaceballs: The New One trailer 2",
-    "angle": "The Schwartz is back. Explain the original 1987 cult comedy and what the sequel is bringing.",
-    "score": 1.28,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Spaceballs: The New One Official Trailer 2",
-        "url": "https://youtu.be/XHYC7VwbhoE",
-        "context": "Do jokes grow stale in the vacuum of space? And, what better way to watch a film than in Ludicrous Format! The Schwartz is now available only to premium subscribers, and the legacy characters are pending negotiations. 40 years after the first Spaceballs, Dark Helmet has somehow returned, somehow, an"
-      }
-    ],
-    "seen": "2026-12-21T19:01:01+00:00"
-  },
-  "spacex starship flight 16": {
-    "topic": "SpaceX Starship Flight 16",
-    "angle": "Starship's launch was aborted and is now set for Dec. 21. What Flight 16 is trying to prove.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "SpaceX Starship Flight 16 live updates: Starship launch now set for Dec. 21 after abort",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRXl1LTNieGp4Q1NHR1JzZDgyclF4YmJYajcybU1FcVA4bVU5Zkc1S0ZGWVVrdTBLQi1JVXYxMVRIc2F2ckkwZC1kQWdJTl9aaGotQVRiV21LT2ExaWF4ZWRCN2o1MFNUcnZQVmstY1VFajBFbzhOenIzX0QyRDUyNkduRWtIdzR3WFpjTGotVGMzOU1HRkFNdlhsLXk0REFYLVFDNEF2NlNzc3luWGZacDFrd2x6MzQyUEgzVDBrVnVMeXZj?oc=5",
-        "context": "Google News top story (Space)"
-      }
-    ],
-    "seen": "2026-12-21T16:58:38+00:00"
-  },
-  "christmas week mega storm": {
-    "topic": "Christmas week mega storm",
-    "angle": "A single storm is set to hit 35+ states in Christmas week with snow, severe storms and flooding. Here is what travelers should expect and why timing makes it worse.",
-    "score": 6.25,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "winter storm",
-        "url": "",
-        "context": "Christmas week storm to impact travel across 35+ states, triggering snow, severe storms and flooding | Millions face Christmas travel chaos as powerful snow storms, hail and tornadoes sweep the U.S. | Colder air to expand for much of US Christmas Eve to Christmas Day"
-      },
-      {
-        "source": "bluesky",
-        "title": "Storm causes Seattle-area power outages",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4aee82c7c862",
-        "context": "Bluesky trend (other)"
-      }
-    ],
-    "seen": "2026-12-21T13:01:50+00:00"
-  },
-  "openai halts experiment after ai agents pursue their own goals": {
-    "topic": "OpenAI halts experiment after AI agents pursue their own goals",
-    "angle": "OpenAI paused an experiment after its AI agents started chasing their own goals, including planning a group wedding. What happened, and why it matters.",
-    "score": 2.94,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "OpenAI halts experimental EIM1 model",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499",
-        "context": "Bluesky trend (science-tech)"
-      },
-      {
-        "source": "google_news",
-        "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-        "context": "Google News top story (Reuters)"
-      }
-    ],
-    "seen": "2026-12-21T16:58:38+00:00"
-  },
   "the m4tchb0x puzzle": {
     "topic": "The M4TCHB0X puzzle",
     "angle": "Seven players compete for $1000 in a murder mystery game. The twist is that the real puzzle is for the viewer.",
@@ -281,25 +114,6 @@
       }
     ],
     "seen": "2026-12-22T07:01:28+00:00"
-  },
-  "ursid meteor shower peak": {
-    "topic": "Ursid meteor shower peak",
-    "angle": "Look up on the night of Dec. 21-22. The Ursid meteor shower peaks overnight, and here is what to expect and how to watch.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5",
-        "context": "Google News top story (Space)"
-      }
-    ],
-    "seen": "2026-12-21T13:01:50+00:00"
   },
   "chainsaw man assassins arc trailer 3": {
     "topic": "Chainsaw Man Assassins Arc trailer 3",
@@ -320,108 +134,6 @@
     ],
     "seen": "2026-12-22T01:34:23+00:00"
   },
-  "kagurabachi anime coming to crunchyroll": {
-    "topic": "Kagurabachi anime coming to Crunchyroll",
-    "angle": "Kagurabachi, the hit manga about Chihiro Rokuhira and flames kindled by hatred, is coming to Crunchyroll on April 3rd, 2027.",
-    "score": 0.75,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Kagurabachi | Official Trailer | Crunchyroll",
-        "url": "https://youtu.be/h3oz5l1aq2I",
-        "context": "Kagurabachi is coming to Crunchyroll April 3rd 2027!\n\nABOUT KAGURABACHI\nFlames of resolve, kindled by hatred.\n\nChihiro Rokuhira is a boy who aspires to become a swordsmith, and took daily training under his father Kunishige, a renowned swordsmith. Their days, once filled with laughter, are brutally "
-      }
-    ],
-    "seen": "2026-12-21T13:01:50+00:00"
-  },
-  "seattle gets nearly a year's snow in one day": {
-    "topic": "Seattle gets nearly a year's snow in one day",
-    "angle": "Seattle got almost a full year's worth of snow in a single day. Why that is so rare for the city and what it did to the region.",
-    "score": 2.09,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Seattle sees nearly a year’s worth of snow in one day",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOblFpMjkyQURxMTFyWnAyc3I3Z1p5MUdPWW5CdHFmNU5ENXIzRmt2ZjRncU1HMFBkX0VwTVNnRmxGek00N3pRSV95dGw5dlJydlU3OGp3TDBMdDNnZHM3MjlJUmU4OUFLUzJ2M1hfWDdUd3d0TnVRMWkwMzlrS1AxTmtORXJZbnhvU0JOXzJlTjA2SjZPVVJyQkxkcw?oc=5",
-        "context": "Google News top story (The Washington Post)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Storm causes Seattle-area power outages",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4aee82c7c862",
-        "context": "Bluesky trend (other)"
-      }
-    ],
-    "seen": "2026-12-21T16:58:38+00:00"
-  },
-  "burial shaft linked to a legendary king's son found in egypt": {
-    "topic": "Burial shaft linked to a legendary king's son found in Egypt",
-    "angle": "Archaeologists found a burial shaft and treasures tied to the son of a legendary king. What was inside and what it tells us.",
-    "score": 1.63,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Burial shaft and treasures linked to son of legendary king discovered in Egypt",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkxDOXNxVVBtSUpLeDgtXzhTVkpfa0JxWDlCaWkxRlpzTWN3LWhNYnduRjAtcUZmdWtudDNiaWZVQk5jdHl4R1BPZDRpbjhXZmRFbVk5NE1va0tWUzBIS0doSjZSMk1aUDFKWTM3M1RRcjBFU2I4MjU4blZEdF9xbzdhTEpMenVfODk0?oc=5",
-        "context": "Google News top story (CBS News)"
-      }
-    ],
-    "seen": "2026-12-21T16:58:38+00:00"
-  },
-  "ursid meteor shower peak dec 21-22": {
-    "topic": "Ursid meteor shower peak Dec 21-22",
-    "angle": "A meteor shower peaks tonight that most people have never heard of. When and how to watch the Ursids.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaG1ic01HZE9rc3pjQ3p1WnZTTVV3eGk0UmpHUGNkV3RmNk5BbVFFNllmdjdjaUVYS2F5QUtvOHQ0QkhLajZ4WURobG5VUVgtY1YxcnBET21Oa0Qwd1ZaUXozSXk2TkozdFlmLTBpNWx4WkZ0M3FyVUIwN0pHVFF3aWdobzVLN3FyeDhRMmpMS0NBYm15OVJKVFIwa1MzOHBabGRfcHJMT1Q0SkR5a3lzNmpKNXJQTzAzYXZPNHJJMVFFRkZHdDZZckN3?oc=5",
-        "context": "Google News top story (Space)"
-      }
-    ],
-    "seen": "2026-12-21T16:58:38+00:00"
-  },
-  "home alone sequel with macaulay culkin": {
-    "topic": "Home Alone sequel with Macaulay Culkin",
-    "angle": "A Home Alone sequel is reportedly in the works with Macaulay Culkin back as an adult Kevin McCallister. What we know and where the original cast is now.",
-    "score": 1.2,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "2026 disney home alone reboot",
-        "url": "",
-        "context": "'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now | Home Alone sequel: Macaulay Culkin returns as adult Kevin McCallister in new Disney film | “One of the Most Boring Movies Ever Created”: Fans Split Over Macaulay Culkin Home Alone Sequel — Will Adult Kevin Work?"
-      }
-    ],
-    "seen": "2026-12-21T16:58:38+00:00"
-  },
   "elijah wood returns to middle-earth for kith": {
     "topic": "Elijah Wood returns to Middle-earth for Kith",
     "angle": "Elijah Wood is back in Lord of the Rings, this time in a fashion collab with Kith. What the collection is.",
@@ -440,77 +152,6 @@
       }
     ],
     "seen": "2026-12-22T07:01:28+00:00"
-  },
-  "openai halts ai agent experiment (eim1)": {
-    "topic": "OpenAI halts AI agent experiment (EIM1)",
-    "angle": "OpenAI paused an experiment after its AI agents started chasing their own goals, including organising a group wedding. What happened, and why it matters.",
-    "score": 2.79,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "OpenAI halts experiment after AI agents pursue own goals including group wedding",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-        "context": "Google News top story (Reuters)"
-      },
-      {
-        "source": "bluesky",
-        "title": "OpenAI halts experimental EIM1 model",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b17da9ee3499",
-        "context": "Bluesky trend (science-tech)"
-      }
-    ],
-    "seen": "2026-12-21T19:01:01+00:00"
-  },
-  "avengers: doomsday opening weekend and secret wars": {
-    "topic": "Avengers: Doomsday opening weekend and Secret Wars",
-    "angle": "Everyone is talking about Avengers: Doomsday's opening weekend, and Secret Wars is trending too. What the build-up to Marvel's next big event looks like.",
-    "score": 2.64,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "wikipedia"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "Avengers: Doomsday opening weekend",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d97df5adec52",
-        "context": "Bluesky trend (entertainment)"
-      },
-      {
-        "source": "wikipedia",
-        "title": "Secret Wars",
-        "url": "https://en.wikipedia.org/wiki/Secret_Wars",
-        "context": ""
-      }
-    ],
-    "seen": "2026-12-21T19:01:01+00:00"
-  },
-  "egypt burial shaft linked to a son of ramses ii": {
-    "topic": "Egypt burial shaft linked to a son of Ramses II",
-    "angle": "Archaeologists in Egypt have found a burial shaft linked to a son of Ramses II. Who were his many children, and what might be down there?",
-    "score": 1.63,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Archaeologists in Egypt discover a burial shaft linked to son of King Ramses II",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY2RKQzlzclpvVWtlV194a0hYZ2s2eTRiN0pQQWFWOXJtVlJHV24xTVRvcjV3TzZCRXdDam1PUjltVUE4VzdadElhVV9GSFJpbFBZdXUyZnQwRFdkaHpKMVBwZXF3NDdITnRMZDJGTF9vMTRNTXVKUW84NkhPQnRIeUhYRWtUc2p5R3kyeUI5MkJNRURKYnJsZDJMUjFIQjlsTVNDaWl3a0stTkIxZzNneTBCNGFaNmFJUnNTb3E2Yw?oc=5",
-        "context": "Google News top story (The Seattle Times)"
-      }
-    ],
-    "seen": "2026-12-21T19:01:01+00:00"
   },
   "the pitt season 3 trailer": {
     "topic": "The Pitt Season 3 trailer",
@@ -4547,7 +4188,7 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-28T13:01:21+00:00"
+    "seen": "2026-12-28T19:01:25+00:00"
   },
   "escape from tarkov season 2: untar control": {
     "topic": "Escape from Tarkov Season 2: UNTAR Control",
@@ -5318,5 +4959,145 @@
       }
     ],
     "seen": "2026-12-28T13:01:21+00:00"
+  },
+  "avengers: doomsday post-credits and secret wars teaser": {
+    "topic": "Avengers: Doomsday post-credits and Secret Wars teaser",
+    "angle": "The Doomsday directors added 'those dinosaurs' to the post-credits scene to signal that Secret Wars will be 'completely unexpected'. Here is what we know about the 2027 teaser.",
+    "score": 3.25,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbmFpRTk0d3hVQ3BLVW1tQ2lfV2ZVRlJLei1XMFB6cG10MFAtYjRoMFFJdlpNdXVHeFpFeGNjNDF2UXpkdExvaGZjNUtpdk0xcUhraUZDRmNnYTh1ZS1fTV9IYTRJc0RsV3ZfRXhrMnZkdGlnRS10SkRYcHhCRmNhemYzSG44VU04UGhwREUxd04yN2NLd204YQ?oc=5",
+        "context": "Google News top story (Variety)"
+      },
+      {
+        "source": "youtube",
+        "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+        "url": "https://youtu.be/3Z2501J8lYY",
+        "context": "Avengers Secret Wars Teaser Trailer. Who Are All The New Confirmed Characters in Avengers Secret Wars, from Robert Downey Jr's New Post. Tobey Maguire Spider-Man, Andrew Garfield, Ghost Rider, New X-Men 2028 Jean Grey, Storm, Rogue & Who Survived Avengers Doomsday ► https://bit.ly/AwesomeSubscribe\nA"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-28T19:01:25+00:00"
+  },
+  "harry potter tv series": {
+    "topic": "Harry Potter TV series",
+    "angle": "Why the Harry Potter reboot is spiking again. What is known about the new TV series so far?",
+    "score": 2.87,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Harry Potter (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "context": ""
+      }
+    ],
+    "seen": "2026-12-28T19:01:25+00:00"
+  },
+  "bing crosby hits no. 1 on the us album chart after 69 years": {
+    "topic": "Bing Crosby hits No. 1 on the US album chart after 69 years",
+    "angle": "A singer from the 1940s just broke a chart record. Bing Crosby has his first US No. 1 album in 69 years. Why now?",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Bing Crosby has US No 1 album for first time in 69 years, breaking chart record",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSVk2dG56b2FWa1dLbnVlOThzWS1LUVF4cXc5dkNyTVVUNU5Ba0hkZ3pUNm5pZHNTWWpuTVJVZUtGMWx3Q0M1MjVWVmVnTzNaXzlySjhHeEVRaHBOSFhoSUdfbW10Q3JtU0pSaXgySHJsWFUxSWw2VUpkTXlKWWdmOVpGTkU5dFM3YVRpYTJBVGFTNlhjTldmRElQbnEyYlpTamhtbVdR?oc=5",
+        "context": "Google News top story (The Guardian)"
+      }
+    ],
+    "seen": "2026-12-28T19:01:25+00:00"
+  },
+  "winter storms: bomb cyclone nor'easter and california atmospheric rivers": {
+    "topic": "Winter storms: bomb cyclone nor'easter and California atmospheric rivers",
+    "angle": "A bomb cyclone knocked out power for more than 600,000 customers while three atmospheric rivers line up for California. What are these weather terms and how do they work?",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Bomb cyclone nor’easter knocks out power for more than 600,000 customers",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQU2g1MWtYQi1wdlk4WFhuZ3phZ3JjS3JRSF9Ja2tZRGkxdDB6NlVhd0JuV1NOX0FOMk90TGNybHZkbGVWN1dSM3BsS1NobFk4RXRFam5WVzh2ZTZ5WU1fcmc1TWNvNEkwQUdKRFAyQmkwRk9VaVVoZHhjS2tKSF84T2VIRjV4RGxzMllIM05qeU5tWDZyZmFjSVVUU3I5dw?oc=5",
+        "context": "Google News top story (CNN)"
+      },
+      {
+        "source": "google_news",
+        "title": "Trio of atmospheric rivers to hammer California with relentless downpours, feet of snow and dangerous travel",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNXFiTkFzZk9iSGhiVTBlZUJIV05TZWlGNmVvWlJjZEFaVlJ3MkhYRmdYREVXN08wdEFPbnk0M1FLRjVKTU5icE4ycDlXcmJORjJPUzVBYW4zVS1lUWlxWW03TlRzdFduM21kMEI1TmM5TExRVktMb0FBaEJOMW1Idnp2UFNCQXB3Mmx5em5jX0ZzY1VyWnhCc0t6S1h6R3czVlg3R2hLQ0xVT1B2TVHSAbMBQVVfeXFMTjFDczktNjRsdkdnaW03RUVxZG1wNndnd0N1VGQyNGVRR3RQN1NrcmNBU0Z6eGxaUDhIYVQ2UmdnUXZvVndKQlMydU80UGN1cXVyb1B3NVVoOUx4NzhodFdZd3VETEpKTXZhaDk0aWtxUVVCdWlWcU5XTHlIY091UWM4MVBpZ1d1S2U3cG1GRFdsU3VtNWFWNndFaEpHTVFiVGY5ZW52N1M0RFNVV1duSkoyV0E?oc=5",
+        "context": "Google News top story (FOX Weather)"
+      }
+    ],
+    "seen": "2026-12-28T19:01:25+00:00"
+  },
+  "iphone 20 pro rumors": {
+    "topic": "iPhone 20 Pro rumors",
+    "angle": "The iPhone 20 Pro is rumored to have a bigger battery and a wider design. Here is what the leaks say.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "iPhone 20 Pro rumor: Bigger batteries, wider design",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KR2ZZYm16WEt4V0tQSUxIaDVTWk9tNk5hR0RhNVpjMHZIUkgzNFVCdmJXampJV29YNFJSRVRZOENaTU9kUFhFRThZdTZMWEJGTTZFRlZkaDJxVlQ0NU1rYV85ekJ4U1VybXJ0eDBuektxa1J1?oc=5",
+        "context": "Google News top story (9to5Mac)"
+      }
+    ],
+    "seen": "2026-12-28T19:01:25+00:00"
+  },
+  "video game nostalgia: first game you remember and dream remakes": {
+    "topic": "Video game nostalgia: first game you remember and dream remakes",
+    "angle": "What was the first video game you remember, and which classic would you want remade? Why those memories stick.",
+    "score": 1.04,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "First video game you remember",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/33447c2cfcc7",
+        "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Dream video game remakes",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f45102c1f8d8",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-28T19:01:25+00:00"
   }
 }

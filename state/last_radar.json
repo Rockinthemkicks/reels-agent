@@ -1,58 +1,77 @@
 {
-  "at": "2026-12-28T13:01:21+00:00",
+  "at": "2026-12-28T19:01:25+00:00",
   "ranked": [
     {
-      "topic": "HBO Harry Potter series cast",
-      "score": 6.01,
-      "stage": "rising",
-      "growth": 15.1,
-      "sources": [
-        "bluesky",
-        "wikipedia"
-      ],
-      "why": "Several cast pages are spiking at once and the franchise has huge broad appeal. The signals give names only, so roles must be verified. Skip the boycott angle and check it against the last 7 days of drafts."
-    },
-    {
-      "topic": "Avengers: Doomsday / Secret Wars teaser characters",
-      "score": 2.15,
-      "stage": "rising",
-      "growth": 1.6,
-      "sources": [
-        "bluesky",
-        "youtube"
-      ],
-      "why": "It has broad fan interest and active chatter on both YouTube and Bluesky. Rumours must be labelled as unconfirmed, and no studio clips or posters can be used."
-    },
-    {
-      "topic": "Bomb cyclone and nor'easter threaten the East Coast",
-      "score": 2.09,
+      "topic": "Avengers: Doomsday post-credits and Secret Wars teaser",
+      "score": 3.25,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
-        "google_news"
+        "google_news",
+        "youtube"
       ],
-      "why": "It's a timely weather explainer with plenty of stock footage, and 'bombogenesis' is a good hook. Stick to science and travel facts, with no safety advice."
+      "why": "A big franchise with broad appeal, and a Variety quote plus teaser chatter give enough facts. It can be shown with generic cinema and sci-fi stock footage."
     },
     {
-      "topic": "Waymo cars crowd a Florida street",
-      "score": 1.4,
+      "topic": "Harry Potter TV series",
+      "score": 2.87,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 12.8,
       "sources": [
-        "google_trends"
+        "wikipedia"
       ],
-      "why": "It's a quirky, curious story that works with generic self-driving or street stock footage. Only one signal, so the cause must be verified before scripting."
+      "why": "It has huge broad appeal and heavy Wikipedia traffic. The signal has no context, so the facts must be checked before drafting."
+    },
+    {
+      "topic": "Bing Crosby hits No. 1 on the US album chart after 69 years",
+      "score": 1.63,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It's a surprising and feel-good record with a strong curiosity hook, and the visuals can be generic vinyl, Christmas and music footage."
     },
     {
       "topic": "Salman Khan 'Monster' title glimpse",
-      "score": 1.19,
+      "score": 1.43,
       "stage": "late",
-      "growth": 49.4,
+      "growth": 46.4,
       "sources": [
         "youtube"
       ],
-      "why": "The glimpse has 28M views and strong growth, but the signal gives few facts and it's hard to show with generic stock footage."
+      "why": "The video has 32M views and a clear release date. The signal gives only limited details: Nayanthara, Vamshi Paidipally and Dil Raju."
+    },
+    {
+      "topic": "Winter storms: bomb cyclone nor'easter and California atmospheric rivers",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Explaining the weather terms works well with generic storm footage. It must stay on the science and avoid any casualty angle."
+    },
+    {
+      "topic": "iPhone 20 Pro rumors",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It's an evergreen tech-rumor topic with broad appeal. It must be framed clearly as rumor."
+    },
+    {
+      "topic": "Video game nostalgia: first game you remember and dream remakes",
+      "score": 1.04,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "It's a relatable nostalgia hook that works with generic gaming footage. The signals have little factual content, so the script would lean on general facts."
     }
   ]
 }
