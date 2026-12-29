@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-29 01:25 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: HBO Harry Potter series trailer (rising), Atmospheric river storms hit the US West (rising), Avengers: Secret Wars teaser and Doomsday box office (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-29 00:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Harry Potter TV series (rising), Ubisoft adds offline play (rising), Why we celebrate New Year's Eve (welcoming 2027) (rising)
@@ -371,15 +379,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – skipped "Santa tracking on Christmas Eve" as a repeat of "Santa trackers: how they follow Santa live"
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-24 18:02 · Workflow 01
-• Did: drafted a Early Signal reel about "Santa trackers: how they follow Santa live" (early), sent for approval
-• Key findings:
-   – top trends: Santa trackers: how they follow Santa live (early), Avengers: Doomsday box office and deleted scenes (rising), 3 Body Problem Season 2 trailer (early)
-   – skipped "Avengers: Doomsday box office and deleted scenes" as a repeat of "Avengers: Doomsday reactions and Doctor Doom theories / Avengers: Doomsday box office and Secret Wars buzz / Avengers: Doomsday opening / Avengers: Doomsday opening weekend / Avengers: Doomsday opening and Marvel's Doctor Doom — roundup"
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
 ```
 

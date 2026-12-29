@@ -3846,7 +3846,7 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-29T07:01:41+00:00"
+    "seen": "2026-12-29T08:25:51+00:00"
   },
   "escape from tarkov season 2: untar control": {
     "topic": "Escape from Tarkov Season 2: UNTAR Control",
@@ -5070,5 +5070,259 @@
       }
     ],
     "seen": "2026-12-29T07:01:41+00:00"
+  },
+  "hbo harry potter series trailer": {
+    "topic": "HBO Harry Potter series trailer",
+    "angle": "The book references hidden in HBO's new Harry Potter trailer, plus Draco Malfoy's makeover and Tom Felton's advice to the new Draco",
+    "score": 2.27,
+    "stage": "rising",
+    "sources": [
+      "google_trends",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "30 Things You Missed From The New Harry Potter Trailer",
+        "url": "https://youtu.be/nPMTwdE39j4",
+        "context": "How have they managed to squeeze THIS many book references into one Harry Potter trailer?! I've gone through the new Weeks Ahead trailer for HBO's Harry Potter and the Philosopher's Stone frame by frame and the attention to detail is genuinely ridiculous. \n\nFrom our first proper look at Peeves and F"
+      },
+      {
+        "source": "google_trends",
+        "title": "tom felton",
+        "url": "",
+        "context": "Draco Malfoy gets a stylish makeover in HBO's 'Harry Potter' series | Tom Felton Told HBO’s New Draco Malfoy to Steal Props and Take Pictures | Harry Potter Fans Praise New Draco Malfoy Actor Lox Pratt for Capturing the Character's Trademark Arrogance"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "atmospheric river storms hit the us west": {
+    "topic": "Atmospheric river storms hit the US West",
+    "angle": "What a Pacific storm does: flood watches in the Bay Area and blizzard warnings in the Sierra Nevada",
+    "score": 1.94,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "sf weather",
+        "url": "",
+        "context": "Storm live updates: Flood Watch in effect for entire Bay Area; Blizzard Warning for Sierra Nevada | Bay Area braces for week of damaging winds, heavy rain and more flooding | Bay Area storm updates: Heavy rain expected through New Year’s Day"
+      },
+      {
+        "source": "bluesky",
+        "title": "Pacific storm hits the West",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "avengers: secret wars teaser and doomsday box office": {
+    "topic": "Avengers: Secret Wars teaser and Doomsday box office",
+    "angle": "What the Secret Wars teaser hints at after Doomsday, and why Doomsday's numbers are being compared with Spider-Man: Brand New Day",
+    "score": 1.5,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown",
+        "url": "https://youtu.be/o3p5dkuFtxI",
+        "context": "Avengers Secret Wars Opening Scene and Teaser Trailer 2027. What Happens After Avengers Doomsday, all the new clues in the God Emperor Doom Video & Avengers Secret Wars Opening Scene ► https://bit.ly/AwesomeSubscribe\nAvengers Doomsday Post Credit Scene https://www.youtube.com/watch?v=gmb8kZysrLQ&lis"
+      },
+      {
+        "source": "youtube",
+        "title": "Avengers Doomsday Drops 68% And Falls Behind Spider-Man Brand New Day - The John Campea Show",
+        "url": "https://youtu.be/SviqcWo_uL4",
+        "context": "Subscribe to The John Campea Show Podcast:\n\nSpotify\nhttps://open.spotify.com/show/4tNxvKxIIY8nKD9kU7nSiK\n\nApple podcasts\nhttps://podcasts.apple.com/us/podcast/the-john-campea-show-podcast/id1090600339\n\nOn today's episode:\n\n00:00  Intro\n03:04  Anything But Ghosts Trailer Becomes Focus Features’ Bigge"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "gta 6 bus system commute": {
+    "topic": "GTA 6 bus system commute",
+    "angle": "A creator tries to commute using GTA 6's bus system",
+    "score": 1.49,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Trying to Commute Using GTA6's Bus System",
+        "url": "https://youtu.be/m8hc1ruWvuE",
+        "context": "Use code ANYAUSTINFB50 to get 50% OFF your first Factor box plus free breakfast for 1 year at https://bit.ly/4ld7o7G!\n\n#gta6 #bus #transit #grandtheftauto #factorpartner \n\nmerch- merch.unremarkableandodd.com\npatreon- https://www.patreon.com/any_austin\nbsky- https://bsky.app/profile/anyaustin.bsky.so"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "ubisoft's best game you can't play": {
+    "topic": "Ubisoft's best game you can't play",
+    "angle": "The acclaimed Ubisoft game that's no longer playable, and why",
+    "score": 1.43,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Ubisoft's Best Game You Can't Play",
+        "url": "https://youtu.be/-3W8I9st_qA",
+        "context": "THE STREAM CHANNEL @PyrocynicalVEVO \n\nPO BOX:\nPYRO\nPO BOX 235\nFLINDERS LANE VIC 8009\nAUSTRALIA\n\nTwitter: https://x.com/pyrocynical\nDiscord: https://discord.gg/pyrocynical\nInstagram: https://www.instagram.com/pyrocynical\n\nMain Channel:   ‪@Pyrocynical \nVODS Channel:   ‪@PyrocynicalTV \nGaming Channel:"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "the dead week between christmas and new year's": {
+    "topic": "The dead week between Christmas and New Year's",
+    "angle": "Why the week between the holidays feels like a time warp, and what people call it (Twixmas, dead week)",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Week between the holidays",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "new year's eve welcomes 2027": {
+    "topic": "New Year's Eve welcomes 2027",
+    "angle": "How the world rings in 2027: New Year's Eve traditions from different countries",
+    "score": 1.01,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "New Year's Eve welcomes 2027",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a9aa481a353f",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "daredevil: born again season 3 timeline": {
+    "topic": "Daredevil: Born Again Season 3 timeline",
+    "angle": "Where Daredevil: Born Again Season 3 fits in the MCU timeline",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "daredevil",
+        "url": "",
+        "context": "Marvel Officially Confirms Where ‘Daredevil: Born Again’ Season 3 Fits Into the MCU Timeline | Marvel Studios Pulls the Plug on Disney+'s Best MCU Reboot | Daredevil: Born Again Season 3's Timeline With Avengers: Doomsday Clarified By EP"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "landman season 3 release and cast": {
+    "topic": "Landman Season 3 release and cast",
+    "angle": "Everything we know about Landman Season 3: the release date update and the cast changes",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "ali larter",
+        "url": "",
+        "context": "When does Season 3 of ‘Landman’ start? New season release date update | ‘Landman’ Season 3 Officially Confirms Changes to Its Star-Studded Cast | Billy Bob Thornton Officially Reunites With Ali Larter in New Look at Taylor Sheridan’s ‘Landman’ Season 3"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "video game nostalgia: first games and dream remakes": {
+    "topic": "Video game nostalgia: first games and dream remakes",
+    "angle": "Your first video game memory, and the remakes fans want most",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "First video game you remember",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/33447c2cfcc7",
+        "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Dream video game remakes",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/f45102c1f8d8",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "blue star donuts closes all portland shops": {
+    "topic": "Blue Star Donuts closes all Portland shops",
+    "angle": "Why the popular Blue Star Donuts chain closed all four Portland locations after 14 years",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "blue",
+        "url": "",
+        "context": "Blue Star Donuts closes all four Portland locations after 14 years | Popular donut chain closes all stores after 14 years | Blue Star Donuts closes after 14 years of hand-making donuts"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "chinese carmakers building evs in spain": {
+    "topic": "Chinese carmakers building EVs in Spain",
+    "angle": "How Chinese carmakers are getting around Europe's EV tariffs by building cars in Spain",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "How Chinese Carmakers Are Avoiding Europe’s Tariffs: Building EVs in Spain",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUWk0TGFpT3VzeFVrTGZKQk5mb0puZGxhdDRkUGNjdXBDb0MwZHE2b21GbHhMOHNQazlaY0xJSzJ5LXpNcnVfQzlSaXZKa3k2aUdiOHBFUFh1VDNzVU1qSGRMVkVweVVMMWFkSFNjbEZXSHhZVWk1ZkJSN2xLOE84alVFUFhxcHd6dTVrR1ZYS0RVTVkxZ25rOElsU21sUm1KNmxzVHRHQTBUQ0xXRnZMbkdJcnc0OUU?oc=5",
+        "context": "Google News top story (WSJ)"
+      }
+    ],
+    "seen": "2026-12-29T08:25:51+00:00"
   }
 }
