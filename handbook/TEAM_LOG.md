@@ -41,6 +41,17 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Publisher] Finished — 2026-12-28 17:14 · Workflow 06
+• Did: Run finished
+• Key findings:
+   – youtube: ✅ The Attention Index (@theattentionindex)
+   – facebook: ✅ Page "The Attention Index"
+   – instagram: ✅ @theattentionindexmedia
+   – tiktok: ✅ "The Attention Index" (display name)
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-28 16:25 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Harry Potter TV series record debut (rising), The Onion Holiday Bowl (rising), 2027 space spectaculars: eclipses and more (early)
@@ -368,13 +379,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Dutch court bans Meta glasses sales (rising), Avengers: Doomsday deleted scenes (rising), The Legend of Zelda movie trailer (late)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-24 12:01 · Workflow 01
-• Did: no reel drafted this run: no new (non-repeat) trend scored 2.0 or more
-• Key findings: top trends: Sekiro: No Defeat anime (early), The Legend of Zelda movie first trailer (late), 3 Body Problem Season 2 (early)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 
