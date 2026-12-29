@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-28 18:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Harry Potter TV series record debut (rising), Salman Khan 'Monster' title glimpse (late), Sony takes down AI-generated Demon Slayer fan movie (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Publisher] Finished — 2026-12-28 17:14 · Workflow 06
 • Did: Run finished
 • Key findings:
@@ -370,14 +378,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ```
 [Publisher] Finished — 2026-12-24 17:01 · Workflow 02
 • Did: posted "SpaceX Just Caught Both Halves of Starship" to youtube, facebook, instagram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-24 12:35 · Workflow 01
-• Did: drafted a Why Is Everyone Talking About…? reel about "Dutch court bans Meta glasses sales" (rising), sent for approval
-• Key findings: top trends: Dutch court bans Meta glasses sales (rising), Avengers: Doomsday deleted scenes (rising), The Legend of Zelda movie trailer (late)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```
 

@@ -4188,7 +4188,7 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-28T23:25:38+00:00"
+    "seen": "2026-12-29T01:01:11+00:00"
   },
   "escape from tarkov season 2: untar control": {
     "topic": "Escape from Tarkov Season 2: UNTAR Control",
@@ -5131,7 +5131,7 @@
         "context": "‘Harry Potter’ Adds Disclaimer That Any Gender Ambiguity Is Accidental | The Onion Holiday Bowl Jokingly Posts Amusing Fun Facts in Photos During Duke vs. Arizona | The fun part of Bowl Week: Duke's Mayo, Pop-Tarts, Snoop Dogg, The Onion and more steal the show"
       }
     ],
-    "seen": "2026-12-28T23:25:38+00:00"
+    "seen": "2026-12-29T01:01:11+00:00"
   },
   "the onion holiday bowl": {
     "topic": "The Onion Holiday Bowl",
@@ -5227,5 +5227,119 @@
       }
     ],
     "seen": "2026-12-28T23:25:38+00:00"
+  },
+  "sony takes down ai-generated demon slayer fan movie": {
+    "topic": "Sony takes down AI-generated Demon Slayer fan movie",
+    "angle": "An AI-made Demon Slayer fan film went viral, then Sony pulled it for copyright infringement. Where is the line for AI fan films?",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM196SU0xTERVcTA3UUViLVVUS0lEb2gwZVVGRWNRWl9nWU1sbEw5VFhKdWZlU3hCaUVPd1hKZGc2N21LQ3Z4SDE1dGMtSmpwNlVaSGlQN19vb3B4LXUxcElIeUh6S0NlbmVaVmZqMDNDbFQ5TENnQy0tRWRLeUZCRTdYcDdqbWZCU081Mm81UFFzUQ?oc=5",
+        "context": "Google News top story (Variety)"
+      }
+    ],
+    "seen": "2026-12-29T01:01:11+00:00"
+  },
+  "the two kansas men behind fast-food burgers": {
+    "topic": "The two Kansas men behind fast-food burgers",
+    "angle": "You can get a fast-food burger almost anywhere, and it's largely thanks to two Kansas men. Here's how the chain-burger idea spread.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "You can get the fast-food burger you crave just about anywhere, largely thanks to 2 Kansas men",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTTRiMk5qeDBrZ2JUek5VMm5qZXVISXhiRGE3eV9WUkRhcW8tNHRwYWQ4UmhIb181cTNSYWR6YjZ3WnFScHlzV181ajBVV3paZEcyX2VJMGJMVVRBQWY0cmVRZXlvM294bERYbWJCb0Q5YjNmR254NWpRWUdOc0NKdENYcEpTSldSeGkyZjdmNVJNbW5LanBxZ1A4MTdRNFpPVmxjaw?oc=5",
+        "context": "Google News top story (AP News)"
+      }
+    ],
+    "seen": "2026-12-29T01:01:11+00:00"
+  },
+  "rare multiday blizzard warning for tahoe": {
+    "topic": "Rare multiday blizzard warning for Tahoe",
+    "angle": "Tahoe has a rare multiday blizzard warning. What makes it rare and how blizzard warnings work.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Rare multiday blizzard warning issued for Tahoe",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUJMRXdTREZQZTFkOFotNWQtMXEwck1WN1BKekdwMy1xQTFoUE9JMWRCc3k2aUtjQUJCcllpN0ZkdW9JcXZBbWpleXNqTEI0OThqZ2lUb0F5aWt4YW96VXBteHZsTUZfM0s1ckczWjZoZmJTUGxNY3JXZnhLZTR6QnpYb0Rpdw?oc=5",
+        "context": "Google News top story (San Francisco Chronicle)"
+      }
+    ],
+    "seen": "2026-12-29T01:01:11+00:00"
+  },
+  "avengers: secret wars teaser characters": {
+    "topic": "Avengers: Secret Wars teaser characters",
+    "angle": "Everything claimed about the Avengers: Secret Wars teaser and its returning characters.",
+    "score": 1.12,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "AVENGERS SECRET WARS TEASER 2027 Every New Confirmed Character!",
+        "url": "https://youtu.be/3Z2501J8lYY",
+        "context": "Avengers Secret Wars Teaser Trailer. Who Are All The New Confirmed Characters in Avengers Secret Wars, from Robert Downey Jr's New Post. Tobey Maguire Spider-Man, Andrew Garfield, Ghost Rider, New X-Men 2028 Jean Grey, Storm, Rogue & Who Survived Avengers Doomsday ► https://bit.ly/AwesomeSubscribe\nA"
+      }
+    ],
+    "seen": "2026-12-29T01:01:11+00:00"
+  },
+  "tom cruise's 'digger' hits streaming": {
+    "topic": "Tom Cruise's 'Digger' hits streaming",
+    "angle": "Tom Cruise's Digger arrives on digital and 4K Blu-ray. What the film is and where to watch it.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "digger",
+        "url": "",
+        "context": "Tom Cruise’s 'Digger' Arrives On Streaming This Week | Digger 4K Blu-ray and Blu-ray | Tom Cruise’s ‘Digger’ Hits Digital Next Week, Arrives on Physical Media in April | Exclusive"
+      }
+    ],
+    "seen": "2026-12-29T01:01:11+00:00"
+  },
+  "goliath is one of netflix's biggest shows": {
+    "topic": "Goliath is one of Netflix's biggest shows",
+    "angle": "Billy Bob Thornton's 4-part legal thriller Goliath is suddenly one of the biggest shows on Netflix. Why viewers are binging it.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "goliath on netflix",
+        "url": "",
+        "context": "'Landman' Is Good, But Billy Bob Thornton's 4-Part Hit Is One of the Biggest Shows on Netflix | Billy Bob Thornton's Legal Thriller From ‘The Lincoln Lawyer’ Creator Hits Netflix | Forget Landman, All 32 Episodes Of Billy Bob Thornton’s Legal Thriller Masterpiece Officially Hit Netflix"
+      }
+    ],
+    "seen": "2026-12-29T01:01:11+00:00"
   }
 }

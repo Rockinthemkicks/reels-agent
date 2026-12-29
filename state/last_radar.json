@@ -1,68 +1,86 @@
 {
-  "at": "2026-12-28T23:25:38+00:00",
+  "at": "2026-12-29T01:01:11+00:00",
   "ranked": [
     {
       "topic": "Harry Potter TV series record debut",
-      "score": 7.66,
+      "score": 5.75,
       "stage": "rising",
       "growth": 12.8,
       "sources": [
         "google_news",
-        "google_trends",
         "wikipedia"
       ],
-      "why": "It has broad appeal, a concrete record viewership figure from Deadline, and plenty of generic fantasy and TV stock imagery to use."
+      "why": "Broad appeal and a hard headline number from Deadline. Wikipedia page views are high and growing, and generic castle and wizard-style stock footage can cover it. Leave out the Kit Harington/J.K. Rowling signal (47), which is controversial."
     },
     {
-      "topic": "The Onion Holiday Bowl",
-      "score": 2.62,
-      "stage": "rising",
-      "growth": 2.8,
+      "topic": "Salman Khan 'Monster' title glimpse",
+      "score": 1.43,
+      "stage": "late",
+      "growth": 39.9,
       "sources": [
-        "bluesky",
-        "google_trends"
+        "youtube"
       ],
-      "why": "It is a quirky, shareable curiosity trending across several signals, though the facts need care since the context is thin."
+      "why": "The glimpse has 32M views and the signal gives cast, director and release date. Fewer facts are available beyond that, so the script must stick to them."
     },
     {
-      "topic": "2027 space spectaculars: eclipses and more",
-      "score": 1.63,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "It has broad curiosity appeal, a forward-looking hook, and space and sky footage is easy to find in stock libraries."
-    },
-    {
-      "topic": "2 Kansas men and the fast-food burger",
+      "topic": "Sony takes down AI-generated Demon Slayer fan movie",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It is a curious food-history hook with broad appeal that works with generic burger and restaurant stock footage, though the details must be verified from the AP story."
+      "why": "Combines anime, AI and copyright, which interest a broad audience. Facts are limited to the Variety headline, so the script needs a careful fact-check."
     },
     {
-      "topic": "Salman Khan 'Monster' title glimpse",
-      "score": 1.19,
-      "stage": "late",
-      "growth": 41.5,
+      "topic": "The two Kansas men behind fast-food burgers",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "The 32M-view glimpse shows massive interest, but the signal only gives the title, cast, director and release date, so the script must stay on those."
+      "why": "A curiosity hook with broad appeal and easy food stock footage. The signal has only the headline, so the writer must source the facts from the AP story."
     },
     {
-      "topic": "Sierra Nevada storm and Tahoe blizzard warning",
+      "topic": "Rare multiday blizzard warning for Tahoe",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "It is visual, with plenty of snow and storm stock footage, but it is a local weather story, so keep it to the forecast facts and leave out any harm."
+      "why": "Snow footage is easy to find in stock libraries. Skip the separate bomb-cyclone story (23), which involves deaths."
+    },
+    {
+      "topic": "Avengers: Secret Wars teaser characters",
+      "score": 1.12,
+      "stage": "early",
+      "growth": 1.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "High views, but the 'confirmed characters' claims come from a speculative YouTube video and need verification. Clips and posters can't be used, so it would rely on generic footage."
+    },
+    {
+      "topic": "Tom Cruise's 'Digger' hits streaming",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A Tom Cruise release has broad appeal. The signal has few plot details, so the script should stay on release facts."
+    },
+    {
+      "topic": "Goliath is one of Netflix's biggest shows",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A trending streaming title with a recognisable star. The signal has limited detail, so the writer must verify the facts."
     }
   ]
 }
