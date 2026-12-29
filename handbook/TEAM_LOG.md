@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-29 06:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: HBO Harry Potter series trailer (rising), The dead week between Christmas and New Year (early), Pop-Tarts Bowl sprinkles helmets (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-29 01:25 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: HBO Harry Potter series trailer (rising), Atmospheric river storms hit the US West (rising), Avengers: Secret Wars teaser and Doomsday box office (early)
@@ -369,15 +377,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: How NORAD tracks Santa (rising), OpenAI's AI agents 'wedding' (rising), Sekiro: No Defeat anime (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-25 00:02 · Workflow 01
-• Did: drafted a Early Signal reel about "The Further Mis-Adventures of Cliff Booth" (early), sent for approval
-• Key findings:
-   – top trends: Santa tracking on Christmas Eve (early), The Further Mis-Adventures of Cliff Booth (early), 3 Body Problem Season 2 (early)
-   – skipped "Santa tracking on Christmas Eve" as a repeat of "Santa trackers: how they follow Santa live"
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 

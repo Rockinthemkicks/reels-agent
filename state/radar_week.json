@@ -235,25 +235,6 @@
     ],
     "seen": "2026-12-22T15:04:56+00:00"
   },
-  "narnia trailer aslan voice backlash": {
-    "topic": "Narnia trailer Aslan voice backlash",
-    "angle": "Why the new Narnia trailer got slammed over Aslan's voice, and how Netflix responded",
-    "score": 1.34,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Netflix RESPONDS To Backlash After Narnia Trailer Gets SLAMMED Over Aslan's Voice",
-        "url": "https://youtu.be/RNNgnpJf1ms",
-        "context": "Get an incredible new custom or prebuilt PC from META PCs, use the code RKOutpost for a discount! https://www.metapcs.com/ref/rkoutpost/\n\nJoin my community on Locals! https://rkoutpost.locals.com/\nJoin Geeks + Gamers on Locals! https://geeksandgamers.locals.com/\n\nSubscribe to Patriot Outpost!\nhttps:"
-      }
-    ],
-    "seen": "2026-12-22T13:01:22+00:00"
-  },
   "winter solstice": {
     "topic": "Winter solstice",
     "angle": "Why the shortest day of the year happens, and why the sun seems to stand still. It's the Earth's tilt, not its distance from the sun.",
@@ -273,38 +254,6 @@
     ],
     "seen": "2026-12-22T15:04:56+00:00"
   },
-  "christmas week winter storms": {
-    "topic": "Christmas week winter storms",
-    "angle": "A strong winter storm threatens Christmas travel for millions. What to expect day by day.",
-    "score": 1.94,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "weather",
-        "url": "",
-        "context": "Christmas week storm timeline: A day-by-day look at when storms could disrupt your holiday plans | Strong winter storm threatens Christmas travel for millions | Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week"
-      },
-      {
-        "source": "bluesky",
-        "title": "Winter storms threaten holiday travel",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
-        "context": "Bluesky trend (other)"
-      },
-      {
-        "source": "google_trends",
-        "title": "clima",
-        "url": "",
-        "context": "Triple impacto meteorológico: Tormenta traerá lluvia, mareas vivas y nieve en las montañas | Clima en Los Ángeles hoy: Condiciones invernales durante la semana de Navidad | Guillermo Quiroz y el Tiempo"
-      }
-    ],
-    "seen": "2026-12-22T13:01:22+00:00"
-  },
   "godzilla: destroy all monsters melee remastered": {
     "topic": "Godzilla: Destroy All Monsters Melee Remastered",
     "angle": "A cult-classic Godzilla fighting game is back remastered, and critics are weighing in.",
@@ -323,44 +272,6 @@
       }
     ],
     "seen": "2026-12-22T15:04:56+00:00"
-  },
-  "bahama breeze closures": {
-    "topic": "Bahama Breeze closures",
-    "angle": "Olive Garden's sister chain is winding down Bahama Breeze restaurants in 2027 to make room for BJ's. Why chains are doing this.",
-    "score": 1.0,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "bahama breeze",
-        "url": "",
-        "context": "Why the Bahama Breeze Wind-Down Matters for Darden Restaurants (NYSE:DRI) | Olive Garden sister chain closing multiple restaurants in 2027 to make way for BJ’s rival - see exact dates | Bahama Breeze Closed for Good in 2026 After 30 Years. Here’s What Happened"
-      }
-    ],
-    "seen": "2026-12-22T13:01:22+00:00"
-  },
-  "newsweek sues openai": {
-    "topic": "Newsweek sues OpenAI",
-    "angle": "Newsweek has filed a class action against OpenAI over AI training. Why news publishers keep suing AI companies.",
-    "score": 1.0,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "newsweek",
-        "url": "",
-        "context": "Newsweek files class action against OpenAI over AI training | OpenAI and Microsoft are unleashing a doom-loop for news media | Newsweek sues OpenAI, alleging copyright violations in training its models"
-      }
-    ],
-    "seen": "2026-12-22T13:01:22+00:00"
   },
   "winter storms and holiday travel": {
     "topic": "Winter storms and holiday travel",
@@ -3846,7 +3757,7 @@
         "context": "The most loved man in the country. In his most feared avatar yet ❤️‍🔥❤️‍🔥\n\nSALMAN KHAN is #Monster 🪓\n\nHappy Birthday BHAIJAAN ❤️\n\nUnleashing worldwide on 27.05.27 💥💥\n\nDirector - Vamshi Paidipally\nProduced By - Shirish, Salma Khan & Ravindhar Rao Paidipally\nPresented by - Dil Raju \nCo-Producer - Rafi"
       }
     ],
-    "seen": "2026-12-29T08:25:51+00:00"
+    "seen": "2026-12-29T13:01:47+00:00"
   },
   "escape from tarkov season 2: untar control": {
     "topic": "Escape from Tarkov Season 2: UNTAR Control",
@@ -5073,29 +4984,29 @@
   },
   "hbo harry potter series trailer": {
     "topic": "HBO Harry Potter series trailer",
-    "angle": "The book references hidden in HBO's new Harry Potter trailer, plus Draco Malfoy's makeover and Tom Felton's advice to the new Draco",
-    "score": 2.27,
+    "angle": "The new HBO Harry Potter trailer is packed with book references. Here are the details fans are spotting and why people are talking about it.",
+    "score": 4.19,
     "stage": "rising",
     "sources": [
-      "google_trends",
+      "wikipedia",
       "youtube"
     ],
     "kind": "release",
     "signals": [
       {
+        "source": "wikipedia",
+        "title": "Harry Potter (TV series)",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+        "context": ""
+      },
+      {
         "source": "youtube",
         "title": "30 Things You Missed From The New Harry Potter Trailer",
         "url": "https://youtu.be/nPMTwdE39j4",
         "context": "How have they managed to squeeze THIS many book references into one Harry Potter trailer?! I've gone through the new Weeks Ahead trailer for HBO's Harry Potter and the Philosopher's Stone frame by frame and the attention to detail is genuinely ridiculous. \n\nFrom our first proper look at Peeves and F"
-      },
-      {
-        "source": "google_trends",
-        "title": "tom felton",
-        "url": "",
-        "context": "Draco Malfoy gets a stylish makeover in HBO's 'Harry Potter' series | Tom Felton Told HBO’s New Draco Malfoy to Steal Props and Take Pictures | Harry Potter Fans Praise New Draco Malfoy Actor Lox Pratt for Capturing the Character's Trademark Arrogance"
       }
     ],
-    "seen": "2026-12-29T08:25:51+00:00"
+    "seen": "2026-12-29T13:01:47+00:00"
   },
   "atmospheric river storms hit the us west": {
     "topic": "Atmospheric river storms hit the US West",
@@ -5324,5 +5235,74 @@
       }
     ],
     "seen": "2026-12-29T08:25:51+00:00"
+  },
+  "the dead week between christmas and new year": {
+    "topic": "The dead week between Christmas and New Year",
+    "angle": "Why the week between the holidays feels like a time warp, and where the idea of that in-between week comes from.",
+    "score": 1.27,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Week between the holidays",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "bluesky",
+        "title": "New Year's Eve welcomes 2027",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a9aa481a353f",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-29T13:01:47+00:00"
+  },
+  "pop-tarts bowl sprinkles helmets": {
+    "topic": "Pop-Tarts Bowl sprinkles helmets",
+    "angle": "Why a college football bowl game is sponsored by a toaster pastry, and why Oklahoma State showed up in sprinkles-themed helmets.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "pop tart bowl 2026",
+        "url": "",
+        "context": "Viewing Picks | Oklahoma State unveils sprinkles-themed helmets for Pop-Tarts Bowl | Three Last-Minute Clemson vs. Oklahoma State Pop-Tarts Bowl Predictions"
+      }
+    ],
+    "seen": "2026-12-29T13:01:47+00:00"
+  },
+  "avengers: secret wars teaser": {
+    "topic": "Avengers: Secret Wars teaser",
+    "angle": "What the Avengers: Secret Wars teaser seems to set up after Doomsday, and the clues people are spotting.",
+    "score": 1.15,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown",
+        "url": "https://youtu.be/o3p5dkuFtxI",
+        "context": "Avengers Secret Wars Opening Scene and Teaser Trailer 2027. What Happens After Avengers Doomsday, all the new clues in the God Emperor Doom Video & Avengers Secret Wars Opening Scene ► https://bit.ly/AwesomeSubscribe\nAvengers Doomsday Post Credit Scene https://www.youtube.com/watch?v=gmb8kZysrLQ&lis"
+      },
+      {
+        "source": "youtube",
+        "title": "Avengers Doomsday Drops 68% And Falls Behind Spider-Man Brand New Day - The John Campea Show",
+        "url": "https://youtu.be/SviqcWo_uL4",
+        "context": "Subscribe to The John Campea Show Podcast:\n\nSpotify\nhttps://open.spotify.com/show/4tNxvKxIIY8nKD9kU7nSiK\n\nApple podcasts\nhttps://podcasts.apple.com/us/podcast/the-john-campea-show-podcast/id1090600339\n\nOn today's episode:\n\n00:00  Intro\n03:04  Anything But Ghosts Trailer Becomes Focus Features’ Bigge"
+      }
+    ],
+    "seen": "2026-12-29T13:01:47+00:00"
   }
 }

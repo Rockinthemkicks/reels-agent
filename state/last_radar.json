@@ -1,137 +1,56 @@
 {
-  "at": "2026-12-29T08:25:51+00:00",
+  "at": "2026-12-29T13:01:47+00:00",
   "ranked": [
     {
       "topic": "HBO Harry Potter series trailer",
-      "score": 2.27,
+      "score": 4.19,
       "stage": "rising",
+      "growth": 7.0,
+      "sources": [
+        "wikipedia",
+        "youtube"
+      ],
+      "why": "It has broad appeal and a clear hook (30 things you missed). Keep it to the trailer and leave out the J.K. Rowling controversy signals (48, 55). Check against the last 7 days of drafts before using."
+    },
+    {
+      "topic": "The dead week between Christmas and New Year",
+      "score": 1.27,
+      "stage": "early",
       "growth": 1.2,
       "sources": [
-        "google_trends",
-        "youtube"
+        "bluesky"
       ],
-      "why": "Broad fandom appeal, and the trailer breakdown and casting facts in the signals can be told over generic magical-style stock footage. Skip the Rowling controversy signals."
+      "why": "It is a relatable, seasonal curiosity that works with generic stock footage. It needs researched facts because the signals carry little context."
     },
     {
-      "topic": "Atmospheric river storms hit the US West",
-      "score": 1.94,
-      "stage": "rising",
-      "growth": 2.0,
-      "sources": [
-        "bluesky",
-        "google_trends"
-      ],
-      "why": "Timely, and storm stock footage is easy to find. Keep to the warnings and weather facts and leave out any damage or casualty reports."
-    },
-    {
-      "topic": "Avengers: Secret Wars teaser and Doomsday box office",
-      "score": 1.5,
-      "stage": "early",
-      "growth": 1.8,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Marvel is a huge draw, but the signals are thin on verified facts, so the script must stick to what the teaser officially shows. Avoid unverified box-office figures."
-    },
-    {
-      "topic": "GTA 6 bus system commute",
-      "score": 1.49,
-      "stage": "early",
-      "growth": 2.9,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The video has strong views, but GTA VI has been drafted three times recently. Only draft if there is a clearly new angle, and say what it is."
-    },
-    {
-      "topic": "Ubisoft's best game you can't play",
-      "score": 1.43,
-      "stage": "early",
-      "growth": 2.7,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Curious hook for gamers, but the signal names no game or reason, so it needs research. Do not draft it as-is."
-    },
-    {
-      "topic": "The dead week between Christmas and New Year's",
+      "topic": "Pop-Tarts Bowl sprinkles helmets",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_trends"
       ],
-      "why": "Relatable, high-volume cultural trend that works with generic stock footage of holiday leftovers and quiet offices. Needs fact-checking on the names and origins."
+      "why": "It is quirky and visual, with broad appeal. The signal has few facts, so the writer needs to verify details such as the teams and the helmets before drafting."
     },
     {
       "topic": "Salman Khan 'Monster' title glimpse",
       "score": 1.19,
       "stage": "late",
-      "growth": 34.0,
+      "growth": 31.3,
       "sources": [
         "youtube"
       ],
-      "why": "Very high views, but the signal has few facts beyond the title and release date, and licensed stock footage won't match the film."
+      "why": "It has huge view volume, but the signal only supports a thin set of facts: the title, the cast names and the release date."
     },
     {
-      "topic": "New Year's Eve welcomes 2027",
-      "score": 1.01,
+      "topic": "Avengers: Secret Wars teaser",
+      "score": 1.15,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.5,
       "sources": [
-        "bluesky"
+        "youtube"
       ],
-      "why": "Timely and works with generic fireworks and celebration stock footage, but the signal has no specific facts, so it needs research."
-    },
-    {
-      "topic": "Daredevil: Born Again Season 3 timeline",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Marvel fans will click, but the headlines in the signals contradict each other (one says Marvel confirmed the timeline spot, another says it pulled the plug). Verify before drafting."
-    },
-    {
-      "topic": "Landman Season 3 release and cast",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Popular show with fresh news, but the signals give few concrete details. Confirm the date and cast changes from official sources."
-    },
-    {
-      "topic": "Video game nostalgia: first games and dream remakes",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Nostalgia gets comments and shares, but the signals give no specific facts, so the script would need research."
-    },
-    {
-      "topic": "Blue Star Donuts closes all Portland shops",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Relatable food story with an easy stock-footage fit, but the signals don't say why it closed."
-    },
-    {
-      "topic": "Chinese carmakers building EVs in Spain",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A surprising business workaround that works with car-factory stock footage. Keep it neutral and factual, with no financial advice."
+      "why": "Marvel fans engage strongly, but the signals are YouTube commentary, so any claims need careful sourcing. The box-office drop claim in signal 49 is unverified."
     }
   ]
 }
