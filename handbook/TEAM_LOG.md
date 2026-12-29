@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-29 00:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Harry Potter TV series (rising), Ubisoft adds offline play (rising), Why we celebrate New Year's Eve (welcoming 2027) (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-28 18:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Harry Potter TV series record debut (rising), Salman Khan 'Monster' title glimpse (late), Sony takes down AI-generated Demon Slayer fan movie (early)
@@ -372,12 +380,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – top trends: Santa trackers: how they follow Santa live (early), Avengers: Doomsday box office and deleted scenes (rising), 3 Body Problem Season 2 trailer (early)
    – skipped "Avengers: Doomsday box office and deleted scenes" as a repeat of "Avengers: Doomsday reactions and Doctor Doom theories / Avengers: Doomsday box office and Secret Wars buzz / Avengers: Doomsday opening / Avengers: Doomsday opening weekend / Avengers: Doomsday opening and Marvel's Doctor Doom — roundup"
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-24 17:01 · Workflow 02
-• Did: posted "SpaceX Just Caught Both Halves of Starship" to youtube, facebook, instagram
 • Blocked: nothing
 ```
 
