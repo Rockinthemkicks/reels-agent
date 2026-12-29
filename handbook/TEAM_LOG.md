@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-29 13:50 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: HBO Harry Potter series trailer and record (rising), Avengers: Doomsday / Secret Wars teaser (rising), Scary Mario myths: real or fake? (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-29 12:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: HBO's Harry Potter series (rising), Beatrix Potter's secret career as a scientist (early), Scary Mario myths (early)
@@ -369,13 +377,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Publisher] Finished — 2026-12-25 11:01 · Workflow 02
 • Did: posted "Live-Action Zelda Trailer: 40-Second Catch-Up" to youtube, facebook
 • Blocked: instagram post failed: 400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v21.0/18097328339300957 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-25 06:01 · Workflow 01
-• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: NORAD Tracks Santa origin story (early), HBO's Harry Potter as a '90s-style period drama (rising), Tiny Tim 'did not die' – A Christmas Carol (early)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
 ```
 

@@ -1,51 +1,63 @@
 {
-  "at": "2026-12-29T19:01:26+00:00",
+  "at": "2026-12-29T20:50:41+00:00",
   "ranked": [
     {
-      "topic": "HBO's Harry Potter series",
-      "score": 6.72,
+      "topic": "HBO Harry Potter series trailer and record",
+      "score": 6.39,
       "stage": "rising",
-      "growth": 8.2,
+      "growth": 7.0,
       "sources": [
-        "google_news",
+        "bluesky",
         "wikipedia",
         "youtube"
       ],
-      "why": "It has huge broad appeal, several corroborating signals across Wikipedia, YouTube and Google News, and generic magic or castle stock footage would work. The Rowling controversy and the donations trend are left out to stay on the safe side."
+      "why": "Huge broad-appeal franchise with strong, rising signals from Wikipedia, YouTube and Bluesky, and it works well with generic magic and castle stock footage."
     },
     {
-      "topic": "Beatrix Potter's secret career as a scientist",
-      "score": 3.57,
-      "stage": "early",
-      "growth": 35.3,
+      "topic": "Avengers: Doomsday / Secret Wars teaser",
+      "score": 2.25,
+      "stage": "rising",
+      "growth": 1.2,
       "sources": [
-        "wikipedia"
+        "bluesky",
+        "youtube"
       ],
-      "why": "Her Wikipedia page is spiking, and the mycology story is a well-documented surprising fact that suits public-domain or Commons imagery. The signal has no context, so the Writer must fact-check everything."
+      "why": "Big franchise and a trailer breakdown with high YouTube volume, though the visuals will rely on generic stock footage and clean text overlays rather than clips."
     },
     {
-      "topic": "Scary Mario myths",
-      "score": 1.74,
+      "topic": "Scary Mario myths: real or fake?",
+      "score": 2.16,
       "stage": "early",
-      "growth": 4.6,
+      "growth": 5.0,
       "sources": [
         "youtube"
       ],
-      "why": "Gaming urban legends have wide curiosity appeal. Footage must be generic, since Nintendo clips are off limits, and the facts need checking."
+      "why": "Gaming creepypasta has broad nostalgic appeal and is not breaking news, but the signal gives few concrete facts, so the script would need verified sources."
     },
     {
-      "topic": "Google Gemini model code breach",
-      "score": 1.74,
+      "topic": "Pope Leo XIV's chow chow puppy",
+      "score": 2.09,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "AI is a hot topic and the story is fresh, but the signals give few details. The Writer should stick to the reported facts and avoid speculation."
+      "why": "A light, shareable story reported by AP and trending on Bluesky, with a pun hook and easy dog and Vatican stock visuals."
     },
     {
       "topic": "Warriors trade for Anthony Davis",
+      "score": 1.85,
+      "stage": "rising",
+      "growth": 1.8,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Big NBA headline from ESPN and Bluesky, but it is niche to basketball fans and still based on 'sources'."
+    },
+    {
+      "topic": "Google Gemini code breach",
       "score": 1.74,
       "stage": "rising",
       "growth": 1.5,
@@ -53,37 +65,37 @@
         "bluesky",
         "google_news"
       ],
-      "why": "NBA fans care and the trade is fresh. It is based on a 'reportedly' source, so it needs hedged wording, and generic basketball stock footage is limited."
+      "why": "Fresh Bloomberg story with a matching Bluesky trend, but the signals contain few details and the claim must be framed as reported."
     },
     {
-      "topic": "Space station cooling pump spacewalk",
-      "score": 1.39,
+      "topic": "Blue Eye Samurai Season 2 trailer",
+      "score": 1.35,
       "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Space visuals are easy to find in licensed stock, and the explainer angle is strong. The signal is thin, so the Writer needs to verify the details."
-    },
-    {
-      "topic": "Avengers: Doomsday and Secret Wars teaser",
-      "score": 1.31,
-      "stage": "early",
-      "growth": 1.3,
+      "growth": 1.4,
       "sources": [
         "youtube"
       ],
-      "why": "Marvel has broad fan interest and the teaser is fresh. Footage has to avoid copyrighted clips, and the box-office claim in signal 63 needs verifying before use."
+      "why": "A well-loved animated series with a dated trailer and premiere, though the signals hold only a short blurb of facts."
     },
     {
-      "topic": "Why we celebrate New Year's on January 1",
-      "score": 1.16,
+      "topic": "Magic Mountain's X2 coaster to be demolished",
+      "score": 1.2,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_trends"
       ],
-      "why": "It is a timely evergreen explainer with plenty of generic stock footage of fireworks and countdowns, but the signals themselves carry no facts."
+      "why": "Roller coasters make strong stock footage and the story has a built-in mystery. The signal says Six Flags failed to notify a regulator, so that detail needs checking before it goes in a script."
+    },
+    {
+      "topic": "Blue Star Donuts closes all stores",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A relatable food-brand story that works with generic donut footage, but volume is low and the reasons for the closure are unclear in the signals."
     }
   ]
 }
