@@ -1,56 +1,89 @@
 {
-  "at": "2026-12-29T13:01:47+00:00",
+  "at": "2026-12-29T19:01:26+00:00",
   "ranked": [
     {
-      "topic": "HBO Harry Potter series trailer",
-      "score": 4.19,
+      "topic": "HBO's Harry Potter series",
+      "score": 6.72,
       "stage": "rising",
-      "growth": 7.0,
+      "growth": 8.2,
       "sources": [
+        "google_news",
         "wikipedia",
         "youtube"
       ],
-      "why": "It has broad appeal and a clear hook (30 things you missed). Keep it to the trailer and leave out the J.K. Rowling controversy signals (48, 55). Check against the last 7 days of drafts before using."
+      "why": "It has huge broad appeal, several corroborating signals across Wikipedia, YouTube and Google News, and generic magic or castle stock footage would work. The Rowling controversy and the donations trend are left out to stay on the safe side."
     },
     {
-      "topic": "The dead week between Christmas and New Year",
-      "score": 1.27,
+      "topic": "Beatrix Potter's secret career as a scientist",
+      "score": 3.57,
       "stage": "early",
-      "growth": 1.2,
+      "growth": 35.3,
       "sources": [
-        "bluesky"
+        "wikipedia"
       ],
-      "why": "It is a relatable, seasonal curiosity that works with generic stock footage. It needs researched facts because the signals carry little context."
+      "why": "Her Wikipedia page is spiking, and the mycology story is a well-documented surprising fact that suits public-domain or Commons imagery. The signal has no context, so the Writer must fact-check everything."
     },
     {
-      "topic": "Pop-Tarts Bowl sprinkles helmets",
-      "score": 1.2,
+      "topic": "Scary Mario myths",
+      "score": 1.74,
       "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It is quirky and visual, with broad appeal. The signal has few facts, so the writer needs to verify details such as the teams and the helmets before drafting."
-    },
-    {
-      "topic": "Salman Khan 'Monster' title glimpse",
-      "score": 1.19,
-      "stage": "late",
-      "growth": 31.3,
+      "growth": 4.6,
       "sources": [
         "youtube"
       ],
-      "why": "It has huge view volume, but the signal only supports a thin set of facts: the title, the cast names and the release date."
+      "why": "Gaming urban legends have wide curiosity appeal. Footage must be generic, since Nintendo clips are off limits, and the facts need checking."
     },
     {
-      "topic": "Avengers: Secret Wars teaser",
-      "score": 1.15,
+      "topic": "Google Gemini model code breach",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "AI is a hot topic and the story is fresh, but the signals give few details. The Writer should stick to the reported facts and avoid speculation."
+    },
+    {
+      "topic": "Warriors trade for Anthony Davis",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "NBA fans care and the trade is fresh. It is based on a 'reportedly' source, so it needs hedged wording, and generic basketball stock footage is limited."
+    },
+    {
+      "topic": "Space station cooling pump spacewalk",
+      "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
+        "google_news"
+      ],
+      "why": "Space visuals are easy to find in licensed stock, and the explainer angle is strong. The signal is thin, so the Writer needs to verify the details."
+    },
+    {
+      "topic": "Avengers: Doomsday and Secret Wars teaser",
+      "score": 1.31,
+      "stage": "early",
+      "growth": 1.3,
+      "sources": [
         "youtube"
       ],
-      "why": "Marvel fans engage strongly, but the signals are YouTube commentary, so any claims need careful sourcing. The box-office drop claim in signal 49 is unverified."
+      "why": "Marvel has broad fan interest and the teaser is fresh. Footage has to avoid copyrighted clips, and the box-office claim in signal 63 needs verifying before use."
+    },
+    {
+      "topic": "Why we celebrate New Year's on January 1",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "It is a timely evergreen explainer with plenty of generic stock footage of fireworks and countdowns, but the signals themselves carry no facts."
     }
   ]
 }

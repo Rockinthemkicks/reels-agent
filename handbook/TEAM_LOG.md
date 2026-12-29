@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-29 12:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: HBO's Harry Potter series (rising), Beatrix Potter's secret career as a scientist (early), Scary Mario myths (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-29 06:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: HBO Harry Potter series trailer (rising), The dead week between Christmas and New Year (early), Pop-Tarts Bowl sprinkles helmets (early)
@@ -367,14 +375,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-25 06:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: NORAD Tracks Santa origin story (early), HBO's Harry Potter as a '90s-style period drama (rising), Tiny Tim 'did not die' – A Christmas Carol (early)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-25 00:43 · Workflow 01
-• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: How NORAD tracks Santa (rising), OpenAI's AI agents 'wedding' (rising), Sekiro: No Defeat anime (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```
