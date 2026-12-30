@@ -155,70 +155,6 @@
     ],
     "seen": "2026-12-23T07:20:28+00:00"
   },
-  "avengers: doomsday and namor's x-men connection": {
-    "topic": "Avengers: Doomsday and Namor's X-Men connection",
-    "angle": "Tenoch Huerta addresses Namor's X-Men link in Avengers: Doomsday, and what he says separates Namor from Doctor Doom.",
-    "score": 2.29,
-    "stage": "rising",
-    "sources": [
-      "google_trends",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
-        "url": "https://youtu.be/7nvgbJi1cqE",
-        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
-      },
-      {
-        "source": "google_trends",
-        "title": "namor",
-        "url": "",
-        "context": "'Avengers: Doomsday' Star Tenoch Huerta Addresses Namor's Connection to the X-Men | MCU Namor Reveals What Separates His Character From Doctor Doom, And It’s a Major Difference [EXCLUSIVE] | One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars"
-      }
-    ],
-    "seen": "2026-12-23T07:01:12+00:00"
-  },
-  "nba expansion team awarded to las vegas": {
-    "topic": "NBA expansion team awarded to Las Vegas",
-    "angle": "The NBA is adding a Las Vegas team that joins in 2029-30. What it means for the league.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
-        "context": "Google News top story (AP News)"
-      }
-    ],
-    "seen": "2026-12-23T07:01:12+00:00"
-  },
-  "apple patches iphone zero-day exploited in targeted attack": {
-    "topic": "Apple patches iPhone zero-day exploited in targeted attack",
-    "angle": "Apple says a flaw was used in an 'extremely sophisticated attack'. Why you should update your iPhone.",
-    "score": 1.0,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "apple security flaw",
-        "url": "",
-        "context": "Apple says security flaw exploited in 'extremely sophisticated attack' | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks | Apple issues security update to stop \"extremely sophistacted attack\": update now!"
-      }
-    ],
-    "seen": "2026-12-23T07:01:12+00:00"
-  },
   "nba expansion franchise awarded to las vegas": {
     "topic": "NBA expansion franchise awarded to Las Vegas",
     "angle": "The NBA has awarded an expansion franchise to Las Vegas, which will join for the 2029-30 season. What it means for the league and the city.",
@@ -4933,7 +4869,7 @@
         "context": "Bluesky trend (science-tech)"
       }
     ],
-    "seen": "2026-12-30T01:01:11+00:00"
+    "seen": "2026-12-30T07:01:47+00:00"
   },
   "warriors trade for anthony davis": {
     "topic": "Warriors trade for Anthony Davis",
@@ -5324,5 +5260,178 @@
       }
     ],
     "seen": "2026-12-30T01:01:11+00:00"
+  },
+  "powerful pacific storm hits california": {
+    "topic": "Powerful Pacific storm hits California",
+    "angle": "Why a tornado threat is looming in the LA area and a powerful Pacific storm is hitting the West, even closing the SF Zoo.",
+    "score": 2.32,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFp1ZkRZcHprZzVqZkViTDZFX0hrQlFnWEJIeWdLbVZCejl2dHpGQjhaMTRQNVY3a0dOTGp4WDJheEQ0TXlxcXl5cjRMNWFid0l4RWdScU9EUVhtS3NZLWw1QUx3dHlJY2hsVlpSN2J0Rk5OYm1Ud1pnaHVsazJwQ0Q1dEZTNzhfQ2Zza2g1NFZ0cFFPZmhOY2M1ZjJpUVdLYUdfcmlR?oc=5",
+        "context": "Google News top story (NBC News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Pacific storm hits the West",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+        "context": "Bluesky trend (other)"
+      },
+      {
+        "source": "google_trends",
+        "title": "fresno weather",
+        "url": "",
+        "context": "SF: Zoo To Close Saturday Because Of Stormy Weather | Zoo animals hunker down as powerful storm batters Bay Area | San Francisco Zoolights canceled Sunday due to weather"
+      }
+    ],
+    "seen": "2026-12-30T07:01:47+00:00"
+  },
+  "avengers: secret wars / doomsday teaser": {
+    "topic": "Avengers: Secret Wars / Doomsday teaser",
+    "angle": "What the Secret Wars opening scene and teaser hint about God Emperor Doom and what comes after Doomsday.",
+    "score": 1.87,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown",
+        "url": "https://youtu.be/o3p5dkuFtxI",
+        "context": "Avengers Secret Wars Opening Scene and Teaser Trailer 2027. What Happens After Avengers Doomsday, all the new clues in the God Emperor Doom Video & Avengers Secret Wars Opening Scene ► https://bit.ly/AwesomeSubscribe\nAvengers Doomsday Post Credit Scene https://www.youtube.com/watch?v=gmb8kZysrLQ&lis"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2026-12-30T07:01:47+00:00"
+  },
+  "scary mario myths tested": {
+    "topic": "Scary Mario myths tested",
+    "angle": "From 'The Unknown Scream' to hidden kingdoms, which creepy Mario myths are real and which are fake?",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Testing SCARY Mario Myths You Should NEVER Try...",
+        "url": "https://youtu.be/YagxtgrUlIo",
+        "context": "These are the SCARIEST Mario Myths that you should NEVER TRY...\nFrom \"The Unknown Scream\" to the Hidden Kingdom\nLet's find out what's REAL and what's FAKE!\n\nTo be CLEAR! Scary myths are not actually \"True\" and this is all for purely entertainment purposes. Enjoy the story!!"
+      }
+    ],
+    "seen": "2026-12-30T07:01:47+00:00"
+  },
+  "a24's biggest movie ever (alex garland's elden ring-inspired epic)": {
+    "topic": "A24's biggest movie ever (Alex Garland's Elden Ring-inspired epic)",
+    "angle": "A24's most expensive film is being described as a 'Lynchian' fantasy action epic, and its director invited his Elden Ring cast over to play the game.",
+    "score": 1.55,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "a24",
+        "url": "",
+        "context": "A24's Biggest Movie Ever Officially Described as a \"Lynchian\" Fantasy Action Epic | Alex Garland invited his Elden Ring cast over to watch him play Elden Ring | A24's New George R.R. Martin Adaptation Gets Glowing Tease From Star After Filming Wrap"
+      }
+    ],
+    "seen": "2026-12-30T07:01:47+00:00"
+  },
+  "hbo harry potter trailer book references": {
+    "topic": "HBO Harry Potter trailer book references",
+    "angle": "HBO's Harry Potter trailer packs in dozens of book references that the films never showed.",
+    "score": 1.24,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "30 Things You Missed From The New Harry Potter Trailer",
+        "url": "https://youtu.be/nPMTwdE39j4",
+        "context": "How have they managed to squeeze THIS many book references into one Harry Potter trailer?! I've gone through the new Weeks Ahead trailer for HBO's Harry Potter and the Philosopher's Stone frame by frame and the attention to detail is genuinely ridiculous. \n\nFrom our first proper look at Peeves and F"
+      }
+    ],
+    "seen": "2026-12-30T07:01:47+00:00"
+  },
+  "werwulf: aaron taylor-johnson learning to run on all fours": {
+    "topic": "Werwulf: Aaron Taylor-Johnson learning to run on all fours",
+    "angle": "An actor spent 6 months learning to run on all fours, and 3.5 months preparing for a single shot, for Robert Eggers' werewolf film.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "aaron taylor johnson",
+        "url": "",
+        "context": "'Werwulf' Star Spent 6 Months Learning to Run on All Fours | Aaron Taylor-Johnson Spent Three and a Half Months Preparing for One Shot in Robert Eggers' 'Werwulf' | Aaron Taylor-Johnson: My new werewolf film was traumatic experience"
+      }
+    ],
+    "seen": "2026-12-30T07:01:47+00:00"
+  },
+  "silo final season announced for 2027": {
+    "topic": "Silo final season announced for 2027",
+    "angle": "One of Apple TV's most-watched sci-fi shows will officially end in 2027, and its final season is changing genre.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "rebecca ferguson",
+        "url": "",
+        "context": "Apple TV Is Changing Silo's Genre for Its Final Season | One of Apple TV’s Most-Watched Sci-Fi Series Officially Ends in 2027 | Apple TV Sets Silo Final Season Premiere for July 2027"
+      }
+    ],
+    "seen": "2026-12-30T07:01:47+00:00"
+  },
+  "vatican's papal puppy max": {
+    "topic": "Vatican's papal puppy Max",
+    "angle": "The Vatican confirms the pope has a puppy named Max, so why is everyone talking about it?",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Vatican confirms papal puppy Max",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d7fa3481f057",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-30T07:01:47+00:00"
   }
 }

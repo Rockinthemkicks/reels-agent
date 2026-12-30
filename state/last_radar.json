@@ -1,120 +1,99 @@
 {
-  "at": "2026-12-30T01:01:11+00:00",
+  "at": "2026-12-30T07:01:47+00:00",
   "ranked": [
     {
-      "topic": "HBO Harry Potter series trailer",
-      "score": 4.79,
+      "topic": "Powerful Pacific storm hits California",
+      "score": 2.32,
       "stage": "rising",
-      "growth": 7.0,
+      "growth": 1.5,
       "sources": [
-        "wikipedia",
-        "youtube"
+        "bluesky",
+        "google_news",
+        "google_trends"
       ],
-      "why": "Huge broad-appeal franchise with a fresh trailer and rising Wikipedia interest. Fan breakdowns supply plenty of facts."
+      "why": "Multiple sources agree and weather footage is easy to find, but the story is short-lived and regional."
     },
     {
-      "topic": "Avengers: Doomsday / Secret Wars teaser",
-      "score": 2.18,
+      "topic": "Avengers: Secret Wars / Doomsday teaser",
+      "score": 1.87,
       "stage": "rising",
       "growth": 1.1,
       "sources": [
         "bluesky",
         "youtube"
       ],
-      "why": "Big Marvel buzz across YouTube and Bluesky. Teaser breakdowns give enough material, though the Secret Wars details are speculative and should be labelled as fan theories."
+      "why": "Large franchise audience and steady interest, but the facts are mostly fan speculation, so the script must be framed carefully."
     },
     {
       "topic": "Google Gemini model code breach",
-      "score": 2.09,
+      "score": 1.74,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "Fresh Bloomberg-reported tech story that is also trending on Bluesky. Wording must stay careful because details are limited."
+      "why": "A fresh, widely covered tech story (Bloomberg, Bluesky), but the facts are thin and need verifying before scripting."
     },
     {
-      "topic": "Scary Mario myths",
-      "score": 1.74,
+      "topic": "Scary Mario myths tested",
+      "score": 1.63,
       "stage": "early",
-      "growth": 4.6,
+      "growth": 3.8,
       "sources": [
         "youtube"
       ],
-      "why": "Gaming-lore curiosity with broad nostalgia appeal. Game footage is a copyright risk, so it would need generic visuals and fact-checking."
+      "why": "Nostalgic internet-curiosity topic with broad appeal, but it risks needing copyrighted game footage, so it must use generic visuals."
     },
     {
-      "topic": "Anthony Davis traded to the Warriors",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "Fresh, widely reported NBA trade trending on Bluesky. The signals give only the headline, and the trade is sourced to 'sources' rather than confirmed."
-    },
-    {
-      "topic": "Winter storms hit the Northeast and West",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "Weather stories have broad reach and stock footage is easy to find. It is only moderately sticky and the damage reports need careful, non-tragic framing."
-    },
-    {
-      "topic": "ISS third spacewalk cooling repair",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Space stories have broad appeal and are easy to cover with stock footage. The signals offer few specifics beyond the headline."
-    },
-    {
-      "topic": "Blue Eye Samurai Season 2",
-      "score": 1.38,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Well-liked animated series with a new trailer and a firm release date. The signals give limited plot detail beyond the premise."
-    },
-    {
-      "topic": "Star Wars: Knights of the Old Republic remake",
-      "score": 1.29,
+      "topic": "A24's biggest movie ever (Alex Garland's Elden Ring-inspired epic)",
+      "score": 1.55,
       "stage": "early",
       "growth": 2.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Strong gaming-fan interest, but the signal has little concrete detail and the footage would have to be generic."
+      "why": "Combines a studio milestone, a famous director and a hit game, though the signal has limited detail on the film itself."
     },
     {
-      "topic": "The weird week between Christmas and New Year",
-      "score": 1.21,
+      "topic": "HBO Harry Potter trailer book references",
+      "score": 1.24,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Huge fandom and broad appeal, but it needs accurate details from the trailer."
+    },
+    {
+      "topic": "Werwulf: Aaron Taylor-Johnson learning to run on all fours",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Surprising behind-the-scenes facts for a much-anticipated film, easy to cover with generic forest and wolf stock footage."
+    },
+    {
+      "topic": "Silo final season announced for 2027",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Clear news hook for a popular series, though the signal has limited detail on the genre change."
+    },
+    {
+      "topic": "Vatican's papal puppy Max",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "Relatable seasonal topic with strong Bluesky volume. It works with generic stock footage."
-    },
-    {
-      "topic": "Law Roach on never invoicing Zendaya",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Celebrity-money curiosity with a surprising hook. It relies on a single source (Yahoo) and offers little visual material."
+      "why": "A light, curious story with wide appeal and easy dog stock footage, but the signal gives few facts."
     }
   ]
 }
