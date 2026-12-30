@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-30 06:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Atmospheric river storm hitting California (rising), Gemini code breach (rising), Fallout 4 secret ending discovered (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-30 01:00 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Storm slams California and the West (rising), The weird week between Christmas and New Year's (early), Canceled CBS sitcom hits half a billion minutes streamed (early)
@@ -372,12 +380,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
    – facebook: ✅ Page "The Attention Index"
    – instagram: ✅ @theattentionindexmedia
    – tiktok: ✅ "The Attention Index" (display name)
-• Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-25 15:07 · Workflow 02
-• Did: posted "Live-Action Zelda Trailer: 40-Second Catch-Up" to instagram on a retry
 • Blocked: nothing
 ```
 

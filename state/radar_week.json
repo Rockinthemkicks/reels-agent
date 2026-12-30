@@ -129,51 +129,6 @@
     ],
     "seen": "2026-12-27T01:01:42+00:00"
   },
-  "danganronpa 2x2 release": {
-    "topic": "Danganronpa 2x2 release",
-    "angle": "Danganronpa 2x2 is coming January 14, 2027. A quick intro to the murder-mystery series for newcomers, and what the character trailer shows.",
-    "score": 1.21,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Danganronpa 2x2 - Character Trailer",
-        "url": "https://youtu.be/VPWkBnkBF2w",
-        "context": "Danganronpa 2x2 is coming January 14, 2027 👉 https://www.danganronpa.com/pages/2x2/en/products/#download \n\nA body has been discovered! Meet the students and faculty at Hope's Peak Academy.\n\nMonokuma, Headmaster of Hope's Peak Academy (VA: Brian Beacock)\nMonomi, Teacher at Hope's Peak Academy (VA: Re"
-      }
-    ],
-    "seen": "2026-12-23T13:00:55+00:00"
-  },
-  "hollow knight: silksong - steelslayer teaser": {
-    "topic": "Hollow Knight: Silksong - Steelslayer teaser",
-    "angle": "Team Cherry just revealed Steelslayer, a Silksong expansion arriving in 2027 where you fight a trio of lethal assassins. What we know so far.",
-    "score": 5.14,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-        "url": "https://youtu.be/CEJm5_Rj8VY",
-        "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
-      },
-      {
-        "source": "bluesky",
-        "title": "Team Cherry reveals Silksong Steelslayer",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/441995c54b9b",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-23T13:00:55+00:00"
-  },
   "hollow knight: silksong - steelslayer": {
     "topic": "Hollow Knight: Silksong - Steelslayer",
     "angle": "Silksong is getting a new Steelslayer expansion in 2027, where you fight a trio of lethal assassins. Here is what we know.",
@@ -4678,7 +4633,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2026-12-29T13:01:47+00:00"
+    "seen": "2026-12-30T13:01:16+00:00"
   },
   "pop-tarts bowl sprinkles helmets": {
     "topic": "Pop-Tarts Bowl sprinkles helmets",
@@ -5506,8 +5461,8 @@
   },
   "avengers: secret wars teaser breakdown": {
     "topic": "Avengers: Secret Wars teaser breakdown",
-    "angle": "What the Avengers: Secret Wars teaser reveals about what comes after Doomsday, and what the God Emperor Doom clues mean.",
-    "score": 1.0,
+    "angle": "The Secret Wars teaser and the God Emperor Doom clues. What is set up after Doomsday?",
+    "score": 1.01,
     "stage": "early",
     "sources": [
       "youtube"
@@ -5521,6 +5476,147 @@
         "context": "Avengers Secret Wars Opening Scene and Teaser Trailer 2027. What Happens After Avengers Doomsday, all the new clues in the God Emperor Doom Video & Avengers Secret Wars Opening Scene ► https://bit.ly/AwesomeSubscribe\nAvengers Doomsday Post Credit Scene https://www.youtube.com/watch?v=gmb8kZysrLQ&lis"
       }
     ],
-    "seen": "2026-12-30T08:00:06+00:00"
+    "seen": "2026-12-30T13:01:16+00:00"
+  },
+  "atmospheric river storm hitting california": {
+    "topic": "Atmospheric river storm hitting California",
+    "angle": "What is an atmospheric river? The 'river in the sky' that is flooding California, closing Donner Pass and soaking the Rose Bowl.",
+    "score": 2.79,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Life-threatening flooding likely Thursday - Friday",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWE9jOG8xb0JocXg1T1ZlY2psRExsY0tSd3dMTWdOa05XOV92NTJfU0FSOEJjZmFUUjBUVVI4dldqMTByR2VpTVdzX29UR3k5NWVrbUwxUk9tODY2V0NMT1JvOFNaT3RSZk0teVAxZ0QySkZ0d1JJYnQwdllpR0dxQ0tJOVJFeENYbzZCN3FfLUhXU1h3Z1AyQ1JKVWgyZjNkeDRPZVFXQkl6a1ZfYzJYTjBMN0NOcmo3Sl90TXVYclE?oc=5",
+        "context": "Google News top story (ABC7 Los Angeles)"
+      },
+      {
+        "source": "google_news",
+        "title": "Flash flood warning issued for Monterey County and Santa Cruz County",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzdqN0huenZCLS0zbVgxcE0tVVMxOHB1Nnh3STlCbVNObmQxM2ZUbUVOY1FPeXlNczJ5amFyQWhrSkZGTWdfZ0pLd0ZTNDIwRmdVQXFXM3lfSW50cTJsMU1ybk1tRHFFa3hhOWJ5dUZrZGZYR29rVVlZdUVTTHN5NUE1NktGNXhnR2huTXdYMk1jZnI3bTFrSnNPaw?oc=5",
+        "context": "Google News top story (KSBW)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Pacific storm hits the West",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-30T13:01:16+00:00"
+  },
+  "gemini code breach": {
+    "topic": "Gemini code breach",
+    "angle": "Google says a hacker stole code for its next Gemini model during a Christmas-week intrusion. What do we know?",
+    "score": 2.09,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+        "context": "Google News top story (AP News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Gemini model code breach",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2b9bcd1ddd72",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-30T13:01:16+00:00"
+  },
+  "fallout 4 secret ending discovered": {
+    "topic": "Fallout 4 secret ending discovered",
+    "angle": "More than 10 years after launch, Fallout 4 fans found an ending that was cut from the game, and a mod now restores it.",
+    "score": 1.6,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "fallout 4 secret ending",
+        "url": "",
+        "context": "Fallout 4 secret ending discovered over 10 years since launch | Fallout 4 Fans Discover A Secret Ending Cut From The Game | Fallout 4 add-on restores cut ending following newly discovered Dune-inspired epilogue"
+      }
+    ],
+    "seen": "2026-12-30T13:01:16+00:00"
+  },
+  "ahsoka season 2 teaser leak": {
+    "topic": "Ahsoka Season 2 teaser leak",
+    "angle": "A leaked Ahsoka Season 2 promo is going around. What does it seem to reveal?",
+    "score": 1.29,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT.",
+        "url": "https://youtu.be/xNm7FoSr670",
+        "context": "Full trailer https://x.com/EckhartsLadder/status/2138074668804301069\n\n***\nSupport the channel on Patreon: https://www.patreon.com/eckhartsladder\nMerch: https://eckhartsladder-shop.fourthwall.com/\n\n🔵 SOCIAL MEDIA 🔵\nTwitter: https://www.twitter.com/eckhartsladder\nInstagram: https://www.instagram.com/e"
+      },
+      {
+        "source": "youtube",
+        "title": "New Ahsoka S2 TV Promo Leaked",
+        "url": "https://youtu.be/JcnfeiQsoRo",
+        "context": "Check out this cool minute-long leaked TV promo for an upcoming Ahsoka season 2 trailer that has yet-to-be-released. Lots of cool footage and reveals in this teaser for a trailer.\n\nBe on the lookout! The full trailer will be coming soon. Exactly when is anyone's guess. Tomorrow? NYE? NYD? We shall s"
+      }
+    ],
+    "seen": "2026-12-30T13:01:16+00:00"
+  },
+  "utah's 73-year google data center tax deal": {
+    "topic": "Utah's 73-year Google data center tax deal",
+    "angle": "Utah approved a $6.1B, 73-year tax incentive so Google can build up to 14 data centers. Why would a state commit for 73 years?",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "tax break",
+        "url": "",
+        "context": "Utah leaders approve $6.1B, 73-year tax incentive deal with Google to build up to 14 data centers | Utah just approved a multibillion-dollar tax break for a new Google data center. What do Utahns get out of the deal? | Board votes unanimously to approve Google data center in Beaver County"
+      }
+    ],
+    "seen": "2026-12-30T13:01:16+00:00"
+  },
+  "gucci owner boss 'milked like cows' leaked video": {
+    "topic": "Gucci owner boss 'milked like cows' leaked video",
+    "angle": "A luxury CEO is caught on a leaked video describing top customers as 'milked like cows'. What does it reveal about luxury pricing?",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Boss of Gucci owner says top customers are ‘milked like cows’ in leaked video",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb2tIdnBnZm5pcGN6N0MyeWFKNEZjdHVKQVZCUGdkM1d1RVJ2UjRtRkZKYzRwb3hPQ2V4QVY2VTZTWGMweVNOZURaeVBLZDFQdHJrQTdnQU5mdDdDRng4SEtZR0Q3dzBXQmFid0RDSjlLamhGSGgtU1JQZ2J4M1VSTzhrOE50aWF2RmtjTWZHOG9WcWZiVlU4V2d4bW5vOEotbFBDa2RHNWdaN3VuNzZtcFV1cWprdkIwdl9NYg?oc=5",
+        "context": "Google News top story (The Guardian)"
+      }
+    ],
+    "seen": "2026-12-30T13:01:16+00:00"
   }
 }

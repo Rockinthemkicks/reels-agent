@@ -1,8 +1,8 @@
 {
-  "at": "2026-12-30T08:00:06+00:00",
+  "at": "2026-12-30T13:01:16+00:00",
   "ranked": [
     {
-      "topic": "Storm slams California and the West",
+      "topic": "Atmospheric river storm hitting California",
       "score": 2.79,
       "stage": "rising",
       "growth": 1.5,
@@ -11,77 +11,78 @@
         "google_news",
         "google_trends"
       ],
-      "why": "It's broad-appeal weather news, easy to show with generic stock storm footage, and several sources back the facts."
+      "why": "Weather explainers have broad appeal and stock storm footage is easy to find. It must be framed as how the phenomenon works, with no casualty coverage."
     },
     {
-      "topic": "The weird week between Christmas and New Year's",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
+      "topic": "Gemini code breach",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "bluesky"
+        "bluesky",
+        "google_news"
       ],
-      "why": "It's relatable and seasonal, it works with generic footage, and the topic is trending at 16k."
+      "why": "It's a fresh tech story that appears in both Google News (AP) and Bluesky. Stock footage of code and servers works, but the signals contain few details, so the script must stick to what Google said."
     },
     {
-      "topic": "Canceled CBS sitcom hits half a billion minutes streamed",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It's a surprising streaming comeback story with concrete numbers, though the signal doesn't name the show, so confirm the title before drafting."
-    },
-    {
-      "topic": "StableRonaldo's 72-hour white room stream",
-      "score": 1.2,
+      "topic": "Fallout 4 secret ending discovered",
+      "score": 1.6,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "It's a curious extreme challenge with a clear hook that stock footage of rooms and isolation can illustrate."
+      "why": "It's a surprising gaming discovery with broad appeal, and generic stock footage can carry it. The signals give enough facts for an accurate script, though the exact details need checking."
     },
     {
-      "topic": "The Last Elevator horror game",
-      "score": 1.19,
-      "stage": "late",
-      "growth": 314.5,
+      "topic": "Ahsoka Season 2 teaser leak",
+      "score": 1.29,
+      "stage": "early",
+      "growth": 2.0,
       "sources": [
         "youtube"
       ],
-      "why": "The game has huge livestream volume, but the signals give little detail about the game itself, so facts would need checking."
+      "why": "Star Wars has a big fan base, but the signals are thin and it is a leak. We can't use the leaked clips, only generic visuals, and the claims need checking."
     },
     {
-      "topic": "Papal puppy Max",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "It's a light, feel-good story with broad appeal, but the signal is thin and the details need verifying."
-    },
-    {
-      "topic": "Heroes of Might and Magic III Remake PvP test",
-      "score": 1.0,
+      "topic": "Utah's 73-year Google data center tax deal",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "It's a nostalgic game release with a concrete date, though the audience is niche."
+      "why": "The big numbers and the AI data-center boom give it a strong hook, and server-room and tech stock footage fits. The signals only give the headline figures, so more facts must be fact-checked."
+    },
+    {
+      "topic": "Gucci owner boss 'milked like cows' leaked video",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "The quote is a strong hook and luxury-retail footage is easy to find. It rests on a single Guardian headline and must be handled carefully as a leaked, unverified video."
     },
     {
       "topic": "Avengers: Secret Wars teaser breakdown",
-      "score": 1.0,
+      "score": 1.01,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "youtube"
       ],
-      "why": "A big franchise has broad interest, but we can't use film clips, so the visuals would be generic."
+      "why": "Marvel is a high-interest topic with a strong audience, but we can't use official footage and the signals only give the headline."
+    },
+    {
+      "topic": "The dead week between Christmas and New Year",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Most people relate to it and cozy stock footage fits. The signals give no facts, so the script would need its own sourcing."
     }
   ]
 }
