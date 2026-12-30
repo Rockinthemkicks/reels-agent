@@ -129,70 +129,6 @@
     ],
     "seen": "2026-12-27T01:01:42+00:00"
   },
-  "hollow knight: silksong steelslayer expansion": {
-    "topic": "Hollow Knight: Silksong Steelslayer expansion",
-    "angle": "Silksong's second free expansion, Steelslayer, is coming in 2027. You fight a trio of lethal assassins.",
-    "score": 3.48,
-    "stage": "rising",
-    "sources": [
-      "google_trends",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-        "url": "https://youtu.be/CEJm5_Rj8VY",
-        "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
-      },
-      {
-        "source": "google_trends",
-        "title": "silksong steelslayer",
-        "url": "",
-        "context": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027 | Hollow Knight: Silksong free expansion ‘Steelslayer’ announced | How to Unlock the Seaswimmer in Silksong: Sea of Sorrow DLC"
-      }
-    ],
-    "seen": "2026-12-23T07:20:28+00:00"
-  },
-  "nba expansion franchise awarded to las vegas": {
-    "topic": "NBA expansion franchise awarded to Las Vegas",
-    "angle": "The NBA has awarded an expansion franchise to Las Vegas, which will join for the 2029-30 season. What it means for the league and the city.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
-        "context": "Google News top story (AP News)"
-      }
-    ],
-    "seen": "2026-12-23T07:20:28+00:00"
-  },
-  "apple zero-day security flaw": {
-    "topic": "Apple zero-day security flaw",
-    "angle": "Apple says a flaw was exploited in an 'extremely sophisticated attack'. What a zero-day is, why Apple patched it quickly, and why updating your iPhone matters.",
-    "score": 1.2,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "apple security flaw",
-        "url": "",
-        "context": "Apple says security flaw exploited in 'extremely sophisticated attack' | Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks | Apple issues security update to stop \"extremely sophistacted attack\": update now!"
-      }
-    ],
-    "seen": "2026-12-23T07:20:28+00:00"
-  },
   "danganronpa 2x2 release": {
     "topic": "Danganronpa 2x2 release",
     "angle": "Danganronpa 2x2 is coming January 14, 2027. A quick intro to the murder-mystery series for newcomers, and what the character trailer shows.",
@@ -211,25 +147,6 @@
       }
     ],
     "seen": "2026-12-23T13:00:55+00:00"
-  },
-  "evangelion crossover in sonic racing: crossworlds": {
-    "topic": "Evangelion crossover in Sonic Racing: CrossWorlds",
-    "angle": "Evangelion is crashing into Sonic Racing: CrossWorlds as DLC, with a trailer narrated by Misato's voice actor, Kotono Mitsuishi.",
-    "score": 1.02,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "EVANGELION Crossover Trailer | Sonic Racing: CrossWorlds",
-        "url": "https://youtu.be/ylgT-iiYd34",
-        "context": "The EVANGELION CrossOver trailer is here!\n\nNarrated by Misato Katsuragi (VA: Kotono Mitsuishi), check it out for a look at the DLC.\n\nLaunch down the track as Rei Ayanami and Asuka Shikinami Langley, drift through Tokyo-III, and pilot new EVA Machines.\n\nThe worlds of Sonic and EVANGELION unite for th"
-      }
-    ],
-    "seen": "2026-12-23T07:20:28+00:00"
   },
   "hollow knight: silksong - steelslayer teaser": {
     "topic": "Hollow Knight: Silksong - Steelslayer teaser",
@@ -5433,5 +5350,177 @@
       }
     ],
     "seen": "2026-12-30T07:01:47+00:00"
+  },
+  "storm slams california and the west": {
+    "topic": "Storm slams California and the West",
+    "angle": "A powerful Pacific storm is hitting California: tornado threats in the LA area, heavy rain and snow, power outages around Sacramento, and the SF Zoo closing. Explain what makes this storm so strong and what is being cancelled.",
+    "score": 2.79,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFp1ZkRZcHprZzVqZkViTDZFX0hrQlFnWEJIeWdLbVZCejl2dHpGQjhaMTRQNVY3a0dOTGp4WDJheEQ0TXlxcXl5cjRMNWFid0l4RWdScU9EUVhtS3NZLWw1QUx3dHlJY2hsVlpSN2J0Rk5OYm1Ud1pnaHVsazJwQ0Q1dEZTNzhfQ2Zza2g1NFZ0cFFPZmhOY2M1ZjJpUVdLYUdfcmlR?oc=5",
+        "context": "Google News top story (NBC News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Pacific storm hits the West",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+        "context": "Bluesky trend (other)"
+      },
+      {
+        "source": "google_trends",
+        "title": "smud power outage",
+        "url": "",
+        "context": "Power outage impacts nearly 10,000 SMUD customers in Sacramento County amid stormy weather | California utility giant issues urgent warning as monster storm barrels in | State Emergency Officials, PG&E Send Hundreds of Additional Resources to Northern California to Bolster Storm Response"
+      }
+    ],
+    "seen": "2026-12-30T08:00:06+00:00"
+  },
+  "the weird week between christmas and new year's": {
+    "topic": "The weird week between Christmas and New Year's",
+    "angle": "Why does the week between the holidays feel like a time warp? Cover the odd things people do and feel, and the history behind the 'dead week'.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Week between the holidays",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-30T08:00:06+00:00"
+  },
+  "canceled cbs sitcom hits half a billion minutes streamed": {
+    "topic": "Canceled CBS sitcom hits half a billion minutes streamed",
+    "angle": "A 138-episode CBS series cancelled 9 years ago has just passed 500 million minutes viewed and overtaken Netflix's 'The Hunting Wives' on streaming. Why do cancelled shows get a second life?",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "malin akerman",
+        "url": "",
+        "context": "9 Years Later, CBS' Canceled 138-Episode Series Hits Half a Billion Minutes Viewed | Cancelled CBS Sitcom Overtakes Netflix’s ‘The Hunting Wives’ on Streaming | CBS' Canceled 138-Episode Sitcom Hits More Than Half a Billion Minutes Viewed 9 Years Later"
+      }
+    ],
+    "seen": "2026-12-30T08:00:06+00:00"
+  },
+  "stableronaldo's 72-hour white room stream": {
+    "topic": "StableRonaldo's 72-hour white room stream",
+    "angle": "A streamer is locking himself in an all-white room for 72 hours with no phone and only canned chicken to eat. What happens to your brain in isolation, and why does the internet love these challenges?",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "stable ronaldo",
+        "url": "",
+        "context": "Streamer begins 72-hour isolation in white room with no phone and canned chicken for food | StableRonaldo Starts a 72-Hour Twitch Stream Alone in an All-White Room | StableRonaldo begins 72-hour White Room Challenge with no phone, games or human contact"
+      }
+    ],
+    "seen": "2026-12-30T08:00:06+00:00"
+  },
+  "the last elevator horror game": {
+    "topic": "The Last Elevator horror game",
+    "angle": "Why is a Japanese-style elevator horror game pulling millions of views in livestreams? Explain the 'elevator rules' premise that makes these games go viral.",
+    "score": 1.19,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "THE LAST ELEVATOR – JAPANESE HORROR GAME 👻",
+        "url": "https://youtu.be/vFaSRR6ezHE",
+        "context": "🔴 **LIVE NOW | THE LAST ELEVATOR – JAPANESE HORROR GAME 👻**\n\nWelcome to another terrifying gaming livestream! Today, we are playing *The Last Elevator*, a Japanese horror game filled with creepy surroundings, mysterious encounters, unexpected jump scares, and suspense.\n\nWill we survive the elevator,"
+      },
+      {
+        "source": "youtube",
+        "title": "Elevator horror game LIVE #horror #shorts #vertical",
+        "url": "https://youtu.be/RobqJTbwBkU",
+        "context": "Weird Game LIVE #asmr \nGame Title: the last elevator\n#Gaming #LiveGaming #gameplay"
+      }
+    ],
+    "seen": "2026-12-30T08:00:06+00:00"
+  },
+  "papal puppy max": {
+    "topic": "Papal puppy Max",
+    "angle": "The Vatican confirms the pope has a puppy named Max. Explain the history of popes and their pets.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Vatican confirms papal puppy Max",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/d7fa3481f057",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-30T08:00:06+00:00"
+  },
+  "heroes of might and magic iii remake pvp test": {
+    "topic": "Heroes of Might and Magic III Remake PvP test",
+    "angle": "Ubisoft is bringing back a 1999 strategy classic: a PvP test of the Heroes of Might and Magic III remake runs 23-24 January. Why do people still love this game 25+ years later?",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "ubisoft",
+        "url": "",
+        "context": "Ubisoft sets 23–24 January PvP test for Heroes of Might and Magic III Remake | Ubisoft Shares Back Above €4.62, Erasing Monday's Decline | A 25% discount on the Nintendo eShop has given away an unannounced version of Assassin's Creed Black Flag Resynced."
+      }
+    ],
+    "seen": "2026-12-30T08:00:06+00:00"
+  },
+  "avengers: secret wars teaser breakdown": {
+    "topic": "Avengers: Secret Wars teaser breakdown",
+    "angle": "What the Avengers: Secret Wars teaser reveals about what comes after Doomsday, and what the God Emperor Doom clues mean.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Avengers Secret Wars Opening Scene & Teaser Trailer Breakdown",
+        "url": "https://youtu.be/o3p5dkuFtxI",
+        "context": "Avengers Secret Wars Opening Scene and Teaser Trailer 2027. What Happens After Avengers Doomsday, all the new clues in the God Emperor Doom Video & Avengers Secret Wars Opening Scene ► https://bit.ly/AwesomeSubscribe\nAvengers Doomsday Post Credit Scene https://www.youtube.com/watch?v=gmb8kZysrLQ&lis"
+      }
+    ],
+    "seen": "2026-12-30T08:00:06+00:00"
   }
 }

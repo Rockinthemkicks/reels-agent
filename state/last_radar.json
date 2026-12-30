@@ -1,9 +1,9 @@
 {
-  "at": "2026-12-30T07:01:47+00:00",
+  "at": "2026-12-30T08:00:06+00:00",
   "ranked": [
     {
-      "topic": "Powerful Pacific storm hits California",
-      "score": 2.32,
+      "topic": "Storm slams California and the West",
+      "score": 2.79,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
@@ -11,89 +11,77 @@
         "google_news",
         "google_trends"
       ],
-      "why": "Multiple sources agree and weather footage is easy to find, but the story is short-lived and regional."
+      "why": "It's broad-appeal weather news, easy to show with generic stock storm footage, and several sources back the facts."
     },
     {
-      "topic": "Avengers: Secret Wars / Doomsday teaser",
-      "score": 1.87,
-      "stage": "rising",
-      "growth": 1.1,
-      "sources": [
-        "bluesky",
-        "youtube"
-      ],
-      "why": "Large franchise audience and steady interest, but the facts are mostly fan speculation, so the script must be framed carefully."
-    },
-    {
-      "topic": "Google Gemini model code breach",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "A fresh, widely covered tech story (Bloomberg, Bluesky), but the facts are thin and need verifying before scripting."
-    },
-    {
-      "topic": "Scary Mario myths tested",
-      "score": 1.63,
+      "topic": "The weird week between Christmas and New Year's",
+      "score": 1.2,
       "stage": "early",
-      "growth": 3.8,
+      "growth": 1.0,
       "sources": [
-        "youtube"
+        "bluesky"
       ],
-      "why": "Nostalgic internet-curiosity topic with broad appeal, but it risks needing copyrighted game footage, so it must use generic visuals."
+      "why": "It's relatable and seasonal, it works with generic footage, and the topic is trending at 16k."
     },
     {
-      "topic": "A24's biggest movie ever (Alex Garland's Elden Ring-inspired epic)",
-      "score": 1.55,
-      "stage": "early",
-      "growth": 2.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Combines a studio milestone, a famous director and a hit game, though the signal has limited detail on the film itself."
-    },
-    {
-      "topic": "HBO Harry Potter trailer book references",
-      "score": 1.24,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Huge fandom and broad appeal, but it needs accurate details from the trailer."
-    },
-    {
-      "topic": "Werwulf: Aaron Taylor-Johnson learning to run on all fours",
+      "topic": "Canceled CBS sitcom hits half a billion minutes streamed",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Surprising behind-the-scenes facts for a much-anticipated film, easy to cover with generic forest and wolf stock footage."
+      "why": "It's a surprising streaming comeback story with concrete numbers, though the signal doesn't name the show, so confirm the title before drafting."
     },
     {
-      "topic": "Silo final season announced for 2027",
-      "score": 1.0,
+      "topic": "StableRonaldo's 72-hour white room stream",
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Clear news hook for a popular series, though the signal has limited detail on the genre change."
+      "why": "It's a curious extreme challenge with a clear hook that stock footage of rooms and isolation can illustrate."
     },
     {
-      "topic": "Vatican's papal puppy Max",
+      "topic": "The Last Elevator horror game",
+      "score": 1.19,
+      "stage": "late",
+      "growth": 314.5,
+      "sources": [
+        "youtube"
+      ],
+      "why": "The game has huge livestream volume, but the signals give little detail about the game itself, so facts would need checking."
+    },
+    {
+      "topic": "Papal puppy Max",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "A light, curious story with wide appeal and easy dog stock footage, but the signal gives few facts."
+      "why": "It's a light, feel-good story with broad appeal, but the signal is thin and the details need verifying."
+    },
+    {
+      "topic": "Heroes of Might and Magic III Remake PvP test",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "It's a nostalgic game release with a concrete date, though the audience is niche."
+    },
+    {
+      "topic": "Avengers: Secret Wars teaser breakdown",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A big franchise has broad interest, but we can't use film clips, so the visuals would be generic."
     }
   ]
 }
