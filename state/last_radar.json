@@ -1,8 +1,18 @@
 {
-  "at": "2026-12-30T19:01:05+00:00",
+  "at": "2026-12-30T20:18:23+00:00",
   "ranked": [
     {
-      "topic": "Kering CEO 'milked like cows' comment",
+      "topic": "Socialist fraternal kiss",
+      "score": 4.17,
+      "stage": "early",
+      "growth": 80.2,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "It's a surprising historical curiosity with broad appeal and a sharp growth spike. It can be shown with generic archival-style or stock footage, but the facts need checking because the signal has only a title."
+    },
+    {
+      "topic": "Kering CEO 'milked like cows' remark about Gucci's top spenders",
       "score": 2.09,
       "stage": "rising",
       "growth": 1.5,
@@ -10,17 +20,28 @@
         "bluesky",
         "google_news"
       ],
-      "why": "Two sources agree, it is easy to understand, and luxury-brand drama has broad appeal. It involves no financial advice."
+      "why": "A viral gaffe from a major business outlet and Bluesky, with a clear hook. Stock luxury-retail footage works, and no financial advice is involved."
     },
     {
-      "topic": "Ahsoka Season 2 trailer",
-      "score": 1.86,
+      "topic": "Star Wars: Ahsoka Season 2 trailer and leaks",
+      "score": 1.74,
       "stage": "early",
-      "growth": 2.2,
+      "growth": 2.7,
       "sources": [
         "youtube"
       ],
-      "why": "Several signals point to the same release, and the trailer and Dawson quote give enough facts. Fans will recognise it, and it can be shown with generic sci-fi stock footage."
+      "why": "Three signals point to a franchise trailer with broad fan interest. Visuals would have to be generic, because official clips can't be used."
+    },
+    {
+      "topic": "AI replacing jobs: Microsoft developer 'done with software'",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "A broad-appeal AI and work theme that can be shown with generic office and tech footage. The signals give limited detail."
     },
     {
       "topic": "Pacific storm hits California",
@@ -31,57 +52,57 @@
         "bluesky",
         "google_news"
       ],
-      "why": "Two sources on a fresh weather event that stock storm footage can illustrate. It is time-sensitive and the facts could change quickly."
+      "why": "A timely weather explainer that stock storm footage fits. Report only what is confirmed, with no safety claims beyond official advice."
     },
     {
-      "topic": "Houseboat lands near Boston Logan runway",
+      "topic": "GTA 6 quiet update",
+      "score": 1.49,
+      "stage": "early",
+      "growth": 3.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "High-volume gaming interest, but GTA VI has been drafted repeatedly in the last 7 days. Only draft it if there is a clear new development, and say what is new."
+    },
+    {
+      "topic": "Sony can use PlayStation players' data to train AI",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "A surprising visual oddity that works as a short explainer on storm surge and moored boats. It only has one source so far, so facts must be checked."
-    },
-    {
-      "topic": "Hacker steals Google AI code",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Strong curiosity around AI and security, but the signal is only a headline, so details need verifying before scripting."
-    },
-    {
-      "topic": "Samsung Galaxy S27 Ultra rumors",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Broad tech interest and easy to show with generic phone footage, but it is rumour-based, so claims must be labelled as rumours."
+      "why": "Fresh news that affects a large gaming audience and has a practical takeaway. Stock footage of gaming and data fits."
     },
     {
       "topic": "Avengers: Secret Wars teaser breakdown",
-      "score": 1.01,
+      "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "youtube"
       ],
-      "why": "Broad franchise appeal and strong curiosity, but the signal has few concrete facts and a single source."
+      "why": "Big franchise with high volume. Only one signal, so the facts must be kept to what's confirmed, and generic footage only."
     },
     {
-      "topic": "Ben Affleck's The Town gets a new streaming home",
-      "score": 1.0,
+      "topic": "Hacker steals Google's AI code",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.5,
       "sources": [
-        "google_trends"
+        "google_news"
       ],
-      "why": "A well-known film with nostalgia appeal, though the signal doesn't name the platform and film clips would be copyrighted."
+      "why": "A dramatic tech headline that suits generic cyber footage. Only one headline, so details must be verified and nothing speculated."
+    },
+    {
+      "topic": "PlayStation Plus free games January 2027",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Reliable gamer interest, but the game list isn't in the signals, so it would need to be sourced before drafting."
     }
   ]
 }

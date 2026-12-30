@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-30 13:18 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Socialist fraternal kiss (early), Kering CEO 'milked like cows' remark about Gucci's top spenders (rising), Star Wars: Ahsoka Season 2 trailer and leaks (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-30 12:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Kering CEO 'milked like cows' comment (rising), Ahsoka Season 2 trailer (early), Pacific storm hits California (rising)
@@ -370,13 +378,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: Robert Eggers' Werwulf (rising), Oswald the Lucky Rabbit (early), Pokémon Winds and Waves and the fan-made Kanto game (rising)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Claude (engineer)] Finished — 2026-12-25 15:57 · Workflow 02
-• Did: Added retries for refused Instagram uploads; Zelda reel posted to Instagram; TikTok posting switched on in inbox mode
-• Next: Check the first TikTok upload (OpenAI wedding reel, Dec 25)
 • Blocked: nothing
 ```
 
