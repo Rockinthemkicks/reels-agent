@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-30 12:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Kering CEO 'milked like cows' comment (rising), Ahsoka Season 2 trailer (early), Pacific storm hits California (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-30 06:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Atmospheric river storm hitting California (rising), Gemini code breach (rising), Fallout 4 secret ending discovered (early)
@@ -369,17 +377,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Claude (engineer)] Finished — 2026-12-25 15:57 · Workflow 02
 • Did: Added retries for refused Instagram uploads; Zelda reel posted to Instagram; TikTok posting switched on in inbox mode
 • Next: Check the first TikTok upload (OpenAI wedding reel, Dec 25)
-• Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-25 15:57 · Workflow 06
-• Did: Run finished
-• Key findings:
-   – youtube: ✅ The Attention Index (@theattentionindex)
-   – facebook: ✅ Page "The Attention Index"
-   – instagram: ✅ @theattentionindexmedia
-   – tiktok: ✅ "The Attention Index" (display name)
 • Blocked: nothing
 ```
 

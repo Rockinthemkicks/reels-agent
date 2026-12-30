@@ -148,70 +148,6 @@
     ],
     "seen": "2026-12-26T13:01:06+00:00"
   },
-  "avengers: doomsday deleted scenes and russo brothers": {
-    "topic": "Avengers: Doomsday deleted scenes and Russo brothers",
-    "angle": "What was cut from Avengers: Doomsday, and what the Russo brothers are saying about it.",
-    "score": 2.46,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
-        "url": "https://youtu.be/7nvgbJi1cqE",
-        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
-      },
-      {
-        "source": "bluesky",
-        "title": "Russo brothers on Avengers: Doomsday",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c1737bbacc1a",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-23T14:59:08+00:00"
-  },
-  "ai chatbots enter their voice era": {
-    "topic": "AI chatbots enter their voice era",
-    "angle": "OpenAI, Anthropic and Meta are all racing to win users with voice. Here is why talking to AI is the next big battleground.",
-    "score": 1.16,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjJiT2V0U1NYYjIxdmgzejZnRndVLW9Ha3BRQnI2TW44cTdJM1N3WnhsbjI0YnVFWUJyeFY1eEpiRHNjclgxY2dkR0pjOFdBTkNmWmZUNmpaUF9yQmZld2JDSnlPTFN5NDYwejBvSmVXUzhqcUJvWHFsamYwdktydkhLYUNNOXfSAYwBQVVfeXFMTm9zRzZhWTBTUUNEZm43WHhzLWd5Z2o1Uy1CVmtrTHRnT1Z3ajRFVUxCNnhJWjkwVEMwYVJoRm1qd3VLUFlvOGs4VVdIV1ppZFNJYUJkQ0xFY0d0RHFSZHdYOXNaNHpjbFhBZVlTLUFCRVpEMVNYYXQtcW1OOHp4NmZnRUlHM1hIN01mYTY?oc=5",
-        "context": "Google News top story (CNBC)"
-      }
-    ],
-    "seen": "2026-12-23T14:59:08+00:00"
-  },
-  "halo 3 development story": {
-    "topic": "Halo 3 development story",
-    "angle": "Halo 2 was a huge hit, but making it nearly tore Bungie apart. Then Halo 3 had to follow it.",
-    "score": 1.07,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "The Halo 3 Retrospective",
-        "url": "https://youtu.be/beLHBXd5sTA",
-        "context": "Halo 2 may have been a juggernaut success, but its development nearly tore Bungie apart. Co-founder Jason Jones would take a years-long sabbatical to recuperate, and others would follow suit, leaving gaping holes in the studio's creative leadership when they were needed the most. Halo 3 was inevitab"
-      }
-    ],
-    "seen": "2026-12-23T14:59:08+00:00"
-  },
   "danganronpa 2x2 character trailer": {
     "topic": "Danganronpa 2x2 character trailer",
     "angle": "Danganronpa 2x2 arrives January 14, 2027. Meet the students in the character trailer.",
@@ -5476,7 +5412,7 @@
         "context": "Avengers Secret Wars Opening Scene and Teaser Trailer 2027. What Happens After Avengers Doomsday, all the new clues in the God Emperor Doom Video & Avengers Secret Wars Opening Scene ► https://bit.ly/AwesomeSubscribe\nAvengers Doomsday Post Credit Scene https://www.youtube.com/watch?v=gmb8kZysrLQ&lis"
       }
     ],
-    "seen": "2026-12-30T13:01:16+00:00"
+    "seen": "2026-12-30T19:01:05+00:00"
   },
   "atmospheric river storm hitting california": {
     "topic": "Atmospheric river storm hitting California",
@@ -5618,5 +5554,164 @@
       }
     ],
     "seen": "2026-12-30T13:01:16+00:00"
+  },
+  "kering ceo 'milked like cows' comment": {
+    "topic": "Kering CEO 'milked like cows' comment",
+    "angle": "A luxury-group CEO compared Gucci's biggest spenders to cows being milked, then apologised. Why it set off a backlash.",
+    "score": 2.09,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5",
+        "context": "Google News top story (AP News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Kering CEO compares customers to cows",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0f04999b62e3",
+        "context": "Bluesky trend (business)"
+      }
+    ],
+    "seen": "2026-12-30T19:01:05+00:00"
+  },
+  "ahsoka season 2 trailer": {
+    "topic": "Ahsoka Season 2 trailer",
+    "angle": "Ahsoka Season 2 has a third official trailer, and leaked promo footage was circulating before it dropped. Here is what Dawson says is 'massive' this time and what the trailers show.",
+    "score": 1.86,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Star Wars Ahsoka Season 2 | Official Trailer 3 | Disney+",
+        "url": "https://youtu.be/VempHC-Tb3Q",
+        "context": "As Ahsoka Tano, Dawson said Season 2 will showcase an even bigger story for her former Jedi. “This season is massive!” she said. “The stakes are higher, the battles are bigger… and the threat of Thrawn looms large for Ahsoka, her crew, and the entire galaxy.”\n\nReprising the role of Anakin Skywalker,"
+      },
+      {
+        "source": "youtube",
+        "title": "HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT.",
+        "url": "https://youtu.be/xNm7FoSr670",
+        "context": "Full trailer https://x.com/EckhartsLadder/status/2138074668804301069\n\n***\nSupport the channel on Patreon: https://www.patreon.com/eckhartsladder\nMerch: https://eckhartsladder-shop.fourthwall.com/\n\n🔵 SOCIAL MEDIA 🔵\nTwitter: https://www.twitter.com/eckhartsladder\nInstagram: https://www.instagram.com/e"
+      },
+      {
+        "source": "youtube",
+        "title": "New Ahsoka S2 TV Promo Leaked",
+        "url": "https://youtu.be/JcnfeiQsoRo",
+        "context": "Check out this cool minute-long leaked TV promo for an upcoming Ahsoka season 2 trailer that has yet-to-be-released. Lots of cool footage and reveals in this teaser for a trailer.\n\nBe on the lookout! The full trailer will be coming soon. Exactly when is anyone's guess. Tomorrow? NYE? NYD? We shall s"
+      }
+    ],
+    "seen": "2026-12-30T19:01:05+00:00"
+  },
+  "pacific storm hits california": {
+    "topic": "Pacific storm hits California",
+    "angle": "A powerful Pacific storm is bringing days of heavy rain and snow to California, with a tornado threat near Los Angeles.",
+    "score": 1.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFp1ZkRZcHprZzVqZkViTDZFX0hrQlFnWEJIeWdLbVZCejl2dHpGQjhaMTRQNVY3a0dOTGp4WDJheEQ0TXlxcXl5cjRMNWFid0l4RWdScU9EUVhtS3NZLWw1QUx3dHlJY2hsVlpSN2J0Rk5OYm1Ud1pnaHVsazJwQ0Q1dEZTNzhfQ2Zza2g1NFZ0cFFPZmhOY2M1ZjJpUVdLYUdfcmlR?oc=5",
+        "context": "Google News top story (NBC News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Pacific storm hits the West",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-30T19:01:05+00:00"
+  },
+  "houseboat lands near boston logan runway": {
+    "topic": "Houseboat lands near Boston Logan runway",
+    "angle": "A houseboat ended up next to a runway at Boston's Logan Airport during a nor'easter. How does that happen?",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Houseboat lands near Boston Logan Airport runway during nor’easter",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYmMxY0NMdkNTWmNtNnBBSWdtVl9XeGNzNENRQnlMUFc5RWVmNWhjQlFCVGxwWC1XU21QcTVMTkl5UHgtZG0wTjhTVE5VNUtKSDlVdGxhLUdxM0p5eHJwRFFBdUhIR2c1cFU1T19QeUZlb3JZVDFBNWNuYnR6MXpqRTJqTWZLeHgyN01wOVd3ek5BN2oxdEU4dzRDS05vdHBkT28xMGd6MzNIbTZkTUN0MGJRZjhrQQ?oc=5",
+        "context": "Google News top story (The Washington Post)"
+      }
+    ],
+    "seen": "2026-12-30T19:01:05+00:00"
+  },
+  "hacker steals google ai code": {
+    "topic": "Hacker steals Google AI code",
+    "angle": "A hacker reportedly stole Google's powerful AI code and federal agents are searching for the attacker. What was taken and why it matters.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5",
+        "context": "Google News top story (NPR)"
+      }
+    ],
+    "seen": "2026-12-30T19:01:05+00:00"
+  },
+  "samsung galaxy s27 ultra rumors": {
+    "topic": "Samsung Galaxy S27 Ultra rumors",
+    "angle": "What the early rumours say about the Galaxy S27 Ultra: release timing, upgrades and camera changes.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Latest Samsung Galaxy S27 Ultra rumors: Release timeline, key upgrades, camera changes",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDlab09KOHN1b2FGU1FyZDZDRzl4SDFRNURPb3Zrd05SMzR0MEJzdHQ1a2ozbHl1S3FUaUNqUjBQaTNDNm1XeHlWTW1YTktINHA2SnBfajlja1AzQ2MtMEZadjVTSzRXQnNobzZ1S2QzU2Z3Zlh3RUJMbzllZmhvRHhQM2daY1ZMdDZXVHk3WTdJTjEza2xDZzZQRExoelk?oc=5",
+        "context": "Google News top story (Mashable)"
+      }
+    ],
+    "seen": "2026-12-30T19:01:05+00:00"
+  },
+  "ben affleck's the town gets a new streaming home": {
+    "topic": "Ben Affleck's The Town gets a new streaming home",
+    "angle": "Ben Affleck and Jeremy Renner's 124-minute heist thriller The Town is landing on a new streaming service.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "the town",
+        "url": "",
+        "context": "Forget 'Heat,' Ben Affleck & Jeremy Renner's 124-Minute Heist Thriller Hit Lands New Streaming Home | Ben Affleck's Acclaimed R-Rated Heist Thriller Is Coming to Paramount+ | Ben Affleck's Acclaimed R-Rated Heist Thriller Is Coming to Paramount+"
+      }
+    ],
+    "seen": "2026-12-30T19:01:05+00:00"
   }
 }

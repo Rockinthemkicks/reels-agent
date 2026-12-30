@@ -1,20 +1,8 @@
 {
-  "at": "2026-12-30T13:01:16+00:00",
+  "at": "2026-12-30T19:01:05+00:00",
   "ranked": [
     {
-      "topic": "Atmospheric river storm hitting California",
-      "score": 2.79,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news",
-        "google_trends"
-      ],
-      "why": "Weather explainers have broad appeal and stock storm footage is easy to find. It must be framed as how the phenomenon works, with no casualty coverage."
-    },
-    {
-      "topic": "Gemini code breach",
+      "topic": "Kering CEO 'milked like cows' comment",
       "score": 2.09,
       "stage": "rising",
       "growth": 1.5,
@@ -22,47 +10,58 @@
         "bluesky",
         "google_news"
       ],
-      "why": "It's a fresh tech story that appears in both Google News (AP) and Bluesky. Stock footage of code and servers works, but the signals contain few details, so the script must stick to what Google said."
+      "why": "Two sources agree, it is easy to understand, and luxury-brand drama has broad appeal. It involves no financial advice."
     },
     {
-      "topic": "Fallout 4 secret ending discovered",
-      "score": 1.6,
+      "topic": "Ahsoka Season 2 trailer",
+      "score": 1.86,
       "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "It's a surprising gaming discovery with broad appeal, and generic stock footage can carry it. The signals give enough facts for an accurate script, though the exact details need checking."
-    },
-    {
-      "topic": "Ahsoka Season 2 teaser leak",
-      "score": 1.29,
-      "stage": "early",
-      "growth": 2.0,
+      "growth": 2.2,
       "sources": [
         "youtube"
       ],
-      "why": "Star Wars has a big fan base, but the signals are thin and it is a leak. We can't use the leaked clips, only generic visuals, and the claims need checking."
+      "why": "Several signals point to the same release, and the trailer and Dawson quote give enough facts. Fans will recognise it, and it can be shown with generic sci-fi stock footage."
     },
     {
-      "topic": "Utah's 73-year Google data center tax deal",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
+      "topic": "Pacific storm hits California",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "google_trends"
+        "bluesky",
+        "google_news"
       ],
-      "why": "The big numbers and the AI data-center boom give it a strong hook, and server-room and tech stock footage fits. The signals only give the headline figures, so more facts must be fact-checked."
+      "why": "Two sources on a fresh weather event that stock storm footage can illustrate. It is time-sensitive and the facts could change quickly."
     },
     {
-      "topic": "Gucci owner boss 'milked like cows' leaked video",
+      "topic": "Houseboat lands near Boston Logan runway",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A surprising visual oddity that works as a short explainer on storm surge and moored boats. It only has one source so far, so facts must be checked."
+    },
+    {
+      "topic": "Hacker steals Google AI code",
       "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "The quote is a strong hook and luxury-retail footage is easy to find. It rests on a single Guardian headline and must be handled carefully as a leaked, unverified video."
+      "why": "Strong curiosity around AI and security, but the signal is only a headline, so details need verifying before scripting."
+    },
+    {
+      "topic": "Samsung Galaxy S27 Ultra rumors",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Broad tech interest and easy to show with generic phone footage, but it is rumour-based, so claims must be labelled as rumours."
     },
     {
       "topic": "Avengers: Secret Wars teaser breakdown",
@@ -72,17 +71,17 @@
       "sources": [
         "youtube"
       ],
-      "why": "Marvel is a high-interest topic with a strong audience, but we can't use official footage and the signals only give the headline."
+      "why": "Broad franchise appeal and strong curiosity, but the signal has few concrete facts and a single source."
     },
     {
-      "topic": "The dead week between Christmas and New Year",
+      "topic": "Ben Affleck's The Town gets a new streaming home",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "bluesky"
+        "google_trends"
       ],
-      "why": "Most people relate to it and cozy stock footage fits. The signals give no facts, so the script would need its own sourcing."
+      "why": "A well-known film with nostalgia appeal, though the signal doesn't name the platform and film clips would be copyrighted."
     }
   ]
 }
