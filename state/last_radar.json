@@ -1,41 +1,30 @@
 {
-  "at": "2026-12-29T20:50:41+00:00",
+  "at": "2026-12-30T01:01:11+00:00",
   "ranked": [
     {
-      "topic": "HBO Harry Potter series trailer and record",
-      "score": 6.39,
+      "topic": "HBO Harry Potter series trailer",
+      "score": 4.79,
       "stage": "rising",
       "growth": 7.0,
       "sources": [
-        "bluesky",
         "wikipedia",
         "youtube"
       ],
-      "why": "Huge broad-appeal franchise with strong, rising signals from Wikipedia, YouTube and Bluesky, and it works well with generic magic and castle stock footage."
+      "why": "Huge broad-appeal franchise with a fresh trailer and rising Wikipedia interest. Fan breakdowns supply plenty of facts."
     },
     {
       "topic": "Avengers: Doomsday / Secret Wars teaser",
-      "score": 2.25,
+      "score": 2.18,
       "stage": "rising",
-      "growth": 1.2,
+      "growth": 1.1,
       "sources": [
         "bluesky",
         "youtube"
       ],
-      "why": "Big franchise and a trailer breakdown with high YouTube volume, though the visuals will rely on generic stock footage and clean text overlays rather than clips."
+      "why": "Big Marvel buzz across YouTube and Bluesky. Teaser breakdowns give enough material, though the Secret Wars details are speculative and should be labelled as fan theories."
     },
     {
-      "topic": "Scary Mario myths: real or fake?",
-      "score": 2.16,
-      "stage": "early",
-      "growth": 5.0,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Gaming creepypasta has broad nostalgic appeal and is not breaking news, but the signal gives few concrete facts, so the script would need verified sources."
-    },
-    {
-      "topic": "Pope Leo XIV's chow chow puppy",
+      "topic": "Google Gemini model code breach",
       "score": 2.09,
       "stage": "rising",
       "growth": 1.5,
@@ -43,21 +32,20 @@
         "bluesky",
         "google_news"
       ],
-      "why": "A light, shareable story reported by AP and trending on Bluesky, with a pun hook and easy dog and Vatican stock visuals."
+      "why": "Fresh Bloomberg-reported tech story that is also trending on Bluesky. Wording must stay careful because details are limited."
     },
     {
-      "topic": "Warriors trade for Anthony Davis",
-      "score": 1.85,
-      "stage": "rising",
-      "growth": 1.8,
+      "topic": "Scary Mario myths",
+      "score": 1.74,
+      "stage": "early",
+      "growth": 4.6,
       "sources": [
-        "bluesky",
-        "google_news"
+        "youtube"
       ],
-      "why": "Big NBA headline from ESPN and Bluesky, but it is niche to basketball fans and still based on 'sources'."
+      "why": "Gaming-lore curiosity with broad nostalgia appeal. Game footage is a copyright risk, so it would need generic visuals and fact-checking."
     },
     {
-      "topic": "Google Gemini code breach",
+      "topic": "Anthony Davis traded to the Warriors",
       "score": 1.74,
       "stage": "rising",
       "growth": 1.5,
@@ -65,37 +53,68 @@
         "bluesky",
         "google_news"
       ],
-      "why": "Fresh Bloomberg story with a matching Bluesky trend, but the signals contain few details and the claim must be framed as reported."
+      "why": "Fresh, widely reported NBA trade trending on Bluesky. The signals give only the headline, and the trade is sourced to 'sources' rather than confirmed."
     },
     {
-      "topic": "Blue Eye Samurai Season 2 trailer",
-      "score": 1.35,
+      "topic": "Winter storms hit the Northeast and West",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news"
+      ],
+      "why": "Weather stories have broad reach and stock footage is easy to find. It is only moderately sticky and the damage reports need careful, non-tragic framing."
+    },
+    {
+      "topic": "ISS third spacewalk cooling repair",
+      "score": 1.39,
       "stage": "early",
-      "growth": 1.4,
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Space stories have broad appeal and are easy to cover with stock footage. The signals offer few specifics beyond the headline."
+    },
+    {
+      "topic": "Blue Eye Samurai Season 2",
+      "score": 1.38,
+      "stage": "early",
+      "growth": 1.5,
       "sources": [
         "youtube"
       ],
-      "why": "A well-loved animated series with a dated trailer and premiere, though the signals hold only a short blurb of facts."
+      "why": "Well-liked animated series with a new trailer and a firm release date. The signals give limited plot detail beyond the premise."
     },
     {
-      "topic": "Magic Mountain's X2 coaster to be demolished",
-      "score": 1.2,
+      "topic": "Star Wars: Knights of the Old Republic remake",
+      "score": 1.29,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 2.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Roller coasters make strong stock footage and the story has a built-in mystery. The signal says Six Flags failed to notify a regulator, so that detail needs checking before it goes in a script."
+      "why": "Strong gaming-fan interest, but the signal has little concrete detail and the footage would have to be generic."
     },
     {
-      "topic": "Blue Star Donuts closes all stores",
-      "score": 1.0,
+      "topic": "The weird week between Christmas and New Year",
+      "score": 1.21,
       "stage": "early",
       "growth": 1.0,
       "sources": [
-        "google_trends"
+        "bluesky"
       ],
-      "why": "A relatable food-brand story that works with generic donut footage, but volume is low and the reasons for the closure are unclear in the signals."
+      "why": "Relatable seasonal topic with strong Bluesky volume. It works with generic stock footage."
+    },
+    {
+      "topic": "Law Roach on never invoicing Zendaya",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Celebrity-money curiosity with a surprising hook. It relies on a single source (Yahoo) and offers little visual material."
     }
   ]
 }

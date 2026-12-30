@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-29 18:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: HBO Harry Potter series trailer (rising), Avengers: Doomsday / Secret Wars teaser (rising), Google Gemini model code breach (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-29 13:50 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: HBO Harry Potter series trailer and record (rising), Avengers: Doomsday / Secret Wars teaser (rising), Scary Mario myths: real or fake? (early)
@@ -371,11 +379,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: HBO's Harry Potter series premiere (rising), Potent Christmas storm hits US (rising), Tiny Tim 'did not die' (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-25 11:01 · Workflow 02
-• Did: posted "Live-Action Zelda Trailer: 40-Second Catch-Up" to youtube, facebook
-• Blocked: instagram post failed: 400 Client Error: Bad Request for url: https://rupload.facebook.com/ig-api-upload/v21.0/18097328339300957 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing
 ```
 
