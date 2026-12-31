@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-31 01:00 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Rose Parade postponed by storm (rising), Avengers: Secret Wars teaser and Thor casting buzz (rising), Ahsoka Season 2 trailer (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-31 00:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Twixmas: why the week between Christmas and New Year feels like a time warp (rising), Ahsoka Season 2 trailer and leaked promo (early), The Office and Parks and Recreation live crossover (early)
@@ -371,15 +379,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] NEEDS ATTENTION — 2026-12-26 00:01 · Workflow 01
 • Blocked: Run failed (exit 1). Last output:     obj, end = self.raw_decode(s, idx=_w(s, 0).end()) |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode |     obj, end = self.scan_once(s, idx) |                ^^^^^^^^^^^^^^^^^^^^^^ | json.decoder.JSONDecodeError: Expecting ',' delimiter: line 121 column 23 (char 5113)
 • Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/51912559061
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-25 18:04 · Workflow 01
-• Did:
-   – drafted a The 40-Second Catch-Up reel about "Robert Eggers' Werwulf" (rising), sent for approval
-   – drafted a The 40-Second Catch-Up reel about "HBO Harry Potter series" (rising), sent for approval
-• Key findings: top trends: Robert Eggers' Werwulf (rising), HBO Harry Potter series (rising), Christmas movie debate: Die Hard and Home Alone (early)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
 ```
 

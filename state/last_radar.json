@@ -1,66 +1,68 @@
 {
-  "at": "2026-12-31T07:01:21+00:00",
+  "at": "2026-12-31T08:00:29+00:00",
   "ranked": [
     {
-      "topic": "Twixmas: why the week between Christmas and New Year feels like a time warp",
-      "score": 2.42,
+      "topic": "Rose Parade postponed by storm",
+      "score": 3.25,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news",
+        "google_trends"
+      ],
+      "why": "It's a surprising, unprecedented event with broad appeal, and generic storm, parade and snow footage can illustrate it."
+    },
+    {
+      "topic": "Avengers: Secret Wars teaser and Thor casting buzz",
+      "score": 1.8,
       "stage": "rising",
       "growth": 1.0,
       "sources": [
-        "bluesky",
-        "google_trends"
+        "google_trends",
+        "youtube"
       ],
-      "why": "Everyone is living it right now, it has broad appeal and a real time-perception angle, and generic stock footage of calendars, clocks and leftovers covers it."
+      "why": "Marvel teaser breakdowns have wide appeal and the signals offer several concrete talking points."
     },
     {
-      "topic": "Ahsoka Season 2 trailer and leaked promo",
-      "score": 1.57,
+      "topic": "Ahsoka Season 2 trailer",
+      "score": 1.54,
       "stage": "early",
-      "growth": 2.1,
+      "growth": 2.0,
       "sources": [
         "youtube"
       ],
-      "why": "Strong Star Wars fan interest, with an official trailer and a leaked promo. Official clips can't be used, so it needs stock or abstract visuals, and the leak should be framed carefully."
+      "why": "A big franchise trailer drives search interest, and the signals give enough detail for a short breakdown."
     },
     {
-      "topic": "The Office and Parks and Recreation live crossover",
+      "topic": "First country to welcome 2027",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Two much-loved sitcoms and a broad nostalgic audience, but the signal only has headlines, so the script must stick to the confirmed details."
+      "why": "It's timely and curiosity-driven, and the time-zone and date-line explanation works with generic fireworks and globe footage."
     },
     {
-      "topic": "Mario Kart Wii with 10,240 players at 10,000cc",
-      "score": 1.17,
+      "topic": "Woolworths $1bn cyber-attack losses",
+      "score": 1.16,
       "stage": "early",
       "growth": 1.5,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "A quirky internet curiosity with an easy hook, but the signal has little context, so the facts need checking and the game footage isn't licensed."
+      "why": "It's a big number with a clear hook and easy stock visuals, but the signals hold only one headline, so facts are thin."
     },
     {
-      "topic": "Storm postpones the Rose Parade",
-      "score": 1.04,
+      "topic": "NSA flags vulnerable encryption algorithms",
+      "score": 1.02,
       "stage": "early",
       "growth": 1.1,
       "sources": [
         "bluesky"
       ],
-      "why": "A recognisable New Year tradition with a surprising twist, but the signal is thin, so the details need confirming and the story shouldn't touch any injuries."
-    },
-    {
-      "topic": "Avengers: Secret Wars teaser breakdown",
-      "score": 1.01,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "youtube"
-      ],
-      "why": "High fan interest, but the signal is one breakdown video, speculation-heavy, and has no licensed footage."
+      "why": "It's a tech topic of broad relevance with generic cybersecurity footage, but the signals carry few details."
     }
   ]
 }
