@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-31 06:00 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Woolworths cyber-attack and A$1bn losses (rising), 2027 sky events: meteor showers, supermoons and eclipses (early), Rose Parade postponed by storm and California's powerful storms (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-31 01:00 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Rose Parade postponed by storm (rising), Avengers: Secret Wars teaser and Thor casting buzz (rising), Ahsoka Season 2 trailer (early)
@@ -373,11 +381,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: HBO's Harry Potter series (rising), Christmas movie trivia: Die Hard, Home Alone, White Christmas, Last Christmas (early), Tiny Tim 'did not die' in A Christmas Carol (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] NEEDS ATTENTION — 2026-12-26 00:01 · Workflow 01
-• Blocked: Run failed (exit 1). Last output:     obj, end = self.raw_decode(s, idx=_w(s, 0).end()) |                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ |   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/json/decoder.py", line 354, in raw_decode |     obj, end = self.scan_once(s, idx) |                ^^^^^^^^^^^^^^^^^^^^^^ | json.decoder.JSONDecodeError: Expecting ',' delimiter: line 121 column 23 (char 5113)
-• Links: https://github.com/Rockinthemkicks/reels-agent/actions/runs/51912559061
 ```
 

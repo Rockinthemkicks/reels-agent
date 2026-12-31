@@ -5189,7 +5189,7 @@
         "context": "Check out this cool minute-long leaked TV promo for an upcoming Ahsoka season 2 trailer that has yet-to-be-released. Lots of cool footage and reveals in this teaser for a trailer.\n\nBe on the lookout! The full trailer will be coming soon. Exactly when is anyone's guess. Tomorrow? NYE? NYD? We shall s"
       }
     ],
-    "seen": "2026-12-31T08:00:29+00:00"
+    "seen": "2026-12-31T13:00:56+00:00"
   },
   "pacific storm hits california": {
     "topic": "Pacific storm hits California",
@@ -5680,7 +5680,7 @@
         "context": "trying 10,000cc on 10,240 player mario kart wii"
       }
     ],
-    "seen": "2026-12-31T07:01:21+00:00"
+    "seen": "2026-12-31T13:00:56+00:00"
   },
   "storm postpones the rose parade": {
     "topic": "Storm postpones the Rose Parade",
@@ -5789,5 +5789,101 @@
       }
     ],
     "seen": "2026-12-31T08:00:29+00:00"
+  },
+  "woolworths cyber-attack and a$1bn losses": {
+    "topic": "Woolworths cyber-attack and A$1bn losses",
+    "angle": "How a cyber-attack hit Australia's biggest supermarket chain at Christmas and cost it about A$650mn in sales",
+    "score": 2.09,
+    "stage": "rising",
+    "sources": [
+      "google_news",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "supermarket chain",
+        "url": "",
+        "context": "Woolworths: Australian supermarket giant announces A$1bn losses after cyber-attack | Australia’s biggest retailer takes $650mn Christmas sales hit after hacks | Australia's Woolworths loses $647 million in sales to cyberattacks, recovery underway"
+      },
+      {
+        "source": "google_news",
+        "title": "Asian financial firms sacrifice speed, efficiency as cyber threats mount",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZk9HYVVTbENXMU9qaWl3amg2NUdQeGxSTFpnU0lULVluNjYwc2hCMEdSTFhiVHI5QzM2STJPeUJmUVVTLVJfWTlycF96OVk1S2d1MldmeHZiSUd2cjZuQmNyQVE4VjZ3Y3dHOXptLXgwc2QzMElINVlMNkpUenE1THIwZXI2SFhPcHhNLXpxVVUzRktnbDNTeG50dTRCTk1CaS1tZnRUYXVyRF9UeWY4N2VTWWtkbTdUdVRqM1lR?oc=5",
+        "context": "Google News top story (Reuters)"
+      }
+    ],
+    "seen": "2026-12-31T13:00:56+00:00"
+  },
+  "2027 sky events: meteor showers, supermoons and eclipses": {
+    "topic": "2027 sky events: meteor showers, supermoons and eclipses",
+    "angle": "The biggest things to look up for in 2027, from eclipses to supermoons, and when to see them",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Meteor showers, supermoons and eclipses to watch for in 2027",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFBHSWRoN05LR1ZQQUg2MDNiQk9jYTlfUXVhNWJDeGFRUVJCSk4zNDNPWklwd2pMbExocThaTnY1NFdIZFFzVE95OVQ0R055TGFCS0s2X0I1S3VvTWVuZTlHMVJyRDFPV3lnRmw4bG1wa3hoOUE3VExPTFhDS2tsanA5ZmZDYkhXVWRRYzZKWQ?oc=5",
+        "context": "Google News top story (CNN)"
+      }
+    ],
+    "seen": "2026-12-31T13:00:56+00:00"
+  },
+  "rose parade postponed by storm and california's powerful storms": {
+    "topic": "Rose Parade postponed by storm and California's powerful storms",
+    "angle": "Why this week's storms are so strong that even the Rose Parade was postponed",
+    "score": 1.51,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Storm postpones Rose Parade",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+        "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "google_news",
+        "title": "What makes this week's storms in California so powerful and dangerous",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNUcxU0tTNEJVOFR0akQ2SlEzczhlSjJBWmxueE1tYzFBVkVvM2JIN1VzUE9wYW1tRHp4YlB3R0cxd0ZDSEpqdVJQUjJKNkU5OHpvNGNFakNEZHRLTnVrLUVTRWpvVDNXbFAtYkhrR29EU1BDUU9jLXFUNnUzX0tNX3ZqZVh5UGRFa1ljbTFwWU9WVFdCNVk1Q1hJeVp1QkRMcTUwWA?oc=5",
+        "context": "Google News top story (PBS)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Cold, wet New Year's Eve weather",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e0072428829a",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-31T13:00:56+00:00"
+  },
+  "nsa names vulnerable encryption algorithms": {
+    "topic": "NSA names vulnerable encryption algorithms",
+    "angle": "Why the NSA is flagging encryption algorithms as vulnerable and what that means for everyday security",
+    "score": 1.12,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "NSA names vulnerable encryption algorithms",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/35b69339bb1c",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2026-12-31T13:00:56+00:00"
   }
 }
