@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-31 12:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Rose Parade postponed by weather for the first time (rising), New Year's Eve fireworks: why we celebrate this way (rising), GTA VI likeness lawsuit (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-31 06:00 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Woolworths cyber-attack and A$1bn losses (rising), 2027 sky events: meteor showers, supermoons and eclipses (early), Rose Parade postponed by storm and California's powerful storms (rising)
@@ -371,14 +379,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-26 06:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Harry Potter HBO series (rising), North Pole oddities (early), Cape Cod Air Force Station radar (early)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-26 00:41 · Workflow 01
-• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: HBO's Harry Potter series (rising), Christmas movie trivia: Die Hard, Home Alone, White Christmas, Last Christmas (early), Tiny Tim 'did not die' in A Christmas Carol (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```
