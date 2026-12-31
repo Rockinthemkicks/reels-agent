@@ -1,67 +1,98 @@
 {
-  "at": "2026-12-31T19:01:47+00:00",
+  "at": "2026-12-31T20:35:40+00:00",
   "ranked": [
     {
-      "topic": "Rose Parade postponed by weather for the first time",
-      "score": 2.81,
+      "topic": "Spirit pre-teaser (Prabhas)",
+      "score": 3.56,
+      "stage": "early",
+      "growth": 29.7,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A major Indian film release with high view volume, but the signals give only cast and crew facts and no plot, and no official footage can be used."
+    },
+    {
+      "topic": "How the world welcomed 2027",
+      "score": 2.8,
       "stage": "rising",
-      "growth": 2.2,
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news",
+        "youtube"
+      ],
+      "why": "A timely, broadly appealing topic that is easy to show with licensed fireworks and celebration stock footage."
+    },
+    {
+      "topic": "El Año Viejo, the New Year's Eve song",
+      "score": 1.83,
+      "stage": "early",
+      "growth": 3.2,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A seasonal cultural curiosity with clear lyrics and a release date in the signals, and the New Year theme works with generic stock footage."
+    },
+    {
+      "topic": "Atmospheric river hits California on New Year's Eve",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "Broad appeal, an easy 'first time ever' hook, and generic storm and parade stock footage works. Verify the 'first ever' claim against the LA Times piece before scripting."
+      "why": "A timely weather explainer that works with generic storm stock footage and general science knowledge."
     },
     {
-      "topic": "New Year's Eve fireworks: why we celebrate this way",
-      "score": 1.8,
-      "stage": "rising",
-      "growth": 1.0,
-      "sources": [
-        "bluesky",
-        "google_trends"
-      ],
-      "why": "Timely, universal, and ideal for stock footage, but the signals hold few hard facts so the script will need verified history."
-    },
-    {
-      "topic": "GTA VI likeness lawsuit",
-      "score": 1.2,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "GTA VI has strong pull, and the lawsuit is a new development, but GTA VI was drafted three times recently, so check the last 7 days of drafts and state what's new."
-    },
-    {
-      "topic": "Hackers racing to weaponize iOS vulnerabilities",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Relevant to every iPhone owner and easy to show with generic tech footage, but there is only one headline, so details need confirming from the Reuters piece."
-    },
-    {
-      "topic": "A24 buys the Los Feliz Theatre",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Strong film-fan appeal and cinema stock footage is easy to find, but the signal is a single headline, so facts like price and history need sourcing."
-    },
-    {
-      "topic": "Ahsoka Season 2 trailer 3",
-      "score": 1.11,
+      "topic": "Ahsoka Season 2 Trailer 3",
+      "score": 1.54,
       "stage": "early",
       "growth": 1.3,
       "sources": [
         "youtube"
       ],
-      "why": "Star Wars has wide fan interest, but we can't use trailer footage and the signal has little concrete detail."
+      "why": "A big franchise trailer with 775k views, broad appeal, and easy visuals from licensed space and sci-fi stock."
+    },
+    {
+      "topic": "A24 buys a Los Angeles movie theater",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A fresh film-industry story with broad appeal, though the signals have few details beyond the headline."
+    },
+    {
+      "topic": "Did AI destroy speedrunning?",
+      "score": 1.38,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A curiosity-driven gaming and AI hook with 445k views, though the signal has little detail and needs fact-checking."
+    },
+    {
+      "topic": "iOS vulnerabilities being weaponized",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "It affects a huge audience and works with generic tech stock footage, but the signal is only a headline and the facts need checking."
+    },
+    {
+      "topic": "Cyberattacks hit a hiring platform and Virginia",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A topical cybersecurity story, but the signals are thin and the two incidents may be unrelated."
     }
   ]
 }

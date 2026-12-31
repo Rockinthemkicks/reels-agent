@@ -312,108 +312,6 @@
     ],
     "seen": "2026-12-25T23:28:59+00:00"
   },
-  "dutch court bans meta glasses sales": {
-    "topic": "Dutch court bans Meta glasses sales",
-    "angle": "A Dutch court has banned sales of Meta's smart glasses in the Netherlands over privacy concerns. Why are cameras you wear on your face so contentious?",
-    "score": 2.44,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5",
-        "context": "Google News top story (AP News)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Meta glasses Dutch court case",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/13a8a53c4548",
-        "context": "Bluesky trend (science-tech)"
-      }
-    ],
-    "seen": "2026-12-24T19:34:28+00:00"
-  },
-  "avengers: doomsday deleted scenes": {
-    "topic": "Avengers: Doomsday deleted scenes",
-    "angle": "What was cut from Avengers: Doomsday? A breakdown of the original version and the Russo cut.",
-    "score": 1.61,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
-        "url": "https://youtu.be/7nvgbJi1cqE",
-        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
-      },
-      {
-        "source": "bluesky",
-        "title": "Avengers: Doomsday",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-24T19:34:28+00:00"
-  },
-  "winter 2027 premieres: the pitt s3, 3 body problem s2 and sekiro: no defeat": {
-    "topic": "Winter 2027 premieres: The Pitt S3, 3 Body Problem S2 and Sekiro: No Defeat",
-    "angle": "Three big January premieres: Sekiro: No Defeat on Jan 6, The Pitt S3 on Jan 7 and 3 Body Problem S2 on Jan 14. Here is what to watch first.",
-    "score": 1.54,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
-        "url": "https://youtu.be/_7NcHgMewJk",
-        "context": "We’ll keep fighting ’til the end.\r\n\r\nThe Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix.\r\n\r\nWatch on Netflix: https://www.netflix.com/title/81609456\r\n\r\nAbout Netflix:\r\nNetflix is one of the world’s leading entertainment services offering TV ser"
-      },
-      {
-        "source": "youtube",
-        "title": "Sekiro: No Defeat | Official Trailer 3 | Crunchyroll",
-        "url": "https://youtu.be/9uAqB6fFYIk",
-        "context": "Sekiro: No Defeat is coming to Crunchyroll January 6th! ❄️ Check out our full Winter line-up! https://got.cr/cc-2027winter \n\nABOUT SEKIRO: NO DEFEAT\nThe time is Sengoku.\n\nJapan is fractured into many independent nations entangled in ceaseless war. At the center lies Ashina, a land of sacred earth an"
-      },
-      {
-        "source": "youtube",
-        "title": "The Pitt Season 3 | Official Trailer | HBO Max",
-        "url": "https://youtu.be/uGHNo4WRhe8",
-        "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
-      }
-    ],
-    "seen": "2026-12-24T19:34:28+00:00"
-  },
-  "ray gunn on netflix": {
-    "topic": "Ray Gunn on Netflix",
-    "angle": "Scarlett Johansson's new Netflix sci-fi action movie Ray Gunn racked up 10 million hours viewed in its first week. What is it, and why is it landing?",
-    "score": 1.2,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "scarlett johansson netflix sci-fi movie",
-        "url": "",
-        "context": "‘Ray Gunn’ Hits Netflix Top Movies List in First Week | Scarlett Johansson's New Netflix Sci-Fi Action Movie Scores 10 Million Hours Viewed in 1 Week | Ray Gunn And Wildwood Prove That One Golden Rule Of Animation Still Matters"
-      }
-    ],
-    "seen": "2026-12-24T19:34:28+00:00"
-  },
   "santa trackers: how they follow santa live": {
     "topic": "Santa trackers: how they follow Santa live",
     "angle": "Where is Santa right now? How live Santa trackers work, from the 6 AM ET takeoff on December 24 until he lands back home.",
@@ -5735,9 +5633,9 @@
     "seen": "2026-12-31T19:01:47+00:00"
   },
   "ahsoka season 2 trailer 3": {
-    "topic": "Ahsoka Season 2 trailer 3",
-    "angle": "Ahsoka Season 2's third trailer promises 'higher stakes.' What we know so far, without using any copyrighted clips.",
-    "score": 1.11,
+    "topic": "Ahsoka Season 2 Trailer 3",
+    "angle": "Ahsoka Season 2 gets a third trailer, and star Rosario Dawson says 'this season is massive' with higher stakes. What to expect from the new season.",
+    "score": 1.54,
     "stage": "early",
     "sources": [
       "youtube"
@@ -5751,6 +5649,191 @@
         "context": "As Ahsoka Tano, Dawson said Season 2 will showcase an even bigger story for her former Jedi. “This season is massive!” she said. “The stakes are higher, the battles are bigger… and the threat of Thrawn looms large for Ahsoka, her crew, and the entire galaxy.”\n\nReprising the role of Anakin Skywalker,"
       }
     ],
-    "seen": "2026-12-31T19:01:47+00:00"
+    "seen": "2026-12-31T20:35:40+00:00"
+  },
+  "spirit pre-teaser (prabhas)": {
+    "topic": "Spirit pre-teaser (Prabhas)",
+    "angle": "Why a pre-teaser for Prabhas' Spirit is pulling 1.2M views. It stars Prabhas, Triptii Dimri, Vivek Oberoi and Kanchana, directed by Sandeep Reddy Vanga.",
+    "score": 3.56,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
+        "url": "https://youtu.be/oNDlHQ0JIcQ",
+        "context": "PRESENTING PRE-TEASER (TELUGU):  RENDU HRUDAYALU FROM THE FILM SPIRIT STARRING PRABHAS, TRIPTII DIMRI, VIVEK OBEROI & KANCHANA\n\nGULSHAN KUMAR & T-SERIES PRESENT\nA T-SERIES FILMS AND BHADRAKALI PICTURES PRODUCTION\n\nSPIRIT\n\nTHE FILM BY: SANDEEP REDDY VANGA\n\nWORLD RELEASE ON: DIWALI – OCT 29 - 2027\n\nMU"
+      }
+    ],
+    "seen": "2026-12-31T20:35:40+00:00"
+  },
+  "how the world welcomed 2027": {
+    "topic": "How the world welcomed 2027",
+    "angle": "Fireworks, music and traditional ceremonies: how different countries ring in the New Year, plus the odd traditions behind them.",
+    "score": 2.8,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa2wxbTJHX1ZSbGd2OXJJd3RtMmZocjloWVZLRHhPd21GMG5BVHpRQmxVTUtxeHZBR1U3c01ZZEp4cjZlNlVxcGFVOThvWDVtSVhKMEpNVVRIb2xUOWEtZ0ozZFE0VDduWjRmcW9LeUlodWhmWFc1XzNVQ3pIZFVDLUhidFNnUG9rSS0wbW9BclNHWEFQdWRjWlFia1R5amx3OF9DVDdfbmFJZmMwdHfSAbMBQVVfeXFMUDN0U29PSWFnOVFBWlNpSU1ZaW5KN0ZkVXBabzlENmVWY1N5c2ZOT3BxX2RVRU8ya2t1a3FuT0JJbHVrb2l4aEZQZ29Nd29aMF9wUGZEWThkdkRhU0xfcDlTY3dadVlNdVJadEpMSDd1NGtlVXEzdjFPWnptV1BzUlRmOFE3QU1TemtxRVQwVHBFTFpwMlNxQURIV1p5WGg0aVp6N3dQaHlNbDVBMmhScDI1d00?oc=5",
+        "context": "Google News top story (Al Jazeera)"
+      },
+      {
+        "source": "youtube",
+        "title": "New Years Music Playlist ✨ 2027 Mix 🎉 Party Music",
+        "url": "https://youtu.be/YmdV7IW8VkM",
+        "context": "Celebrate the New Year with our New Year Music Mix 2027! 🎉 Enjoy the ultimate New Years Music Playlist featuring the best party music, dance hits, popular songs and party anthems as we say goodbye to 2026 and welcome 2027!\n\nGet your New Year's Eve party started with our NYE Mix 2027, featuring nonst"
+      },
+      {
+        "source": "bluesky",
+        "title": "New Year's Eve party ideas",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2f26416997e4",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-31T20:35:40+00:00"
+  },
+  "el año viejo, the new year's eve song": {
+    "topic": "El Año Viejo, the New Year's Eve song",
+    "angle": "Why a 1996 song, Tony Camargo's 'El Año Viejo', surges every New Year's Eve across Latin America, and what the lyric 'I don't forget the old year' means.",
+    "score": 1.83,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
+        "url": "https://youtu.be/EH3CO7DrpnI",
+        "context": "🗣️🎙️ | \"yo no olvido al año viejo, porque me ha dejado cosas muy buenas\"\n\n👤 Artista | Tony Camargo\n💿 Canción | El Año Viejo\n📅 Fecha de Lanzamiento | 10/11/1996\n🔊 Géneros Musicales | Latin\n\n✨ Acerca de la Canción:\n\"El Año Viejo\" de Tony Camargo es una canción llena de alegría, humor y espíritu festiv"
+      },
+      {
+        "source": "youtube",
+        "title": "Tony Camargo - El Año Viejo (Letra/Lyrics)",
+        "url": "https://youtu.be/EJxuiTU4R7k",
+        "context": "Tony Camargo - El Año Viejo (Letra/Lyrics)\nopen.spotify.com/artist/66NweiA3nU84k1S3SZdTSG\nmusic.apple.com/artist/tony-camargo/id281156557\n🔔 Subscribe and turn on notifications to stay updated with new uploads.\n👍🏽 Please leave a like and appreciate all the support!\n🌎 Turn on CC → Auto-translate to re"
+      }
+    ],
+    "seen": "2026-12-31T20:35:40+00:00"
+  },
+  "atmospheric river hits california on new year's eve": {
+    "topic": "Atmospheric river hits California on New Year's Eve",
+    "angle": "What an atmospheric river is, the 'river in the sky' that is soaking California on New Year's Eve.",
+    "score": 1.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Rains hit California as a major atmospheric river storm is set to soak New Year’s Eve",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWpRRkRDZW9kcGE1ejF5bXdnWDRsUUQzUmEwRi1WWXNpLUVUUkxtamxQSzhVbFVqems5aUpmekJJdFNOWlQ0UmZDeTBOWHVMbjJsczVLQ0tFWTBRLVZlZkxOOVd3aWlFeE5QZUNxQUFvZ05BbFlZWEpicTlxY0JmNEszdV9NRGNVWjJhYUdaMEJWSlJKTUU2bVZjd3JPQUo3dWJ3VDJEY2I5NVR4MXRZ?oc=5",
+        "context": "Google News top story (NBC News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Cold, wet New Year's Eve weather",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e0072428829a",
+        "context": "Bluesky trend (other)"
+      }
+    ],
+    "seen": "2026-12-31T20:35:40+00:00"
+  },
+  "a24 buys a los angeles movie theater": {
+    "topic": "A24 buys a Los Angeles movie theater",
+    "angle": "The indie studio behind your favorite films is now buying a cinema. Why would a studio own a theater?",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "A24 Buys Movie Theater In Los Angeles",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFJDM0REY2UyTEp0V3ZpQVVjcWlKdzRWMERiZG9keWs3WlFZZ1V2MHkzazJNME8tWWxES190Z3ZsTHY5eUdWM2xBR3NRb1kyTnlEblNJYmUtSk4tM0otUjlOSW55ZDlXbmdGOWNXbzh4WVFCX2RuMnhVVDRJWlF3MzBIMnZUWHFlaGZJLUlZaGRObm9aR1MyNlBnTmZPTldDSXBweWJtelo4Zw?oc=5",
+        "context": "Google News top story (The Hollywood Reporter)"
+      }
+    ],
+    "seen": "2026-12-31T20:35:40+00:00"
+  },
+  "did ai destroy speedrunning?": {
+    "topic": "Did AI destroy speedrunning?",
+    "angle": "AI is entering speedrunning. What it can do, why runners are worried, and what counts as cheating.",
+    "score": 1.38,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Did AI Just Completely Destroy Speedrunning?",
+        "url": "https://youtu.be/_9bNp2d8L4U",
+        "context": "Click this link https://boot.dev/?promo=KARLJOBSTNY and use my code KARLJOBSTNY to get 35% off your first payment for boot.dev.\n\nThanks to Mikola for chatting with me.\n\nratnes: https://github.com/mikolalysenko/ratnes/tree/main\nMikola's X: https://x.com/MikolaLysenko\n \nDiscord: https://discord.gg/EjD"
+      }
+    ],
+    "seen": "2026-12-31T20:35:40+00:00"
+  },
+  "ios vulnerabilities being weaponized": {
+    "topic": "iOS vulnerabilities being weaponized",
+    "angle": "Researchers say hackers are racing to turn newly found iPhone bugs into attacks. What that means and why updating matters.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Hackers race to weaponize recently discovered iOS vulnerabilities, researchers say",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNM01jdXR0aXUxbGd2bVc2Z21sbG14RmZHM2dtNW9udFQxT1gyLUNYSm9PUUlob0NNS2ZkWTFhTGtFeGhxdXZDT0w3TVhHMzlPSkVqaHpfOTdZSkFCcWFCOVVxY3NQSVVSZ3V5eHdWd0FkR1VkRnlSWFY5blJfUl85UjJFeWRRQUpOZThvRk9GUlhXZG1sZm5uM2tPZzdBQTVIRm5iSzFrcVFSNHdBZzN4b3hMMmU2MURpZXlsTzBSemZsbnM?oc=5",
+        "context": "Google News top story (Reuters)"
+      }
+    ],
+    "seen": "2026-12-31T20:35:40+00:00"
+  },
+  "cyberattacks hit a hiring platform and virginia": {
+    "topic": "Cyberattacks hit a hiring platform and Virginia",
+    "angle": "A major hiring platform froze and Virginia declared an emergency over cyberattacks. How one outage can lock job seekers out.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Virginia declares state of emergency, deploys National Guard over cyberattacks",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNeWEweTlpTnkzUU42bzFKMHlsQjBFUnJNYUFCSVBHYzVadXVONmNJVGd3bHdxcC1XSHpFODl2d1ZnYVRMYzNLbHlzbnZibldYbHhnVWFXc1hYb2RLdzBFQXJxT2FqdUhvdTgzTERmMGJvbll4UkwyQ0VMRWkxUHFoRFZYUW9XS0pQa1ktREZWSm1FSUlrYXFxOF9kekt3b0tKaXFNakJhZGVUVjVqRlFjNmphYlc2bWtxd2xMaEFMalBBd2dq?oc=5",
+        "context": "Google News top story (The Washington Post)"
+      },
+      {
+        "source": "google_news",
+        "title": "Cyber nightmare freezes a major hiring platform, leaving job seekers in the dark",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejVrd3VOQndCeGU3QmNGMEQtWWtZbmJEaXhaTkdQTGVES1hjUFFMbE1DSjEtVDFxclRLVXB5Rm4zVEx4Q0FDWlo2ekpuQWtHQTItcnJMZndfaWwwWGhGMTFMWGlERmpLd2c2U0JvMUg1bmJNQVhObEw3Zk9NRUp0MG1saTJUc2pIWGtYTEplYmx5ZElQUmRTMFFHeC1JZw?oc=5",
+        "context": "Google News top story (Business Insider)"
+      }
+    ],
+    "seen": "2026-12-31T20:35:40+00:00"
   }
 }

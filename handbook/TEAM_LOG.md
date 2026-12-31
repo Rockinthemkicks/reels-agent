@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-31 13:35 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Spirit pre-teaser (Prabhas) (early), How the world welcomed 2027 (rising), El Año Viejo, the New Year's Eve song (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-31 12:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Rose Parade postponed by weather for the first time (rising), New Year's Eve fireworks: why we celebrate this way (rising), GTA VI likeness lawsuit (early)
@@ -371,14 +379,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-26 07:18 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Harry Potter HBO series (rising), Oswald Disney+ special (early), Tiny Tim 'did not die' (early)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-26 06:01 · Workflow 01
-• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: Harry Potter HBO series (rising), North Pole oddities (early), Cape Cod Air Force Station radar (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```
