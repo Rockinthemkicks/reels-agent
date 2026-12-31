@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-31 00:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Twixmas: why the week between Christmas and New Year feels like a time warp (rising), Ahsoka Season 2 trailer and leaked promo (early), The Office and Parks and Recreation live crossover (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-30 18:28 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Rose Parade postponed by storm (rising), Ahsoka Season 2 trailer (early), Magnus Carlsen chess championship win (early)
@@ -373,11 +381,5 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings: top trends: Robert Eggers' Werwulf (rising), HBO Harry Potter series (rising), Christmas movie debate: Die Hard and Home Alone (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
-```
-
-```
-[Publisher] Finished — 2026-12-25 17:01 · Workflow 02
-• Did: posted "OpenAI's AI Agents Held a Wedding. Then It Got Shut Off" to youtube, facebook, instagram, tiktok
-• Blocked: nothing
 ```
 
