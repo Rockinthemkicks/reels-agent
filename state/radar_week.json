@@ -58,25 +58,6 @@
     ],
     "seen": "2026-12-27T07:21:17+00:00"
   },
-  "the pitt season 3 trailer": {
-    "topic": "The Pitt Season 3 trailer",
-    "angle": "The Pitt season 3 premieres January 7 on HBO Max. What to remember before the new season.",
-    "score": 1.9,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "The Pitt Season 3 | Official Trailer | HBO Max",
-        "url": "https://youtu.be/uGHNo4WRhe8",
-        "context": "It’s a new day.  \n\nSeason 3 of #ThePitt premieres January 7 on HBO Max. \n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and captivating stories, ranging from the highest quality in scripted programming, movies, documentaries, true crime, "
-      }
-    ],
-    "seen": "2026-12-24T01:01:12+00:00"
-  },
   "the pitt season 3": {
     "topic": "The Pitt Season 3",
     "angle": "The Pitt returns January 7 on HBO Max. What to know before Season 3.",
@@ -205,77 +186,6 @@
     ],
     "seen": "2026-12-25T23:28:59+00:00"
   },
-  "avengers: doomsday directors say 'these are kids' movies'": {
-    "topic": "Avengers: Doomsday directors say 'these are kids' movies'",
-    "angle": "The Russo brothers push back on criticism of Avengers: Doomsday and say 'people forget these are kids' movies'. What was the criticism, and what is the 'RussoCut' deleted-scenes talk about?",
-    "score": 3.07,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news",
-      "youtube"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "Russo brothers on Avengers: Doomsday",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c1737bbacc1a",
-        "context": "Bluesky trend (entertainment)"
-      },
-      {
-        "source": "youtube",
-        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
-        "url": "https://youtu.be/7nvgbJi1cqE",
-        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
-      },
-      {
-        "source": "google_news",
-        "title": "‘Avengers: Doomsday’ Directors Push Back: “People Forget These Are Kids’ Movies”",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOWN4bWotX1c4SWVDZ3RMS2Vla1R4RUdOZVBhNEwwbmJLRUhRSXlvRHppcTVHQXRJYWFES1J1WTVsRTIwdlVKdmxVb3BhYUdyOUhKbnJ0bWdQQXhlTzRTazMzdHZYWm5Ec3NNOG1Md3p6dnkxR0M4aHpNaEhKVzVFQ0NJRUpxRlRSSHlzUkR6TEhkSGI0V0xrbDNieVl3NDd6TkdPcTJOYzdWb1hKS2NxY3dSUjcwS3dCdmc?oc=5",
-        "context": "Google News top story (The Hollywood Reporter)"
-      }
-    ],
-    "seen": "2026-12-23T23:45:18+00:00"
-  },
-  "home alone is disney+'s no. 1 holiday movie": {
-    "topic": "Home Alone is Disney+'s No. 1 holiday movie",
-    "angle": "Why a 1990 Christmas movie still tops streaming charts every December, beating Die Hard and other holiday favourites.",
-    "score": 2.15,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "home alone streaming",
-        "url": "",
-        "context": "Home Alone is the No. 1 holiday movie ever on Disney+, Disney says | From 'Home Alone' to 'Die Hard': The Holiday Movies Fans Are Streaming on Disney+ and Hulu | Macaulay Culkin's 'Home Alone' Is a Christmas Classic, but These 15 Netflix Movies Deserve a Spot on Your"
-      }
-    ],
-    "seen": "2026-12-23T23:45:18+00:00"
-  },
-  "stockfish and the end of chess": {
-    "topic": "Stockfish and the end of chess",
-    "angle": "Is chess finished? The chess engine Stockfish is so strong that a 'Stockfish has fallen' video is getting 400K views.",
-    "score": 1.96,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Stockfish Has Fallen. Chess is Finished.",
-        "url": "https://youtu.be/4pew7ex0GGE",
-        "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
-      }
-    ],
-    "seen": "2026-12-23T23:45:18+00:00"
-  },
   "travis scott track from the gta vi album": {
     "topic": "Travis Scott track from the GTA VI album",
     "angle": "Travis Scott's 'Burn This Shit Down' is the first track revealed from GTA VI: The Album. What we know about it.",
@@ -295,32 +205,6 @@
     ],
     "seen": "2026-12-26T19:01:53+00:00"
   },
-  "avengers: doomsday and the russo brothers": {
-    "topic": "Avengers: Doomsday and the Russo brothers",
-    "angle": "The Russo brothers are talking about Avengers: Doomsday, and a breakdown video claims to show what was removed from the original version.",
-    "score": 1.88,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "AVENGERS DOOMSDAY Deleted Scenes | Original Version | RussoCut Breakdown",
-        "url": "https://youtu.be/7nvgbJi1cqE",
-        "context": "What Was Removed from Avengers Doomsday? Thanks to Monarch for partnering with me! Start your free trial and get 50% off your first year of total money clarity using my link https://monarchmoney.yt.link/JqWxzUt or code rockstars50 for 50% Off Monarch Core tier.\n\nWhy were many trailer shots and lines"
-      },
-      {
-        "source": "bluesky",
-        "title": "Russo brothers on Avengers: Doomsday",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/c1737bbacc1a",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-24T01:01:12+00:00"
-  },
   "sekiro: no defeat anime on crunchyroll": {
     "topic": "Sekiro: No Defeat anime on Crunchyroll",
     "angle": "Sekiro is becoming an anime. Here's what to know before it hits Crunchyroll on January 6.",
@@ -339,75 +223,6 @@
       }
     ],
     "seen": "2026-12-24T07:29:51+00:00"
-  },
-  "anything but ghosts trailer (curry barker)": {
-    "topic": "Anything But Ghosts trailer (Curry Barker)",
-    "angle": "The director of Obsession returns with a horror-comedy about fame-seeking wannabe ghost hunters, in theaters May 7.",
-    "score": 1.28,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "ANYTHING BUT GHOSTS - Official Trailer [HD] - Only In Theaters May 7",
-        "url": "https://youtu.be/4uzj1c_PFMM",
-        "context": "From Curry Barker, the director of OBSESSION comes ANYTHING BUT GHOSTS. Only in theaters May 7. Watch the trailer now.\n\nWhen a group of fame-seeking wannabe “ghosthunters” find themselves in over their heads, things spiral wildly and terrifyingly out of control.\n\nhttps://anythingbutghostsfilm.com/\nI"
-      },
-      {
-        "source": "youtube",
-        "title": "Anything But Ghosts - Official Trailer",
-        "url": "https://youtu.be/Uv58N1aYyJY",
-        "context": "From director Curry Barker. Ghosts, spirits, and peace of mind. Anything But Ghosts hits theaters May 7, 2027."
-      }
-    ],
-    "seen": "2026-12-24T01:01:12+00:00"
-  },
-  "hollow knight: silksong - steelslayer expansion teaser": {
-    "topic": "Hollow Knight: Silksong - Steelslayer expansion teaser",
-    "angle": "A free 2027 expansion for Silksong, announced with a 47-second teaser about a trio of deadly assassins. What we know and what it could mean.",
-    "score": 1.25,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-        "url": "https://youtu.be/CEJm5_Rj8VY",
-        "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
-      },
-      {
-        "source": "youtube",
-        "title": "Everything You Missed in the Steelslayer Teaser | SILKSONG!",
-        "url": "https://youtu.be/IbAl4h2wR98",
-        "context": "Team Cherry just dropped the teaser for Steelslayer, Hollow Knight: Silksong's second expansion, coming in 2027 and free for all players. It's 47 seconds long and doesn't have a single word in it, so in this video I go through it shot by shot and then give you the context behind it: Jiji and Jinn in"
-      }
-    ],
-    "seen": "2026-12-24T01:01:12+00:00"
-  },
-  "harry potter coffee creamers at walmart": {
-    "topic": "Harry Potter coffee creamers at Walmart",
-    "angle": "Coffee Mate is launching four limited-edition Harry Potter creamers, sold only at Walmart. Why brands keep putting Hogwarts on grocery shelves.",
-    "score": 1.0,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "harry potter coffee creamer",
-        "url": "",
-        "context": "Coffee Mate Is Releasing 4 New Harry Potter Coffee Creamers ― Only At Walmart | Coffee Mate Just Launched 4 Limited-Edition Creamers—and Fans Say ‘I’ll Take One of Each’ | Coffee Mate Is Bringing 4 Harry Potter House Creamers in 8-Ounce Bottles Only to Walmart, Including Hufflepuff’s Toasted Marshmallow Chocolate and Slytherin’s Spicy Maple"
-      }
-    ],
-    "seen": "2026-12-24T01:01:12+00:00"
   },
   "avengers: doomsday post-credits scenes and russo cut": {
     "topic": "Avengers: Doomsday post-credits scenes and Russo Cut",
@@ -5213,8 +5028,8 @@
   },
   "the last elevator horror game": {
     "topic": "The Last Elevator horror game",
-    "angle": "Why is a Japanese-style elevator horror game pulling millions of views in livestreams? Explain the 'elevator rules' premise that makes these games go viral.",
-    "score": 1.19,
+    "angle": "Why a Japanese-style horror game about an endless elevator, where every floor is a new nightmare, is filling livestreams.",
+    "score": 1.43,
     "stage": "late",
     "sources": [
       "youtube"
@@ -5223,18 +5038,18 @@
     "signals": [
       {
         "source": "youtube",
-        "title": "THE LAST ELEVATOR – JAPANESE HORROR GAME 👻",
-        "url": "https://youtu.be/vFaSRR6ezHE",
-        "context": "🔴 **LIVE NOW | THE LAST ELEVATOR – JAPANESE HORROR GAME 👻**\n\nWelcome to another terrifying gaming livestream! Today, we are playing *The Last Elevator*, a Japanese horror game filled with creepy surroundings, mysterious encounters, unexpected jump scares, and suspense.\n\nWill we survive the elevator,"
+        "title": "😱 THE LAST ELEVATOR | Something Is Following Me! 👻 | SCARY HORROR GAME LIVE 🔴",
+        "url": "https://youtu.be/NcHo7EU6z5Y",
+        "context": "Welcome to THE LAST ELEVATOR! 😈\n\nEvery floor hides a new nightmare… Can I survive this terrifying elevator?\n\nGet ready for creepy encounters, unexpected jumpscares, and terrifying moments! 👻\n\n❤️ SEND VICE CITY HEART & UNLOCK EXCLUSIVE EMOJIS! 🔓\n\n🔥 Like the stream\n🔥 Share with your friends\n🔥 Subscrib"
       },
       {
         "source": "youtube",
-        "title": "Elevator horror game LIVE #horror #shorts #vertical",
-        "url": "https://youtu.be/RobqJTbwBkU",
-        "context": "Weird Game LIVE #asmr \nGame Title: the last elevator\n#Gaming #LiveGaming #gameplay"
+        "title": "THE LAST ELEVATOR – JAPANESE HORROR GAME 👻",
+        "url": "https://youtu.be/u3NGWpByeXY",
+        "context": "🔴 **LIVE NOW | THE LAST ELEVATOR – JAPANESE HORROR GAME 👻**\n\nWelcome to another terrifying gaming livestream! Today, we are playing *The Last Elevator*, a Japanese horror game filled with creepy surroundings, mysterious encounters, unexpected jump scares, and suspense.\n\nWill we survive the elevator,"
       }
     ],
-    "seen": "2026-12-30T08:00:06+00:00"
+    "seen": "2026-12-31T01:28:26+00:00"
   },
   "papal puppy max": {
     "topic": "Papal puppy Max",
@@ -5276,8 +5091,8 @@
   },
   "avengers: secret wars teaser breakdown": {
     "topic": "Avengers: Secret Wars teaser breakdown",
-    "angle": "The clues in the Secret Wars opening scene and the God Emperor Doom teaser, and what happens after Doomsday.",
-    "score": 1.2,
+    "angle": "The Secret Wars opening scene and teaser: the clues about what happens after Doomsday and the God Emperor Doom video.",
+    "score": 1.21,
     "stage": "early",
     "sources": [
       "youtube"
@@ -5291,7 +5106,7 @@
         "context": "Avengers Secret Wars Opening Scene and Teaser Trailer 2027. What Happens After Avengers Doomsday, all the new clues in the God Emperor Doom Video & Avengers Secret Wars Opening Scene ► https://bit.ly/AwesomeSubscribe\nAvengers Doomsday Post Credit Scene https://www.youtube.com/watch?v=gmb8kZysrLQ&lis"
       }
     ],
-    "seen": "2026-12-30T20:18:23+00:00"
+    "seen": "2026-12-31T01:28:26+00:00"
   },
   "atmospheric river storm hitting california": {
     "topic": "Atmospheric river storm hitting California",
@@ -5462,8 +5277,8 @@
   },
   "ahsoka season 2 trailer": {
     "topic": "Ahsoka Season 2 trailer",
-    "angle": "Ahsoka Season 2 has a third official trailer, and leaked promo footage was circulating before it dropped. Here is what Dawson says is 'massive' this time and what the trailers show.",
-    "score": 1.86,
+    "angle": "Ahsoka Season 2 has a third official trailer, and a leaked TV promo is circulating. What the trailers show and why Dawson says 'the stakes are higher'.",
+    "score": 2.04,
     "stage": "early",
     "sources": [
       "youtube"
@@ -5478,18 +5293,12 @@
       },
       {
         "source": "youtube",
-        "title": "HUGE NEW AHSOKA TEASER JUST LEAKED... IT LOOKS GREAT.",
-        "url": "https://youtu.be/xNm7FoSr670",
-        "context": "Full trailer https://x.com/EckhartsLadder/status/2138074668804301069\n\n***\nSupport the channel on Patreon: https://www.patreon.com/eckhartsladder\nMerch: https://eckhartsladder-shop.fourthwall.com/\n\n🔵 SOCIAL MEDIA 🔵\nTwitter: https://www.twitter.com/eckhartsladder\nInstagram: https://www.instagram.com/e"
-      },
-      {
-        "source": "youtube",
         "title": "New Ahsoka S2 TV Promo Leaked",
         "url": "https://youtu.be/JcnfeiQsoRo",
         "context": "Check out this cool minute-long leaked TV promo for an upcoming Ahsoka season 2 trailer that has yet-to-be-released. Lots of cool footage and reveals in this teaser for a trailer.\n\nBe on the lookout! The full trailer will be coming soon. Exactly when is anyone's guess. Tomorrow? NYE? NYD? We shall s"
       }
     ],
-    "seen": "2026-12-30T19:01:05+00:00"
+    "seen": "2026-12-31T01:28:26+00:00"
   },
   "pacific storm hits california": {
     "topic": "Pacific storm hits California",
@@ -5776,5 +5585,120 @@
       }
     ],
     "seen": "2026-12-30T20:18:23+00:00"
+  },
+  "rose parade postponed by storm": {
+    "topic": "Rose Parade postponed by storm",
+    "angle": "A major New Year's storm has postponed the Rose Parade. Why that is rare and what forecasters expect in California.",
+    "score": 2.09,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Catastrophic rain feared with New Year’s storm; Rose Parade is postponed",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORzJmdHA3Zjg1LTkxWDVvSkdFNHBfSU5TVlJxSlJYT1gtUlNXa1B1aXhPTXo0NktTaThMTjlHaUNKY3J1cVpEaC1CaUlDX1czbGNuTnZOQzdndlJOSTB6cFVUZENQbF96T1RaT2xvSGRrYVE5by0yLU5hczk0VWI2c2ItaTdpNUdUTlhpRm0yQW84V2hO?oc=5",
+        "context": "Google News top story (Los Angeles Times)"
+      },
+      {
+        "source": "google_news",
+        "title": "Blizzard conditions and flooding hit Northern California while rain moves into southern areas",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
+        "context": "Google News top story (AP News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Storm postpones Rose Parade",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2026-12-31T01:28:26+00:00"
+  },
+  "magnus carlsen chess championship win": {
+    "topic": "Magnus Carlsen chess championship win",
+    "angle": "Magnus Carlsen wins another world title. What the format is and why he keeps dominating.",
+    "score": 1.83,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "MAGNUS CARLSEN WINS THE WORLD CHESS CHAMPIONSHIP!!!!!!!",
+        "url": "https://youtu.be/5CZbLxAPRO8",
+        "context": "Get my BESTSELLING Chess Books for BEGINNER and INTERMEDIATE: https://sites.prh.com/gothamchessbook\n\nWant to SKYROCKET your chess elo? Try Chessly: https://www.chessly.com \n\n➡️ My book in the UK and Europe: https://bit.ly/3qFqSf7\n➡️ Mein Buch auf Deutsch: https://bit.ly/45fKt3R\n➡️ Mi libro en Españo"
+      }
+    ],
+    "seen": "2026-12-31T01:28:26+00:00"
+  },
+  "kucherov suspended by lightning, to be traded": {
+    "topic": "Kucherov suspended by Lightning, to be traded",
+    "angle": "The Lightning suspended Nikita Kucherov without pay and will trade him. What we know so far.",
+    "score": 1.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Kucherov suspended without pay by Lightning, will be traded",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5tTFhHQmRxV1NRX21WT3NTNUtFb1NoSGFQX01CdmFtOGpOWHRJMUtGZ1ZxWjFuU3FNeFNoeFg4X3NGT1FwNFNvV2s1aW5iVmNWU004c0NMQmZzQWV1azdaSmtPRWlqaGFfMGR3bDJnMDUzOU1QbHE1U0pfbHpXUQ?oc=5",
+        "context": "Google News top story (NHL.com)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Lightning suspend Nikita Kucherov",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/60539ae35205",
+        "context": "Bluesky trend (sports)"
+      }
+    ],
+    "seen": "2026-12-31T01:28:26+00:00"
+  },
+  "january 2027 ps plus monthly games": {
+    "topic": "January 2027 PS Plus monthly games",
+    "angle": "January's free PS Plus lineup includes Ghost of Yotei multiplayer. What subscribers get.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "January 2027 Free PS Plus Monthly Games Include Ghost Of Yotei Multiplayer",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSGFvdk9tZE1CQkRtLWl0NkQ3OVBrUkdiM0JSSWI2RkxySjZ1YWJhalI5anFJQ0FkTE10MTAzbDhSbzk2X0NVZGtybDMxRnFPNXhRQW9JOFpCeHc0U2lOazRFSTF3d0tRS09SZDRMUGVoUURBc0Z3TkMwZm42end4c3VZVEIyZlRCaUtPU1Z3ZTZjY1lVNi1CQWpZQ3hKSnRrbVE2RGhvTVNlRGlscnRneFRtV2tNYl93RVZmQ1Rock0ydzlmbF9KLVZLVUpkZ203NnNWbFJtQ1BlUXgxVk0tdmhR?oc=5",
+        "context": "Google News top story (Kotaku)"
+      }
+    ],
+    "seen": "2026-12-31T01:28:26+00:00"
+  },
+  "10,000cc mario kart wii with 10,240 players": {
+    "topic": "10,000cc Mario Kart Wii with 10,240 players",
+    "angle": "What happens when 10,240 players race at once at 10,000cc in Mario Kart Wii?",
+    "score": 1.34,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "trying 10,000cc on 10,240 player mario kart wii",
+        "url": "https://youtu.be/nwVCWu-7lOo",
+        "context": "trying 10,000cc on 10,240 player mario kart wii"
+      }
+    ],
+    "seen": "2026-12-31T01:28:26+00:00"
   }
 }

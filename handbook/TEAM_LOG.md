@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-30 18:28 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Rose Parade postponed by storm (rising), Ahsoka Season 2 trailer (early), Magnus Carlsen chess championship win (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-30 13:18 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Socialist fraternal kiss (early), Kering CEO 'milked like cows' remark about Gucci's top spenders (rising), Star Wars: Ahsoka Season 2 trailer and leaks (early)
@@ -370,14 +378,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ```
 [Publisher] Finished — 2026-12-25 17:01 · Workflow 02
 • Did: posted "OpenAI's AI Agents Held a Wedding. Then It Got Shut Off" to youtube, facebook, instagram, tiktok
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-25 16:29 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Robert Eggers' Werwulf (rising), Oswald the Lucky Rabbit (early), Pokémon Winds and Waves and the fan-made Kanto game (rising)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```
 

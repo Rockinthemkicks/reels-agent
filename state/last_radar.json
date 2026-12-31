@@ -1,18 +1,8 @@
 {
-  "at": "2026-12-30T20:18:23+00:00",
+  "at": "2026-12-31T01:28:26+00:00",
   "ranked": [
     {
-      "topic": "Socialist fraternal kiss",
-      "score": 4.17,
-      "stage": "early",
-      "growth": 80.2,
-      "sources": [
-        "wikipedia"
-      ],
-      "why": "It's a surprising historical curiosity with broad appeal and a sharp growth spike. It can be shown with generic archival-style or stock footage, but the facts need checking because the signal has only a title."
-    },
-    {
-      "topic": "Kering CEO 'milked like cows' remark about Gucci's top spenders",
+      "topic": "Rose Parade postponed by storm",
       "score": 2.09,
       "stage": "rising",
       "growth": 1.5,
@@ -20,20 +10,30 @@
         "bluesky",
         "google_news"
       ],
-      "why": "A viral gaffe from a major business outlet and Bluesky, with a clear hook. Stock luxury-retail footage works, and no financial advice is involved."
+      "why": "Three sources agree on a fresh, widely discussed story that works with generic storm and parade stock footage. Check the facts, because flooding could involve damage or casualties."
     },
     {
-      "topic": "Star Wars: Ahsoka Season 2 trailer and leaks",
-      "score": 1.74,
+      "topic": "Ahsoka Season 2 trailer",
+      "score": 2.04,
       "stage": "early",
-      "growth": 2.7,
+      "growth": 2.8,
       "sources": [
         "youtube"
       ],
-      "why": "Three signals point to a franchise trailer with broad fan interest. Visuals would have to be generic, because official clips can't be used."
+      "why": "A big franchise trailer plus leak chatter has broad appeal and can be covered with generic sci-fi stock footage and the quoted facts."
     },
     {
-      "topic": "AI replacing jobs: Microsoft developer 'done with software'",
+      "topic": "Magnus Carlsen chess championship win",
+      "score": 1.83,
+      "stage": "early",
+      "growth": 5.4,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A chess win has broad curiosity appeal, but the signals don't say which championship it was, so the exact title must be verified before drafting."
+    },
+    {
+      "topic": "Kucherov suspended by Lightning, to be traded",
       "score": 1.74,
       "stage": "rising",
       "growth": 1.5,
@@ -41,68 +41,47 @@
         "bluesky",
         "google_news"
       ],
-      "why": "A broad-appeal AI and work theme that can be shown with generic office and tech footage. The signals give limited detail."
+      "why": "Surprising sports news confirmed by two sources, but the signals don't explain the reason, so the script is limited to confirmed facts."
     },
     {
-      "topic": "Pacific storm hits California",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "A timely weather explainer that stock storm footage fits. Report only what is confirmed, with no safety claims beyond official advice."
-    },
-    {
-      "topic": "GTA 6 quiet update",
-      "score": 1.49,
-      "stage": "early",
-      "growth": 3.0,
+      "topic": "The Last Elevator horror game",
+      "score": 1.43,
+      "stage": "late",
+      "growth": 119.9,
       "sources": [
         "youtube"
       ],
-      "why": "High-volume gaming interest, but GTA VI has been drafted repeatedly in the last 7 days. Only draft it if there is a clear new development, and say what is new."
+      "why": "Two large livestream signals show real viral interest and the premise is simple to explain, but the signals give limited detail on the game itself."
     },
     {
-      "topic": "Sony can use PlayStation players' data to train AI",
+      "topic": "January 2027 PS Plus monthly games",
       "score": 1.39,
       "stage": "early",
       "growth": 1.5,
       "sources": [
         "google_news"
       ],
-      "why": "Fresh news that affects a large gaming audience and has a practical takeaway. Stock footage of gaming and data fits."
+      "why": "A recurring, high-interest gaming announcement that is easy to explain with generic gaming footage."
+    },
+    {
+      "topic": "10,000cc Mario Kart Wii with 10,240 players",
+      "score": 1.34,
+      "stage": "early",
+      "growth": 1.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Absurd, curiosity-driven gaming stunt that is easy to understand, though the signals give few details beyond the title."
     },
     {
       "topic": "Avengers: Secret Wars teaser breakdown",
-      "score": 1.2,
+      "score": 1.21,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "youtube"
       ],
-      "why": "Big franchise with high volume. Only one signal, so the facts must be kept to what's confirmed, and generic footage only."
-    },
-    {
-      "topic": "Hacker steals Google's AI code",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A dramatic tech headline that suits generic cyber footage. Only one headline, so details must be verified and nothing speculated."
-    },
-    {
-      "topic": "PlayStation Plus free games January 2027",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Reliable gamer interest, but the game list isn't in the signals, so it would need to be sourced before drafting."
+      "why": "Marvel teaser chatter has mass appeal, but the script must stick to what the teaser actually shows."
     }
   ]
 }
