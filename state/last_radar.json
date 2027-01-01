@@ -1,111 +1,150 @@
 {
-  "at": "2027-01-01T19:00:57+00:00",
+  "at": "2027-01-01T20:54:39+00:00",
   "ranked": [
     {
-      "topic": "Why we celebrate New Year's Eve",
-      "score": 8.93,
+      "topic": "New Year's Eve and Auld Lang Syne",
+      "score": 8.34,
       "stage": "rising",
       "growth": 56.3,
       "sources": [
-        "bluesky",
         "google_news",
         "wikipedia",
         "youtube"
       ],
-      "why": "Very timely, with broad appeal and plenty of stock footage. The signals give little history, so the facts need separate sourcing."
+      "why": "A high-interest seasonal topic with plenty of well-known history, though the timing window is short."
+    },
+    {
+      "topic": "Ahsoka Season 2 trailer",
+      "score": 2.74,
+      "stage": "early",
+      "growth": 6.5,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A high-volume trailer with a confirmed date, though it must be shown with generic stock footage rather than clips."
     },
     {
       "topic": "UK generational tobacco ban",
-      "score": 3.25,
+      "score": 2.44,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
-        "google_news",
-        "google_trends"
+        "google_news"
       ],
-      "why": "Three independent sources (Reuters, Google Trends, Bluesky) confirm it. It is a clear, surprising rule with broad appeal. Keep the script strictly factual, with no health advice and no political framing."
+      "why": "A surprising, easy-to-explain law taking effect now. It must be kept strictly factual and non-partisan, with no health advice."
     },
     {
-      "topic": "Ahsoka Season 2 trailer",
-      "score": 2.38,
-      "stage": "early",
-      "growth": 6.8,
-      "sources": [
-        "youtube"
-      ],
-      "why": "The trailer has 2.3M views and a confirmed date. Only generic stock footage can be used, and the facts are limited to the release date and format."
-    },
-    {
-      "topic": "California New Year's storms",
-      "score": 2.25,
+      "topic": "Most anticipated films of 2027 / Avengers: Doomsday",
+      "score": 2.44,
       "stage": "rising",
-      "growth": 3.0,
+      "growth": 1.5,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "Several sources agree on a fresh event with easy weather stock footage. Keep it to weather facts and leave out any injury or damage reports."
+      "why": "Strong audience interest in film releases, though it must avoid copyrighted clips and posters."
     },
     {
-      "topic": "Jynxzi vs Hikaru with 10 queens",
-      "score": 2.03,
-      "stage": "early",
-      "growth": 4.2,
+      "topic": "Storm postpones Rose Parade and Rose Bowl",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "bluesky",
+        "google_news"
       ],
-      "why": "Three high-view videos carry a simple, surprising premise (10 queens, 56-point lead vs Hikaru Nakamura). It can be shown with chess stock footage. Facts about the result are limited to the signals."
+      "why": "A notable event with a weather angle, though it is tied to flooding and may be too time-sensitive."
     },
     {
-      "topic": "Works from 1931 enter the public domain",
-      "score": 1.94,
+      "topic": "Space missions to watch in 2027",
+      "score": 1.63,
       "stage": "early",
-      "growth": 2.4,
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Broad appeal, great stock space footage, and named missions that can be explained accurately."
+    },
+    {
+      "topic": "Works from 1931 enter public domain",
+      "score": 1.46,
+      "stage": "early",
+      "growth": 1.1,
       "sources": [
         "bluesky"
       ],
-      "why": "A curiosity-driven, broadly appealing story that works over generic archive-style stock footage. Only one signal, so the specific works need checking before drafting."
+      "why": "A broad-appeal curiosity topic that works with generic stock footage, though the signal has few specifics and the script needs verified examples."
     },
     {
-      "topic": "Spirit pre-teaser (Prabhas, Sandeep Reddy Vanga)",
-      "score": 1.43,
+      "topic": "HBO's Harry Potter series premieres",
+      "score": 1.44,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "A huge fandom with trending interest, but the signal has few facts and no copyrighted footage may be used."
+    },
+    {
+      "topic": "Early farmers in Spain baked stone to make blades",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A surprising archaeology fact that suits stock footage, but the signal is a headline only, so more detail needs fact-checking."
+    },
+    {
+      "topic": "Google raises Pixel 11 prices",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Broad tech-consumer appeal, but the signal has limited detail and the claims need verifying."
+    },
+    {
+      "topic": "Prabhas' SPIRIT pre-teaser",
+      "score": 1.19,
       "stage": "late",
-      "growth": 42.3,
+      "growth": 40.0,
       "sources": [
         "youtube"
       ],
-      "why": "Very high view count and a big-name cast. The signal only gives cast and production details, so no clips or posters can be used."
+      "why": "Very high views, but there are few details beyond the cast and it is hard to show with stock footage."
     },
     {
-      "topic": "HBO's Harry Potter series premiere",
-      "score": 1.2,
+      "topic": "Apple Wallet driver's licenses in more states",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Useful and relatable, but the state list is not in the signal and must be sourced."
+    },
+    {
+      "topic": "New U.S. laws taking effect Jan. 1",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A relatable hook, but the details are thin in the signal and diet pills are close to medical territory."
+    },
+    {
+      "topic": "Tesla humanoid robots video",
+      "score": 1.02,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "Huge broad appeal, but the signal has almost no detail. It needs more facts (date, cast) before drafting, and no posters or copyrighted clips."
-    },
-    {
-      "topic": "Google raises Pixel 11 prices",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A fresh tech story with broad consumer appeal. It rests on one source, so the numbers must be verified."
-    },
-    {
-      "topic": "New iOS exploit kit d0wnp0ur",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "An interesting security story from BleepingComputer, but it has a single source and needs careful wording to stay accurate."
+      "why": "Strong curiosity, but the signal has no details to verify."
     }
   ]
 }

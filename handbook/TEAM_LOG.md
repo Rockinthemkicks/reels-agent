@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-01 13:54 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: New Year's Eve and Auld Lang Syne (rising), Ahsoka Season 2 trailer (early), UK generational tobacco ban (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2027-01-01 12:00 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Why we celebrate New Year's Eve (rising), UK generational tobacco ban (rising), Ahsoka Season 2 trailer (early)
@@ -369,14 +377,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-27 00:21 · Workflow 01
 • Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Harry Potter HBO series (rising), Why it's called Boxing Day (rising), Avengers: Doomsday and Secret Wars teaser buzz (rising)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-27 00:01 · Workflow 01
-• Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: Boxing Day origins (rising), Avengers: Doomsday / Secret Wars teaser (rising), Men in Black coming to Netflix (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```

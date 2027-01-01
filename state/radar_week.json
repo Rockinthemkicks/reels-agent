@@ -243,25 +243,6 @@
     ],
     "seen": "2026-12-25T23:28:59+00:00"
   },
-  "3 body problem season 2 trailer": {
-    "topic": "3 Body Problem Season 2 trailer",
-    "angle": "The 3 Body Problem Season 2 trailer is here and the show returns January 14 on Netflix. A quick recap of what you need to remember first.",
-    "score": 1.78,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
-        "url": "https://youtu.be/_7NcHgMewJk",
-        "context": "We’ll keep fighting ’til the end.\r\n\r\nThe Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix.\r\n\r\nWatch on Netflix: https://www.netflix.com/title/81609456\r\n\r\nAbout Netflix:\r\nNetflix is one of the world’s leading entertainment services offering TV ser"
-      }
-    ],
-    "seen": "2026-12-25T19:22:17+00:00"
-  },
   "hbo's harry potter series premiere": {
     "topic": "HBO's Harry Potter series premiere",
     "angle": "HBO's Harry Potter and the Philosopher's Stone series is arriving. What the first reviews say and what's different from the films.",
@@ -295,39 +276,6 @@
     ],
     "seen": "2027-01-01T19:00:57+00:00"
   },
-  "potent christmas storm hits us": {
-    "topic": "Potent Christmas storm hits US",
-    "angle": "A major Christmas storm is knocking out power and disrupting travel across the US. What caused it and why it's hitting so hard.",
-    "score": 2.32,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news",
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Potent US Christmas storm knocks out power and disrupts travel",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZbE1XWHdKOXBDYmQ1Z2N1VUlXNWRxRUZqdG4ySmxCMXdKQW5hSEtwb3ZNTzVFd1ZycEwtRWJVbUNpbHdJM3lSVEhHUnhBaHVlSUhoTUVrSlowVnVXNDhocE5BVE1PZFRkemZEZzZtdzAtakYySUIyNVVla1ZuUQ?oc=5",
-        "context": "Google News top story (The Guardian)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Christmas storm disrupts holiday travel",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8f9ceb9b74da",
-        "context": "Bluesky trend (other)"
-      },
-      {
-        "source": "google_trends",
-        "title": "plymouth nh flooding today",
-        "url": "",
-        "context": "Track live: Tens of thousands lose power as Christmas storm batters Maine | Maine rivers to crest on Friday | Updates from first responders as NH residents prepare for flooding expected to peak Christmas Day"
-      }
-    ],
-    "seen": "2026-12-25T19:01:20+00:00"
-  },
   "tiny tim 'did not die'": {
     "topic": "Tiny Tim 'did not die'",
     "angle": "Why people are saying Tiny Tim 'did not die': what actually happens to him in Dickens' A Christmas Carol, and how adaptations changed it.",
@@ -346,75 +294,6 @@
       }
     ],
     "seen": "2026-12-26T14:18:23+00:00"
-  },
-  "ill horror game holiday trailer": {
-    "topic": "ILL horror game holiday trailer",
-    "angle": "A creepy festive trailer for ILL, the realistic first-person horror game.",
-    "score": 1.31,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "ILL - Official Holiday 2026 Trailer",
-        "url": "https://youtu.be/-62GYyz8Jvk",
-        "context": "Get a creepy new look at ILL in this festive, terrifying Holiday trailer for the upcoming realistic first-person action horror game. ILL takes you into a dark fort overtaken by a mysterious entity. Unpredictable monsters, a visceral dismemberment system, and realistic physics create an atmosphere of"
-      }
-    ],
-    "seen": "2026-12-25T19:01:20+00:00"
-  },
-  "jingle bells origins": {
-    "topic": "Jingle Bells origins",
-    "angle": "Why Jingle Bells keeps topping Christmas playlists, and the surprising story of how and why the song was written.",
-    "score": 1.31,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Top 50 Christmas Songs of All Time 🎄 2 Hours of Christmas Music with Fireplace 🎅",
-        "url": "https://youtu.be/7-RuG9Lu3sY",
-        "context": "🎄 Welcome to a magical Christmas music experience! 🎅✨\n\nEnjoy 2 Hours of Christmas Songs Playlist with Fireplace, featuring the Top 50 Christmas Songs of All Time. Let the beautiful melodies of classic Christmas hits and festive holiday favorites fill your home with warmth, joy, and the magic of the "
-      },
-      {
-        "source": "youtube",
-        "title": "Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026",
-        "url": "https://youtu.be/sYpGJoqr3T8",
-        "context": "# Top Christmas Songs of All Time Playlist 🎄 Best Christmas Music 2026 🎅 Christmas Songs Playlist\n\nCelebrate the magic of Christmas with our **Top 3 Hour Christmas Songs** playlist! 🎄🎅 Enjoy a festive collection of the best Christmas songs, timeless holiday classics and popular Christmas hits, compl"
-      },
-      {
-        "source": "youtube",
-        "title": "JINGLE BELLS CHRISTMAS SONG",
-        "url": "https://youtu.be/-u5rvIy4paQ",
-        "context": "JINGLE BELLS CHRISTMAS SONG \n\n🎤  Lyrics:\n[Verse 1]\nDashing through the snow\nIn a one-horse open sleigh\nO'er the fields we go\nLaughing all the way\nBells on bobtails ring\nMaking spirits bright\nWhat fun it is to ride and sing\nA sleighing song tonight\n\n[Chorus]\nOh, jingle bells, jingle bells\nJingle all "
-      }
-    ],
-    "seen": "2026-12-25T19:01:20+00:00"
-  },
-  "ps5 / psn support social-engineering scandal": {
-    "topic": "PS5 / PSN support social-engineering scandal",
-    "angle": "PlayStation says its support may be leaking PSN account logins. Here's how the social-engineering trick works and how to protect your account.",
-    "score": 1.2,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "playstation security warning ps5",
-        "url": "",
-        "context": "'This Is an Inside Job': PS5's Social Engineering Scandal Gets Bleaker by the Day | PlayStation says support may be leaking PSN account logins, after YouTuber suffers hack | Sony security check notice, is it due to claims of PS account theft?"
-      }
-    ],
-    "seen": "2026-12-25T19:01:20+00:00"
   },
   "openai report on ai agent 'wedding'": {
     "topic": "OpenAI report on AI agent 'wedding'",
@@ -4223,7 +4102,7 @@
         "context": "As Ahsoka Tano, Dawson said Season 2 will showcase an even bigger story for her former Jedi. “This season is massive!” she said. “The stakes are higher, the battles are bigger… and the threat of Thrawn looms large for Ahsoka, her crew, and the entire galaxy.”\n\nReprising the role of Anakin Skywalker,"
       }
     ],
-    "seen": "2027-01-01T19:00:57+00:00"
+    "seen": "2027-01-01T20:54:39+00:00"
   },
   "pacific storm hits california": {
     "topic": "Pacific storm hits California",
@@ -5908,7 +5787,7 @@
         "context": "Bluesky trend (politics)"
       }
     ],
-    "seen": "2027-01-01T19:00:57+00:00"
+    "seen": "2027-01-01T20:54:39+00:00"
   },
   "california new year's storms": {
     "topic": "California New Year's storms",
@@ -5994,8 +5873,8 @@
   },
   "google raises pixel 11 prices": {
     "topic": "Google raises Pixel 11 prices",
-    "angle": "Google is raising Pixel 11 prices by up to $350 to start 2027. Here's why phones keep getting pricier.",
-    "score": 1.16,
+    "angle": "Google is raising Pixel 11 prices by up to $350. What changed and why.",
+    "score": 1.39,
     "stage": "early",
     "sources": [
       "google_news"
@@ -6004,12 +5883,12 @@
     "signals": [
       {
         "source": "google_news",
-        "title": "Google raises Pixel 11 prices to start 2027, up to $350 more",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLWR3TlNCRmNWc0VlX21rcldVdzROXzU1V29NaDh5T19fSXAzWnFNMV9fTkhSMGFPOG80c3hfMEg3THV0RDNlT0xSNW83VlhfRmVGcmU0SWozLU52QWpBTGVDWEl1Y3E3T0ViR0V1OFl1N2hMLUItaTJMWkE0bFN3Z29CWWM?oc=5",
-        "context": "Google News top story (9to5Google)"
+        "title": "Google raises Pixel 11 prices by up to $350",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hRHMxQ2R1YW40U0hwQ3BUZDZLaDRld3JyNUJFaTlRYl9TNEJkMUZaRFdRNm9vX0Fralo1WlozajdHZk5DYXZwbjhBTlhxVUJ5VkstVTdWSng2WTJ6eHZ6cm5HOXlJQmlDZEh4Q2dWdG9wZw?oc=5",
+        "context": "Google News top story (The Verge)"
       }
     ],
-    "seen": "2027-01-01T19:00:57+00:00"
+    "seen": "2027-01-01T20:54:39+00:00"
   },
   "new ios exploit kit d0wnp0ur": {
     "topic": "New iOS exploit kit d0wnp0ur",
@@ -6029,5 +5908,248 @@
       }
     ],
     "seen": "2027-01-01T19:00:57+00:00"
+  },
+  "new year's eve and auld lang syne": {
+    "topic": "New Year's Eve and Auld Lang Syne",
+    "angle": "Why we sing Auld Lang Syne at midnight, and the odd origins of New Year's traditions.",
+    "score": 8.34,
+    "stage": "rising",
+    "sources": [
+      "google_news",
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "New Year's Eve",
+        "url": "https://en.wikipedia.org/wiki/New_Year's_Eve",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
+        "url": "https://youtu.be/NS0F7R47LKU",
+        "context": "Auld Lang Syne (with lyrics) - enjoy this most beautiful version of the traditional New Year's Eve song by Rosemary Siemens.\n\nSing along to this timeless New Year's classic as we remember the blessings of the past year, cherish our friendships and memories, and look forward to the year ahead with gr"
+      },
+      {
+        "source": "google_news",
+        "title": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYllZRkZYVTF2LUdsbkxHT2FNeUppN0c2X0htYS1hUHA2cm41eDZiSlpUOGdSZVlaRlBVR01kcG5NbzlVYS1BQlZfZG9tQmZZOV9STlI1QXdOYWZ5eUlMdWhCdjZJMDJNR2VKR2xQcmJDQjdhejlQeDFQdXlyN3I1Rmc5UFdkMlZnSkg1ZnA2NU1hemNtVUtCQUd2R1h6dzBrTlE?oc=5",
+        "context": "Google News top story (WPTZ)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "most anticipated films of 2027 / avengers: doomsday": {
+    "topic": "Most anticipated films of 2027 / Avengers: Doomsday",
+    "angle": "The biggest movies coming in 2027, and why Avengers: Doomsday has everyone talking.",
+    "score": 2.44,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "The Most Anticipated Films of 2027",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tSU93RnlTUnQ5aGNHbnFid1BscEJLc1ZtSUxScWNCZ2t0UUhyaTdPT1Izc1d5ZVVWbTBpTC1EeExDc3U0MHEzdExPLUliNzRSRTM0VHBiMHAxRkVIcnFlQnluTnJGYTZ6aUpUOFpQc3o?oc=5",
+        "context": "Google News top story (Variety)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday in theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0642131e84fb",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "storm postpones rose parade and rose bowl": {
+    "topic": "Storm postpones Rose Parade and Rose Bowl",
+    "angle": "A New Year's storm forced the Rose Parade and Rose Bowl to be postponed. What happened.",
+    "score": 1.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Storm postpones Rose Parade",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+        "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "google_news",
+        "title": "Rose Bowl postponed to Saturday amid massive rain in Pasadena",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcUNBWW5uWlR3dVlCWTc3ekVOQ1ppSlpZdUJGS29UU0JVeFBmdWxBR3VYSmpXVlVwemIzRDVkcWFxUGdwU3RfZFVoamFHUmV3ajYxUTNRMGwtRDFXUWNJSW9SZUlPZHgyR29IM1JZcFF1Y3d4RGhjbmhCQ2J4a28yTWlMY1hhNkE2MFBTN0xuazB4akhWLUhRVGRtbTV1WlVrdnZjZFE0dFBtQ0swbGc?oc=5",
+        "context": "Google News top story (Los Angeles Times)"
+      },
+      {
+        "source": "google_news",
+        "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSWx6SUNsT0tsdWpNZ3EtejZiVm00T1BwODl4X1BfQUhiWjZaY1d6SnZaaDFTQWpGTEs5ZS1XOENBMl96VEFxM1R0ZXVrcTlfaUdKWUUzajkxWE1mdDBrZmVTclhXT1NDTXRfeFZoVDIyRWdZWmlOV09UTG8xVF8zdVptUTB1Zw?oc=5",
+        "context": "Google News top story (NPR)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "space missions to watch in 2027": {
+    "topic": "Space missions to watch in 2027",
+    "angle": "12 space missions to watch in 2027, including Artemis III, Starship and Blue Moon.",
+    "score": 1.63,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Artemis III, Starship, Blue Moon and more: 12 space missions to watch in 2027",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONHdBSjczVXpjUHIzS1UyNjZDTDBDbk05WkZEV2tBcllsTFo0VElfTGUwVGZMWWRuTk9qYnFOaWYtdmhfejdrZWRVSm1ZdkM1R1lHRjNYdEJQWXNWU1BNTFdYcFB3TGR0LVJHVXh4UXdqdzhtLWtIY0V3YjFUQkVoeldnVklVMHJ5c01IemxGSFFYbnA1OUFvOUJwSG9rSzBuX0V1bFRqandWZE1VcXZWRWx0cVRueExFdWp5S3M2aG8?oc=5",
+        "context": "Google News top story (Space)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "works from 1931 enter public domain": {
+    "topic": "Works from 1931 enter public domain",
+    "angle": "Public Domain Day: what it means when 95-year-old books, films and songs become free to use, and why it happens every January 1.",
+    "score": 1.46,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Works from 1931 enter public domain",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e36112df7856",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "hbo's harry potter series premieres": {
+    "topic": "HBO's Harry Potter series premieres",
+    "angle": "What to know as HBO's Harry Potter series arrives and why fans are buzzing.",
+    "score": 1.44,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "HBO's Harry Potter series premieres",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a391f4eaeae8",
+        "context": "Bluesky trend (entertainment)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "early farmers in spain baked stone to make blades": {
+    "topic": "Early farmers in Spain baked stone to make blades",
+    "angle": "7,400 years ago, early Spanish farmers heated stone to make sharper blades. The hidden tech of the Stone Age.",
+    "score": 1.39,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TVXM3T1p2RjFVVERUTVIwSXdhel9BeXBkQ3dxRC1PWGxaeDdwOGtqZWdoZHRYYUE3Nkh1YWtvRFo3Z2c4ZkFwRGxFcjAzd2ZUaGkwaVJsVnZ5TUR2RGZuQXpDQVZLWThqQ0hWTldGd1h0TmtHbXc?oc=5",
+        "context": "Google News top story (Phys.org)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "prabhas' spirit pre-teaser": {
+    "topic": "Prabhas' SPIRIT pre-teaser",
+    "angle": "The pre-teaser for Prabhas' SPIRIT, directed by Sandeep Reddy Vanga, has 21M views. What we know about the cast and film.",
+    "score": 1.19,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
+        "url": "https://youtu.be/oNDlHQ0JIcQ",
+        "context": "PRESENTING PRE-TEASER (TELUGU):  RENDU HRUDAYALU FROM THE FILM SPIRIT STARRING PRABHAS, TRIPTII DIMRI, VIVEK OBEROI & KANCHANA\n\nGULSHAN KUMAR & T-SERIES PRESENT\nA T-SERIES FILMS AND BHADRAKALI PICTURES PRODUCTION\n\nSPIRIT\n\nTHE FILM BY: SANDEEP REDDY VANGA\n\nWORLD RELEASE ON: DIWALI – OCT 29 - 2027\n\nMU"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "apple wallet driver's licenses in more states": {
+    "topic": "Apple Wallet driver's licenses in more states",
+    "angle": "Your iPhone could soon be your driver's license. Which states are next in 2027.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB5WEEwTXExS3ZSYktpekNJd18zY2NnNGlUUW5pSkFCVnI1U0NENXFuT0ZNWG9EUWJxb0poNFRMd1ZENjNUMnc4a0xaZlVQek9CRWJZNjlaNHFBM1ROSjdtV05CblNnUnJpa2RVajhoYnhtV0c2?oc=5",
+        "context": "Google News top story (MacRumors)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "new u.s. laws taking effect jan. 1": {
+    "topic": "New U.S. laws taking effect Jan. 1",
+    "angle": "Diet pills, pets and jet skis: odd new U.S. laws that start January 1.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOGJ3N1BGNE9XMl96RjNnQV9DZHE0NHhZNlprMG9QQ2E4QjJrRjlXckk0SXVSTGh0SnU2SmE2RjkxaU13YXFsUTFxY1UtVkl6ek9hZm5pZVZKbnRpdGpiNWV3Mm52eHh0ejg2aXFCSkhSU1BGMjk2cXdjYjVYQkVRMFFyQzI?oc=5",
+        "context": "Google News top story (The New York Times)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "tesla humanoid robots video": {
+    "topic": "Tesla humanoid robots video",
+    "angle": "A Tesla humanoid robot video is circulating. What's real and what isn't.",
+    "score": 1.02,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Tesla humanoid robots video",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1b3f1203af0c",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2027-01-01T20:54:39+00:00"
   }
 }
