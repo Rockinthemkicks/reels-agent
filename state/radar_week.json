@@ -5309,11 +5309,12 @@
   },
   "storm postpones the rose parade": {
     "topic": "Storm postpones the Rose Parade",
-    "angle": "A storm has postponed the Rose Parade, a tradition that almost never changes. Here's the history.",
-    "score": 1.04,
-    "stage": "early",
+    "angle": "A huge winter storm is soaking Southern California and the Rose Parade has been postponed. How rare is that for a tradition that rarely moves?",
+    "score": 2.09,
+    "stage": "rising",
     "sources": [
-      "bluesky"
+      "bluesky",
+      "google_news"
     ],
     "kind": "news",
     "signals": [
@@ -5322,9 +5323,21 @@
         "title": "Storm postpones Rose Parade",
         "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
         "context": "Bluesky trend (culture)"
+      },
+      {
+        "source": "google_news",
+        "title": "Massive winter storm drenches Southern California, and blizzard conditions hit the mountains",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZYanM5R3A1MjZsRzdUQm5oZUJLa05LOEEwVTRLQU5hNTJ3eG5yMUFWSzhpNHM4eWJ4RjZnc2FDdnpOaGRlMlFRcWNoX2dtUTQ4c3o1NFl3VXZQdlJZRFJid2ZwTEJrTnRjNVVIeGcwVDhiZExPdTVIdm51d1pFRTJyNG1yZ1hsbXg0NTd3?oc=5",
+        "context": "Google News top story (AP News)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Cold, wet New Year's Eve weather",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e0072428829a",
+        "context": "Bluesky trend (other)"
       }
     ],
-    "seen": "2026-12-31T07:01:21+00:00"
+    "seen": "2027-01-01T01:01:02+00:00"
   },
   "avengers: secret wars teaser and thor casting buzz": {
     "topic": "Avengers: Secret Wars teaser and Thor casting buzz",
@@ -5649,7 +5662,7 @@
         "context": "As Ahsoka Tano, Dawson said Season 2 will showcase an even bigger story for her former Jedi. “This season is massive!” she said. “The stakes are higher, the battles are bigger… and the threat of Thrawn looms large for Ahsoka, her crew, and the entire galaxy.”\n\nReprising the role of Anakin Skywalker,"
       }
     ],
-    "seen": "2026-12-31T20:35:40+00:00"
+    "seen": "2027-01-01T01:01:02+00:00"
   },
   "spirit pre-teaser (prabhas)": {
     "topic": "Spirit pre-teaser (Prabhas)",
@@ -5835,5 +5848,68 @@
       }
     ],
     "seen": "2026-12-31T20:35:40+00:00"
+  },
+  "el año viejo: the new year's eve song": {
+    "topic": "El Año Viejo: the New Year's Eve song",
+    "angle": "Why millions across Latin America play 'El Año Viejo' as the old year ends, and what the song is really about.",
+    "score": 3.47,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
+        "url": "https://youtu.be/EH3CO7DrpnI",
+        "context": "🗣️🎙️ | \"yo no olvido al año viejo, porque me ha dejado cosas muy buenas\"\n\n👤 Artista | Tony Camargo\n💿 Canción | El Año Viejo\n📅 Fecha de Lanzamiento | 10/11/1996\n🔊 Géneros Musicales | Latin\n\n✨ Acerca de la Canción:\n\"El Año Viejo\" de Tony Camargo es una canción llena de alegría, humor y espíritu festiv"
+      },
+      {
+        "source": "youtube",
+        "title": "Tony Camargo - El Año Viejo (Letra/Lyrics)",
+        "url": "https://youtu.be/EJxuiTU4R7k",
+        "context": "Tony Camargo - El Año Viejo (Letra/Lyrics)\nopen.spotify.com/artist/66NweiA3nU84k1S3SZdTSG\nmusic.apple.com/artist/tony-camargo/id281156557\n🔔 Subscribe and turn on notifications to stay updated with new uploads.\n👍🏽 Please leave a like and appreciate all the support!\n🌎 Turn on CC → Auto-translate to re"
+      }
+    ],
+    "seen": "2027-01-01T01:01:02+00:00"
+  },
+  "sza - sos deluxe: lana": {
+    "topic": "SZA - SOS Deluxe: LANA",
+    "angle": "SZA drops SOS Deluxe: LANA with a new Scorsese-themed video. What's in the release?",
+    "score": 2.98,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "SZA - Scorsese Baby Daddy (Official Video)",
+        "url": "https://youtu.be/qkyh-S0oG58",
+        "context": "SZA’s ‘SOS Deluxe: LANA’ // Available Everywhere Now!\nListen Here // https://sza.lnk.to/Lana\n\nShop SZA’s official merch store: https://shop.szasos.com/\n\nFollow SZA:\nhttps://szathings.com/\nhttps://www.tiktok.com/@sza\nhttp://instagram.com/sza\nhttp://twitter.com/sza\nhttp://facebook.com/sza\n\nCREDITS:\n\nD"
+      }
+    ],
+    "seen": "2027-01-01T01:01:02+00:00"
+  },
+  "kering discarded 157,000 luxury items": {
+    "topic": "Kering discarded 157,000 luxury items",
+    "angle": "Gucci's parent company threw away 157,000 bags and shoes worth tens of millions in 2025. Why do luxury brands destroy unsold stock instead of discounting it?",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "gucci stock",
+        "url": "",
+        "context": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025 | Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’ | Kering CEO's 'milk like cows' comment exposes the luxury industry's biggest problem"
+      }
+    ],
+    "seen": "2027-01-01T01:01:02+00:00"
   }
 }

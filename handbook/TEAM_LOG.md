@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2026-12-31 18:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: El Año Viejo: the New Year's Eve song (early), SZA - SOS Deluxe: LANA (early), Storm postpones the Rose Parade (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-31 13:35 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Spirit pre-teaser (Prabhas) (early), How the world welcomed 2027 (rising), El Año Viejo, the New Year's Eve song (early)
@@ -372,14 +380,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ```
 [Publisher] Finished — 2026-12-26 11:02 · Workflow 02
 • Did: posted "Ahsoka Season 2: New Trailer and Special Look" to youtube, facebook, instagram, tiktok
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-26 07:18 · Workflow 01
-• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: Harry Potter HBO series (rising), Oswald Disney+ special (early), Tiny Tim 'did not die' (early)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```
 
