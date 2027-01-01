@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-01 12:00 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Why we celebrate New Year's Eve (rising), UK generational tobacco ban (rising), Ahsoka Season 2 trailer (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2027-01-01 06:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Why we sing Auld Lang Syne on New Year's Eve (rising), Ahsoka Season 2 trailer (early), Jynxzi vs Hikaru chess with 10 queens (early)
@@ -369,18 +377,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-27 00:01 · Workflow 01
 • Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Boxing Day origins (rising), Avengers: Doomsday / Secret Wars teaser (rising), Men in Black coming to Netflix (early)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-26 18:04 · Workflow 01
-• Did:
-   – drafted a Early Signal reel about "It's a Wonderful Life: the Christmas classic that flopped" (early), sent for approval
-   – drafted a The Week's Index reel about "The Week's Index 2026-12-27" (roundup), sent for approval
-• Key findings:
-   – top trends: HBO's Harry Potter series (rising), It's a Wonderful Life: the Christmas classic that flopped (early), Dune: Part Three vs Avengers: Doomsday (early)
-   – skipped "HBO's Harry Potter series" as a repeat of "HBO Harry Potter series"
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```
