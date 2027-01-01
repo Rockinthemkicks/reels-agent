@@ -1,41 +1,33 @@
 {
-  "at": "2027-01-01T07:01:19+00:00",
+  "at": "2027-01-01T08:30:37+00:00",
   "ranked": [
     {
-      "topic": "Why we celebrate New Year's Eve with fireworks and countdowns",
-      "score": 8.34,
+      "topic": "New Year travels around the world in 26 hours",
+      "score": 12.5,
       "stage": "rising",
       "growth": 56.3,
       "sources": [
         "bluesky",
         "google_news",
-        "wikipedia"
+        "google_trends",
+        "wikipedia",
+        "youtube"
       ],
-      "why": "It has broad seasonal appeal and plenty of generic fireworks and crowd stock footage, and the history is easy to explain accurately."
+      "why": "A broad-appeal, time-sensitive curiosity about time zones that works with generic fireworks and globe stock footage."
     },
     {
-      "topic": "Bengals clinch AFC North in overtime",
-      "score": 3.17,
+      "topic": "Ahsoka Season 2 trailer and release date",
+      "score": 3.91,
       "stage": "rising",
-      "growth": 8.3,
+      "growth": 9.2,
       "sources": [
-        "google_news",
+        "bluesky",
         "youtube"
       ],
-      "why": "It's a clear result with strong interest, but there's no licensed NFL footage, so it would need generic football stock."
+      "why": "A big franchise with strong interest and a confirmed date, but it needs careful stock footage because no official clips are allowed."
     },
     {
-      "topic": "Ahsoka Season 2 trailer",
-      "score": 3.11,
-      "stage": "early",
-      "growth": 9.8,
-      "sources": [
-        "youtube"
-      ],
-      "why": "It's a big franchise release with a firm date and a trailer, and it will draw a broad audience."
-    },
-    {
-      "topic": "Atmospheric river and El Niño storms hit California",
+      "topic": "California atmospheric river storms",
       "score": 2.79,
       "stage": "rising",
       "growth": 1.5,
@@ -44,67 +36,47 @@
         "google_news",
         "google_trends"
       ],
-      "why": "It's a fresh weather event with a clear science explainer and plenty of stock storm footage. The script should avoid casualty details."
+      "why": "A timely weather explainer that works with generic storm and rain footage. The El Niño link in one signal is unverified and needs checking."
     },
     {
-      "topic": "El Año Viejo tradition",
-      "score": 1.73,
+      "topic": "Chess with 10 queens vs Hikaru Nakamura",
+      "score": 2.17,
       "stage": "early",
-      "growth": 4.5,
+      "growth": 9.1,
       "sources": [
         "youtube"
       ],
-      "why": "It's a colourful cultural custom that is trending on New Year's Eve, but the signals only cover the song, so the tradition's facts need sourcing."
-    },
-    {
-      "topic": "Spirit pre-teaser (Prabhas)",
-      "score": 1.43,
-      "stage": "late",
-      "growth": 29.8,
-      "sources": [
-        "youtube"
-      ],
-      "why": "It has huge view counts and a big fan base, but the signal has few facts, so the script should stick to confirmed details such as the cast and the studio."
+      "why": "A quirky chess curiosity that works on a board graphic, but the signals give little detail and it leans on streamer content."
     },
     {
       "topic": "Works from 1931 enter the public domain",
-      "score": 1.4,
+      "score": 1.46,
       "stage": "early",
-      "growth": 1.0,
+      "growth": 1.7,
       "sources": [
         "bluesky"
       ],
-      "why": "It's a surprising fact with curiosity value, but the signal has little detail, so the list of works needs fact-checking before it goes in a script."
+      "why": "A surprising, shareable fact about copyright. Only one signal, so the writer must fact-check which specific titles are included before naming any."
     },
     {
-      "topic": "IShowSpeed enters Brawl Stars",
-      "score": 1.07,
-      "stage": "late",
-      "growth": 19.7,
+      "topic": "Auld Lang Syne origins",
+      "score": 1.25,
+      "stage": "early",
+      "growth": 1.1,
       "sources": [
         "youtube"
       ],
-      "why": "It's a big creator and a big game with high views, but footage would mostly be generic gaming stock and the signal has few facts."
+      "why": "A seasonal tradition with a surprising history, though the signals hold almost no facts, so the writer has to research it carefully."
     },
     {
-      "topic": "Stranger Things prequel series set for 2028",
+      "topic": "Pirates of the Caribbean 6 casting report",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "It's a popular franchise, but the signal has little detail, so anything beyond the headlines needs checking."
-    },
-    {
-      "topic": "Everything Apple is releasing in 2027",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Tech rumours have broad appeal and generic device footage works, but everything must be framed as rumour because the signal has only one headline."
+      "why": "A broad franchise story, but it rests on a single headline of reported casting, so claims must be hedged."
     }
   ]
 }
