@@ -1,56 +1,110 @@
 {
-  "at": "2027-01-01T01:01:02+00:00",
+  "at": "2027-01-01T07:01:19+00:00",
   "ranked": [
     {
-      "topic": "El Año Viejo: the New Year's Eve song",
-      "score": 3.47,
+      "topic": "Why we celebrate New Year's Eve with fireworks and countdowns",
+      "score": 8.34,
+      "stage": "rising",
+      "growth": 56.3,
+      "sources": [
+        "bluesky",
+        "google_news",
+        "wikipedia"
+      ],
+      "why": "It has broad seasonal appeal and plenty of generic fireworks and crowd stock footage, and the history is easy to explain accurately."
+    },
+    {
+      "topic": "Bengals clinch AFC North in overtime",
+      "score": 3.17,
+      "stage": "rising",
+      "growth": 8.3,
+      "sources": [
+        "google_news",
+        "youtube"
+      ],
+      "why": "It's a clear result with strong interest, but there's no licensed NFL footage, so it would need generic football stock."
+    },
+    {
+      "topic": "Ahsoka Season 2 trailer",
+      "score": 3.11,
       "stage": "early",
-      "growth": 26.5,
+      "growth": 9.8,
       "sources": [
         "youtube"
       ],
-      "why": "It's a seasonal cultural curiosity with strong streaming numbers on New Year's Eve, but the history and year of the song must be fact-checked because the signal's date is likely an upload date. No song audio can be used."
+      "why": "It's a big franchise release with a firm date and a trailer, and it will draw a broad audience."
     },
     {
-      "topic": "SZA - SOS Deluxe: LANA",
-      "score": 2.98,
-      "stage": "early",
-      "growth": 95.5,
-      "sources": [
-        "youtube"
-      ],
-      "why": "It's a big album release, but the signal has little detail beyond the title and availability, and no music or video clips can be used."
-    },
-    {
-      "topic": "Storm postpones the Rose Parade",
-      "score": 2.09,
+      "topic": "Atmospheric river and El Niño storms hit California",
+      "score": 2.79,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
-        "google_news"
+        "google_news",
+        "google_trends"
       ],
-      "why": "It's a fresh, widely relatable weather story tied to a famous New Year tradition, and it can be shown with generic storm and parade footage."
+      "why": "It's a fresh weather event with a clear science explainer and plenty of stock storm footage. The script should avoid casualty details."
     },
     {
-      "topic": "Kering discarded 157,000 luxury items",
-      "score": 1.2,
+      "topic": "El Año Viejo tradition",
+      "score": 1.73,
+      "stage": "early",
+      "growth": 4.5,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It's a colourful cultural custom that is trending on New Year's Eve, but the signals only cover the song, so the tradition's facts need sourcing."
+    },
+    {
+      "topic": "Spirit pre-teaser (Prabhas)",
+      "score": 1.43,
+      "stage": "late",
+      "growth": 29.8,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It has huge view counts and a big fan base, but the signal has few facts, so the script should stick to confirmed details such as the cast and the studio."
+    },
+    {
+      "topic": "Works from 1931 enter the public domain",
+      "score": 1.4,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "It's a surprising fact with curiosity value, but the signal has little detail, so the list of works needs fact-checking before it goes in a script."
+    },
+    {
+      "topic": "IShowSpeed enters Brawl Stars",
+      "score": 1.07,
+      "stage": "late",
+      "growth": 19.7,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It's a big creator and a big game with high views, but footage would mostly be generic gaming stock and the signal has few facts."
+    },
+    {
+      "topic": "Stranger Things prequel series set for 2028",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "The waste story has broad curiosity appeal and works over generic fashion and retail stock footage, though the signal has few hard facts so claims must stay close to the headline."
+      "why": "It's a popular franchise, but the signal has little detail, so anything beyond the headlines needs checking."
     },
     {
-      "topic": "Ahsoka Season 2 trailer 3",
-      "score": 1.09,
+      "topic": "Everything Apple is releasing in 2027",
+      "score": 1.0,
       "stage": "early",
-      "growth": 1.3,
+      "growth": 1.0,
       "sources": [
-        "youtube"
+        "google_news"
       ],
-      "why": "Star Wars has broad appeal, but the signal has limited detail and no official clips can be used, only generic footage."
+      "why": "Tech rumours have broad appeal and generic device footage works, but everything must be framed as rumour because the signal has only one headline."
     }
   ]
 }

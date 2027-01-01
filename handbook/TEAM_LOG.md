@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-01 00:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Why we celebrate New Year's Eve with fireworks and countdowns (rising), Bengals clinch AFC North in overtime (rising), Ahsoka Season 2 trailer (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2026-12-31 18:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: El Año Viejo: the New Year's Eve song (early), SZA - SOS Deluxe: LANA (early), Storm postpones the Rose Parade (rising)
@@ -374,12 +382,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Did: no reel drafted this run: today's limit of 2 is already reached
 • Key findings: top trends: HBO's Harry Potter series (rising), The North Pole (early), Classic Christmas movies resurging (It's a Wonderful Life, Home Alone, A Christmas Story) (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-26 11:02 · Workflow 02
-• Did: posted "Ahsoka Season 2: New Trailer and Special Look" to youtube, facebook, instagram, tiktok
 • Blocked: nothing
 ```
 
