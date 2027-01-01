@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-01 06:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Why we sing Auld Lang Syne on New Year's Eve (rising), Ahsoka Season 2 trailer (early), Jynxzi vs Hikaru chess with 10 queens (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2027-01-01 01:30 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: New Year travels around the world in 26 hours (rising), Ahsoka Season 2 trailer and release date (rising), California atmospheric river storms (rising)
@@ -373,14 +381,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Key findings:
    – top trends: HBO's Harry Potter series (rising), It's a Wonderful Life: the Christmas classic that flopped (early), Dune: Part Three vs Avengers: Doomsday (early)
    – skipped "HBO's Harry Potter series" as a repeat of "HBO Harry Potter series"
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-26 15:50 · Workflow 01
-• Did: no reel drafted this run: today's limit of 2 is already reached
-• Key findings: top trends: Harry Potter HBO series (rising), Alert, Nunavut and the North Pole (early), Christmas classics: It's a Wonderful Life and White Christmas (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```

@@ -1,82 +1,98 @@
 {
-  "at": "2027-01-01T08:30:37+00:00",
+  "at": "2027-01-01T13:01:26+00:00",
   "ranked": [
     {
-      "topic": "New Year travels around the world in 26 hours",
-      "score": 12.5,
+      "topic": "Why we sing Auld Lang Syne on New Year's Eve",
+      "score": 8.93,
       "stage": "rising",
       "growth": 56.3,
       "sources": [
         "bluesky",
         "google_news",
-        "google_trends",
         "wikipedia",
         "youtube"
       ],
-      "why": "A broad-appeal, time-sensitive curiosity about time zones that works with generic fireworks and globe stock footage."
+      "why": "Seasonal interest with a surprising fact hook, and generic fireworks and crowd stock footage fits. The topic is timely only for a short window."
     },
     {
-      "topic": "Ahsoka Season 2 trailer and release date",
-      "score": 3.91,
-      "stage": "rising",
-      "growth": 9.2,
-      "sources": [
-        "bluesky",
-        "youtube"
-      ],
-      "why": "A big franchise with strong interest and a confirmed date, but it needs careful stock footage because no official clips are allowed."
-    },
-    {
-      "topic": "California atmospheric river storms",
-      "score": 2.79,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news",
-        "google_trends"
-      ],
-      "why": "A timely weather explainer that works with generic storm and rain footage. The El Niño link in one signal is unverified and needs checking."
-    },
-    {
-      "topic": "Chess with 10 queens vs Hikaru Nakamura",
-      "score": 2.17,
+      "topic": "Ahsoka Season 2 trailer",
+      "score": 2.88,
       "stage": "early",
-      "growth": 9.1,
+      "growth": 7.7,
       "sources": [
         "youtube"
       ],
-      "why": "A quirky chess curiosity that works on a board graphic, but the signals give little detail and it leans on streamer content."
+      "why": "Official trailer with a confirmed date (Jan 20, Disney+) and a broad fan base. Use only licensed or generic visuals, not trailer clips."
     },
     {
-      "topic": "Works from 1931 enter the public domain",
-      "score": 1.46,
+      "topic": "Jynxzi vs Hikaru chess with 10 queens",
+      "score": 2.46,
       "stage": "early",
-      "growth": 1.7,
+      "growth": 4.7,
+      "sources": [
+        "youtube"
+      ],
+      "why": "A strong hook with a surprising premise, 700k+ views per video, and chess visuals are easy to cover with stock footage."
+    },
+    {
+      "topic": "1931 works enter the public domain",
+      "score": 1.66,
+      "stage": "early",
+      "growth": 1.6,
       "sources": [
         "bluesky"
       ],
-      "why": "A surprising, shareable fact about copyright. Only one signal, so the writer must fact-check which specific titles are included before naming any."
+      "why": "Broad curiosity, easy to show with generic stock footage, and the public domain rules are well documented. The signals don't list specific titles, so the script must stick to verifiable ones."
     },
     {
-      "topic": "Auld Lang Syne origins",
-      "score": 1.25,
-      "stage": "early",
-      "growth": 1.1,
+      "topic": "Prabhas 'Spirit' pre-teaser",
+      "score": 1.43,
+      "stage": "late",
+      "growth": 35.9,
       "sources": [
         "youtube"
       ],
-      "why": "A seasonal tradition with a surprising history, though the signals hold almost no facts, so the writer has to research it carefully."
+      "why": "A big view count and a named cast and director, but the signal has few facts beyond that."
     },
     {
-      "topic": "Pirates of the Caribbean 6 casting report",
+      "topic": "Britain's generational tobacco sales ban",
+      "score": 1.39,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A fresh, novel policy with a clear explainer structure. Keep it to how the law works, with no health advice."
+    },
+    {
+      "topic": "Cher's 'Believe' and the Auto-Tune effect",
+      "score": 1.09,
+      "stage": "early",
+      "growth": 1.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "Nostalgic music-history fact with broad appeal, but the signal is only a performance clip, so the script must be fact-checked and use no copyrighted audio."
+    },
+    {
+      "topic": "IShowSpeed enters Brawl Stars",
+      "score": 1.02,
+      "stage": "late",
+      "growth": 16.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "High views and a young audience, but the video is mostly promotional and there are few facts in the signals."
+    },
+    {
+      "topic": "Fantastic Four return ahead of Avengers: Secret Wars",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "A broad franchise story, but it rests on a single headline of reported casting, so claims must be hedged."
+      "why": "Popular franchise with steady search interest, but the signal gives few concrete details."
     }
   ]
 }
