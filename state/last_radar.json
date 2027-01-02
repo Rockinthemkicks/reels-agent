@@ -1,66 +1,67 @@
 {
-  "at": "2027-01-02T07:49:22+00:00",
+  "at": "2027-01-02T13:02:19+00:00",
   "ranked": [
     {
-      "topic": "Why New Year's starts on January 1 (and the songs behind it)",
-      "score": 5.36,
+      "topic": "Auld Lang Syne and New Year traditions",
+      "score": 6.25,
       "stage": "rising",
       "growth": 164.8,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "A seasonal evergreen curiosity with broad appeal and easy stock footage, but facts on the calendar history and the songs' origins need to be verified."
+      "why": "New Year's Day is trending, the song has a surprising backstory, and it works well over generic celebration footage."
     },
     {
-      "topic": "Works from 1931 enter the public domain",
-      "score": 1.4,
-      "stage": "early",
-      "growth": 1.0,
+      "topic": "New Year's storm in California",
+      "score": 2.09,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "bluesky"
+        "bluesky",
+        "google_news"
       ],
-      "why": "A timely, broad-appeal fact that works with generic stock footage, but the facts about which specific 1931 works qualify must be checked because the signal has no detail."
+      "why": "It is a fresh, visual weather story with broad appeal that generic storm stock footage can illustrate."
     },
     {
-      "topic": "iPhone 20 Pro leaks",
-      "score": 1.4,
+      "topic": "10,240 player Mario Kart Wii",
+      "score": 1.44,
       "stage": "early",
-      "growth": 2.5,
-      "sources": [
-        "google_trends"
-      ],
-      "why": "Phone leaks attract a wide audience, but the details are unconfirmed rumours and would have to be framed as leaks."
-    },
-    {
-      "topic": "10,240-player Mario Kart Wii",
-      "score": 1.34,
-      "stage": "early",
-      "growth": 1.3,
+      "growth": 1.6,
       "sources": [
         "youtube"
       ],
-      "why": "A surprising internet curiosity with a clear hook, but the signal only gives the title, so the details of how it works need research."
+      "why": "It is a surprising internet curiosity with broad nostalgia appeal, though the signal has few facts beyond the title."
     },
     {
-      "topic": "Tesla humanoid robots and Musk's automated factories",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
+      "topic": "Prabhas 'Spirit' pre-teaser",
+      "score": 1.42,
+      "stage": "late",
+      "growth": 29.0,
       "sources": [
-        "bluesky"
+        "youtube"
       ],
-      "why": "Broad curiosity about robots, but the signals contain very few concrete facts, so claims must be verified."
+      "why": "It has huge view counts and a clear cast list, but only limited plot facts are available."
+    },
+    {
+      "topic": "Dracula by Stern Pinball",
+      "score": 1.03,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It is a niche but charming release, and pinball footage is easy to show, though the signal has few facts."
     },
     {
       "topic": "Ahsoka Season 2 trailer",
-      "score": 0.87,
+      "score": 0.97,
       "stage": "late",
-      "growth": 5.2,
+      "growth": 4.6,
       "sources": [
         "youtube"
       ],
-      "why": "Several high-volume signals agree on the release date, and fans are excited, but the confirmed details are limited to the date and the trailer reactions, and the footage would have to be stock or licensed."
+      "why": "The official trailer has 3M+ views and several breakdown videos, and the premiere date is confirmed, so the facts are solid."
     }
   ]
 }

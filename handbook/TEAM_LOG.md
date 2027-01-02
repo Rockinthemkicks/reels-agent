@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-02 06:02 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Auld Lang Syne and New Year traditions (rising), New Year's storm in California (rising), 10,240 player Mario Kart Wii (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2027-01-02 00:49 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Why New Year's starts on January 1 (and the songs behind it) (rising), Works from 1931 enter the public domain (early), iPhone 20 Pro leaks (early)
@@ -373,12 +381,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: HBO's Harry Potter series (rising), Boxing Day origins (rising), Escape from Tarkov Season 2: UNTAR Control (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Publisher] Finished — 2026-12-27 07:02 · Workflow 02
-• Did: posted "The Christmas Classic That Lost Money at First" to youtube, facebook, instagram, tiktok
 • Blocked: nothing
 ```
 
