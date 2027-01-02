@@ -1,67 +1,117 @@
 {
-  "at": "2027-01-02T13:02:19+00:00",
+  "at": "2027-01-02T18:59:27+00:00",
   "ranked": [
     {
-      "topic": "Auld Lang Syne and New Year traditions",
-      "score": 6.25,
-      "stage": "rising",
+      "topic": "Why New Year's Day is on January 1",
+      "score": 3.57,
+      "stage": "early",
       "growth": 164.8,
       "sources": [
-        "wikipedia",
-        "youtube"
+        "wikipedia"
       ],
-      "why": "New Year's Day is trending, the song has a surprising backstory, and it works well over generic celebration footage."
+      "why": "A timely, universal curiosity hook with easy stock visuals; the history facts must be checked because the signal has little context."
     },
     {
-      "topic": "New Year's storm in California",
-      "score": 2.09,
+      "topic": "Avengers: Doomsday New Year's box office",
+      "score": 1.76,
       "stage": "rising",
       "growth": 1.5,
       "sources": [
         "bluesky",
         "google_news"
       ],
-      "why": "It is a fresh, visual weather story with broad appeal that generic storm stock footage can illustrate."
+      "why": "Broad appeal and a trending film, but no numbers are given in the signals and no film clips are allowed."
     },
     {
-      "topic": "10,240 player Mario Kart Wii",
-      "score": 1.44,
-      "stage": "early",
-      "growth": 1.6,
+      "topic": "Historic Rose Bowl postponement",
+      "score": 1.74,
+      "stage": "rising",
+      "growth": 1.5,
       "sources": [
-        "youtube"
+        "bluesky",
+        "google_news"
       ],
-      "why": "It is a surprising internet curiosity with broad nostalgia appeal, though the signal has few facts beyond the title."
+      "why": "A rare event with a clear hook and easy stock footage, but the details need verifying."
     },
     {
-      "topic": "Prabhas 'Spirit' pre-teaser",
-      "score": 1.42,
+      "topic": "Quadrantids meteor shower",
+      "score": 1.4,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Broad appeal, a clear 'what to watch' hook, and generic night-sky stock footage works well."
+    },
+    {
+      "topic": "Airport security: keep your phone out of the TSA bin",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "A practical, relatable travel tip with strong airport stock footage, but the reasoning needs fact-checking from the source articles."
+    },
+    {
+      "topic": "Spirit pre-teaser (Prabhas)",
+      "score": 1.18,
       "stage": "late",
       "growth": 29.0,
       "sources": [
         "youtube"
       ],
-      "why": "It has huge view counts and a clear cast list, but only limited plot facts are available."
+      "why": "Very high views and a large audience, but the signal has limited facts and no trailer footage is allowed."
     },
     {
-      "topic": "Dracula by Stern Pinball",
-      "score": 1.03,
+      "topic": "Tesla 2026 deliveries",
+      "score": 1.16,
       "stage": "early",
-      "growth": 1.1,
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "Concrete numbers and broad interest, but it must be framed as facts only, with no financial tips."
+    },
+    {
+      "topic": "New Year's storm in California",
+      "score": 1.16,
+      "stage": "early",
+      "growth": 1.5,
+      "sources": [
+        "google_news"
+      ],
+      "why": "A dramatic, visual hook that weather stock footage covers, but it needs a check that no casualties are involved."
+    },
+    {
+      "topic": "Mario Kart Wii with 10,240 players",
+      "score": 1.09,
+      "stage": "early",
+      "growth": 1.3,
       "sources": [
         "youtube"
       ],
-      "why": "It is a niche but charming release, and pinball footage is easy to show, though the signal has few facts."
+      "why": "A fun, surprising internet curiosity, but the signal has thin facts and generic stock footage is hard to match."
+    },
+    {
+      "topic": "Most-watched TV show of 2026: Netflix's 'His & Hers'",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "Year-end curiosity hook, but the signal has few facts beyond the headline and the visuals must avoid show clips."
     },
     {
       "topic": "Ahsoka Season 2 trailer",
-      "score": 0.97,
+      "score": 0.67,
       "stage": "late",
-      "growth": 4.6,
+      "growth": 4.1,
       "sources": [
         "youtube"
       ],
-      "why": "The official trailer has 3M+ views and several breakdown videos, and the premiere date is confirmed, so the facts are solid."
+      "why": "Strong view counts and fan interest, but trailer footage cannot be used, so it relies on generic visuals."
     }
   ]
 }

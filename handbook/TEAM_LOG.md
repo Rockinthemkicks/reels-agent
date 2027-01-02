@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-02 11:59 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Why New Year's Day is on January 1 (early), Avengers: Doomsday New Year's box office (rising), Historic Rose Bowl postponement (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2027-01-02 06:02 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Auld Lang Syne and New Year traditions (rising), New Year's storm in California (rising), 10,240 player Mario Kart Wii (early)
@@ -372,14 +380,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-27 12:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: HBO's Harry Potter series (rising), Boxing Day: why it's called that (rising), Avengers: Doomsday box office and Secret Wars teaser (rising)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-27 07:41 · Workflow 01
-• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: HBO's Harry Potter series (rising), Boxing Day origins (rising), Escape from Tarkov Season 2: UNTAR Control (early)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```

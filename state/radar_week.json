@@ -135,25 +135,6 @@
     ],
     "seen": "2026-12-26T19:01:53+00:00"
   },
-  "hollow knight: silksong - steelslayer expansion": {
-    "topic": "Hollow Knight: Silksong - Steelslayer expansion",
-    "angle": "Silksong's first big expansion, Steelslayer, is coming in 2027 with a trio of lethal assassins. Here is what the teaser reveals.",
-    "score": 1.13,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Hollow Knight: Silksong - Steelslayer Teaser",
-        "url": "https://youtu.be/CEJm5_Rj8VY",
-        "context": "The sleeping blades have woken! Hollow Knight: Silksong - Steelslayer is arriving in 2027!\nFight for your life against a trio of lethal assassins in this second expansion, coming free for all players.\n\nMore details here: https://www.teamcherry.com.au/blog/holiday2026"
-      }
-    ],
-    "seen": "2026-12-26T14:18:23+00:00"
-  },
   "hbo's harry potter series premiere": {
     "topic": "HBO's Harry Potter series premiere",
     "angle": "HBO's Harry Potter and the Philosopher's Stone series is arriving. What the first reviews say and what's different from the films.",
@@ -186,25 +167,6 @@
       }
     ],
     "seen": "2027-01-01T19:00:57+00:00"
-  },
-  "tiny tim 'did not die'": {
-    "topic": "Tiny Tim 'did not die'",
-    "angle": "Why people are saying Tiny Tim 'did not die': what actually happens to him in Dickens' A Christmas Carol, and how adaptations changed it.",
-    "score": 1.93,
-    "stage": "early",
-    "sources": [
-      "bluesky"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "Tiny Tim 'did not die'",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8dbd14198b95",
-        "context": "Bluesky trend (culture)"
-      }
-    ],
-    "seen": "2026-12-26T14:18:23+00:00"
   },
   "hbo's harry potter series": {
     "topic": "HBO's Harry Potter series",
@@ -328,120 +290,6 @@
       }
     ],
     "seen": "2026-12-27T07:21:17+00:00"
-  },
-  "oswald disney+ special": {
-    "topic": "Oswald Disney+ special",
-    "angle": "Disney's Oswald, a 3-episode special event, streams February 17: who he is and why he matters to Disney history",
-    "score": 1.9,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
-        "url": "https://youtu.be/RUEoBAXjhls",
-        "context": "he's been waiting to share his magic with the world ✨ #Oswald, a 3-Episode Special Event, streams February 17 only on @disneyplus.\n\n► SUBSCRIBE to the channel to get notified when new Disney videos are posted: https://www.youtube.com/user/DisneysShows?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to st"
-      }
-    ],
-    "seen": "2026-12-26T14:18:23+00:00"
-  },
-  "hidden palace releases sonic source code": {
-    "topic": "Hidden Palace releases Sonic source code",
-    "angle": "Lost Sonic source code has been released by preservation group Hidden Palace: what's inside and why game archivists care",
-    "score": 1.2,
-    "stage": "early",
-    "sources": [
-      "bluesky"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "Hidden Palace releases Sonic source code",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2301292fbabd",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-26T14:18:23+00:00"
-  },
-  "kwanzaa turns 60": {
-    "topic": "Kwanzaa turns 60",
-    "angle": "Kwanzaa turns 60: where the holiday came from, what the seven principles are, and how it's celebrated",
-    "score": 1.16,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "other",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Kwanzaa turns 60 amid renewed battles over Black history and identity",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UMkdzaGdKWi1hVnR4MkNYaktPUVoyd1Fld01pdnZaMVdWSjZKREJPSDZfMk92Qjh1QUtxX3I1NDFTSVpaZHF2TUFMTVgxZEh2RmdKOW9PTG1EeURnYVJ1ekVtdUd4Z0laSWtoSzZzcw?oc=5",
-        "context": "Google News top story (Axios)"
-      }
-    ],
-    "seen": "2026-12-26T14:18:23+00:00"
-  },
-  "boxing day football history": {
-    "topic": "Boxing Day football history",
-    "angle": "Why English football plays on Boxing Day, and how the tradition began",
-    "score": 1.05,
-    "stage": "early",
-    "sources": [
-      "bluesky"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "Boxing Day football history",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/4483ef211c99",
-        "context": "Bluesky trend (sports)"
-      }
-    ],
-    "seen": "2026-12-26T14:18:23+00:00"
-  },
-  "gxk supernova trailer: godzilla junior?": {
-    "topic": "GxK Supernova trailer: Godzilla Junior?",
-    "angle": "Did a Godzilla Junior sighting just show up in the Godzilla x Kong Supernova trailer?",
-    "score": 1.01,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
-        "url": "https://youtu.be/_gCiby6eXCs",
-        "context": "Check out our merch store here! https://gojicenter.creator-spring.com/\n\nJoin our membership and enjoy the perks such as livestreams, behind the scenes updates, early access to videos and more! https://www.youtube.com/channel/UCghPFyXBc8ObPyoJ9ifeN0Q/join"
-      }
-    ],
-    "seen": "2026-12-26T14:18:23+00:00"
-  },
-  "xbox game pass removals on december 31": {
-    "topic": "Xbox Game Pass removals on December 31",
-    "angle": "Eight games leave Xbox Game Pass on December 31: which ones, and why subscription libraries keep changing",
-    "score": 1.0,
-    "stage": "early",
-    "sources": [
-      "google_trends"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "xbox game pass game removals",
-        "url": "",
-        "context": "December 31 Is A Dark Day For Xbox Game Pass | Xbox Game Pass Leaving December 31: All 8 Games on Cloud, Console and PC, and the Arkheron Addition Explained | Xbox Game Pass loses three EA games in early 2027"
-      }
-    ],
-    "seen": "2026-12-26T14:18:23+00:00"
   },
   "the north pole": {
     "topic": "The North Pole",
@@ -3606,7 +3454,7 @@
         "context": "As Ahsoka Tano, Dawson said Season 2 will showcase an even bigger story for her former Jedi. “This season is massive!” she said. “The stakes are higher, the battles are bigger… and the threat of Thrawn looms large for Ahsoka, her crew, and the entire galaxy.”\n\nReprising the role of Anakin Skywalker,"
       }
     ],
-    "seen": "2027-01-02T13:02:19+00:00"
+    "seen": "2027-01-02T18:59:27+00:00"
   },
   "pacific storm hits california": {
     "topic": "Pacific storm hits California",
@@ -4473,7 +4321,7 @@
         "context": "PRESENTING PRE-TEASER (TELUGU):  RENDU HRUDAYALU FROM THE FILM SPIRIT STARRING PRABHAS, TRIPTII DIMRI, VIVEK OBEROI & KANCHANA\n\nGULSHAN KUMAR & T-SERIES PRESENT\nA T-SERIES FILMS AND BHADRAKALI PICTURES PRODUCTION\n\nSPIRIT\n\nTHE FILM BY: SANDEEP REDDY VANGA\n\nWORLD RELEASE ON: DIWALI – OCT 29 - 2027\n\nMU"
       }
     ],
-    "seen": "2027-01-01T07:01:19+00:00"
+    "seen": "2027-01-02T18:59:27+00:00"
   },
   "how the world welcomed 2027": {
     "topic": "How the world welcomed 2027",
@@ -6069,7 +5917,7 @@
         "context": "Bluesky trend (other)"
       }
     ],
-    "seen": "2027-01-02T13:02:19+00:00"
+    "seen": "2027-01-02T18:59:27+00:00"
   },
   "10,240 player mario kart wii": {
     "topic": "10,240 player Mario Kart Wii",
@@ -6089,5 +5937,171 @@
       }
     ],
     "seen": "2027-01-02T13:02:19+00:00"
+  },
+  "why new year's day is on january 1": {
+    "topic": "Why New Year's Day is on January 1",
+    "angle": "Why does the year start on January 1? The odd history of the calendar, and how other cultures start their year at other times.",
+    "score": 3.57,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "New Year's Day",
+        "url": "https://en.wikipedia.org/wiki/New_Year's_Day",
+        "context": ""
+      }
+    ],
+    "seen": "2027-01-02T18:59:27+00:00"
+  },
+  "avengers: doomsday new year's box office": {
+    "topic": "Avengers: Doomsday New Year's box office",
+    "angle": "Avengers: Doomsday is still holding at the New Year's box office, with Jumanji 3 close behind.",
+    "score": 1.76,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Avengers: Doomsday in theaters",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0642131e84fb",
+        "context": "Bluesky trend (entertainment)"
+      },
+      {
+        "source": "google_news",
+        "title": "New Years Box Office: 'Avengers: Doomsday' Holds, 'Jumanji 3' Follows",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORnZUUnhqb0o5SlVGRDAzOUlhNVQ2aFEwRjRzQnlBN1pOOTYzajFFb3NVQjJCaUYzOTU5MHNja1Q1aUV2NnNDWnlDdllSWDRBX2JVVlhnMkJzZ0xZbjhTZlNTcEVLVnBPQlNKLTVDMU5Kc0tuZmUxTk41WmFTUVlfYU9sZVljVVlUMU5LcFFETnlDTmQzSU1KejBzUzMxdk12ZFcwX2lnSHE?oc=5",
+        "context": "Google News top story (Variety)"
+      }
+    ],
+    "seen": "2027-01-02T18:59:27+00:00"
+  },
+  "historic rose bowl postponement": {
+    "topic": "Historic Rose Bowl postponement",
+    "angle": "The Rose Bowl was postponed for the first time in its history because of weather. What happened, and the new kickoff time.",
+    "score": 1.74,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Rose Bowl weather update: Texas-Wake Forest kickoff time after historic postponement",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPX0xlQ2dTVkEyZlhhaHNnVGZqazd6RnRRT1hrYTRueFVVVFpLUEp4MjZwYUFCQ0hTMm96OFpxNVpybkF1c3l4QVV0UzVRel9rSVRBQWVkbXBwTzNTZzBEaEN1MGJiUHduazZJTjVzVW5mbnlOWWtmSktnWWRyLWNsa0lSR0F2NTVrZkpHSmhlX215WUhJal8zNVBMTzdCMnVueTN0cmJuTFZ3RndFeVV0ZGdFUUt0eGxfWE8xNElxbkNhT3FCMlZJanZuUkJFcEtrdnAwRjEzOFNCdk9yRHpSb3E0MTJ3ZV9JTGxqd0FZdWQ?oc=5",
+        "context": "Google News top story (USA Today)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Rose Bowl postponed",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/945965bb1f80",
+        "context": "Bluesky trend (sports)"
+      }
+    ],
+    "seen": "2027-01-02T18:59:27+00:00"
+  },
+  "quadrantids meteor shower": {
+    "topic": "Quadrantids meteor shower",
+    "angle": "The first big meteor shower of 2027 can produce around 120 meteors an hour, but the peak is very short. Here is when to look up and why it is so easy to miss.",
+    "score": 1.4,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "quadrantids meteor shower peak",
+        "url": "",
+        "context": "7 Night Sky Events to See in January, From a Spectacular Meteor Shower to a Planetary Trio | The first major meteor shower of 2027 could produce 120 meteors per hour — but there's a catch | What’s Up: January 2027 Skywatching Tips from NASA"
+      }
+    ],
+    "seen": "2027-01-02T18:59:27+00:00"
+  },
+  "airport security: keep your phone out of the tsa bin": {
+    "topic": "Airport security: keep your phone out of the TSA bin",
+    "angle": "Frequent fliers say never put your phone in the TSA bin. Here is why, plus the new digital ID for PreCheck.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "airport security",
+        "url": "",
+        "context": "Frequent Fliers Never Put Their Phone in the TSA Bin at the Airport—Here’s Why, and What to Do Instead | TSA launches digital ID for PreCheck, eases Touchless ID access | There's a new way to get through TSA security at the airport"
+      }
+    ],
+    "seen": "2027-01-02T18:59:27+00:00"
+  },
+  "tesla 2026 deliveries": {
+    "topic": "Tesla 2026 deliveries",
+    "angle": "Tesla reported 511,000 deliveries for Q4 and 1.84 million for 2026. What those numbers mean.",
+    "score": 1.16,
+    "stage": "early",
+    "sources": [
+      "google_news"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE54eFVWM1RVR1E0N3VNd196MFB1WWdRMVN1dW13MEdaT1RVYWZuRUNSUnBkbDlJcTBRT01Dc2xNNnJNbmR4dlE5cGJhM2xyM1BBVXpNd1JVV2tRNWhXVW1kY2F6YndMc3B3Mi1jbk1VbFVkTmtrdmh2cFpqQnl5ZXfSAYQBQVVfeXFMTklOZWd2X1hrR1BUaHNwS0dpSlB4bjVzNXJhcFQ1T3pVNVEySk9JVHZ3Nmc1aFRFYnE1VU9jVW5jOHotQWwwV0dDLXozTTVZVEVsR1VJRnRWUFhjYnlmQUJoLWFtNTIxR2c2ZklKZ1F1N1hCaFNOU0lxTWJVbzNPX0djRWVH?oc=5",
+        "context": "Google News top story (CNBC)"
+      }
+    ],
+    "seen": "2027-01-02T18:59:27+00:00"
+  },
+  "mario kart wii with 10,240 players": {
+    "topic": "Mario Kart Wii with 10,240 players",
+    "angle": "Someone got 10,240 players into one Mario Kart Wii race, and the performance just got a huge boost.",
+    "score": 1.09,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "HUGE performance improvements to 10,240 player Mario Kart Wii",
+        "url": "https://youtu.be/hy2MxwkP3Wg",
+        "context": "HUGE performance improvements to 10,240 player Mario Kart Wii"
+      }
+    ],
+    "seen": "2027-01-02T18:59:27+00:00"
+  },
+  "most-watched tv show of 2026: netflix's 'his & hers'": {
+    "topic": "Most-watched TV show of 2026: Netflix's 'His & Hers'",
+    "angle": "The most-watched series of 2026 is on Netflix, and you may have missed it.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "most watched netflix show 2026",
+        "url": "",
+        "context": "The Most-Watched Show Of 2026 Is On Netflix, But Maybe You Missed It | Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials | Jon Bernthal’s Netflix Crime Thriller Is Officially One of the Biggest Shows on Streaming"
+      }
+    ],
+    "seen": "2027-01-02T18:59:27+00:00"
   }
 }
