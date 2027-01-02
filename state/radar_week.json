@@ -5853,7 +5853,7 @@
         "context": "HUGE performance improvements to 10,240 player Mario Kart Wii"
       }
     ],
-    "seen": "2027-01-02T07:49:22+00:00"
+    "seen": "2027-01-02T19:01:38+00:00"
   },
   "auld lang syne and new year traditions": {
     "topic": "Auld Lang Syne and New Year traditions",
@@ -6026,7 +6026,7 @@
         "context": "7 Night Sky Events to See in January, From a Spectacular Meteor Shower to a Planetary Trio | The first major meteor shower of 2027 could produce 120 meteors per hour — but there's a catch | What’s Up: January 2027 Skywatching Tips from NASA"
       }
     ],
-    "seen": "2027-01-02T18:59:27+00:00"
+    "seen": "2027-01-02T19:01:38+00:00"
   },
   "airport security: keep your phone out of the tsa bin": {
     "topic": "Airport security: keep your phone out of the TSA bin",
@@ -6103,5 +6103,155 @@
       }
     ],
     "seen": "2027-01-02T18:59:27+00:00"
+  },
+  "auld lang syne: the song everyone sings and nobody understands": {
+    "topic": "Auld Lang Syne: the song everyone sings and nobody understands",
+    "angle": "Why do we sing a Scottish poem nobody understands at midnight on New Year's? What the words mean and how it became the world's New Year song.",
+    "score": 4.17,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Auld Lang Syne",
+        "url": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "New Year's Day",
+        "url": "https://en.wikipedia.org/wiki/New_Year's_Day",
+        "context": ""
+      }
+    ],
+    "seen": "2027-01-02T19:01:38+00:00"
+  },
+  "arnel pineda and journey": {
+    "topic": "Arnel Pineda and Journey",
+    "angle": "How a singer from the Philippines was found on YouTube and ended up fronting Journey, one of the biggest rock bands ever, after Steve Perry.",
+    "score": 3.57,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Arnel Pineda",
+        "url": "https://en.wikipedia.org/wiki/Arnel_Pineda",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Journey (band)",
+        "url": "https://en.wikipedia.org/wiki/Journey_(band)",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Steve Perry",
+        "url": "https://en.wikipedia.org/wiki/Steve_Perry",
+        "context": ""
+      }
+    ],
+    "seen": "2027-01-02T19:01:38+00:00"
+  },
+  "garten of banban 9 trailer": {
+    "topic": "Garten of Banban 9 trailer",
+    "angle": "Garten of Banban: Last Ticket to the Abyss has an official trailer and a Steam wishlist. What is this horror series and why is it so big with kids?",
+    "score": 1.78,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Garten of Banban: Last Ticket to the Abyss - Official Trailer",
+        "url": "https://youtu.be/s9sGcpSH1SI",
+        "context": "*WISHLIST NOW ON STEAM:*\nhttps://store.steampowered.com/app/3895950/Garten_of_Banban_Last_Ticket_to_the_Abyss/\n\n---------------------------------------------------\n*🧸Merch👕:*\nhttps://www.euphoricbrothers.com/merch\n\n*🎮Discord🎮:*\nhttps://discord.com/invite/YzbVtTpUAX\n\n*📸Instagram📸:* \nhttps://www.insta"
+      },
+      {
+        "source": "youtube",
+        "title": "I REACTED to Garten of Banban 9 Official Trailer (It’s Insane!)",
+        "url": "https://youtu.be/iyO6mF5HeS4",
+        "context": "Garten of Banban: Last Ticket to the Abyss - Official TRAILER finally dropped, when do you think Garten of Banban 9 will actually come out now in 2027?\n🍜 SUBSCRIBE - https://www.youtube.com/channel/UChd1FPXykD4pust3ljzq6hQ?sub_confirmation=1\n👉 BECOME A MEMBER - https://www.youtube.com/thinknoodles/j"
+      }
+    ],
+    "seen": "2027-01-02T19:01:38+00:00"
+  },
+  "tsa: why frequent fliers keep phones out of the bin": {
+    "topic": "TSA: why frequent fliers keep phones out of the bin",
+    "angle": "Why frequent fliers never put their phone in the TSA bin, and what they do instead. Also the new digital ID for PreCheck.",
+    "score": 1.2,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "airport security",
+        "url": "",
+        "context": "Frequent Fliers Never Put Their Phone in the TSA Bin at the Airport—Here’s Why, and What to Do Instead | TSA launches digital ID for PreCheck, eases Touchless ID access | There's a new way to get through TSA security at the airport"
+      }
+    ],
+    "seen": "2027-01-02T19:01:38+00:00"
+  },
+  "ahsoka season 2": {
+    "topic": "Ahsoka Season 2",
+    "angle": "Ahsoka Season 2 lands January 20 on Disney+ with a two-episode premiere. The trailer has Ahsoka and Baylan Skoll on the same side, and Anakin and the Mortis gods are back. What to know before it drops.",
+    "score": 1.07,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
+        "url": "https://youtu.be/fxsU7IsaJm0",
+        "context": "The war begins.\n\nThe two-episode premiere of the all new season of Ahsoka streams January 20 only on Disney+.\n\n► SUBSCRIBE to the channel to get notified when new Star Wars videos are posted: https://www.youtube.com/starwars?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite S"
+      },
+      {
+        "source": "youtube",
+        "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
+        "url": "https://youtu.be/7efluElb2sY",
+        "context": "Just a few more weeks until Ahsoka Season 2. Here is my trailer reaction and breakdown. Ahsoka and Baylan Skoll are fighting on the same side, Anakin Skywalker is back, and Thrawn may have found a power tied to the Mortis Gods. What is the great reset he speaks of?\n\nLet's go through the Ahsoka 2 tra"
+      },
+      {
+        "source": "youtube",
+        "title": "ANAKIN SKYWALKER & The Mortis Gods! Ahsoka Season 2 Trailer",
+        "url": "https://youtu.be/6B40FrfQKXs",
+        "context": "Happy New Year 2027! Anakin Skywalker & The Mortis Gods Return during the Ahsoka Season 2 Trailer. Ahsoka Season 2 Episode 1, What Happened To The Mortis Gods, Baylan Skoll, Thrawn's Master Plan & Star Wars Starfight Trailer ► https://bit.ly/AwesomeSubscribe\nAvengers Secret Wars Teaser https://www.y"
+      }
+    ],
+    "seen": "2027-01-02T19:01:38+00:00"
+  },
+  "most-watched tv show of 2026: his & hers": {
+    "topic": "Most-watched TV show of 2026: His & Hers",
+    "angle": "The most-watched show of 2026 was a Netflix series you may have missed: His & Hers. What is it and why did it win?",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "most watched netflix show 2026",
+        "url": "",
+        "context": "The Most-Watched Show Of 2026 Is On Netflix, But Maybe You Missed It | Netflix’s ‘His & Hers’ Was the Most-Watched TV Series of 2026; ‘Dick Clark’s New Year’s Rockin’ Eve’ Tops Specials | Jon Bernthal’s Netflix Crime Thriller Is Officially One of the Biggest Shows on Streaming"
+      }
+    ],
+    "seen": "2027-01-02T19:01:38+00:00"
   }
 }

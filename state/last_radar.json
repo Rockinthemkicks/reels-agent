@@ -1,37 +1,35 @@
 {
-  "at": "2027-01-02T18:59:27+00:00",
+  "at": "2027-01-02T19:01:38+00:00",
   "ranked": [
     {
-      "topic": "Why New Year's Day is on January 1",
-      "score": 3.57,
+      "topic": "Auld Lang Syne: the song everyone sings and nobody understands",
+      "score": 4.17,
       "stage": "early",
       "growth": 164.8,
       "sources": [
         "wikipedia"
       ],
-      "why": "A timely, universal curiosity hook with easy stock visuals; the history facts must be checked because the signal has little context."
+      "why": "It's a seasonal curiosity with broad appeal, strong Wikipedia growth and easy stock footage of fireworks and celebrations."
     },
     {
-      "topic": "Avengers: Doomsday New Year's box office",
-      "score": 1.76,
-      "stage": "rising",
-      "growth": 1.5,
+      "topic": "Arnel Pineda and Journey",
+      "score": 3.57,
+      "stage": "early",
+      "growth": 114.8,
       "sources": [
-        "bluesky",
-        "google_news"
+        "wikipedia"
       ],
-      "why": "Broad appeal and a trending film, but no numbers are given in the signals and no film clips are allowed."
+      "why": "It's a feel-good, widely known story and all three Wikipedia pages are spiking. The signals give no reason for the spike, so the script needs fact-checking."
     },
     {
-      "topic": "Historic Rose Bowl postponement",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
+      "topic": "Garten of Banban 9 trailer",
+      "score": 1.78,
+      "stage": "early",
+      "growth": 4.9,
       "sources": [
-        "bluesky",
-        "google_news"
+        "youtube"
       ],
-      "why": "A rare event with a clear hook and easy stock footage, but the details need verifying."
+      "why": "It's a known franchise with fresh trailer interest, but the audience is niche and the facts in the signals are limited."
     },
     {
       "topic": "Quadrantids meteor shower",
@@ -41,77 +39,47 @@
       "sources": [
         "google_trends"
       ],
-      "why": "Broad appeal, a clear 'what to watch' hook, and generic night-sky stock footage works well."
+      "why": "Timely and visual, it works with night-sky stock footage, and the signal already gives the key facts."
     },
     {
-      "topic": "Airport security: keep your phone out of the TSA bin",
+      "topic": "10,240-player Mario Kart Wii",
+      "score": 1.2,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It's a surprising internet curiosity with a strong hook and nostalgia appeal. The facts are thin, so the script must stick to what the source title says."
+    },
+    {
+      "topic": "TSA: why frequent fliers keep phones out of the bin",
       "score": 1.2,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "A practical, relatable travel tip with strong airport stock footage, but the reasoning needs fact-checking from the source articles."
+      "why": "Practical, relatable for every traveller, and airport stock footage is easy to find."
     },
     {
-      "topic": "Spirit pre-teaser (Prabhas)",
-      "score": 1.18,
+      "topic": "Ahsoka Season 2",
+      "score": 1.07,
       "stage": "late",
-      "growth": 29.0,
+      "growth": 4.1,
       "sources": [
         "youtube"
       ],
-      "why": "Very high views and a large audience, but the signal has limited facts and no trailer footage is allowed."
+      "why": "Huge trailer views, a confirmed date and a clear hook, and it can be shown with generic space and sci-fi stock footage."
     },
     {
-      "topic": "Tesla 2026 deliveries",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Concrete numbers and broad interest, but it must be framed as facts only, with no financial tips."
-    },
-    {
-      "topic": "New Year's storm in California",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A dramatic, visual hook that weather stock footage covers, but it needs a check that no casualties are involved."
-    },
-    {
-      "topic": "Mario Kart Wii with 10,240 players",
-      "score": 1.09,
-      "stage": "early",
-      "growth": 1.3,
-      "sources": [
-        "youtube"
-      ],
-      "why": "A fun, surprising internet curiosity, but the signal has thin facts and generic stock footage is hard to match."
-    },
-    {
-      "topic": "Most-watched TV show of 2026: Netflix's 'His & Hers'",
+      "topic": "Most-watched TV show of 2026: His & Hers",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "Year-end curiosity hook, but the signal has few facts beyond the headline and the visuals must avoid show clips."
-    },
-    {
-      "topic": "Ahsoka Season 2 trailer",
-      "score": 0.67,
-      "stage": "late",
-      "growth": 4.1,
-      "sources": [
-        "youtube"
-      ],
-      "why": "Strong view counts and fan interest, but trailer footage cannot be used, so it relies on generic visuals."
+      "why": "It has a curiosity hook, but the signal has few details and there's no licensed footage of the show."
     }
   ]
 }

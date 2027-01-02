@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-02 12:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Auld Lang Syne: the song everyone sings and nobody understands (early), Arnel Pineda and Journey (early), Garten of Banban 9 trailer (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: trend source problem: google_news: 429 Client Error: Too Many Requests for url: https://news.google.com/rss?hl=en-US&gl=US&ceid=US%3Aen
+```
+
+```
 [Trend Scout + Writer] Finished — 2027-01-02 11:59 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Why New Year's Day is on January 1 (early), Avengers: Doomsday New Year's box office (rising), Historic Rose Bowl postponement (rising)
@@ -372,14 +380,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-27 15:56 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Why is it called Boxing Day? (rising), Harry Potter HBO series (rising), Avengers: Doomsday box office and Secret Wars teaser (rising)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-27 12:01 · Workflow 01
-• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: HBO's Harry Potter series (rising), Boxing Day: why it's called that (rising), Avengers: Doomsday box office and Secret Wars teaser (rising)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```
