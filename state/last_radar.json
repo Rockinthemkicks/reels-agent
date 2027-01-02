@@ -1,98 +1,88 @@
 {
-  "at": "2027-01-02T01:01:07+00:00",
+  "at": "2027-01-02T07:01:05+00:00",
   "ranked": [
     {
-      "topic": "Why we sing Auld Lang Syne and other New Year traditions",
+      "topic": "Why we sing Auld Lang Syne (and other New Year traditions)",
       "score": 5.36,
       "stage": "rising",
-      "growth": 56.3,
+      "growth": 164.8,
       "sources": [
         "wikipedia",
         "youtube"
       ],
-      "why": "It matches the New Year's Eve interest across several signals, and it is easy to show with stock footage of parties, fireworks and countdowns."
+      "why": "It has broad appeal and easy stock footage (fireworks, crowds, champagne), and the history is well documented."
     },
     {
-      "topic": "Rose Bowl postponed by the California storm",
-      "score": 2.79,
+      "topic": "Journey and Steve Perry: Don't Stop Believin'",
+      "score": 2.98,
+      "stage": "early",
+      "growth": 49.2,
+      "sources": [
+        "wikipedia"
+      ],
+      "why": "Wikipedia interest is rising for both, but the signals don't say why, so the trigger must be confirmed before drafting. Music can't be used unless it's in assets/music."
+    },
+    {
+      "topic": "P-Valley Season 3 finale schedule",
+      "score": 1.67,
       "stage": "rising",
-      "growth": 1.5,
+      "growth": 1.3,
       "sources": [
-        "bluesky",
-        "google_news",
-        "google_trends"
-      ],
-      "why": "It is fresh news with broad appeal and storm footage is easy to find. Keep it to the postponement and the weather, and avoid anything about injuries or damage."
-    },
-    {
-      "topic": "Ahsoka Season 2 trailer",
-      "score": 2.66,
-      "stage": "early",
-      "growth": 6.0,
-      "sources": [
+        "google_trends",
         "youtube"
       ],
-      "why": "Large trailer views, a clear premiere date and a wide Star Wars audience. Footage must be non-copyrighted stock or b-roll, so the reel can't use trailer clips."
+      "why": "Search interest is strong (10,000), but the audience is narrower and the schedule facts must be verified."
     },
     {
-      "topic": "1931 works enter the public domain",
-      "score": 1.48,
-      "stage": "early",
-      "growth": 1.2,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "It has broad curiosity appeal and can be shown with generic stock footage. The specific works must be checked against the fact-check list before scripting, because the signal only gives the headline."
-    },
-    {
-      "topic": "Prabhas 'Spirit' pre-teaser",
-      "score": 1.19,
+      "topic": "Ahsoka Season 2 final trailer",
+      "score": 1.53,
       "stage": "late",
-      "growth": 34.9,
+      "growth": 5.3,
       "sources": [
+        "google_trends",
         "youtube"
       ],
-      "why": "Very high views and a big fan base, but the signal gives few facts about the film, and teaser footage can't be used."
+      "why": "Several sources cover a big franchise trailer with a firm premiere date, and a reel can be built from generic space and sci-fi visuals."
     },
     {
-      "topic": "Avengers: Doomsday",
-      "score": 1.07,
-      "stage": "early",
-      "growth": 1.2,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "Big franchise interest, but the signal has few facts, so the reel needs more sourcing and must avoid copyrighted footage."
-    },
-    {
-      "topic": "Tesla humanoid robots and Musk's automated factories",
-      "score": 1.02,
+      "topic": "Works from 1931 enter the public domain",
+      "score": 1.45,
       "stage": "early",
       "growth": 1.1,
       "sources": [
         "bluesky"
       ],
-      "why": "Tech curiosity with wide appeal and generic robot footage, but the claims need careful sourcing and no financial framing."
+      "why": "The hook is curiosity about the public domain and it suits stock footage of old film, books and music. Specific titles must be fact-checked before scripting because the signal has no list."
     },
     {
-      "topic": "Sheep or goat? The zodiac animal confusion",
-      "score": 1.0,
-      "stage": "early",
-      "growth": 1.0,
+      "topic": "Prabhas in SPIRIT pre-teaser",
+      "score": 1.43,
+      "stage": "late",
+      "growth": 30.0,
       "sources": [
-        "bluesky"
+        "youtube"
       ],
-      "why": "It is a quirky, shareable curiosity, but the signal has little context, so the facts must be sourced carefully."
+      "why": "Huge view count and a clear cast list, but the signal gives few plot facts and the official clip can't be reused."
     },
     {
-      "topic": "Mayor of Kingstown final season",
+      "topic": "Dracula by Stern Pinball",
+      "score": 1.11,
+      "stage": "early",
+      "growth": 1.3,
+      "sources": [
+        "youtube"
+      ],
+      "why": "It's a quirky niche release, but the signal has only a teaser and few facts."
+    },
+    {
+      "topic": "iPhone 20 Pro leaks",
       "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "google_trends"
       ],
-      "why": "It has a clear hook in the final season and a steady fan base, but the signal is thin on details."
+      "why": "Tech-leak curiosity works with generic phone footage, but these are unconfirmed rumours and must be labelled that way."
     }
   ]
 }

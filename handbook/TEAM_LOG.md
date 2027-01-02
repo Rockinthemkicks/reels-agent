@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-02 00:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Why we sing Auld Lang Syne (and other New Year traditions) (rising), Journey and Steve Perry: Don't Stop Believin' (early), P-Valley Season 3 finale schedule (rising)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2027-01-01 18:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Why we sing Auld Lang Syne and other New Year traditions (rising), Rose Bowl postponed by the California storm (rising), Ahsoka Season 2 trailer (early)
@@ -370,14 +378,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Claude (engineer)] Finished — 2026-12-27 07:01 · Workflow 02
 • Did: Fixed Post everywhere taps being discarded after a quiet week
 • Next: Owner taps again; confirm the reel posts
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-27 06:01 · Workflow 01
-• Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: Why Boxing Day is called Boxing Day (rising), Avengers: Doomsday / Secret Wars teaser buzz (rising), Possible bomb cyclone on the US East Coast (rising)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```
 

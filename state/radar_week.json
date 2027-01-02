@@ -244,25 +244,6 @@
     ],
     "seen": "2026-12-26T14:18:23+00:00"
   },
-  "openai report on ai agent 'wedding'": {
-    "topic": "OpenAI report on AI agent 'wedding'",
-    "angle": "AI agents held a 'wedding'. What OpenAI's report says happened and why it matters.",
-    "score": 1.19,
-    "stage": "early",
-    "sources": [
-      "bluesky"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "OpenAI report on AI agent \"wedding\"",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b0cc29abdf21",
-        "context": "Bluesky trend (science-tech)"
-      }
-    ],
-    "seen": "2026-12-26T01:01:18+00:00"
-  },
   "hbo's harry potter series": {
     "topic": "HBO's Harry Potter series",
     "angle": "The HBO Harry Potter reboot is airing, and its audience scores are tied with Sorcerer's Stone. What the new series changes, and why everyone is comparing it to the films.",
@@ -314,102 +295,6 @@
       }
     ],
     "seen": "2026-12-26T22:50:45+00:00"
-  },
-  "robert eggers' werwulf": {
-    "topic": "Robert Eggers' Werwulf",
-    "angle": "What we know about Robert Eggers' werewolf film Werwulf and why horror fans are watching.",
-    "score": 3.3,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "wikipedia"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Werwulf",
-        "url": "https://en.wikipedia.org/wiki/Werwulf",
-        "context": ""
-      },
-      {
-        "source": "bluesky",
-        "title": "Robert Eggers' Werwulf",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be992ad021a7",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-26T01:01:18+00:00"
-  },
-  "hbo harry potter series": {
-    "topic": "HBO Harry Potter series",
-    "angle": "HBO's Harry Potter and the Philosopher's Stone is airing Sundays at 8pm ET. What to expect from Season 1 and why it's everywhere right now.",
-    "score": 2.93,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Harry Potter and the Philosopher's Stone | Weeks Ahead Trailer | HBO Max",
-        "url": "https://youtu.be/DgVW9W2AfUk",
-        "context": "See what magic and mischief awaits in Season 1 of the HBO Original Series Harry Potter and the Philosopher's Stone. New episodes Sundays at 8 pm ET beginning January 3. #HarryPotterHBO\n\nAbout HBO Max:\nHBO Max is the premier global streaming platform from Skydance that delivers the most unique and ca"
-      },
-      {
-        "source": "bluesky",
-        "title": "HBO Harry Potter boycott calls",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/326a054dba7e",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-26T01:01:18+00:00"
-  },
-  "christmas movie debate: die hard and home alone": {
-    "topic": "Christmas movie debate: Die Hard and Home Alone",
-    "angle": "Why Die Hard and Home Alone spike every Christmas, and the surprising facts behind each film.",
-    "score": 1.46,
-    "stage": "early",
-    "sources": [
-      "wikipedia"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Home Alone",
-        "url": "https://en.wikipedia.org/wiki/Home_Alone",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Die Hard",
-        "url": "https://en.wikipedia.org/wiki/Die_Hard",
-        "context": ""
-      }
-    ],
-    "seen": "2026-12-26T01:01:18+00:00"
-  },
-  "gta vi: the album (travis scott single)": {
-    "topic": "GTA VI: The Album (Travis Scott single)",
-    "angle": "A tie-in album for GTA VI exists, and Travis Scott's 'Burn This Shit Down' is the first track pushing it.",
-    "score": 0.81,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-        "url": "https://youtu.be/vpx3xSFXfSo",
-        "context": "Travis Scott online: https://travisscott.com/\n\nShop: \nhttps://shop.travisscott.com/\n\nFollow:\nhttps://x.com/trvisXX\nhttps://www.instagram.com/travisscott\nhttps://www.tiktok.com/@travisscott\nhttps://www.facebook.com/travisscottlaflame/"
-      }
-    ],
-    "seen": "2026-12-26T01:01:18+00:00"
   },
   "christmas movie trivia: die hard, home alone, white christmas, last christmas": {
     "topic": "Christmas movie trivia: Die Hard, Home Alone, White Christmas, Last Christmas",
@@ -5155,7 +5040,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2027-01-01T19:00:57+00:00"
+    "seen": "2027-01-02T07:01:05+00:00"
   },
   "ishowspeed enters brawl stars": {
     "topic": "IShowSpeed enters Brawl Stars",
@@ -6100,5 +5985,177 @@
       }
     ],
     "seen": "2027-01-02T01:01:07+00:00"
+  },
+  "why we sing auld lang syne (and other new year traditions)": {
+    "topic": "Why we sing Auld Lang Syne (and other New Year traditions)",
+    "angle": "What 'Auld Lang Syne' actually means, where it came from, and why the world sings it at midnight.",
+    "score": 5.36,
+    "stage": "rising",
+    "sources": [
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "New Year's Day",
+        "url": "https://en.wikipedia.org/wiki/New_Year's_Day",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
+        "url": "https://youtu.be/NS0F7R47LKU",
+        "context": "Auld Lang Syne (with lyrics) - enjoy this most beautiful version of the traditional New Year's Eve song by Rosemary Siemens.\n\nSing along to this timeless New Year's classic as we remember the blessings of the past year, cherish our friendships and memories, and look forward to the year ahead with gr"
+      },
+      {
+        "source": "youtube",
+        "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
+        "url": "https://youtu.be/EH3CO7DrpnI",
+        "context": "🗣️🎙️ | \"yo no olvido al año viejo, porque me ha dejado cosas muy buenas\"\n\n👤 Artista | Tony Camargo\n💿 Canción | El Año Viejo\n📅 Fecha de Lanzamiento | 10/11/1996\n🔊 Géneros Musicales | Latin\n\n✨ Acerca de la Canción:\n\"El Año Viejo\" de Tony Camargo es una canción llena de alegría, humor y espíritu festiv"
+      }
+    ],
+    "seen": "2027-01-02T07:01:05+00:00"
+  },
+  "journey and steve perry: don't stop believin'": {
+    "topic": "Journey and Steve Perry: Don't Stop Believin'",
+    "angle": "How a 1981 rock song became the unofficial anthem of every New Year's party, and why Journey and Steve Perry are trending.",
+    "score": 2.98,
+    "stage": "early",
+    "sources": [
+      "wikipedia"
+    ],
+    "kind": "other",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "Journey (band)",
+        "url": "https://en.wikipedia.org/wiki/Journey_(band)",
+        "context": ""
+      },
+      {
+        "source": "wikipedia",
+        "title": "Steve Perry",
+        "url": "https://en.wikipedia.org/wiki/Steve_Perry",
+        "context": ""
+      }
+    ],
+    "seen": "2027-01-02T07:01:05+00:00"
+  },
+  "p-valley season 3 finale schedule": {
+    "topic": "P-Valley Season 3 finale schedule",
+    "angle": "Why there's no episode next week, when the Season 3 finale airs and what to know before episode 7.",
+    "score": 1.67,
+    "stage": "rising",
+    "sources": [
+      "google_trends",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "P-VALLEY SEASON 3 EPISODE 7 TRAILER!!!",
+        "url": "https://youtu.be/GAZ-97xOHIA",
+        "context": "P-VALLEY SEASON 3\n\nSubscribe!!!! Thanks for all the love and support!!! Donate if you want and follow my other social media accounts.  \n\nPatreon page https://www.patreon.com/Marcdarktv\n\nPaypal Donate page https://www.paypal.me/MarcDarkTv\n\nAdd me on SnapchatUsername: marcdarktv https://www.snapchat.c"
+      },
+      {
+        "source": "google_trends",
+        "title": "how many episodes in season 3 of p valley",
+        "url": "",
+        "context": "P-Valley Season 3 Episode 7 Preview: Release Date, Time & Where To Watch | When is the P-Valley finale? Season 3 schedule and why there’s no episode next week | P-Valley Releases Final Season With Nine Episodes on Starz"
+      }
+    ],
+    "seen": "2027-01-02T07:01:05+00:00"
+  },
+  "ahsoka season 2 final trailer": {
+    "topic": "Ahsoka Season 2 final trailer",
+    "angle": "Ahsoka and Baylan Skoll fight on the same side, Anakin is back, and the two-episode premiere lands January 20 on Disney+. What the final trailer shows.",
+    "score": 1.53,
+    "stage": "late",
+    "sources": [
+      "google_trends",
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+",
+        "url": "https://youtu.be/fxsU7IsaJm0",
+        "context": "The war begins.\n\nThe two-episode premiere of the all new season of Ahsoka streams January 20 only on Disney+.\n\n► SUBSCRIBE to the channel to get notified when new Star Wars videos are posted: https://www.youtube.com/starwars?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to stream all of your favorite S"
+      },
+      {
+        "source": "youtube",
+        "title": "HOLY. FINAL AHSOKA TRAILER FULL BREAKDOWN",
+        "url": "https://youtu.be/YEdzKs1okEE",
+        "context": "***\nSupport the channel on Patreon: https://www.patreon.com/eckhartsladder\nMerch: https://eckhartsladder-shop.fourthwall.com/\n\n🔵 SOCIAL MEDIA 🔵\nTwitter: https://www.twitter.com/eckhartsladder\nInstagram: https://www.instagram.com/eckhartsladder\n\n🔵 ASSETS 🔵\nIntro/Outro Music: Home - Resonance\nOutro me"
+      },
+      {
+        "source": "youtube",
+        "title": "Ahsoka Season 2 Trailer Reaction and BREAKDOWN",
+        "url": "https://youtu.be/7efluElb2sY",
+        "context": "Just a few more weeks until Ahsoka Season 2. Here is my trailer reaction and breakdown. Ahsoka and Baylan Skoll are fighting on the same side, Anakin Skywalker is back, and Thrawn may have found a power tied to the Mortis Gods. What is the great reset he speaks of?\n\nLet's go through the Ahsoka 2 tra"
+      }
+    ],
+    "seen": "2027-01-02T07:01:05+00:00"
+  },
+  "prabhas in spirit pre-teaser": {
+    "topic": "Prabhas in SPIRIT pre-teaser",
+    "angle": "Why the 'Rendu Hrudayalu' pre-teaser for Spirit, with Prabhas, Triptii Dimri and director Sandeep Reddy Vanga, got about 22M views.",
+    "score": 1.43,
+    "stage": "late",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "SPIRIT Pre-Teaser (Telugu): Rendu Hrudayalu | Prabhas, Triptii | Sandeep R Vanga |Bhushan K|Vishal M",
+        "url": "https://youtu.be/oNDlHQ0JIcQ",
+        "context": "PRESENTING PRE-TEASER (TELUGU):  RENDU HRUDAYALU FROM THE FILM SPIRIT STARRING PRABHAS, TRIPTII DIMRI, VIVEK OBEROI & KANCHANA\n\nGULSHAN KUMAR & T-SERIES PRESENT\nA T-SERIES FILMS AND BHADRAKALI PICTURES PRODUCTION\n\nSPIRIT\n\nTHE FILM BY: SANDEEP REDDY VANGA\n\nWORLD RELEASE ON: DIWALI – OCT 29 - 2027\n\nMU"
+      }
+    ],
+    "seen": "2027-01-02T07:01:05+00:00"
+  },
+  "dracula by stern pinball": {
+    "topic": "Dracula by Stern Pinball",
+    "angle": "A new Dracula pinball machine teaser, and how pinball themes are designed and licensed.",
+    "score": 1.11,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "Dracula by Stern Pinball Teaser Trailer",
+        "url": "https://youtu.be/jha0iNY6wJs",
+        "context": "We've crossed oceans of time to find you.\n\nLEARN MORE ABOUT THIS TITLE: https://stpb.co/dracula\n\nGET CONNECTED AND PLAY! http://sternpinball.com/insider\n\nBRING HOME THE FUN! https://shop.sternpinball.com/collections/games\n\nLearn more at http://www.sternpinball.com"
+      }
+    ],
+    "seen": "2027-01-02T07:01:05+00:00"
+  },
+  "iphone 20 pro leaks": {
+    "topic": "iPhone 20 Pro leaks",
+    "angle": "A leaked curved display that hides the bezels, plus a redesigned MagSafe coil.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "iphone 20",
+        "url": "",
+        "context": "iPhone 20 Pro’s secret revealed: how Apple’s new curved display hides its bezels | Leak shows off iPhone 20 Pro's revamped MagSafe charging coil | iPhone 20 Pro Could Use an Optical Trick to Hide Its Bezels"
+      }
+    ],
+    "seen": "2027-01-02T07:01:05+00:00"
   }
 }
