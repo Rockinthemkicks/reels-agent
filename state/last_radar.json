@@ -1,150 +1,98 @@
 {
-  "at": "2027-01-01T20:54:39+00:00",
+  "at": "2027-01-02T01:01:07+00:00",
   "ranked": [
     {
-      "topic": "New Year's Eve and Auld Lang Syne",
-      "score": 8.34,
+      "topic": "Why we sing Auld Lang Syne and other New Year traditions",
+      "score": 5.36,
       "stage": "rising",
       "growth": 56.3,
       "sources": [
-        "google_news",
         "wikipedia",
         "youtube"
       ],
-      "why": "A high-interest seasonal topic with plenty of well-known history, though the timing window is short."
+      "why": "It matches the New Year's Eve interest across several signals, and it is easy to show with stock footage of parties, fireworks and countdowns."
+    },
+    {
+      "topic": "Rose Bowl postponed by the California storm",
+      "score": 2.79,
+      "stage": "rising",
+      "growth": 1.5,
+      "sources": [
+        "bluesky",
+        "google_news",
+        "google_trends"
+      ],
+      "why": "It is fresh news with broad appeal and storm footage is easy to find. Keep it to the postponement and the weather, and avoid anything about injuries or damage."
     },
     {
       "topic": "Ahsoka Season 2 trailer",
-      "score": 2.74,
+      "score": 2.66,
       "stage": "early",
-      "growth": 6.5,
+      "growth": 6.0,
       "sources": [
         "youtube"
       ],
-      "why": "A high-volume trailer with a confirmed date, though it must be shown with generic stock footage rather than clips."
+      "why": "Large trailer views, a clear premiere date and a wide Star Wars audience. Footage must be non-copyrighted stock or b-roll, so the reel can't use trailer clips."
     },
     {
-      "topic": "UK generational tobacco ban",
-      "score": 2.44,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "A surprising, easy-to-explain law taking effect now. It must be kept strictly factual and non-partisan, with no health advice."
-    },
-    {
-      "topic": "Most anticipated films of 2027 / Avengers: Doomsday",
-      "score": 2.44,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "Strong audience interest in film releases, though it must avoid copyrighted clips and posters."
-    },
-    {
-      "topic": "Storm postpones Rose Parade and Rose Bowl",
-      "score": 1.74,
-      "stage": "rising",
-      "growth": 1.5,
-      "sources": [
-        "bluesky",
-        "google_news"
-      ],
-      "why": "A notable event with a weather angle, though it is tied to flooding and may be too time-sensitive."
-    },
-    {
-      "topic": "Space missions to watch in 2027",
-      "score": 1.63,
+      "topic": "1931 works enter the public domain",
+      "score": 1.48,
       "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Broad appeal, great stock space footage, and named missions that can be explained accurately."
-    },
-    {
-      "topic": "Works from 1931 enter public domain",
-      "score": 1.46,
-      "stage": "early",
-      "growth": 1.1,
+      "growth": 1.2,
       "sources": [
         "bluesky"
       ],
-      "why": "A broad-appeal curiosity topic that works with generic stock footage, though the signal has few specifics and the script needs verified examples."
+      "why": "It has broad curiosity appeal and can be shown with generic stock footage. The specific works must be checked against the fact-check list before scripting, because the signal only gives the headline."
     },
     {
-      "topic": "HBO's Harry Potter series premieres",
-      "score": 1.44,
-      "stage": "early",
-      "growth": 1.1,
-      "sources": [
-        "bluesky"
-      ],
-      "why": "A huge fandom with trending interest, but the signal has few facts and no copyrighted footage may be used."
-    },
-    {
-      "topic": "Early farmers in Spain baked stone to make blades",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A surprising archaeology fact that suits stock footage, but the signal is a headline only, so more detail needs fact-checking."
-    },
-    {
-      "topic": "Google raises Pixel 11 prices",
-      "score": 1.39,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "Broad tech-consumer appeal, but the signal has limited detail and the claims need verifying."
-    },
-    {
-      "topic": "Prabhas' SPIRIT pre-teaser",
+      "topic": "Prabhas 'Spirit' pre-teaser",
       "score": 1.19,
       "stage": "late",
-      "growth": 40.0,
+      "growth": 34.9,
       "sources": [
         "youtube"
       ],
-      "why": "Very high views, but there are few details beyond the cast and it is hard to show with stock footage."
+      "why": "Very high views and a big fan base, but the signal gives few facts about the film, and teaser footage can't be used."
     },
     {
-      "topic": "Apple Wallet driver's licenses in more states",
-      "score": 1.16,
+      "topic": "Avengers: Doomsday",
+      "score": 1.07,
       "stage": "early",
-      "growth": 1.5,
+      "growth": 1.2,
       "sources": [
-        "google_news"
+        "bluesky"
       ],
-      "why": "Useful and relatable, but the state list is not in the signal and must be sourced."
+      "why": "Big franchise interest, but the signal has few facts, so the reel needs more sourcing and must avoid copyrighted footage."
     },
     {
-      "topic": "New U.S. laws taking effect Jan. 1",
-      "score": 1.16,
-      "stage": "early",
-      "growth": 1.5,
-      "sources": [
-        "google_news"
-      ],
-      "why": "A relatable hook, but the details are thin in the signal and diet pills are close to medical territory."
-    },
-    {
-      "topic": "Tesla humanoid robots video",
+      "topic": "Tesla humanoid robots and Musk's automated factories",
       "score": 1.02,
+      "stage": "early",
+      "growth": 1.1,
+      "sources": [
+        "bluesky"
+      ],
+      "why": "Tech curiosity with wide appeal and generic robot footage, but the claims need careful sourcing and no financial framing."
+    },
+    {
+      "topic": "Sheep or goat? The zodiac animal confusion",
+      "score": 1.0,
       "stage": "early",
       "growth": 1.0,
       "sources": [
         "bluesky"
       ],
-      "why": "Strong curiosity, but the signal has no details to verify."
+      "why": "It is a quirky, shareable curiosity, but the signal has little context, so the facts must be sourced carefully."
+    },
+    {
+      "topic": "Mayor of Kingstown final season",
+      "score": 1.0,
+      "stage": "early",
+      "growth": 1.0,
+      "sources": [
+        "google_trends"
+      ],
+      "why": "It has a clear hook in the final season and a steady fan base, but the signal is thin on details."
     }
   ]
 }

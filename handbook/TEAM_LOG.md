@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-01 18:01 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Why we sing Auld Lang Syne and other New Year traditions (rising), Rose Bowl postponed by the California storm (rising), Ahsoka Season 2 trailer (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2027-01-01 13:54 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: New Year's Eve and Auld Lang Syne (rising), Ahsoka Season 2 trailer (early), UK generational tobacco ban (rising)
@@ -369,14 +377,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 [Trend Scout + Writer] Finished — 2026-12-27 06:01 · Workflow 01
 • Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Why Boxing Day is called Boxing Day (rising), Avengers: Doomsday / Secret Wars teaser buzz (rising), Possible bomb cyclone on the US East Coast (rising)
-• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
-• Blocked: nothing
-```
-
-```
-[Trend Scout + Writer] Finished — 2026-12-27 00:21 · Workflow 01
-• Did: no reel drafted this run: paused, 11 drafts are waiting for the owner (limit 10)
-• Key findings: top trends: Harry Potter HBO series (rising), Why it's called Boxing Day (rising), Avengers: Doomsday and Secret Wars teaser buzz (rising)
 • Next: waiting for your ✅ / 🕒 / ❌ in Telegram
 • Blocked: nothing
 ```

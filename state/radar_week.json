@@ -30,7 +30,7 @@
         "context": "Every Avengers: Doomsday deleted scene and missing trailer moment explained! We break down Letitia Wright's deleted Black Panther fight scenes, Robert Downey Jr.'s missing Doctor Doom speech, the rumored Deadpool vs. Mister Fantastic fight, and the mysterious masked sorcerer Boris. Plus, deleted Ste"
       }
     ],
-    "seen": "2026-12-26T07:41:30+00:00"
+    "seen": "2027-01-02T01:01:07+00:00"
   },
   "dune: part three": {
     "topic": "Dune: Part Three",
@@ -135,38 +135,6 @@
     ],
     "seen": "2026-12-27T01:01:42+00:00"
   },
-  "the legend of zelda movie trailer": {
-    "topic": "The Legend of Zelda movie trailer",
-    "angle": "The first Zelda movie trailer has 13M+ views. What it shows, what it hints at, and why director Wes Ball is suddenly trending, with an April 30, 2027 release date.",
-    "score": 3.22,
-    "stage": "late",
-    "sources": [
-      "wikipedia",
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Wes Ball",
-        "url": "https://en.wikipedia.org/wiki/Wes_Ball",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "The Legend of Zelda (film)",
-        "url": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda_(film)",
-        "context": ""
-      },
-      {
-        "source": "youtube",
-        "title": "The Legend of Zelda – Official Trailer",
-        "url": "https://youtu.be/nij2SeF120M",
-        "context": "Check out the official trailer for The Legend of Zelda movie, in theatres April 30, 2027. Learn more: https://ninten.do/6009xj51W\n\n#TheLegendofZeldaMovie\n\nVisit Nintendo.com for more info: https://ninten.do/6008Spp2s\n\nSubscribe for more Nintendo fun: https://goo.gl/HYYsot\n\nFollow Nintendo of America"
-      }
-    ],
-    "seen": "2026-12-25T23:28:59+00:00"
-  },
   "travis scott track from the gta vi album": {
     "topic": "Travis Scott track from the GTA VI album",
     "angle": "Travis Scott's 'Burn This Shit Down' is the first track revealed from GTA VI: The Album. What we know about it.",
@@ -223,25 +191,6 @@
       }
     ],
     "seen": "2026-12-26T14:18:23+00:00"
-  },
-  "3 body problem season 2": {
-    "topic": "3 Body Problem Season 2",
-    "angle": "The Emmy-nominated sci-fi hit returns on January 14. Here's a quick catch-up on what the show is about.",
-    "score": 1.7,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "3 Body Problem: Season 2 | Official Trailer | Netflix",
-        "url": "https://youtu.be/_7NcHgMewJk",
-        "context": "We’ll keep fighting ’til the end.\r\n\r\nThe Emmy-nominated blockbuster 3 Body Problem returns for a second season on January 14th, only on Netflix.\r\n\r\nWatch on Netflix: https://www.netflix.com/title/81609456\r\n\r\nAbout Netflix:\r\nNetflix is one of the world’s leading entertainment services offering TV ser"
-      }
-    ],
-    "seen": "2026-12-25T23:28:59+00:00"
   },
   "hbo's harry potter series premiere": {
     "topic": "HBO's Harry Potter series premiere",
@@ -392,77 +341,6 @@
     ],
     "seen": "2026-12-26T01:01:18+00:00"
   },
-  "oswald the lucky rabbit": {
-    "topic": "Oswald the Lucky Rabbit",
-    "angle": "Disney's new Oswald special streams Feb 17. The twist is that Walt Disney once lost Oswald and created Mickey Mouse afterwards.",
-    "score": 2.84,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Oswald | Official Trailer | Streaming on Disney+ February 17",
-        "url": "https://youtu.be/RUEoBAXjhls",
-        "context": "he's been waiting to share his magic with the world ✨ #Oswald, a 3-Episode Special Event, streams February 17 only on @disneyplus.\n\n► SUBSCRIBE to the channel to get notified when new Disney videos are posted: https://www.youtube.com/user/DisneysShows?sub_confirmation=1\n\n► SUBSCRIBE to Disney+ to st"
-      }
-    ],
-    "seen": "2026-12-25T23:28:59+00:00"
-  },
-  "pokémon winds and waves and the fan-made kanto game": {
-    "topic": "Pokémon Winds and Waves and the fan-made Kanto game",
-    "angle": "Pokémon Winds and Waves beta gameplay has leaked, and Game Freak says development is 'going strong'. Plus the game built with help from nearly 4 million people.",
-    "score": 2.22,
-    "stage": "rising",
-    "sources": [
-      "google_trends",
-      "youtube"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_trends",
-        "title": "pokemon winds and waves gameplay",
-        "url": "",
-        "context": "Pokemon Winds and Waves beta battle gameplay footage has leaked | Game Freak says Pokémon Winds & Waves development \"going strong\" | Pokémon Winds and Waves Gameplay Footage Leaks Online Months Before Release"
-      },
-      {
-        "source": "youtube",
-        "title": "I let nearly 4,000,000 people create a Pokémon game",
-        "url": "https://youtu.be/Du7TRQ9i2pY",
-        "context": "We've made a lot of Pokémon games, but this is the first one where we've asked YOU for help! This is the first time we've tackled the world of Kanto and turned FireRed / LeafGreen into Prime Purple!\n\nIt's a mostly* vanilla adventure through Kanto, but there are 151 new encounters and all important N"
-      }
-    ],
-    "seen": "2026-12-25T23:28:59+00:00"
-  },
-  "avengers: doomsday box office": {
-    "topic": "Avengers: Doomsday box office",
-    "angle": "Avengers: Doomsday leads the Christmas Eve box office over Jumanji 3. What the numbers say.",
-    "score": 2.09,
-    "stage": "rising",
-    "sources": [
-      "bluesky",
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "Christmas Eve Box Office: 'Avengers: Doomsday' Leads Over 'Jumanji 3'",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0VFYlA4RGl6MFlyM1dBRy1fUUtMZXFXdThMcHNjVFZPaE5fSlFCalYtRWdFOUhjRXZ5V2stdXA4aVF3SDVvV294LS12ODUyUEt4Z2FGWXU4ejdmTzdEVERGZzlRd3JKSHhlcF95cHJjVEdvT2ZQVFgyVFJmSUFURkVhTFdVSGpzMUdWYjVTT2dMSnRsWEtTNHZNdTUtZl8zUnlORU1BcWk1aHF2SXNjVmhyY1g?oc=5",
-        "context": "Google News top story (Variety)"
-      },
-      {
-        "source": "bluesky",
-        "title": "Avengers: Doomsday",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/53671f40c953",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-25T23:28:59+00:00"
-  },
   "hbo harry potter series": {
     "topic": "HBO Harry Potter series",
     "angle": "HBO's Harry Potter and the Philosopher's Stone is airing Sundays at 8pm ET. What to expect from Season 1 and why it's everywhere right now.",
@@ -488,63 +366,6 @@
       }
     ],
     "seen": "2026-12-26T01:01:18+00:00"
-  },
-  "multigenerational living": {
-    "topic": "Multigenerational living",
-    "angle": "Why more families are living together across generations as housing costs rise.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzhGdzNaLV9OOFZxbmNHNFp1MkhhV2p3NzZpNGs1U0tWYmFfTHo0WDRKUnJ6cUx5MDBIYlF5R3BiYkc0cFRJRFJuVEpwN0N4UjVaVDV3MkViVVU0X1dRaGxpckNCOS1xN3dpZE0xUjdXVUlFaEM4UXRaNDJkQ1RqamtuQQ?oc=5",
-        "context": "Google News top story (The New York Times)"
-      }
-    ],
-    "seen": "2026-12-25T23:28:59+00:00"
-  },
-  "godzilla junior in the gxk supernova trailer": {
-    "topic": "Godzilla Junior in the GxK Supernova trailer",
-    "angle": "Did fans just spot Godzilla Junior in the GxK Supernova trailer?",
-    "score": 1.26,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Did we just spot Godzilla Junior in the GxK Supernova Trailer?",
-        "url": "https://youtu.be/_gCiby6eXCs",
-        "context": "Check out our merch store here! https://gojicenter.creator-spring.com/\n\nJoin our membership and enjoy the perks such as livestreams, behind the scenes updates, early access to videos and more! https://www.youtube.com/channel/UCghPFyXBc8ObPyoJ9ifeN0Q/join"
-      }
-    ],
-    "seen": "2026-12-25T23:28:59+00:00"
-  },
-  "gta vi: the album": {
-    "topic": "GTA VI: The Album",
-    "angle": "Travis Scott's 'Burn This Shit Down' from GTA VI: The Album. The new development is that the tie-in album is now out.",
-    "score": 0.81,
-    "stage": "late",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "release",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Travis Scott - Burn This Shit Down (from GTAVI: The Album)",
-        "url": "https://youtu.be/vpx3xSFXfSo",
-        "context": "Travis Scott online: https://travisscott.com/\n\nShop: \nhttps://shop.travisscott.com/\n\nFollow:\nhttps://x.com/trvisXX\nhttps://www.instagram.com/travisscott\nhttps://www.tiktok.com/@travisscott\nhttps://www.facebook.com/travisscottlaflame/"
-      }
-    ],
-    "seen": "2026-12-25T23:28:59+00:00"
   },
   "christmas movie debate: die hard and home alone": {
     "topic": "Christmas movie debate: Die Hard and Home Alone",
@@ -4102,7 +3923,7 @@
         "context": "As Ahsoka Tano, Dawson said Season 2 will showcase an even bigger story for her former Jedi. “This season is massive!” she said. “The stakes are higher, the battles are bigger… and the threat of Thrawn looms large for Ahsoka, her crew, and the entire galaxy.”\n\nReprising the role of Anakin Skywalker,"
       }
     ],
-    "seen": "2027-01-01T20:54:39+00:00"
+    "seen": "2027-01-02T01:01:07+00:00"
   },
   "pacific storm hits california": {
     "topic": "Pacific storm hits California",
@@ -5644,7 +5465,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2027-01-01T13:01:26+00:00"
+    "seen": "2027-01-02T01:01:07+00:00"
   },
   "prabhas 'spirit' pre-teaser": {
     "topic": "Prabhas 'Spirit' pre-teaser",
@@ -5663,7 +5484,7 @@
         "context": "PRESENTING PRE-TEASER (TELUGU):  RENDU HRUDAYALU FROM THE FILM SPIRIT STARRING PRABHAS, TRIPTII DIMRI, VIVEK OBEROI & KANCHANA\n\nGULSHAN KUMAR & T-SERIES PRESENT\nA T-SERIES FILMS AND BHADRAKALI PICTURES PRODUCTION\n\nSPIRIT\n\nTHE FILM BY: SANDEEP REDDY VANGA\n\nWORLD RELEASE ON: DIWALI – OCT 29 - 2027\n\nMU"
       }
     ],
-    "seen": "2027-01-01T13:01:26+00:00"
+    "seen": "2027-01-02T01:01:07+00:00"
   },
   "britain's generational tobacco sales ban": {
     "topic": "Britain's generational tobacco sales ban",
@@ -6151,5 +5972,133 @@
       }
     ],
     "seen": "2027-01-01T20:54:39+00:00"
+  },
+  "why we sing auld lang syne and other new year traditions": {
+    "topic": "Why we sing Auld Lang Syne and other New Year traditions",
+    "angle": "The odd history behind Auld Lang Syne and the New Year's Eve traditions everyone repeats without knowing where they come from.",
+    "score": 5.36,
+    "stage": "rising",
+    "sources": [
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "New Year's Eve",
+        "url": "https://en.wikipedia.org/wiki/New_Year's_Eve",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
+        "url": "https://youtu.be/NS0F7R47LKU",
+        "context": "Auld Lang Syne (with lyrics) - enjoy this most beautiful version of the traditional New Year's Eve song by Rosemary Siemens.\n\nSing along to this timeless New Year's classic as we remember the blessings of the past year, cherish our friendships and memories, and look forward to the year ahead with gr"
+      },
+      {
+        "source": "youtube",
+        "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
+        "url": "https://youtu.be/EH3CO7DrpnI",
+        "context": "🗣️🎙️ | \"yo no olvido al año viejo, porque me ha dejado cosas muy buenas\"\n\n👤 Artista | Tony Camargo\n💿 Canción | El Año Viejo\n📅 Fecha de Lanzamiento | 10/11/1996\n🔊 Géneros Musicales | Latin\n\n✨ Acerca de la Canción:\n\"El Año Viejo\" de Tony Camargo es una canción llena de alegría, humor y espíritu festiv"
+      }
+    ],
+    "seen": "2027-01-02T01:01:07+00:00"
+  },
+  "rose bowl postponed by the california storm": {
+    "topic": "Rose Bowl postponed by the California storm",
+    "angle": "A major storm postponed the Rose Bowl to Saturday. How rare is a weather delay for one of college football's most famous games?",
+    "score": 2.79,
+    "stage": "rising",
+    "sources": [
+      "bluesky",
+      "google_news",
+      "google_trends"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "google_news",
+        "title": "California Storm Live Updates: Rose Bowl Postponed as Rain Pummels Southern California",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0ZkTUpBdjcyVG51STR3S0ZuMFI1eXFPendxeGtBQ2pCeXB6MGFabDZRY05ZcjNVYm1JdVJ0Z0JUSWxROFMxRHU1SFg4WXNtRzZkX0UzNUFVTnV1aUNCNUxhWUYzNGZOUFRrS3VQQ040d3RpTjVERU1KRFRIZm9JeWx1MEhUdHJ3dFpXT3lR?oc=5",
+        "context": "Google News top story (The New York Times)"
+      },
+      {
+        "source": "google_news",
+        "title": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUmgzdGZuTTEtNWxjYVlPZUhrODRfVzY1LWtuUWF4Nk1DLUNocmJLMDU3NmU2WDZMRThMejdlUjRZdlUwRFRvclBtLWhiLUJDMjVwRzE1S2JtQ1FWd3NIa0w3LTVQQmk4bTNEaFU3MWpJRm44dHUwVWJZUmZMVzhTR2N0RFNQY0VQdUN2LUhtYW5reVhweVE?oc=5",
+        "context": "Google News top story (CBS News)"
+      },
+      {
+        "source": "google_trends",
+        "title": "california weather flooding",
+        "url": "",
+        "context": "Live storm updates: Section of Angeles Forest Highway collapsed; Rose Bowl postponed | Part of Angeles Forest Highway collapses during storm | Los Angeles braces for more extreme weather"
+      }
+    ],
+    "seen": "2027-01-02T01:01:07+00:00"
+  },
+  "tesla humanoid robots and musk's automated factories": {
+    "topic": "Tesla humanoid robots and Musk's automated factories",
+    "angle": "What Tesla's humanoid robot video and Musk's automated-factory plan actually show.",
+    "score": 1.02,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "news",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Tesla humanoid robots video",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/1b3f1203af0c",
+        "context": "Bluesky trend (science-tech)"
+      },
+      {
+        "source": "bluesky",
+        "title": "Musk's plan for automated factories",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b85243226849",
+        "context": "Bluesky trend (science-tech)"
+      }
+    ],
+    "seen": "2027-01-02T01:01:07+00:00"
+  },
+  "sheep or goat? the zodiac animal confusion": {
+    "topic": "Sheep or goat? The zodiac animal confusion",
+    "angle": "Is the next Chinese zodiac year the sheep, the goat or the ram? Why the same word covers all three.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "bluesky"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "bluesky",
+        "title": "Sheep or goat new year posts",
+        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2249c3493d4d",
+        "context": "Bluesky trend (culture)"
+      }
+    ],
+    "seen": "2027-01-02T01:01:07+00:00"
+  },
+  "mayor of kingstown final season": {
+    "topic": "Mayor of Kingstown final season",
+    "angle": "Taylor Sheridan's hit thriller returns to Paramount+ for its final season. What fans are worried about.",
+    "score": 1.0,
+    "stage": "early",
+    "sources": [
+      "google_trends"
+    ],
+    "kind": "release",
+    "signals": [
+      {
+        "source": "google_trends",
+        "title": "mayor of kingstown",
+        "url": "",
+        "context": "Taylor Sheridan’s Hit Thriller With Marvel Star Returns to Paramount+ for Final Season | ‘Mayor of Kingstown’ Fans Have a New Reason to Worry About the Show’s Final Season | Taylor Sheridan's Hit Crime Thriller Officially Returns for Final Season Next Month"
+      }
+    ],
+    "seen": "2027-01-02T01:01:07+00:00"
   }
 }
