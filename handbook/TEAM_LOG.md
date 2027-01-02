@@ -41,6 +41,14 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ## Reports (newest first)
 
 ```
+[Trend Scout + Writer] Finished — 2027-01-02 00:49 · Workflow 01
+• Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
+• Key findings: top trends: Why New Year's starts on January 1 (and the songs behind it) (rising), Works from 1931 enter the public domain (early), iPhone 20 Pro leaks (early)
+• Next: waiting for your ✅ / 🕒 / ❌ in Telegram
+• Blocked: nothing
+```
+
+```
 [Trend Scout + Writer] Finished — 2027-01-02 00:01 · Workflow 01
 • Did: no reel drafted this run: paused, 10 drafts are waiting for the owner (limit 10)
 • Key findings: top trends: Why we sing Auld Lang Syne (and other New Year traditions) (rising), Journey and Steve Perry: Don't Stop Believin' (early), P-Valley Season 3 finale schedule (rising)
@@ -371,13 +379,6 @@ Written by the agents; rebuilt after every report. Raw data: `team_log/reports.j
 ```
 [Publisher] Finished — 2026-12-27 07:02 · Workflow 02
 • Did: posted "The Christmas Classic That Lost Money at First" to youtube, facebook, instagram, tiktok
-• Blocked: nothing
-```
-
-```
-[Claude (engineer)] Finished — 2026-12-27 07:01 · Workflow 02
-• Did: Fixed Post everywhere taps being discarded after a quiet week
-• Next: Owner taps again; confirm the reel posts
 • Blocked: nothing
 ```
 

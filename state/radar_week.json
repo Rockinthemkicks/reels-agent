@@ -296,113 +296,6 @@
     ],
     "seen": "2026-12-26T22:50:45+00:00"
   },
-  "christmas movie trivia: die hard, home alone, white christmas, last christmas": {
-    "topic": "Christmas movie trivia: Die Hard, Home Alone, White Christmas, Last Christmas",
-    "angle": "Why these stars and songs spike every Christmas: Bruce Willis, Alan Rickman, Joe Pesci, George Michael and Danny Kaye, and the great 'is it a Christmas movie?' debate.",
-    "score": 2.21,
-    "stage": "early",
-    "sources": [
-      "wikipedia"
-    ],
-    "kind": "other",
-    "signals": [
-      {
-        "source": "wikipedia",
-        "title": "Bruce Willis",
-        "url": "https://en.wikipedia.org/wiki/Bruce_Willis",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Alan Rickman",
-        "url": "https://en.wikipedia.org/wiki/Alan_Rickman",
-        "context": ""
-      },
-      {
-        "source": "wikipedia",
-        "title": "Joe Pesci",
-        "url": "https://en.wikipedia.org/wiki/Joe_Pesci",
-        "context": ""
-      }
-    ],
-    "seen": "2026-12-26T07:41:30+00:00"
-  },
-  "tiny tim 'did not die' in a christmas carol": {
-    "topic": "Tiny Tim 'did not die' in A Christmas Carol",
-    "angle": "Everyone remembers Tiny Tim as a tragic figure, but in Dickens's story he lives. What the ending of A Christmas Carol really says.",
-    "score": 1.4,
-    "stage": "early",
-    "sources": [
-      "bluesky"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "Tiny Tim 'did not die'",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8dbd14198b95",
-        "context": "Bluesky trend (culture)"
-      }
-    ],
-    "seen": "2026-12-26T07:41:30+00:00"
-  },
-  "lebron and bronny james christmas day nba matchup": {
-    "topic": "LeBron and Bronny James Christmas Day NBA matchup",
-    "angle": "A father and son sharing an NBA court on Christmas Day, and how it adds to NBA history.",
-    "score": 1.39,
-    "stage": "early",
-    "sources": [
-      "google_news"
-    ],
-    "kind": "news",
-    "signals": [
-      {
-        "source": "google_news",
-        "title": "LeBron and Bronny James share court, add to NBA history with Christmas Day matchup - The Athletic",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcjkwZ1ZZbE9YMkF4QTNzeGxaYVJFTUhPMlRLblZUQUw1bnFWbVhVYUtiRjVTR3YxRW1IRWZoQnZtRnAtY3hSYzJZQXZXNnRoQTJROFpSb3ZRZHBNTlFCWlkxUUlpUWlQYWlsU1IzekVfLVNSaHRoaEoyZkxVNU5ubldVTUFCOGtKYlVoelVNV0lEbGF1RVQ3RTJkZWo?oc=5",
-        "context": "Google News top story (The New York Times)"
-      }
-    ],
-    "seen": "2026-12-26T07:41:30+00:00"
-  },
-  "cabela's survival: shadows of katmai": {
-    "topic": "Cabela's Survival: Shadows of Katmai",
-    "angle": "A strange, spiritual spinoff of the Cabela's hunting games was made just before the franchise ended. What was it?",
-    "score": 1.17,
-    "stage": "early",
-    "sources": [
-      "youtube"
-    ],
-    "kind": "oddity",
-    "signals": [
-      {
-        "source": "youtube",
-        "title": "Cabela's Survival: A Grizzly Business Game",
-        "url": "https://youtu.be/SgTTrUOA-oA",
-        "context": "Before the end of the Cabela's Dangerous Hunts franchise, a very spiritual spinoff title was developed called Cabela's Survival Shadows of Katmai that attempted to be their own version of Uncharted rather than a Call of Duty campaign. This is the most Soulslike of them so far. \nSupport the channel a"
-      }
-    ],
-    "seen": "2026-12-26T07:41:30+00:00"
-  },
-  "tv shows that lasted only one season": {
-    "topic": "TV shows that lasted only one season",
-    "angle": "Great shows that were cancelled after one season, and why.",
-    "score": 1.03,
-    "stage": "early",
-    "sources": [
-      "bluesky"
-    ],
-    "kind": "other",
-    "signals": [
-      {
-        "source": "bluesky",
-        "title": "TV shows with only one season",
-        "url": "https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/875c9a16c8cd",
-        "context": "Bluesky trend (entertainment)"
-      }
-    ],
-    "seen": "2026-12-26T07:41:30+00:00"
-  },
   "harry potter hbo series": {
     "topic": "Harry Potter HBO series",
     "angle": "HBO's Harry Potter reboot premieres in January. What the Weeks Ahead trailer shows, and how it differs from the films.",
@@ -3808,7 +3701,7 @@
         "context": "As Ahsoka Tano, Dawson said Season 2 will showcase an even bigger story for her former Jedi. “This season is massive!” she said. “The stakes are higher, the battles are bigger… and the threat of Thrawn looms large for Ahsoka, her crew, and the entire galaxy.”\n\nReprising the role of Anakin Skywalker,"
       }
     ],
-    "seen": "2027-01-02T01:01:07+00:00"
+    "seen": "2027-01-02T07:49:22+00:00"
   },
   "pacific storm hits california": {
     "topic": "Pacific storm hits California",
@@ -5040,7 +4933,7 @@
         "context": "Bluesky trend (culture)"
       }
     ],
-    "seen": "2027-01-02T07:01:05+00:00"
+    "seen": "2027-01-02T07:49:22+00:00"
   },
   "ishowspeed enters brawl stars": {
     "topic": "IShowSpeed enters Brawl Stars",
@@ -5946,7 +5839,7 @@
         "context": "Bluesky trend (science-tech)"
       }
     ],
-    "seen": "2027-01-02T01:01:07+00:00"
+    "seen": "2027-01-02T07:49:22+00:00"
   },
   "sheep or goat? the zodiac animal confusion": {
     "topic": "Sheep or goat? The zodiac animal confusion",
@@ -6141,8 +6034,8 @@
   },
   "iphone 20 pro leaks": {
     "topic": "iPhone 20 Pro leaks",
-    "angle": "A leaked curved display that hides the bezels, plus a redesigned MagSafe coil.",
-    "score": 1.0,
+    "angle": "The leaked iPhone 20 Pro design: a curved display that hides the bezels and a reworked MagSafe coil",
+    "score": 1.4,
     "stage": "early",
     "sources": [
       "google_trends"
@@ -6156,6 +6049,57 @@
         "context": "iPhone 20 Pro’s secret revealed: how Apple’s new curved display hides its bezels | Leak shows off iPhone 20 Pro's revamped MagSafe charging coil | iPhone 20 Pro Could Use an Optical Trick to Hide Its Bezels"
       }
     ],
-    "seen": "2027-01-02T07:01:05+00:00"
+    "seen": "2027-01-02T07:49:22+00:00"
+  },
+  "why new year's starts on january 1 (and the songs behind it)": {
+    "topic": "Why New Year's starts on January 1 (and the songs behind it)",
+    "angle": "Why the year starts on January 1 and where Auld Lang Syne and El Año Viejo come from",
+    "score": 5.36,
+    "stage": "rising",
+    "sources": [
+      "wikipedia",
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "wikipedia",
+        "title": "New Year's Day",
+        "url": "https://en.wikipedia.org/wiki/New_Year's_Day",
+        "context": ""
+      },
+      {
+        "source": "youtube",
+        "title": "Auld Lang Syne (with lyrics) - The Most BEAUTIFUL New Year's Song!",
+        "url": "https://youtu.be/NS0F7R47LKU",
+        "context": "Auld Lang Syne (with lyrics) - enjoy this most beautiful version of the traditional New Year's Eve song by Rosemary Siemens.\n\nSing along to this timeless New Year's classic as we remember the blessings of the past year, cherish our friendships and memories, and look forward to the year ahead with gr"
+      },
+      {
+        "source": "youtube",
+        "title": "Tony Camargo - El Año Viejo (Letra) | \"ay, yo no olvido al año viejo\"",
+        "url": "https://youtu.be/EH3CO7DrpnI",
+        "context": "🗣️🎙️ | \"yo no olvido al año viejo, porque me ha dejado cosas muy buenas\"\n\n👤 Artista | Tony Camargo\n💿 Canción | El Año Viejo\n📅 Fecha de Lanzamiento | 10/11/1996\n🔊 Géneros Musicales | Latin\n\n✨ Acerca de la Canción:\n\"El Año Viejo\" de Tony Camargo es una canción llena de alegría, humor y espíritu festiv"
+      }
+    ],
+    "seen": "2027-01-02T07:49:22+00:00"
+  },
+  "10,240-player mario kart wii": {
+    "topic": "10,240-player Mario Kart Wii",
+    "angle": "Someone got 10,240 players racing in Mario Kart Wii, and the performance gains are making it playable",
+    "score": 1.34,
+    "stage": "early",
+    "sources": [
+      "youtube"
+    ],
+    "kind": "oddity",
+    "signals": [
+      {
+        "source": "youtube",
+        "title": "HUGE performance improvements to 10,240 player Mario Kart Wii",
+        "url": "https://youtu.be/hy2MxwkP3Wg",
+        "context": "HUGE performance improvements to 10,240 player Mario Kart Wii"
+      }
+    ],
+    "seen": "2027-01-02T07:49:22+00:00"
   }
 }
